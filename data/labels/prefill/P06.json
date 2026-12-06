@@ -1,0 +1,78 @@
+{
+ "items": [
+  {
+   "written": "ಅಕ್ಕಿ",
+   "product_en": "rice",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ತೊಗರಿ ಬೇಳೆ",
+   "product_en": "toor dal",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Moong dal",
+   "product_en": "moong dal",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Paneer",
+   "product_en": "paneer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ತುಪ್ಪ",
+   "product_en": "ghee",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "2 x Ice Cream",
+   "product_en": "ice cream",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Broccoli",
+   "product_en": "broccoli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "seconds": 5.4,
+ "usage": {
+  "promptTokenCount": 1415,
+  "candidatesTokenCount": 238,
+  "totalTokenCount": 2076,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1080
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 238
+   }
+  ],
+  "thoughtsTokenCount": 423,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

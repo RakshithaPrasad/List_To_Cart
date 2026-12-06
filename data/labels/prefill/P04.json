@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "written": "Ek kilo maida",
+   "product_en": "all-purpose flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Do kilo tamatar",
+   "product_en": "tomato",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Dhai kilo pyaaz",
+   "product_en": "onion",
+   "quantity": 2.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Paanch kilo chaaval",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "1 ltr sarson ka tail",
+   "product_en": "mustard oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "2 ltr nariyal tail",
+   "product_en": "coconut oil",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Aadha kilo chole",
+   "product_en": "chickpeas",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Ragi hittu - 1 kg",
+   "product_en": "ragi flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Laal mirch masala",
+   "product_en": "red chilli powder",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "0.5 kilo namak",
+   "product_en": "salt",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "1 kilo bhujiya",
+   "product_en": "bhujiya",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "0.5 kilo coffee powder",
+   "product_en": "coffee powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 9.2,
+ "usage": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 650,
+  "totalTokenCount": 2682,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 650
+   }
+  ],
+  "thoughtsTokenCount": 597,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

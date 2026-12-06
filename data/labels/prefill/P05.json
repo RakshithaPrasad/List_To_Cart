@@ -1,0 +1,148 @@
+{
+ "items": [
+  {
+   "written": "Rice brand oil - 1 l.",
+   "product_en": "Rice bran oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Turmeric - 100g",
+   "product_en": "Turmeric",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Jaggery - 1 kg.",
+   "product_en": "Jaggery",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Onion - 1 kg.",
+   "product_en": "Onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Garlic - 1/4 kg.",
+   "product_en": "Garlic",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Atta - 1 kg.",
+   "product_en": "Wheat flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Sabudana - 1/2 kg",
+   "product_en": "Sago",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Peas - 1/4 kg.",
+   "product_en": "Peas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Roasted channa - 1/2 kg.",
+   "product_en": "Roasted gram",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Badam - 1/4 kg.",
+   "product_en": "Almonds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Flax seeds - 100 gr.",
+   "product_en": "Flax seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Ragi - 1 kg.",
+   "product_en": "Finger millet",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Ginger powder - 50 gr",
+   "product_en": "Ginger powder",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Jeera - 1/4 kg.",
+   "product_en": "Cumin seeds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Green gram - 1/2 kg.",
+   "product_en": "Green gram",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Pepper - 100gr",
+   "product_en": "Pepper",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Lotus seeds - 100 gr.",
+   "product_en": "Lotus seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "seconds": 12.0,
+ "usage": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 701,
+  "totalTokenCount": 2553,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 701
+   }
+  ],
+  "thoughtsTokenCount": 417,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

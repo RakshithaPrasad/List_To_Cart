@@ -1,0 +1,129 @@
+
+== test01 (photo, English letters): 7 ready, 0 check these, 0 not available
+ READY ondu kg akki                 -> rice (sona masoori)  conf 1.00  qty 1 kg
+        * 1 x Safe Harvest Sona Masuri Raw Rice/Akki - 12 1 kg  Rs 60  - your usual brand; 1 x 1 kg = 1 kg
+          1 x Himalayan Natives Sona Masuri - Unpolished Rice/ 1 kg  Rs 77  - 1 x 1 kg = 1 kg
+          1 x Super Saver Sona Masoori Raw Rice/Akki 1 kg  Rs 69  - 1 x 1 kg = 1 kg
+ READY half. kg sugar               -> sugar                conf 1.00  qty 0.5 kg
+        * 1 x Ammi Samayal Country Sugar/Sakkare 500 g  Rs 22  - your usual brand; 1 x 500 g = 0.5 kg
+          1 x Trust Sunehra Mineral Sugar/Sakkare 500 g  Rs 21  - 1 x 500 g = 0.5 kg
+          1 x Eagle Sugar/Sakkare - Castor 500 g  Rs 22  - 1 x 500 g = 0.5 kg
+ READY jola                         -> jowar flour          conf 1.00  qty -
+        * 1 x Phalada Pure & Sure Organic - Jowar Flour/Jolada H 1 kg  Rs 113  - popular choice; no quantity on the list, other sizes shown
+          1 x Phalada Pure & Sure Organic - Jowar Flour/Jolada H 250 g  Rs 28  - another size
+          1 x Phalada Pure & Sure Organic - Jowar Flour/Jolada H 500 g  Rs 57  - another size
+ READY peanut butter                -> peanut butter        conf 1.00  qty -
+        * 1 x Future Organics Peanut Butter - Natural (No Hy 500 g  Rs 218  - popular choice; no quantity on the list, other sizes shown
+          1 x Future Organics Peanut Butter - Natural (No Hy 350 g  Rs 152  - another size
+          1 x Future Organics Peanut Butter - Natural (No Hy 1 kg  Rs 435  - another size
+ READY clarified butter             -> ghee                 conf 1.00  qty -
+        * 1 x Nandini Pure Ghee/Tuppa 500 ml  Rs 341  - you ordered this before (4x); no quantity on the list, other sizes shown
+          1 x Nandini Pure Ghee/Tuppa 200 ml  Rs 136  - your usual brand (Nandini)
+          1 x Nandini Pure Ghee/Tuppa 1 l  Rs 682  - your usual brand (Nandini)
+ READY kottambari soppu             -> coriander leaves     conf 1.00  qty -
+        * 1 x Fresho Coriander Leaves 1 bunch (about 100 g)  Rs 11  - you ordered this before (4x); no quantity on the list
+ READY Jeerige - 200 gms            -> cumin seeds          conf 1.00  qty 200 g
+        * 1 x Orika Cumin - Whole 200 g  Rs 143  - 1 x 200 g = 200 g
+          1 x Catch Jeera/Jeerige - Whole 200 g  Rs 108  - 1 x 200 g = 200 g
+          1 x bb Popular Cumin/Jeera/Jeerige - Whole 200 g  Rs 118  - 1 x 200 g = 200 g
+
+== test02 (photo, Kannada script + English): 8 ready, 0 check these, 0 not available
+ READY అక్క బరువు - 2 kg.           -> rice (sona masoori)  conf 1.00  qty 2 kg
+        * 1 x Safe Harvest Sona Masuri Raw Rice/Akki - 12 2 kg  Rs 114  - your usual brand; 1 x 2 kg = 2 kg
+          1 x Himalayan Natives Sona Masuri - Unpolished Rice/ 2 kg  Rs 148  - 1 x 2 kg = 2 kg
+          1 x Super Saver Sona Masoori Raw Rice/Akki 2 kg  Rs 132  - 1 x 2 kg = 2 kg
+ READY 3 pack - dahi                -> curd                 conf 1.00  qty 3 pack
+        * 3 x Nandini Curd - Pouch 400 g  Rs 81  - you ordered this before (2x)
+          3 x Nandini Curd - Pouch 200 g  Rs 42  - your usual brand (Nandini)
+          3 x Nandini Curd - Pouch 500 g  Rs 102  - your usual brand (Nandini)
+ READY Groundnut oil - five litre   -> groundnut oil        conf 1.00  qty 5 l
+        * 1 x Eco Fresh Organic Food Groundnut Oil 5 l  Rs 1571  - 1 x 5 l = 5 l
+          1 x Engine Groundnut Filter Oil 5 l  Rs 865  - 1 x 5 l = 5 l
+          1 x Pro Nature Groundnut Oil - Cold Pressed 5 l  Rs 1021  - 1 x 5 l = 5 l
+ READY Tuppa - 2 litre              -> ghee                 conf 1.00  qty 2 l
+        * 2 x Nandini Pure Ghee/Tuppa 1 l  Rs 1364  - your usual brand; 2 x 1 l = 2 l
+          2 x Amul Ghee/Tuppa 1 l  Rs 1274  - 2 x 1 l = 2 l
+          2 x Grb Ghee/Tuppa 1 l  Rs 1482  - 2 x 1 l = 2 l
+ READY పనీర్ - 200 gms              -> paneer               conf 1.00  qty 200 g
+        * 1 x Nandini Paneer 200 g  Rs 92  - 1 x 200 g = 200 g
+          1 x Amul Malai Paneer 200 g  Rs 80  - 1 x 200 g = 200 g
+          1 x Milky Mist Paneer - Premium Fresh 200 g  Rs 86  - 1 x 200 g = 200 g
+ READY Tofu.                        -> tofu                 conf 1.00  qty -
+        * 1 x MOOZ Organic Masala Tofu - Soy Pane 200 g  Rs 150  - popular choice; no quantity on the list, other sizes shown
+          1 x MOOZ Organic Masala Tofu - Soy Pane 400 g  Rs 300  - another size
+          1 x Murginns Organic Vegetable Tofu - Soy P 200 g  Rs 164  - another brand
+ READY Coffee powder - 500 gms      -> coffee powder        conf 1.00  qty 500 g
+        * 1 x Cothas Coffee Coffee - Powder, Extra Strong 500 g  Rs 418  - your usual brand; 1 x 500 g = 500 g
+          1 x Delight Foods Coffee - 100% Pure Filter, Wit 500 g  Rs 522  - 1 x 500 g = 500 g
+          1 x Blv Fine Blend Freshly Roasted & Ground Filte 500 g  Rs 549  - 1 x 500 g = 500 g
+ READY 1 kg - poha                  -> poha                 conf 1.00  qty 1 kg
+        * 1 x Earthon Organic Poha/Avalakki 1 kg  Rs 98  - 1 x 1 kg = 1 kg
+          1 x JK Poha - Flattened Rice 1 kg  Rs 64  - 1 x 1 kg = 1 kg
+          1 x Tata Sampann Thick Poha 1 kg  Rs 73  - 1 x 1 kg = 1 kg
+
+== test03 (voice, Kannada + English): 7 ready, 1 check these, 0 not available
+ CHECK ಮಿಲ್ಕ್                       -> milk                 conf 0.70  qty -  (unsure reading)
+        * 1 x Nandini Toned Milk 500 ml  Rs 26  - you ordered this before (1x); no quantity on the list, other sizes shown
+          1 x Nandini Shubham Standardised Milk 1 l  Rs 55  - your usual brand (Nandini)
+          1 x Amul Homogenized Milk 500 ml  Rs 25  - another brand
+ READY 1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು          -> rice flour           conf 1.00  qty 1 kg
+        * 1 x Manna Rice Flour/Akki Hittu 1 kg  Rs 82  - 1 x 1 kg = 1 kg
+          1 x Safe Harvest Rice Flour/Akki Hittu - Pestic 1 kg  Rs 70  - 1 x 1 kg = 1 kg
+          1 x Super Saver Rice Flour/Akki Hittu 1 kg  Rs 96  - 1 x 1 kg = 1 kg
+ READY 2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು           -> wheat atta           conf 1.00  qty 2 kg
+        * 1 x Aashirvaad Select Atta/Godihittu 2 kg  Rs 115  - your usual brand; 1 x 2 kg = 2 kg
+          1 x Pillsbury Atta/Godihittu - Chakki Fresh 2 kg  Rs 108  - 1 x 2 kg = 2 kg
+          1 x Fortune Chakki Fresh Atta/Godihittu 2 kg  Rs 105  - 1 x 2 kg = 2 kg
+ READY 1 ಪ್ಯಾಕ್ ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್    -> coriander leaves     conf 1.00  qty 1 pack
+        * 1 x Fresho Coriander Leaves 1 bunch (about 100 g)  Rs 11  - you ordered this before (4x)
+ READY 500 ಗ್ರಾಮ್ಸ್ ಪೋಹಾ            -> poha                 conf 1.00  qty 500 g
+        * 1 x Earthon Organic Poha/Avalakki 500 g  Rs 49  - 1 x 500 g = 500 g
+          1 x JK Poha - Flattened Rice 500 g  Rs 32  - 1 x 500 g = 500 g
+          1 x Tata Sampann Thick Poha 500 g  Rs 36  - 1 x 500 g = 500 g
+ READY ದಹಿ                          -> curd                 conf 1.00  qty -
+        * 1 x Nandini Curd - Pouch 400 g  Rs 27  - you ordered this before (2x); no quantity on the list, other sizes shown
+          1 x Nandini Curd - Pouch 200 g  Rs 14  - your usual brand (Nandini)
+          1 x Nandini Curd - Pouch 500 g  Rs 34  - your usual brand (Nandini)
+ READY ಹನಿ                          -> honey                conf 1.00  qty -
+        * 1 x Saffola Pure Honey - Super Saver Pack 500 g  Rs 342  - popular choice; no quantity on the list, other sizes shown
+          1 x Saffola Pure Honey - Super Saver Pack 250 g  Rs 171  - another size
+          1 x Saffola Pure Honey - Super Saver Pack 1 kg  Rs 684  - another size
+ READY ಪೀನಟ್ ಬಟರ್ 1 ಬಾಕ್ಸ್          -> peanut butter        conf 1.00  qty 1 box
+        * 1 x Future Organics Peanut Butter - Natural (No Hy 500 g  Rs 218  - popular choice
+          1 x Future Organics Peanut Butter - Natural (No Hy 350 g  Rs 152  - another size
+          1 x Future Organics Peanut Butter - Natural (No Hy 1 kg  Rs 435  - another size
+
+== test04 (voice, fast English): 6 ready, 2 check these, 0 not available
+ CHECK noodles 500 grams            -> noodles              conf 1.00  qty 500 g  (no pack adds up to exactly 500 g; closest sizes shown)
+        * 2 x MAGGI Instant Noodles - 2 Minute Spe 280 g  Rs 136  - closest size
+          8 x MAGGI Instant Noodles - 2 Minute Spe 70 g  Rs 136  - closest size
+          1 x MAGGI Instant Noodles - 2 Minute Spe 560 g  Rs 136  - closest size
+        note: no pack adds up to exactly 500 g; closest sizes shown
+ CHECK sover atta 2 kg              -> wheat atta           conf 0.75  qty 2 kg  (word not recognised: sover)
+        * 1 x Aashirvaad Select Atta/Godihittu 2 kg  Rs 115  - your usual brand; 1 x 2 kg = 2 kg
+          1 x Pillsbury Atta/Godihittu - Chakki Fresh 2 kg  Rs 108  - 1 x 2 kg = 2 kg
+          1 x Fortune Chakki Fresh Atta/Godihittu 2 kg  Rs 105  - 1 x 2 kg = 2 kg
+ READY Egg one dozen                -> eggs                 conf 1.00  qty 1 dozen
+        * 1 x Ayur Plus Eggs 12 pc  Rs 71  - your usual brand; 1 x 12 pc = 1 dozen
+          1 x CP EVERYDAY Eggs - White 12 pc  Rs 97  - 1 x 12 pc = 1 dozen
+          1 x Fresho Eggs - Regular 12 pc  Rs 88  - 1 x 12 pc = 1 dozen
+ READY chicken                      -> chicken              conf 1.00  qty 1 kg
+        * 1 x Fresho Chicken - Curry Cut, Skinless 1 kg  Rs 299  - 1 x 1 kg = 1 kg
+          1 x Fresho Chicken - Breast, Boneless 1 kg  Rs 247  - 1 x 1 kg = 1 kg
+          1 x Fresho Chicken - Whole, Skinless 1 kg  Rs 224  - 1 x 1 kg = 1 kg
+ READY olive oil 500 ml             -> olive oil            conf 1.00  qty 500 ml
+        * 1 x Olitalia 100% Pure Olive Oil 500 ml  Rs 549  - 1 x 500 ml = 500 ml
+          1 x Orino Extra Light Olive Oil 500 ml  Rs 418  - 1 x 500 ml = 500 ml
+          1 x Pietro Coricelli Extra Virgin Olive Oil 500 ml  Rs 454  - 1 x 500 ml = 500 ml
+ READY peanut butter one box        -> peanut butter        conf 1.00  qty 1 box
+        * 1 x Future Organics Peanut Butter - Natural (No Hy 500 g  Rs 218  - popular choice
+          1 x Future Organics Peanut Butter - Natural (No Hy 350 g  Rs 152  - another size
+          1 x Future Organics Peanut Butter - Natural (No Hy 1 kg  Rs 435  - another size
+ READY ghee 500 grams               -> ghee                 conf 1.00  qty 500 g
+        * 1 x Nandini Pure Ghee/Tuppa 500 ml  Rs 341  - you ordered this before (4x); 1 x 500 ml = 500 g
+          1 x Amul Ghee/Tuppa 500 ml  Rs 318  - 1 x 500 ml = 500 g
+          1 x Grb Ghee/Tuppa 500 ml  Rs 370  - 1 x 500 ml = 500 g
+ READY 1 kg sakkare                 -> sugar                conf 1.00  qty 1 kg
+        * 1 x Ammi Samayal Country Sugar/Sakkare 1 kg  Rs 44  - you ordered this before (5x); 1 x 1 kg = 1 kg
+          1 x Trust Sunehra Mineral Sugar/Sakkare 1 kg  Rs 42  - 1 x 1 kg = 1 kg
+          1 x Eagle Sugar/Sakkare - Castor 1 kg  Rs 44  - 1 x 1 kg = 1 kg

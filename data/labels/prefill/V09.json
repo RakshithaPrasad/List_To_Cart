@@ -1,0 +1,134 @@
+{
+ "items": [
+  {
+   "written": "एक किलो प्याज",
+   "product_en": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "एक किलो टमाटर",
+   "product_en": "tomato",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "एक किलो आलू",
+   "product_en": "potato",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "हरी मिर्च",
+   "product_en": "green chilli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "अदरक",
+   "product_en": "ginger",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ढाई सौ ग्राम लहसुन",
+   "product_en": "garlic",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "धनिया पत्ता",
+   "product_en": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "कड़ी पत्ता",
+   "product_en": "curry leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो नींबू",
+   "product_en": "lemon",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो गाजर",
+   "product_en": "carrot",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो बीन्स",
+   "product_en": "beans",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "शिमला मिर्च",
+   "product_en": "capsicum",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "दो नारियल",
+   "product_en": "coconut",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "कसूरी मेथी",
+   "product_en": "dried fenugreek leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "सब्जी मसाला",
+   "product_en": "sabzi masala",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "seconds": 10.0,
+ "usage": {
+  "promptTokenCount": 1339,
+  "candidatesTokenCount": 776,
+  "totalTokenCount": 2917,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 412
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 927
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 776
+   }
+  ],
+  "thoughtsTokenCount": 802,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

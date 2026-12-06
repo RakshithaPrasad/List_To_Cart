@@ -1,0 +1,183 @@
+{
+ "items": [
+  {
+   "written": "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product_en": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "byadagi chilli",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "semolina",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product_en": "oats",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "roasted vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "powdered jaggery",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "product_en": "crystal salt",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ಟ್ಯಾಮರಿಂಡ್",
+   "product_en": "tamarind",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+   "product_en": "turmeric powder",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+   "product_en": "mustard seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "coriander",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "toor dal",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+   "product_en": "urad dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "soya",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "bansi rava",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "flattened rice",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+   "product_en": "ragi flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "pickle",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "groundnut",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ರೈಸ್ ಐದು ಕೆಜಿ",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product_en": "muesli",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "cashew",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 10.6,
+ "usage": {
+  "promptTokenCount": 3270,
+  "candidatesTokenCount": 1284,
+  "totalTokenCount": 5534,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 534
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 2736
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1284
+   }
+  ],
+  "thoughtsTokenCount": 980,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

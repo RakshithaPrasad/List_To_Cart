@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "written": "Tissue paper - 2 box",
+   "product_en": "tissue paper",
+   "quantity": 2,
+   "unit": "box",
+   "unsure": false
+  },
+  {
+   "written": "Aluminium foil.",
+   "product_en": "aluminium foil",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Haalu -> 1 pack each.",
+   "product_en": "milk",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Mosaru -> 1 pack each.",
+   "product_en": "curd",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Olive oil.",
+   "product_en": "olive oil",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Mint leaves. / pudina",
+   "product_en": "mint leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Yogurt - greek - 2",
+   "product_en": "Greek yogurt",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Sweet lassi - 200 ml",
+   "product_en": "sweet lassi",
+   "quantity": 200,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "Besan ka atta - 1 kg.",
+   "product_en": "gram flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 7.2,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 485,
+  "totalTokenCount": 2530,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 485
+   }
+  ],
+  "thoughtsTokenCount": 593,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

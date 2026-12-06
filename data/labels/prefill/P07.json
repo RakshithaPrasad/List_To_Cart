@@ -1,0 +1,274 @@
+{
+ "items": [
+  {
+   "written": "Deepa oil - 3 l.",
+   "product_en": "Deepa oil",
+   "quantity": 3,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Fortune - 3 l.",
+   "product_en": "Fortune oil",
+   "quantity": 3,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Coconut oil - 1/2 l.",
+   "product_en": "Coconut oil",
+   "quantity": 0.5,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "ಗೋಧಿ ಹಿಟ್ಟು - 3 kg",
+   "product_en": "Wheat flour",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg",
+   "product_en": "Rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Sugar - 3 kg.",
+   "product_en": "Sugar",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Ganesha shavige - 1/2 kg",
+   "product_en": "Ganesha vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Bambino - 1/2 kg",
+   "product_en": "Bambino vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Ragi ಹಿಟ್ಟು - 1 kg",
+   "product_en": "Ragi flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg",
+   "product_en": "Semolina",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.",
+   "product_en": "Thick rice",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg",
+   "product_en": "Thick flattened rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Paper ಅವಲಕ್ಕಿ - 1/2 kg.",
+   "product_en": "Thin flattened rice",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Livesta powder - 1/2 kg.",
+   "product_en": "Livesta coffee powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಊಟದ ಅಕ್ಕಿ - 10 kg.",
+   "product_en": "Meal rice",
+   "quantity": 10,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.",
+   "product_en": "Jeera rice",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಉದ್ದಿನ ಬೇಳೆ - 1 kg.",
+   "product_en": "Urad dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ತೊಗರಿ ಬೇಳೆ - 1/2 kg.",
+   "product_en": "Toor dal",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಕಲ್ಲು ಉಪ್ಪು - 1",
+   "product_en": "Rock salt",
+   "quantity": 1,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Barnavita - 500 g.",
+   "product_en": "Bournvita",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Gayathri powder - 1/2 kg.",
+   "product_en": "Gayathri powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Red label - 1/4 kg.",
+   "product_en": "Red Label tea",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಸಾಸಿವೆ - 200 g.",
+   "product_en": "Mustard seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "ಜೀರಿಗೆ - 200 g.",
+   "product_en": "Cumin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Sabudana - 1 kg.",
+   "product_en": "Sago",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Maggi - pack of 8.",
+   "product_en": "Maggi noodles",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Dark fantasy - 2 pack.",
+   "product_en": "Dark Fantasy biscuits",
+   "quantity": 2,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Cashew - 1/4 kg.",
+   "product_en": "Cashew nuts",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Surf Top load - 2 l.",
+   "product_en": "Surf Excel Top Load liquid detergent",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Comfort - 1 l.",
+   "product_en": "Comfort fabric conditioner",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Vim bar - 2 big",
+   "product_en": "Vim dishwash bar",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "Lux - 5.",
+   "product_en": "Lux soap",
+   "quantity": 5,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "ಹೆಸರು ಬೇಳೆ - 1/4 kg.",
+   "product_en": "Moong dal",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Bansi rave - 1/4 kg.",
+   "product_en": "Bansi rava",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Garlic ginger paste - 200 g.",
+   "product_en": "Ginger garlic paste",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "seconds": 14.4,
+ "usage": {
+  "promptTokenCount": 1432,
+  "candidatesTokenCount": 1492,
+  "totalTokenCount": 4246,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1080
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1492
+   }
+  ],
+  "thoughtsTokenCount": 1322,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

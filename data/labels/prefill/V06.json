@@ -1,0 +1,134 @@
+{
+ "items": [
+  {
+   "written": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಗೋಧಿ ಹಿಟ್ಟು ಎರಡು ಕೆಜಿ",
+   "product_en": "wheat flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಸಕ್ಕರೆ ಒಂದು ಕೆಜಿ",
+   "product_en": "sugar",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಹಾಲು ಎರಡು ಲೀಟರ್",
+   "product_en": "milk",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "ಮೊಸರು ಐನೂರು ಗ್ರಾಂ",
+   "product_en": "curd",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "ತೊಗರಿಬೇಳೆ ಒಂದು ಕೆಜಿ",
+   "product_en": "toor dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಈರುಳ್ಳಿ ಮೂರು ಕೆಜಿ",
+   "product_en": "onion",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ ಕೆಜಿ",
+   "product_en": "potato",
+   "quantity": 1.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ತೆಂಗಿನಕಾಯಿ ಎರಡು",
+   "product_en": "coconut",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "ಅಡುಗೆ ಎಣ್ಣೆ ಒಂದು ಲೀಟರ್",
+   "product_en": "cooking oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು ಗ್ರಾಂ",
+   "product_en": "tea powder",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "ಮೊಟ್ಟೆ ಒಂದು ಡಜನ್",
+   "product_en": "egg",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "ಬಾಳೆಹಣ್ಣು ಒಂದು ಡಜನ್",
+   "product_en": "banana",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎರಡು ಕಟ್ಟು",
+   "product_en": "coriander leaves",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "written": "ತುಪ್ಪ ಐನೂರು ಮಿಲಿ",
+   "product_en": "ghee",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.7,
+ "usage": {
+  "promptTokenCount": 1304,
+  "candidatesTokenCount": 625,
+  "totalTokenCount": 2534,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 410
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 894
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 625
+   }
+  ],
+  "thoughtsTokenCount": 605,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

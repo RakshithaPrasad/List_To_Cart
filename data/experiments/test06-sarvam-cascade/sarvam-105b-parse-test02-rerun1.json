@@ -1,0 +1,23 @@
+{
+ "test02 (photo, Kannada script + English)": {
+  "input": "అక్క బరువు - 2 kg.\n3 pack - dahi\nGroundnut oil - five litre\nTuppa - 2 litre\nపనీర్ - 200 gms\nTofu.\nCoffee powder - 500 gms\n1 kg - poha",
+  "seconds": 1.1,
+  "usage": {
+   "completion_tokens": 662,
+   "prompt_tokens": 310,
+   "total_tokens": 972,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 288
+   }
+  },
+  "finish": "stop",
+  "content": "{\"items\": [\n  {\"original\": \"అక్క బరువు - 2 kg.\", \"product\": \"rice\", \"quantity\": 2, \"unit\": \"kg\", \"unsure\": false},\n  {\"original\": \"3 pack - dahi\", \"product\": \"curd\", \"quantity\": 3, \"unit\": \"pack\", \"unsure\": false},\n  {\"original\": \"Groundnut oil - five litre\", \"product\": \"groundnut oil\", \"quantity\": 5, \"unit\": \"l\", \"unsure\": false},\n  {\"original\": \"Tuppa - 2 litre\", \"product\": \"ghee\", \"quantity\": 2, \"unit\": \"l\", \"unsure\": \"false\"},\n  {\"original\": \"పనీర్ - 200 gms\", \"product\": \"paneer\", \"quantity\": 200, \"unit\": \"g\", \"unsure\": false},\n  {\"original\": \"Tofu.\", \"product\": \"tofu\", \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"original\": \"Coffee powder - 500 gms\", \"product\": \"coffee powder\", \"quantity\": 500, \"unit\": \"g\", \"unsure\": false},\n  {\"original\": \"1 kg - poha\", \"product\": \"poha\", \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}\n]\n\n,\n\n         \n  \"items\": [\n    {\n      \"original\": \"Groundnut oil - five litre\",\n      \"product\": \"groundnut oil\",\n      \"quantity\": 5,\n      \"unit\": \"l\",\n      \"unsure\": false\n    },\n    {\n      \"original\" : \"Tuppa - 2 litre\",\n      \"product\": \"ghee\",\n      \"quantity\": 2,\n      \"unit\": \"l\",\n      \"unsure\": false\n    },\n    {\n      \"json\": {\n        \"original\": \"పనీర్ - 200 gms\",\n        \"product\": \"paneer\",\n        \"quantity\": 200,\n        \"unit\": \"g\",\n        \"unsure\": false\n      }\n    },\n    {\n      \"original\": \"Tofu.\",\n      \"product\": \"tofu\",\n      \"quantity\": null,\n      \"unit\": null,\n      \"unsure\": false\n    },\n    {\n      \"original\": \"Coffee powder - 500 gms\",\n      \"product\": \"coffee powder\",\n      \"item\": \"g\",\n      \"quantity\": 500,\n      \"unit\": \"g\",\n      \"unsure\": false\n    },\n    {\n      \"original\": \"1 kg - poha\",\n      \"product\": \"poha\",\n      \"quantity\": 1,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    }\n  ]\n}"
+ }
+}

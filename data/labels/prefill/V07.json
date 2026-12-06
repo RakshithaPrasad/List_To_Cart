@@ -1,0 +1,134 @@
+{
+ "items": [
+  {
+   "written": "चावल पांच किलो",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "आटा दो किलो",
+   "product_en": "flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "चीनी एक किलो",
+   "product_en": "sugar",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "दूध दो लीटर",
+   "product_en": "milk",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "दही पांच सौ ग्राम",
+   "product_en": "curd",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "अरहर दाल एक किलो",
+   "product_en": "toor dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "प्याज तीन किलो",
+   "product_en": "onion",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "आलू डेढ़ किलो",
+   "product_en": "potato",
+   "quantity": 1.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "नारियल दो",
+   "product_en": "coconut",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "खाने का तेल एक लीटर",
+   "product_en": "cooking oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "चाय पत्ती ढाई सौ ग्राम",
+   "product_en": "tea leaves",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "अंडे एक दर्जन",
+   "product_en": "eggs",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "केले एक दर्जन",
+   "product_en": "bananas",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "धनिया दो गड्डी",
+   "product_en": "coriander",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "written": "घी पांच सौ मिली",
+   "product_en": "ghee",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  }
+ ],
+ "seconds": 8.9,
+ "usage": {
+  "promptTokenCount": 1211,
+  "candidatesTokenCount": 792,
+  "totalTokenCount": 2760,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 404
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 807
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 792
+   }
+  ],
+  "thoughtsTokenCount": 757,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

@@ -1,0 +1,162 @@
+{
+ "items": [
+  {
+   "written": "एक किलो चावल",
+   "product_en": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो गुड़",
+   "product_en": "jaggery",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "एक किलो प्याज़",
+   "product_en": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "एक किलो टमाटर",
+   "product_en": "tomato",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो मैदा",
+   "product_en": "all-purpose flour",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "250 ग्राम जीरा",
+   "product_en": "cumin",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो बादाम",
+   "product_en": "almonds",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "प्याज़ दो किलो",
+   "product_en": "onion",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "दो लीटर नारियल तेल",
+   "product_en": "coconut oil",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "एक लीटर सरसों का तेल",
+   "product_en": "mustard oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "एक केजी रागी",
+   "product_en": "ragi",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "लाल मिर्च का मसाला",
+   "product_en": "red chilli powder",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "आधा किलो भुजिया",
+   "product_en": "bhujia",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "50 ग्राम पनीर",
+   "product_en": "paneer",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "एक लीटर का दोसा बैटर",
+   "product_en": "dosa batter",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "पांच केले",
+   "product_en": "banana",
+   "quantity": 5,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "शेज़वान चटनी",
+   "product_en": "schezwan chutney",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "चाय पत्ती आधा किलो",
+   "product_en": "tea leaves",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "एक किलो कॉफ़ी",
+   "product_en": "coffee",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 9.6,
+ "usage": {
+  "promptTokenCount": 2351,
+  "candidatesTokenCount": 1013,
+  "totalTokenCount": 4249,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 476
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 1875
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1013
+   }
+  ],
+  "thoughtsTokenCount": 885,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

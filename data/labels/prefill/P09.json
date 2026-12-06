@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "Bread",
+   "product_en": "Bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Tomato",
+   "product_en": "Tomato",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Eggs",
+   "product_en": "Eggs",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Vegetables",
+   "product_en": "Vegetables",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Tofu",
+   "product_en": "Tofu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Chicken",
+   "product_en": "Chicken",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Potato",
+   "product_en": "Potato",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Butter",
+   "product_en": "Butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Cheese",
+   "product_en": "Cheese",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Salt",
+   "product_en": "Salt",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Fruits",
+   "product_en": "Fruits",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "seconds": 9.9,
+ "usage": {
+  "promptTokenCount": 1393,
+  "candidatesTokenCount": 510,
+  "totalTokenCount": 2012,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1058
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 510
+   }
+  ],
+  "thoughtsTokenCount": 109,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

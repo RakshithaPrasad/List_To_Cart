@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "2 brocoli",
+   "product_en": "broccoli",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "chaas 5 pack.",
+   "product_en": "buttermilk",
+   "quantity": 5,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "salted benne - 200 gms.",
+   "product_en": "salted butter",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "dhaniya masala - 2 packets",
+   "product_en": "coriander masala",
+   "quantity": 2,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "paneer",
+   "product_en": "paneer",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "tofu - 200 gm each",
+   "product_en": "tofu",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "doodh - 500 ml.",
+   "product_en": "milk",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "cheese",
+   "product_en": "cheese",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "soy sauce - 500 ml.",
+   "product_en": "soy sauce",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "tumeric",
+   "product_en": "turmeric",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "sompu - 50 gm",
+   "product_en": "fennel seeds",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "seconds": 222.8,
+ "usage": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 600,
+  "totalTokenCount": 2940,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 600
+   }
+  ],
+  "thoughtsTokenCount": 905,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

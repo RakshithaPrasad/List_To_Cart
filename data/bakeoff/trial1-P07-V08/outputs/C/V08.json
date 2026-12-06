@@ -1,0 +1,538 @@
+{
+ "variant": "C",
+ "list_id": "V08",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "1 candle, 1 ice cream, 1 broccoli, 5 kg rice, 2 kg atta. 1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು, 2 ಕೆಜಿ ರಾಗಿ, ಸ್ಪಿನಾಚ್, 2 ಕಂತೆ ಕೊತ್ತಂಬರಿ. ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ, ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್, ಆಮೇಲೆ ಏನು ಬೇಕು? ಉಪ್ಪು 500 ಗ್ರಾಮ್. ಸಕ್ಕರೆ, ಸಕ್ಕರೆ ಬೇಡ, ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ.",
+ "lines": [
+  {
+   "original": "1 candle",
+   "product": "candle",
+   "quantity": 1,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": null,
+   "product": null,
+   "quantity": 1,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "1 broccoli",
+   "product": "broccoli",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "original": "5 kg rice",
+   "product": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 kg atta",
+   "product": "atta",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ರಾಗಿ",
+   "product": "ragi",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸ್ಪಿನಾಚ್",
+   "product": "spinach",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "2 ಕಂತೆ ಕೊತ್ತಂಬರಿ",
+   "product": "coriander",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ",
+   "product": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್",
+   "product": "green chillies",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಉಪ್ಪು 500 ಗ್ರಾಮ್",
+   "product": "salt",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 candle",
+   "parsed": "candle",
+   "quantity": 1,
+   "unit": null,
+   "match": "candles",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1150",
+     "name": "Candles - White",
+     "brand": "Raju Candles",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1151",
+     "name": "Candles - White",
+     "brand": "Raju Candles",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 109,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1152",
+     "name": "Tea Light Candle - White",
+     "brand": "B Vishal",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": null,
+   "parsed": null,
+   "quantity": 1,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "1 broccoli",
+   "parsed": "broccoli",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "broccoli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P956",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 125,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "5 kg rice",
+   "parsed": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "2 kg atta",
+   "parsed": "atta",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P153",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P157",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P164",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P169",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 96,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "2 ಕೆಜಿ ರಾಗಿ",
+   "parsed": "ragi",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P192",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 174,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P197",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 144,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P202",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 132,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "ಸ್ಪಿನಾಚ್",
+   "parsed": "spinach",
+   "quantity": null,
+   "unit": null,
+   "match": "spinach",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P950",
+     "name": "Palak",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 250 g)",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P951",
+     "name": "Palak - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 250 g)",
+     "count": 1,
+     "price_inr": 31,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "2 ಕಂತೆ ಕೊತ್ತಂಬರಿ",
+   "parsed": "coriander",
+   "quantity": 2,
+   "unit": "bunch",
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": "coriander powder",
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 2,
+     "price_inr": 22,
+     "reason": "you ordered this before (4x); 2 x 1 bunch (about 100 g) = 2 bunch"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be coriander powder",
+   "line_no": 9
+  },
+  {
+   "original": "ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ",
+   "parsed": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "match": "curry leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P940",
+     "name": "Curry Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 50 g)",
+     "count": 1,
+     "price_inr": 6,
+     "reason": "1 x 1 bunch (about 50 g) = 1 bunch"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್",
+   "parsed": "green chillies",
+   "quantity": 500,
+   "unit": "g",
+   "match": "green chilli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P899",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P902",
+     "name": "Chilli - Green, Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P898",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 48,
+     "reason": "2 x 250 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "ಉಪ್ಪು 500 ಗ್ರಾಮ್",
+   "parsed": "salt",
+   "quantity": 500,
+   "unit": "g",
+   "match": "salt",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P340",
+     "name": "Table Salt/Uppu",
+     "brand": "Keya",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 12,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P343",
+     "name": "Sprinklers - Iodised Table Salt/Uppu",
+     "brand": "Catch",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 12.9,
+   "audio_seconds": 60.0,
+   "pages": "",
+   "cost_inr": 0.49,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 1.67,
+   "tokens_in": 416,
+   "tokens_out": 628,
+   "cost_inr": 0.0439,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 3.72,
+   "new_embeddings": 8,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 18.29,
+ "cost_inr": 0.534
+}

@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "written": "Toned Milk",
+   "product_en": "Toned Milk",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Tea leaves",
+   "product_en": "Tea leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Chapathi Atta",
+   "product_en": "Chapati flour",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Anda",
+   "product_en": "Egg",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Dosa batter",
+   "product_en": "Dosa batter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Schejwan Chutney",
+   "product_en": "Schezwan Chutney",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Kothmir",
+   "product_en": "Coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Mirch",
+   "product_en": "Chilli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Banana",
+   "product_en": "Banana",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Dhosa batter",
+   "product_en": "Dosa batter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Paneer",
+   "product_en": "Paneer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Onion",
+   "product_en": "Onion",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "seconds": 9.9,
+ "usage": {
+  "promptTokenCount": 1408,
+  "candidatesTokenCount": 395,
+  "totalTokenCount": 2144,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1073
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 395
+   }
+  ],
+  "thoughtsTokenCount": 341,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

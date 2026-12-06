@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "olive oli - 1 litre",
+   "product_en": "olive oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "penne pasta - 1 pack.",
+   "product_en": "penne pasta",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "garlic",
+   "product_en": "garlic",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "butter",
+   "product_en": "butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "peeled corn",
+   "product_en": "peeled corn",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ragi hittu - 1 kg",
+   "product_en": "ragi flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "200 gms - ginger",
+   "product_en": "ginger",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "nutmeg - 50 gms.",
+   "product_en": "nutmeg",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "chilli sauce",
+   "product_en": "chilli sauce",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "vinegar",
+   "product_en": "vinegar",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "masala oats - 1/2 kg.",
+   "product_en": "masala oats",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 5.0,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 407,
+  "totalTokenCount": 2294,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 407
+   }
+  ],
+  "thoughtsTokenCount": 435,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

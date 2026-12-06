@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "written": "egg one dozen",
+   "product_en": "egg",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "chicken 1 kg",
+   "product_en": "chicken",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "olive oil 500 ml",
+   "product_en": "olive oil",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "peanut butter one box",
+   "product_en": "peanut butter",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false
+  },
+  {
+   "written": "noodles 500 grams",
+   "product_en": "noodles",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "jowar atta 2 kg",
+   "product_en": "jowar flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ghee 500 grams",
+   "product_en": "ghee",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "1 kg sakkare",
+   "product_en": "sugar",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 3.6,
+ "usage": {
+  "promptTokenCount": 651,
+  "candidatesTokenCount": 309,
+  "totalTokenCount": 1257,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 353
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 298
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 309
+   }
+  ],
+  "thoughtsTokenCount": 297,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "Nimbu - 5",
+   "product_en": "lemon",
+   "quantity": 5,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "menthe soppu - 100 gms",
+   "product_en": "fenugreek leaves",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "beetroot - 500 gms",
+   "product_en": "beetroot",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "500 ml dishwash liquid.",
+   "product_en": "dishwash liquid",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "ziplock bags",
+   "product_en": "ziplock bags",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Batteries.",
+   "product_en": "batteries",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "200 gms of pumpkin seeds",
+   "product_en": "pumpkin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "100 gms of chia seeds.",
+   "product_en": "chia seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "chicken for curry - 1 kg.",
+   "product_en": "chicken",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Sabja seeds.",
+   "product_en": "basil seeds",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "tuppa - 1 litre.",
+   "product_en": "ghee",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  }
+ ],
+ "seconds": 8.8,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 604,
+  "totalTokenCount": 3138,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 604
+   }
+  ],
+  "thoughtsTokenCount": 1082,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

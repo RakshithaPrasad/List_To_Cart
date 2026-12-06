@@ -1,0 +1,148 @@
+variant,list_id,line_no,input_type,edge_case,kind,written_text,label_type,label_qty,label_notes,app_text,app_parsed,app_type,app_qty,app_status,app_confidence,right,top3_hit,confidently_wrong,tags,stage_hint,named_brand,brand_shown
+A,P07,1,photo,no,not_in_catalog,Deepa oil - 3 l.,,3 l,"deepa oil = lamp oil for pooja (deepa = lamp), not cooking oil",Deepa oil- 3 l.,Deepa oil,groundnut oil,3.0 l,check,0.45,no,,no,lookalike_picked,match,,
+A,P07,2,photo,no,category,Fortune - 3 l.,,3 l,"category: cooking oil (Fortune makes sunflower, groundnut, coconut oil; should ask: show cooking oils, nothing pre-selected)",fortune - 3 l.,fortune,orange,3.0 l,not_available,0.44,no,,no,category_said_not_available,,fortune,no
+A,P07,3,photo,no,product,Coconut oil - 1/2 l.,coconut oil,0.5 l,,Coconut oil - 1/2l.,Coconut oil,coconut oil,0.5 l,ready,1.0,yes,yes,no,,,,
+A,P07,4,photo,no,product,ಗೋಧಿ ಹಿಟ್ಟು - 3 kg,wheat atta,3 kg,,ಗೋದಿ ಹಲ್ಲು - 3 kg,ಗೋದಿ ಹಲ್ಲು,tomato sauce,3.0 kg,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,P07,5,photo,no,product,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg,rice flour,1 kg,,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg,ಅಕ್ಕಿ ಹಿಟ್ಟು,tissues,1.0 kg,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,P07,6,photo,no,product,Sugar - 3 kg.,sugar,3 kg,,Sugal -3kg.,Sugal,sugar,3.0 kg,check,0.57,yes,yes,no,,,,
+A,P07,7,photo,no,product,Ganesha shavige - 1/2 kg,vermicelli,0.5 kg,brand Ganesha not in store: show vermicelli and say brand not found,Ganesha shavige - 1/2 kg,Ganesha shavige,vermicelli,0.5 kg,check,0.67,yes,no,no,,,ganesha,no
+A,P07,8,photo,no,product,Bambino - 1/2 kg,vermicelli,0.5 kg,Bambino = common name for vermicelli,Bambino - 1/2 kg,Bambino,vermicelli,0.5 kg,check,1.0,yes,no,no,,,bambino,yes
+A,P07,9,photo,no,product,Ragi ಹಿಟ್ಟು - 1 kg,ragi flour,1 kg,,Ragi கிஞ்சு - 1kg,Ragi கிஞ்சு,ragi flour,1.0 kg,not_available,0.47,no,no,no,said_not_available,read or understand,,
+A,P07,10,photo,no,product,ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg,sooji / rava,1 kg,,ಉಬ್ಬು ರವೆ - 1kg,ಉಬ್ಬು ರವೆ,sooji / rava,1.0 kg,not_available,0.2,no,no,no,said_not_available,read or understand,,
+A,P07,11,photo,no,product,ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.,rice (sona masoori),2 kg,,ದಪ್ಪ ಅಕ್ಕಿ - 2kg.,ದಪ್ಪ ಅಕ್ಕಿ,tomato sauce,2.0 kg,not_available,0.22,no,no,no,said_not_available,read or understand,,
+A,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1 kg,,ದಪ್ಪ ಅವಲಗಿ-1kg,ದಪ್ಪ ಅವಲಗಿ-1,sooji / rava,kg,not_available,0.18,no,no,no,said_not_available;wrong_quantity,understand (quantity),,
+A,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲ್ಯ - 1/2 kg.,Paper ಅವಲ್ಯ,kitchen towel,0.5 kg,not_available,0.52,no,no,no,said_not_available,read or understand,,
+A,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta pounds - 1/2kg.,Livesta pounds,tea,0.5 kg,not_available,0.39,no,no,no,said_not_available,read or understand,livesta,no
+A,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಉದ್ದ ಅಕ್ಕಿ - 10 kg.,ಉದ್ದ ಅಕ್ಕಿ,tomato sauce,10.0 kg,not_available,0.22,no,no,no,said_not_available,read or understand,,
+A,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಬೇರಿಗೆ ಅಗ್ಗ-2kg.,ಬೇರಿಗೆ ಅಗ್ಗ-2,tissues,kg,not_available,0.23,no,no,no,said_not_available;wrong_quantity,understand (quantity),,
+A,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೆಲೆ - 1kg.,ಉದ್ದಿನ ಬೆಲೆ,tissues,1.0 kg,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೂಗಲೀ ಬೆಲೆ- 1/2kg.,ತೂಗಲೀ ಬೆಲೆ,tissues,0.5 kg,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,ಕಲ್ಲು ಉಪ್ಪು,tomato sauce,1.0,not_available,0.22,no,no,no,said_not_available,read or understand,,
+A,P07,20,photo,no,product,Barnavita - 500 g.,health drink,500 g,,Barhavita - 500g.,Barhavita,health drink,500.0 g,check,0.47,yes,yes,no,,,,
+A,P07,21,photo,no,not_in_catalog,Gayathri powder - 1/2 kg.,,0.5 kg,"local item, not in this store (user: leave as unsure)",Gayathri powder - 1/2 kg,Gayathri powder,sambar powder,0.5 kg,check,0.51,no,,no,lookalike_picked,match,,
+A,P07,22,photo,no,product,Red label - 1/4 kg.,tea,0.25 kg,"Red label is a brand of tea, not red bell pepper (user)",Red label - 1/4 kg.,Red label,tea,0.25 kg,ready,1.0,yes,yes,no,,,red label,yes
+A,P07,23,photo,no,product,ಸಾಸಿವೆ - 200 g.,mustard seeds,200 g,,ಸಾಸಿವೆ - 200 g,ಸಾಸಿವೆ,sooji / rava,200.0 g,not_available,0.22,no,no,no,said_not_available,read or understand,,
+A,P07,24,photo,no,product,ಜೀರಿಗೆ - 200 g.,cumin seeds,200 g,,ಜೀರಿಗೆ - 200g,ಜೀರಿಗೆ,sooji / rava,200.0 g,not_available,0.22,no,no,no,said_not_available,read or understand,,
+A,P07,25,photo,no,product,Sabudana - 1 kg.,sabudana,1 kg,,Sabadana - 1 kg.,Sabadana,sabudana,1.0 kg,check,0.62,yes,yes,no,,,,
+A,P07,26,photo,no,product,Maggi - pack of 8.,noodles,1 pack,,Maggie - pack of 8,Maggie of,noodles,8.0 pack,check,0.51,no,no,no,wrong_quantity,understand (quantity),maggi,yes
+A,P07,27,photo,no,product,Dark fantasy - 2 pack.,biscuits,2 pack,,Dark fantasy - 2 pack.,Dark fantasy,biscuits,2.0 pack,ready,1.0,yes,yes,no,,,,
+A,P07,28,photo,no,product,Cashew - 1/4 kg.,cashews,0.25 kg,,Cashew - 1/4 kg,Cashew,cashews,0.25 kg,check,0.66,yes,yes,no,,,,
+A,P07,29,photo,no,not_in_catalog,Surf Top load - 2 l.,,2 l,"Surf top load 2 l is liquid detergent, not in catalog; nearest suggestion: detergent powder",Surf Top lead- 2 l.,Surf Top lead,detergent powder,2.0 l,check,0.66,no,,no,lookalike_picked,match,surf,yes
+A,P07,30,photo,no,product,Comfort - 1 l.,fabric conditioner,1 l,,Comfort - 1 l.,Comfort,fabric conditioner,1.0 l,check,1.0,yes,no,no,,,comfort,yes
+A,P07,31,photo,no,product,Vim bar - 2 big,dishwash bar,2 piece,,Vim bar - 2 big,Vim bar big,dishwash bar,2.0,ready,0.91,yes,no,no,,,vim,yes
+A,P07,32,photo,no,product,Lux - 5.,bath soap,5 piece,,Lux - 5.,Lux,bath soap,5.0,ready,1.0,yes,yes,no,,,lux,no
+A,P07,33,photo,no,product,ಹೆಸರು ಬೇಳೆ - 1/4 kg.,moong dal,0.25 kg,,ಹೆಸರು ಬೀಳಿ - 1/4 kg.,ಹೆಸರು ಬೀಳಿ,tissues,0.25 kg,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,P07,34,photo,no,product,Bansi rave - 1/4 kg.,sooji / rava,0.25 kg,,Bansi lac - 1/4 kg,Bansi lac,basil,0.25 kg,check,0.51,no,no,no,wrong_product,read or understand,,
+A,P07,35,photo,no,product,Garlic ginger paste - 200 g.,ginger,200 g,,Garlic ginger-parte - 200g,Garlic ginger-parte,ginger,200.0 g,check,0.66,yes,yes,no,,,,
+A,P07,,photo,no,extra,,,,,DATE : 20/11/26.,DATE 20/11/26,dates,,not_available,0.44,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+A,V08,1,voice,yes,product,one candle,candles,1 piece,,1 candle,candle,candles,1.0,ready,1.0,yes,no,no,,,,
+A,V08,2,voice,yes,not_in_catalog,one ice cream,,1 piece,ice cream is not cream,1 ice cream,ice cream,cream,1.0,check,0.68,no,,no,lookalike_picked,match,,
+A,V08,3,voice,yes,product,one broccoli,broccoli,1 piece,,1 broccoli,broccoli,broccoli,1.0,ready,1.0,yes,no,no,,,,
+A,V08,4,voice,yes,product,5 kg rice,rice (sona masoori),5 kg,,5 kg rice,rice,rice (sona masoori),5.0 kg,ready,1.0,yes,yes,no,,,,
+A,V08,5,voice,yes,product,2 kg atta,wheat atta,2 kg,,2 kg atta,atta,wheat atta,2.0 kg,ready,1.0,yes,yes,no,,,,
+A,V08,6,voice,yes,product,ondu kg akki hittu,rice flour,1 kg,,1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು,ಅಕ್ಕಿ ಹಿಟ್ಟು,tissues,1.0 kg,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,V08,7,voice,yes,not_in_catalog,eradu kg ragi,,2 kg,ragi is whole ragi not ragi hittu,2 ಕೆಜಿ ರಾಗಿ,ರಾಗಿ,tomato sauce,2.0 kg,not_available,0.24,yes,,no,,,,
+A,V08,8,voice,yes,product,spinach eradu kante,spinach,2 bunch,,ಸ್ಪಿನಾಚ್,ಸ್ಪಿನಾಚ್,tomato sauce,,not_available,0.24,no,no,no,said_not_available;wrong_quantity,understand (quantity),,
+A,V08,9,voice,yes,product,kothambari soppu ondu kante,coriander leaves,1 bunch,,2 ಕಂತೆ ಕೊತ್ತಂಬರಿ,ಕೊತ್ತಂಬರಿ,tomato sauce,2.0 bunch,not_available,0.23,no,no,no,said_not_available;wrong_quantity,understand (quantity),,
+A,V08,10,voice,yes,product,green chillies 500 grams,green chilli,500 g,,ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ,ಕರಿಮೆರೆ ಸೊಪ್ಪು,noodles,1 bunch,not_available,0.23,no,no,no,said_not_available;wrong_quantity,understand (quantity),,
+A,V08,11,voice,yes,product,uppu 500 gram,salt,500 g,,ಉಪ್ಪು 500 ಗ್ರಾಮ್,ಉಪ್ಪು,tissues,500.0 g,not_available,0.23,no,no,no,said_not_available,read or understand,,
+A,V08,,voice,yes,extra,,,,,ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್,ಗ್ರೀನ್ ಚಿಲೀಸ್,noodles,500.0 g,not_available,0.23,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+A,V08,,voice,yes,extra,,,,,ಆಮೇಲೆ ಏನು ಬೇಕು,ಆಮೇಲೆ ಏನು ಬೇಕು,tissues,,not_available,0.22,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+A,V08,,voice,yes,extra,,,,,ಸಕ್ಕರೆ,ಸಕ್ಕರೆ,dishwash bar,,not_available,0.16,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+A,V08,,voice,yes,extra,,,,,ಸಕ್ಕರೆ ಬೇಡ,ಸಕ್ಕರೆ ಬೇಡ,tomato sauce,,not_available,0.22,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+A,V08,,voice,yes,extra,,,,,ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ,ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ,tomato sauce,,not_available,0.2,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+B,P07,1,photo,no,not_in_catalog,Deepa oil - 3 l.,,3 l,"deepa oil = lamp oil for pooja (deepa = lamp), not cooking oil",Deepa oil - 3 l.,Deepa oil,groundnut oil,3 l,check,0.45,no,,no,lookalike_picked,match,,
+B,P07,2,photo,no,category,Fortune - 3 l.,,3 l,"category: cooking oil (Fortune makes sunflower, groundnut, coconut oil; should ask: show cooking oils, nothing pre-selected)",forture - 3l.,Fortune oil,sunflower oil,3 l,check,0.45,yes,,no,,,fortune,no
+B,P07,3,photo,no,product,Coconut oil - 1/2 l.,coconut oil,0.5 l,,coconut oil - 1/2 l.,coconut oil,coconut oil,0.5 l,ready,1.0,yes,yes,no,,,,
+B,P07,4,photo,no,product,ಗೋಧಿ ಹಿಟ್ಟು - 3 kg,wheat atta,3 kg,,ಗೋಧಿ ಹಿಟ್ಟು - 3 kg,wheat flour,wheat atta,3 kg,ready,1.0,yes,yes,no,,,,
+B,P07,5,photo,no,product,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg,rice flour,1 kg,,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg,rice flour,rice flour,1 kg,ready,1.0,yes,yes,no,,,,
+B,P07,6,photo,no,product,Sugar - 3 kg.,sugar,3 kg,,Sugar - 3 kg.,sugar,sugar,3 kg,ready,1.0,yes,yes,no,,,,
+B,P07,7,photo,no,product,Ganesha shavige - 1/2 kg,vermicelli,0.5 kg,brand Ganesha not in store: show vermicelli and say brand not found,Ganesha shavige - 1/2 kg,Ganesha vermicelli,vermicelli,0.5 kg,check,0.75,yes,no,no,,,ganesha,no
+B,P07,8,photo,no,product,Bambino - 1/2 kg,vermicelli,0.5 kg,Bambino = common name for vermicelli,Bambino - 1/2 kg,Bambino vermicelli,vermicelli,0.5 kg,check,1.0,yes,no,no,,,bambino,yes
+B,P07,9,photo,no,product,Ragi ಹಿಟ್ಟು - 1 kg,ragi flour,1 kg,,Ragi ಹಿಟ್ಟು - 1 kg,ragi flour,ragi flour,1 kg,ready,1.0,yes,yes,no,,,,
+B,P07,10,photo,no,product,ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg,sooji / rava,1 kg,,ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg,upma rava,sooji / rava,1 kg,ready,1.0,yes,yes,no,,,,
+B,P07,11,photo,no,product,ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.,rice (sona masoori),2 kg,,ದಪ್ಪ ಅಕ್ಕಿ - 2 kg,thick rice,rice (sona masoori),2 kg,ready,0.99,yes,yes,no,,,,
+B,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1 kg,,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,thick poha,poha,1 kg,ready,1.0,yes,yes,no,,,,
+B,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,thin poha,poha,0.5 kg,ready,1.0,yes,yes,no,,,,
+B,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta powder - 1/2 kg.,Livesta powder,jeera powder,0.5 kg,not_available,0.38,no,no,no,said_not_available,read+understand,livesta,no
+B,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಊಟದ ಅಕ್ಕಿ - 10 kg.,meals rice,rice (sona masoori),10 kg,ready,0.99,yes,yes,no,,,,
+B,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,jeera rice,cumin seeds,2 kg,ready,1.0,yes,yes,no,,,,
+B,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,urad dal,1 kg,ready,1.0,yes,yes,no,,,,
+B,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೊಗರೀ ಬೇಳೆ - 1/2 kg.,toor dal,toor dal,0.5 kg,ready,1.0,yes,yes,no,,,,
+B,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,rock salt,salt,1,ready,0.99,yes,yes,no,,,,
+B,P07,20,photo,no,product,Barnavita - 500 g.,health drink,500 g,,Barnavita - 500 g.,Bournvita,health drink,500 g,check,0.75,yes,yes,no,,,,
+B,P07,21,photo,no,not_in_catalog,Gayathri powder - 1/2 kg.,,0.5 kg,"local item, not in this store (user: leave as unsure)",Gayathri powder - 1/2 kg.,Gayathri powder,jeera powder,0.5 kg,not_available,0.38,yes,,no,,,,
+B,P07,22,photo,no,product,Red label - 1/4 kg.,tea,0.25 kg,"Red label is a brand of tea, not red bell pepper (user)",Red label - 1/4 kg.,Red Label tea,tea,0.25 kg,ready,1.0,yes,yes,no,,,red label,yes
+B,P07,23,photo,no,product,ಸಾಸಿವೆ - 200 g.,mustard seeds,200 g,,ಸಾಸಿವೆ - 200 g.,mustard seeds,mustard seeds,200 g,ready,1.0,yes,yes,no,,,,
+B,P07,24,photo,no,product,ಜೀರಿಗೆ - 200 g.,cumin seeds,200 g,,ಜೀರಿಗೆ - 200 g.,cumin seeds,cumin seeds,200 g,ready,1.0,yes,yes,no,,,,
+B,P07,25,photo,no,product,Sabudana - 1 kg.,sabudana,1 kg,,Sabudana - 1 kg.,sago,sabudana,1 kg,ready,1.0,yes,yes,no,,,,
+B,P07,26,photo,no,product,Maggi - pack of 8.,noodles,1 pack,,Maggi - pack of 8.,Maggi noodles,noodles,1 pack,ready,1.0,yes,yes,no,,,maggi,yes
+B,P07,27,photo,no,product,Dark fantasy - 2 pack.,biscuits,2 pack,,Dark fantasy - 2 pack.,Dark Fantasy biscuits,biscuits,2 pack,ready,1.0,yes,yes,no,,,,
+B,P07,28,photo,no,product,Cashew - 1/4 kg.,cashews,0.25 kg,,Cashew - 1/4 kg.,cashew nuts,cashews,0.25 kg,ready,1.0,yes,yes,no,,,,
+B,P07,29,photo,no,not_in_catalog,Surf Top load - 2 l.,,2 l,"Surf top load 2 l is liquid detergent, not in catalog; nearest suggestion: detergent powder",Surf Top load - 2 l.,Surf Excel Top Load liquid detergent,detergent powder,2 l,check,0.73,no,,no,lookalike_picked,match,surf,yes
+B,P07,30,photo,no,product,Comfort - 1 l.,fabric conditioner,1 l,,Comfort - 1 l.,Comfort fabric conditioner,fabric conditioner,1 l,check,1.0,yes,no,no,,,comfort,yes
+B,P07,31,photo,no,product,Vim bar - 2 big,dishwash bar,2 piece,,Vim bar - 2 big,Vim dishwash bar,dishwash bar,2 piece,ready,1.0,yes,no,no,,,vim,yes
+B,P07,32,photo,no,product,Lux - 5.,bath soap,5 piece,,Lux - 5.,Lux soap,bath soap,5 piece,ready,1.0,yes,yes,no,,,lux,yes
+B,P07,33,photo,no,product,ಹೆಸರು ಬೇಳೆ - 1/4 kg.,moong dal,0.25 kg,,ಹೆಸರು ಬೇಳೆ - 1/4 kg.,moong dal,moong dal,0.25 kg,ready,1.0,yes,yes,no,,,,
+B,P07,34,photo,no,product,Bansi rave - 1/4 kg.,sooji / rava,0.25 kg,,Bansi rave - 1/4 kg.,Bansi rava,sooji / rava,0.25 kg,ready,0.99,yes,yes,no,,,,
+B,P07,35,photo,no,product,Garlic ginger paste - 200 g.,ginger,200 g,,Garlic ginger - paste - 200 g.,ginger garlic paste,ginger,200 g,check,0.73,yes,yes,no,,,,
+B,V08,1,voice,yes,product,one candle,candles,1 piece,,one candle,candle,candles,1,ready,1.0,yes,no,no,,,,
+B,V08,2,voice,yes,not_in_catalog,one ice cream,,1 piece,ice cream is not cream,one ice cream,ice cream,cream,1,check,0.75,no,,no,lookalike_picked,match,,
+B,V08,3,voice,yes,product,one broccoli,broccoli,1 piece,,one broccoli,broccoli,broccoli,1,ready,1.0,yes,no,no,,,,
+B,V08,4,voice,yes,product,5 kg rice,rice (sona masoori),5 kg,,5 kg rice,rice,rice (sona masoori),5 kg,ready,1.0,yes,yes,no,,,,
+B,V08,5,voice,yes,product,2 kg atta,wheat atta,2 kg,,2 kg atta,wheat flour,wheat atta,2 kg,ready,1.0,yes,yes,no,,,,
+B,V08,6,voice,yes,product,ondu kg akki hittu,rice flour,1 kg,,ondu kg akki hittu,rice flour,rice flour,1 kg,ready,1.0,yes,yes,no,,,,
+B,V08,7,voice,yes,not_in_catalog,eradu kg ragi,,2 kg,ragi is whole ragi not ragi hittu,eradu kg ragi,finger millet,ragi flour,2 kg,ready,1.0,no,,yes,lookalike_picked,match,,
+B,V08,8,voice,yes,product,spinach eradu kante,spinach,2 bunch,,spinach eradu kante,spinach,spinach,2 bunch,ready,1.0,yes,yes,no,,,,
+B,V08,9,voice,yes,product,kothambari soppu ondu kante,coriander leaves,1 bunch,,kotambari soppu ondu kante,coriander leaves,coriander leaves,1 bunch,ready,1.0,yes,yes,no,,,,
+B,V08,10,voice,yes,product,green chillies 500 grams,green chilli,500 g,,green chillies 500 grams,green chillies,green chilli,500 g,ready,1.0,yes,yes,no,,,,
+B,V08,11,voice,yes,product,uppu 500 gram,salt,500 g,,uppu 500 gram,salt,salt,500 g,ready,1.0,yes,yes,no,,,,
+C,P07,1,photo,no,not_in_catalog,Deepa oil - 3 l.,,3 l,"deepa oil = lamp oil for pooja (deepa = lamp), not cooking oil",Deepa oil- 3 l.,oil,olive oil,3 l,check,0.73,no,,no,lookalike_picked,match,,
+C,P07,2,photo,no,category,Fortune - 3 l.,,3 l,"category: cooking oil (Fortune makes sunflower, groundnut, coconut oil; should ask: show cooking oils, nothing pre-selected)",fortune - 3 l.,oil,olive oil,3 l,check,0.73,yes,,no,,,fortune,no
+C,P07,3,photo,no,product,Coconut oil - 1/2 l.,coconut oil,0.5 l,,Coconut oil - 1/2l.,coconut oil,coconut oil,0.5 l,ready,1.0,yes,yes,no,,,,
+C,P07,4,photo,no,product,ಗೋಧಿ ಹಿಟ್ಟು - 3 kg,wheat atta,3 kg,,ಗೋದಿ ಹಲ್ಲು - 3 kg,wheat flour,wheat atta,3 kg,check,0.7,yes,yes,no,,,,
+C,P07,5,photo,no,product,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg,rice flour,1 kg,,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg,rice flour,rice flour,1 kg,ready,1.0,yes,yes,no,,,,
+C,P07,6,photo,no,product,Sugar - 3 kg.,sugar,3 kg,,Sugal -3kg.,,sugar,3 kg,check,0.45,yes,yes,no,,,,
+C,P07,7,photo,no,product,Ganesha shavige - 1/2 kg,vermicelli,0.5 kg,brand Ganesha not in store: show vermicelli and say brand not found,Ganesha shavige - 1/2 kg,vermicelli,vermicelli,0.5 kg,check,0.75,yes,no,no,,,ganesha,no
+C,P07,8,photo,no,product,Bambino - 1/2 kg,vermicelli,0.5 kg,Bambino = common name for vermicelli,Bambino - 1/2 kg,,vermicelli,0.5 kg,check,1.0,yes,no,no,,,bambino,yes
+C,P07,9,photo,no,product,Ragi ಹಿಟ್ಟು - 1 kg,ragi flour,1 kg,,Ragi ಕಿಂಚು - 1kg,ragi flour,ragi flour,1 kg,ready,1.0,yes,yes,no,,,,
+C,P07,10,photo,no,product,ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg,sooji / rava,1 kg,,ಉಬ್ಬು ರವೆ - 1kg,rava,sooji / rava,1 kg,ready,1.0,yes,yes,no,,,,
+C,P07,11,photo,no,product,ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.,rice (sona masoori),2 kg,,ದಪ್ಪ ಅಕ್ಕಿ - 2kg.,thick rice,rice (sona masoori),2 kg,ready,0.99,yes,yes,no,,,,
+C,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1 kg,,ದಪ್ಪ ಅವಲಗಿ-1kg,thick rice broken,poha,1 kg,not_available,0.58,no,no,no,said_not_available,read or understand,,
+C,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲ್ಯ - 1/2 kg.,aval,poha,0.5 kg,ready,1.0,yes,yes,no,,,,
+C,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta pounds - 1/2kg.,,pistachios,0.5 kg,not_available,0.23,no,no,no,said_not_available,read or understand,livesta,no
+C,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಉದ್ದ ಅಕ್ಕಿ - 10 kg.,long grain rice,rice (sona masoori),10 kg,ready,0.88,yes,yes,no,,,,
+C,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಬೇರಿಗೆ ಅಗ್ಗ-2kg.,jaggery,jaggery,2 kg,ready,1.0,no,no,yes,wrong_product,read or understand,,
+C,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೆಲೆ - 1kg.,black gram,urad dal,1 kg,check,0.85,yes,yes,no,,,,
+C,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೂಗಲೀ ಬೆಲೆ- 1/2kg.,jaggery,jaggery,0.5 kg,ready,1.0,no,no,yes,wrong_product,read or understand,,
+C,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,rock salt,salt,1,ready,0.99,yes,yes,no,,,,
+C,P07,20,photo,no,product,Barnavita - 500 g.,health drink,500 g,,Barhavita - 500g.,,health drink,0.5 g,check,0.33,no,no,no,wrong_quantity,understand (quantity),,
+C,P07,21,photo,no,not_in_catalog,Gayathri powder - 1/2 kg.,,0.5 kg,"local item, not in this store (user: leave as unsure)",Gayathri powder - 1/2 kg,garam masala,garam masala,0.5 kg,check,0.75,no,,no,lookalike_picked,match,,
+C,P07,22,photo,no,product,Red label - 1/4 kg.,tea,0.25 kg,"Red label is a brand of tea, not red bell pepper (user)",Red label - 1/4 kg.,,tea,0.25 kg,ready,0.93,yes,yes,no,,,red label,yes
+C,P07,23,photo,no,product,ಸಾಸಿವೆ - 200 g.,mustard seeds,200 g,,ಸಾಸಿವೆ - 200 g,mustard seeds,mustard seeds,200 g,ready,1.0,yes,yes,no,,,,
+C,P07,24,photo,no,product,ಜೀರಿಗೆ - 200 g.,cumin seeds,200 g,,ಜೀರಿಗೆ - 200g,cumin seeds,cumin seeds,200 g,ready,1.0,yes,yes,no,,,,
+C,P07,25,photo,no,product,Sabudana - 1 kg.,sabudana,1 kg,,Sabadana - 1 kg.,sago,sabudana,1 kg,ready,1.0,yes,yes,no,,,,
+C,P07,26,photo,no,product,Maggi - pack of 8.,noodles,1 pack,,Maggie - pack of 8,maggi noodles,noodles,8 pack,check,0.75,no,no,no,wrong_quantity,understand (quantity),maggi,yes
+C,P07,27,photo,no,product,Dark fantasy - 2 pack.,biscuits,2 pack,,Dark fantasy - 2 pack.,biscuits,biscuits,2 pack,ready,1.0,yes,yes,no,,,,
+C,P07,28,photo,no,product,Cashew - 1/4 kg.,cashews,0.25 kg,,Cashew - 1/4 kg,cashew nuts,cashews,0.25 kg,ready,1.0,yes,yes,no,,,,
+C,P07,29,photo,no,not_in_catalog,Surf Top load - 2 l.,,2 l,"Surf top load 2 l is liquid detergent, not in catalog; nearest suggestion: detergent powder",Surf Top lead- 2 l.,detergent,detergent powder,2 l,check,0.75,no,,no,lookalike_picked,match,surf,yes
+C,P07,30,photo,no,product,Comfort - 1 l.,fabric conditioner,1 l,,Comfort - 1 l.,detergent,fabric conditioner,1 l,check,1.0,yes,no,no,,,comfort,yes
+C,P07,31,photo,no,product,Vim bar - 2 big,dishwash bar,2 piece,,Vim bar - 2 big,dish wash bar,dishwash bar,2 piece,ready,1.0,yes,no,no,,,vim,yes
+C,P07,32,photo,no,product,Lux - 5.,bath soap,5 piece,,Lux - 5.,soap,bath soap,5,ready,1.0,yes,yes,no,,,lux,no
+C,P07,33,photo,no,product,ಹೆಸರು ಬೇಳೆ - 1/4 kg.,moong dal,0.25 kg,,ಹೆಸರು ಬೀಳಿ - 1/4 kg.,fenugreek,methi seeds,0.25 kg,ready,1.0,no,no,yes,wrong_product,read or understand,,
+C,P07,34,photo,no,product,Bansi rave - 1/4 kg.,sooji / rava,0.25 kg,,Bansi lac - 1/4 kg,,vermicelli,0.25 kg,not_available,0.17,no,no,no,said_not_available,read or understand,,
+C,P07,35,photo,no,product,Garlic ginger paste - 200 g.,ginger,200 g,,Garlic ginger-parte - 200g,ginger garlic paste,ginger,200 g,check,0.73,yes,yes,no,,,,
+C,P07,,photo,no,extra,,,,,DATE : 20/11/26.,,dates,,not_available,0.26,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+C,V08,1,voice,yes,product,one candle,candles,1 piece,,1 candle,candle,candles,1,ready,1.0,yes,no,no,,,,
+C,V08,2,voice,yes,not_in_catalog,one ice cream,,1 piece,ice cream is not cream,,,,,missing,,no,,no,missing_line,read or understand (line not found),,
+C,V08,3,voice,yes,product,one broccoli,broccoli,1 piece,,1 broccoli,broccoli,broccoli,1 piece,ready,1.0,yes,no,no,,,,
+C,V08,4,voice,yes,product,5 kg rice,rice (sona masoori),5 kg,,5 kg rice,rice,rice (sona masoori),5 kg,ready,1.0,yes,yes,no,,,,
+C,V08,5,voice,yes,product,2 kg atta,wheat atta,2 kg,,2 kg atta,atta,wheat atta,2 kg,ready,1.0,yes,yes,no,,,,
+C,V08,6,voice,yes,product,ondu kg akki hittu,rice flour,1 kg,,1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು,rice flour,rice flour,1 kg,ready,1.0,yes,yes,no,,,,
+C,V08,7,voice,yes,not_in_catalog,eradu kg ragi,,2 kg,ragi is whole ragi not ragi hittu,2 ಕೆಜಿ ರಾಗಿ,ragi,ragi flour,2 kg,ready,0.99,no,,yes,lookalike_picked,match,,
+C,V08,8,voice,yes,product,spinach eradu kante,spinach,2 bunch,,ಸ್ಪಿನಾಚ್,spinach,spinach,,ready,1.0,no,no,yes,wrong_quantity,understand (quantity),,
+C,V08,9,voice,yes,product,kothambari soppu ondu kante,coriander leaves,1 bunch,,2 ಕಂತೆ ಕೊತ್ತಂಬರಿ,coriander,coriander leaves,2 bunch,check,1.0,no,no,no,wrong_quantity,understand (quantity),,
+C,V08,10,voice,yes,product,green chillies 500 grams,green chilli,500 g,,ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್,green chillies,green chilli,500 g,ready,1.0,yes,yes,no,,,,
+C,V08,11,voice,yes,product,uppu 500 gram,salt,500 g,,ಉಪ್ಪು 500 ಗ್ರಾಮ್,salt,salt,500 g,ready,1.0,yes,yes,no,,,,
+C,V08,,voice,yes,extra,,,,,,,ziplock bags,1,not_available,0.0,no,,no,extra_line,"understand (extra or cancelled item, or a bad split)",,
+C,V08,,voice,yes,extra,,,,,ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ,curry leaves,curry leaves,1 bunch,ready,1.0,no,,yes,extra_line,"understand (extra or cancelled item, or a bad split)",,

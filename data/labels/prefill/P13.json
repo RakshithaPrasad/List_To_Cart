@@ -1,0 +1,78 @@
+{
+ "items": [
+  {
+   "written": "Thoda dhaniya",
+   "product_en": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Bada - coconut.",
+   "product_en": "coconut",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Instant noodles - 500 gms.",
+   "product_en": "instant noodles",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Oil - coconut - 1 litre.",
+   "product_en": "coconut oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Jenu tuppa - 250 gms.",
+   "product_en": "honey",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "बेसन Atta - 500 gms.",
+   "product_en": "gram flour",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "1 pack paper avalakki",
+   "product_en": "thin flattened rice",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.7,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 392,
+  "totalTokenCount": 2317,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 392
+   }
+  ],
+  "thoughtsTokenCount": 473,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

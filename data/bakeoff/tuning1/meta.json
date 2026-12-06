@@ -1,0 +1,65 @@
+{
+ "run_id": "tuning1",
+ "split": "tuning",
+ "variants": [
+  "A",
+  "B",
+  "C"
+ ],
+ "lists": [
+  "P01",
+  "P02",
+  "V01",
+  "V02",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P14",
+  "V05",
+  "V08",
+  "V09",
+  "P15",
+  "P18",
+  "P20",
+  "P22",
+  "V11"
+ ],
+ "household": "H1",
+ "started": "2026-12-06T20:12:59",
+ "frozen_from": null,
+ "fingerprint": {
+  "scripts/match_recommend.py": "c91bd0ee24d686527c20d2fb8a355b39d92067a2",
+  "scripts/semantic.py": "c6527892d8ee7204f4be24219b92ca9a7c8222e4",
+  "scripts/bakeoff_run.py": "2c95f98e2e25b67ef1f404d92082b0dd2664f09c",
+  "data/catalog.csv": "15693289eca17547345df844cb764e129ba0f58a",
+  "data/past_orders.csv": "44875b2df8c5e13060630d434ff75d4f05e25dc3",
+  "prompt_B": "08b97110f83e3596b1dfff81209508dd8e96c529",
+  "prompt_C": "cca0a75de078c68a13d6051ca40a9b627ce8cf9d",
+  "thresholds": [
+   0.8,
+   0.6,
+   0.05
+  ]
+ },
+ "models": {
+  "B": "gemini-4-hydrogen",
+  "C_understand": "sarvam-105b",
+  "stt": "saaras:v4",
+  "ocr": "sarvam document ai"
+ },
+ "prices": {
+  "inr_per_usd": 88,
+  "gemini_usd_per_m": [
+   1.5,
+   7.5
+  ],
+  "ocr_inr_per_page": 0.5,
+  "stt_inr_per_min": 0.49,
+  "sarvam_llm_inr_per_m": [
+   15,
+   60
+  ]
+ },
+ "finished": "2026-12-06T20:23:50"
+}

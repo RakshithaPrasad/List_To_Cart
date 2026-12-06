@@ -1,0 +1,689 @@
+{
+ "text": "Deepa oil- 3 l.\nfortune - 3 l.\nCoconut oil - 1/2l.\nಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\nಗೋದಿ ಹಲ್ಲು - 3 kg\nDATE : 20/11/26.\nSugal -3kg.\nGanesha shavige - 1/2 kg\nBambino - 1/2 kg\nಉಬ್ಬು ರವೆ - 1kg\nRagi கிஞ்சு - 1kg\nPaper ಅವಲ್ಯ - 1/2 kg.\nದಪ್ಪ ಅಕ್ಕಿ - 2kg.\nದಪ್ಪ ಅವಲಗಿ-1kg\nLivesta pounds - 1/2kg.\nಉದ್ದ ಅಕ್ಕಿ - 10 kg.\nಬೇರಿಗೆ ಅಗ್ಗ-2kg.\nತೂಗಲೀ ಬೆಲೆ- 1/2kg.\nಉದ್ದಿನ ಬೆಲೆ - 1kg.\nಕಲ್ಲು ಉಪ್ಪು - 1\nBarhavita - 500g.\nGayathri powder - 1/2 kg\nRed label - 1/4 kg.\nಸಾಸಿವೆ - 200 g\nಜೀರಿಗೆ - 200g\nSabadana - 1 kg.\nMaggie - pack of 8\nDark fantasy - 2 pack.\nCashew - 1/4 kg\nSurf Top lead- 2 l.\nComfort - 1 l.\nVim bar - 2 big\nLux - 5.\nಹೆಸರು ಬೀಳಿ - 1/4 kg.\nBansi lac - 1/4 kg\nGarlic ginger-parte - 200g",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a24bc3-2eda-765c-9a49-f659c41ade98",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P07.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 1947,
+      "image_height": 2885,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "Deepa oil- 3 l.",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 107,
+         "y1": 229,
+         "x2": 587,
+         "y2": 358
+        },
+        "bbox_norm": [
+         0.05495634309193631,
+         0.07937608318890814,
+         0.30148947098099643,
+         0.12409012131715771
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "fortune - 3 l.",
+        "layout_tag": "paragraph",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 112,
+         "y1": 352,
+         "x2": 570,
+         "y2": 472
+        },
+        "bbox_norm": [
+         0.05752439650744735,
+         0.1220103986135182,
+         0.29275808936825887,
+         0.1636048526863085
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "Coconut oil - 1/2l.",
+        "layout_tag": "paragraph",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 95,
+         "y1": 473,
+         "x2": 582,
+         "y2": 583
+        },
+        "bbox_norm": [
+         0.04879301489470981,
+         0.16395147313691508,
+         0.29892141756548535,
+         0.20207972270363952
+        ]
+       },
+       {
+        "block_id": "p1-b4",
+        "text": "ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg",
+        "layout_tag": "paragraph",
+        "reading_order": 4,
+        "coordinates": {
+         "x1": 70,
+         "y1": 697,
+         "x2": 609,
+         "y2": 833
+        },
+        "bbox_norm": [
+         0.035952747817154594,
+         0.2415944540727903,
+         0.31278890600924497,
+         0.28873483535528593
+        ]
+       },
+       {
+        "block_id": "p1-b5",
+        "text": "ಗೋದಿ ಹಲ್ಲು - 3 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 5,
+        "coordinates": {
+         "x1": 84,
+         "y1": 579,
+         "x2": 604,
+         "y2": 706
+        },
+        "bbox_norm": [
+         0.04314329738058552,
+         0.20069324090121318,
+         0.31022085259373394,
+         0.24471403812824957
+        ]
+       },
+       {
+        "block_id": "p1-b6",
+        "text": "DATE : 20/11/26.",
+        "layout_tag": "paragraph",
+        "reading_order": 6,
+        "coordinates": {
+         "x1": 1179,
+         "y1": 93,
+         "x2": 1691,
+         "y2": 231
+        },
+        "bbox_norm": [
+         0.6055469953775039,
+         0.03223570190641248,
+         0.8685156651258347,
+         0.08006932409012131
+        ]
+       },
+       {
+        "block_id": "p1-b7",
+        "text": "Sugal -3kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 7,
+        "coordinates": {
+         "x1": 71,
+         "y1": 815,
+         "x2": 597,
+         "y2": 950
+        },
+        "bbox_norm": [
+         0.036466358500256806,
+         0.2824956672443674,
+         0.3066255778120185,
+         0.3292894280762565
+        ]
+       },
+       {
+        "block_id": "p1-b8",
+        "text": "Ganesha shavige - 1/2 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 8,
+        "coordinates": {
+         "x1": 67,
+         "y1": 938,
+         "x2": 739,
+         "y2": 1067
+        },
+        "bbox_norm": [
+         0.034411915767847974,
+         0.32512998266897747,
+         0.3795582948125321,
+         0.36984402079722706
+        ]
+       },
+       {
+        "block_id": "p1-b9",
+        "text": "Bambino - 1/2 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 9,
+        "coordinates": {
+         "x1": 67,
+         "y1": 1053,
+         "x2": 654,
+         "y2": 1175
+        },
+        "bbox_norm": [
+         0.034411915767847974,
+         0.36499133448873483,
+         0.3359013867488444,
+         0.4072790294627383
+        ]
+       },
+       {
+        "block_id": "p1-b10",
+        "text": "ಉಬ್ಬು ರವೆ - 1kg",
+        "layout_tag": "paragraph",
+        "reading_order": 10,
+        "coordinates": {
+         "x1": 71,
+         "y1": 1284,
+         "x2": 657,
+         "y2": 1405
+        },
+        "bbox_norm": [
+         0.036466358500256806,
+         0.4450606585788561,
+         0.337442218798151,
+         0.48700173310225303
+        ]
+       },
+       {
+        "block_id": "p1-b11",
+        "text": "Ragi கிஞ்சு - 1kg",
+        "layout_tag": "paragraph",
+        "reading_order": 11,
+        "coordinates": {
+         "x1": 83,
+         "y1": 1160,
+         "x2": 666,
+         "y2": 1296
+        },
+        "bbox_norm": [
+         0.04262968669748331,
+         0.4020797227036395,
+         0.3420647149460709,
+         0.44922010398613516
+        ]
+       },
+       {
+        "block_id": "p1-b12",
+        "text": "Paper ಅವಲ್ಯ - 1/2 kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 12,
+        "coordinates": {
+         "x1": 71,
+         "y1": 1622,
+         "x2": 707,
+         "y2": 1749
+        },
+        "bbox_norm": [
+         0.036466358500256806,
+         0.5622183708838822,
+         0.3631227529532614,
+         0.6062391681109185
+        ]
+       },
+       {
+        "block_id": "p1-b13",
+        "text": "ದಪ್ಪ ಅಕ್ಕಿ - 2kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 13,
+        "coordinates": {
+         "x1": 69,
+         "y1": 1396,
+         "x2": 651,
+         "y2": 1525
+        },
+        "bbox_norm": [
+         0.03543913713405239,
+         0.4838821490467938,
+         0.33436055469953774,
+         0.5285961871750433
+        ]
+       },
+       {
+        "block_id": "p1-b14",
+        "text": "ದಪ್ಪ ಅವಲಗಿ-1kg",
+        "layout_tag": "paragraph",
+        "reading_order": 14,
+        "coordinates": {
+         "x1": 70,
+         "y1": 1512,
+         "x2": 669,
+         "y2": 1636
+        },
+        "bbox_norm": [
+         0.035952747817154594,
+         0.5240901213171577,
+         0.3436055469953775,
+         0.5670710571923744
+        ]
+       },
+       {
+        "block_id": "p1-b15",
+        "text": "Livesta pounds - 1/2kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 15,
+        "coordinates": {
+         "x1": 68,
+         "y1": 1735,
+         "x2": 710,
+         "y2": 1862
+        },
+        "bbox_norm": [
+         0.03492552645095018,
+         0.6013864818024264,
+         0.36466358500256807,
+         0.6454072790294627
+        ]
+       },
+       {
+        "block_id": "p1-b16",
+        "text": "ಉದ್ದ ಅಕ್ಕಿ - 10 kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 16,
+        "coordinates": {
+         "x1": 65,
+         "y1": 1849,
+         "x2": 707,
+         "y2": 1973
+        },
+        "bbox_norm": [
+         0.03338469440164355,
+         0.6409012131715771,
+         0.3631227529532614,
+         0.6838821490467938
+        ]
+       },
+       {
+        "block_id": "p1-b17",
+        "text": "ಬೇರಿಗೆ ಅಗ್ಗ-2kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 17,
+        "coordinates": {
+         "x1": 68,
+         "y1": 1962,
+         "x2": 697,
+         "y2": 2088
+        },
+        "bbox_norm": [
+         0.03492552645095018,
+         0.6800693240901213,
+         0.35798664612223935,
+         0.7237435008665511
+        ]
+       },
+       {
+        "block_id": "p1-b18",
+        "text": "ತೂಗಲೀ ಬೆಲೆ- 1/2kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 18,
+        "coordinates": {
+         "x1": 63,
+         "y1": 2192,
+         "x2": 708,
+         "y2": 2322
+        },
+        "bbox_norm": [
+         0.032357473035439135,
+         0.759792027729636,
+         0.36363636363636365,
+         0.8048526863084922
+        ]
+       },
+       {
+        "block_id": "p1-b19",
+        "text": "ಉದ್ದಿನ ಬೆಲೆ - 1kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 19,
+        "coordinates": {
+         "x1": 59,
+         "y1": 2080,
+         "x2": 704,
+         "y2": 2206
+        },
+        "bbox_norm": [
+         0.030303030303030304,
+         0.7209705372616985,
+         0.3615819209039548,
+         0.7646447140381283
+        ]
+       },
+       {
+        "block_id": "p1-b20",
+        "text": "ಕಲ್ಲು ಉಪ್ಪು - 1",
+        "layout_tag": "paragraph",
+        "reading_order": 20,
+        "coordinates": {
+         "x1": 60,
+         "y1": 2310,
+         "x2": 570,
+         "y2": 2446
+        },
+        "bbox_norm": [
+         0.030816640986132512,
+         0.8006932409012132,
+         0.29275808936825887,
+         0.8478336221837088
+        ]
+       },
+       {
+        "block_id": "p1-b21",
+        "text": "Barhavita - 500g.",
+        "layout_tag": "paragraph",
+        "reading_order": 21,
+        "coordinates": {
+         "x1": 59,
+         "y1": 2438,
+         "x2": 663,
+         "y2": 2556
+        },
+        "bbox_norm": [
+         0.030303030303030304,
+         0.8450606585788561,
+         0.3405238828967643,
+         0.8859618717504333
+        ]
+       },
+       {
+        "block_id": "p1-b22",
+        "text": "Gayathri powder - 1/2 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 22,
+        "coordinates": {
+         "x1": 64,
+         "y1": 2548,
+         "x2": 765,
+         "y2": 2692
+        },
+        "bbox_norm": [
+         0.03287108371854135,
+         0.8831889081455806,
+         0.3929121725731895,
+         0.9331022530329289
+        ]
+       },
+       {
+        "block_id": "p1-b23",
+        "text": "Red label - 1/4 kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 23,
+        "coordinates": {
+         "x1": 985,
+         "y1": 250,
+         "x2": 1646,
+         "y2": 404
+        },
+        "bbox_norm": [
+         0.5059065228556754,
+         0.08665511265164645,
+         0.8454031843862352,
+         0.14003466204506065
+        ]
+       },
+       {
+        "block_id": "p1-b24",
+        "text": "ಸಾಸಿವೆ - 200 g",
+        "layout_tag": "paragraph",
+        "reading_order": 24,
+        "coordinates": {
+         "x1": 986,
+         "y1": 381,
+         "x2": 1500,
+         "y2": 516
+        },
+        "bbox_norm": [
+         0.5064201335387776,
+         0.1320623916811092,
+         0.7704160246533128,
+         0.17885615251299827
+        ]
+       },
+       {
+        "block_id": "p1-b25",
+        "text": "ಜೀರಿಗೆ - 200g",
+        "layout_tag": "paragraph",
+        "reading_order": 25,
+        "coordinates": {
+         "x1": 983,
+         "y1": 485,
+         "x2": 1493,
+         "y2": 625
+        },
+        "bbox_norm": [
+         0.504879301489471,
+         0.1681109185441941,
+         0.7668207498715973,
+         0.21663778162911612
+        ]
+       },
+       {
+        "block_id": "p1-b26",
+        "text": "Sabadana - 1 kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 26,
+        "coordinates": {
+         "x1": 978,
+         "y1": 607,
+         "x2": 1659,
+         "y2": 727
+        },
+        "bbox_norm": [
+         0.50231124807396,
+         0.21039861351819758,
+         0.8520801232665639,
+         0.2519930675909879
+        ]
+       },
+       {
+        "block_id": "p1-b27",
+        "text": "Maggie - pack of 8",
+        "layout_tag": "paragraph",
+        "reading_order": 27,
+        "coordinates": {
+         "x1": 986,
+         "y1": 725,
+         "x2": 1723,
+         "y2": 847
+        },
+        "bbox_norm": [
+         0.5064201335387776,
+         0.2512998266897747,
+         0.8849512069851053,
+         0.29358752166377816
+        ]
+       },
+       {
+        "block_id": "p1-b28",
+        "text": "Dark fantasy - 2 pack.",
+        "layout_tag": "paragraph",
+        "reading_order": 28,
+        "coordinates": {
+         "x1": 983,
+         "y1": 836,
+         "x2": 1701,
+         "y2": 961
+        },
+        "bbox_norm": [
+         0.504879301489471,
+         0.2897746967071057,
+         0.8736517719568567,
+         0.33310225303292895
+        ]
+       },
+       {
+        "block_id": "p1-b29",
+        "text": "Cashew - 1/4 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 29,
+        "coordinates": {
+         "x1": 982,
+         "y1": 944,
+         "x2": 1532,
+         "y2": 1071
+        },
+        "bbox_norm": [
+         0.5043656908063687,
+         0.327209705372617,
+         0.7868515665125835,
+         0.3712305025996534
+        ]
+       },
+       {
+        "block_id": "p1-b30",
+        "text": "Surf Top lead- 2 l.",
+        "layout_tag": "paragraph",
+        "reading_order": 30,
+        "coordinates": {
+         "x1": 994,
+         "y1": 1060,
+         "x2": 1645,
+         "y2": 1182
+        },
+        "bbox_norm": [
+         0.5105290190035953,
+         0.36741767764298094,
+         0.844889573703133,
+         0.4097053726169844
+        ]
+       },
+       {
+        "block_id": "p1-b31",
+        "text": "Comfort - 1 l.",
+        "layout_tag": "paragraph",
+        "reading_order": 31,
+        "coordinates": {
+         "x1": 994,
+         "y1": 1180,
+         "x2": 1637,
+         "y2": 1294
+        },
+        "bbox_norm": [
+         0.5105290190035953,
+         0.4090121317157712,
+         0.8407806882383153,
+         0.448526863084922
+        ]
+       },
+       {
+        "block_id": "p1-b32",
+        "text": "Vim bar - 2 big",
+        "layout_tag": "paragraph",
+        "reading_order": 32,
+        "coordinates": {
+         "x1": 1001,
+         "y1": 1284,
+         "x2": 1715,
+         "y2": 1421
+        },
+        "bbox_norm": [
+         0.5141242937853108,
+         0.4450606585788561,
+         0.8808423215202876,
+         0.4925476603119584
+        ]
+       },
+       {
+        "block_id": "p1-b33",
+        "text": "Lux - 5.",
+        "layout_tag": "paragraph",
+        "reading_order": 33,
+        "coordinates": {
+         "x1": 1012,
+         "y1": 1401,
+         "x2": 1573,
+         "y2": 1511
+        },
+        "bbox_norm": [
+         0.519774011299435,
+         0.4856152512998267,
+         0.807909604519774,
+         0.5237435008665511
+        ]
+       },
+       {
+        "block_id": "p1-b34",
+        "text": "ಹೆಸರು ಬೀಳಿ - 1/4 kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 34,
+        "coordinates": {
+         "x1": 1006,
+         "y1": 1510,
+         "x2": 1687,
+         "y2": 1642
+        },
+        "bbox_norm": [
+         0.5166923472008218,
+         0.5233968804159446,
+         0.8664612223934258,
+         0.5691507798960138
+        ]
+       },
+       {
+        "block_id": "p1-b35",
+        "text": "Bansi lac - 1/4 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 35,
+        "coordinates": {
+         "x1": 1005,
+         "y1": 1631,
+         "x2": 1629,
+         "y2": 1749
+        },
+        "bbox_norm": [
+         0.5161787365177196,
+         0.5653379549393415,
+         0.8366718027734977,
+         0.6062391681109185
+        ]
+       },
+       {
+        "block_id": "p1-b36",
+        "text": "Garlic ginger-parte - 200g",
+        "layout_tag": "paragraph",
+        "reading_order": 36,
+        "coordinates": {
+         "x1": 1007,
+         "y1": 1739,
+         "x2": 1837,
+         "y2": 1894
+        },
+        "bbox_norm": [
+         0.517205957883924,
+         0.6027729636048527,
+         0.943502824858757,
+         0.6564991334488735
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 2.88,
+ "retries": 0,
+ "cost_inr": 0.5
+}

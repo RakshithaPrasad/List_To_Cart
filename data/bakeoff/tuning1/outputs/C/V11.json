@@ -1,0 +1,209 @@
+{
+ "variant": "C",
+ "list_id": "V11",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "बेबी कॉर्न चाहिए 200 ग्राम और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा, बिस्किट एक पैकेट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन। और छाछ 5 पैकेट और मोमबत्ती और गाजर और चाट मसाला और। और क्या चाहिए? गुड़, हनी और मैचबॉक्स एक पैकेट और दूध 500 एम एल और अचार और। मटन 1 केजी और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी। ಮತ್ತೆ ಮತ್ತೇನು ಒಣದ್ರಾಕ್ಷಿ 250 ಗ್ರಾಮ್, ಅಕ್ಕಿ 10 ಕೆಜಿ, ಆಮೇಲೆ ಉಪ್ಪು 1 ಕೆಜಿ, ಪೀನಟ್ ಬಟರ್ ಬೇಡ, ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು.",
+ "lines": [
+  {
+   "original": "Baby Corn",
+   "product": "baby corn",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "200 ಗ್ರಾಂ",
+   "product": null,
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಮತ್ತು ಕಠಿಣ ಪತ್ತಾ",
+   "product": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ಬೇಕಾದ ಬೆಸನ್ ಕಾ ಹಿಟ್ಟಾ",
+   "product": "besan flour",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": null,
+   "product": null,
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Baby Corn",
+   "parsed": "baby corn",
+   "quantity": null,
+   "unit": null,
+   "match": "baby corn",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P980",
+     "name": "Baby Corn - Peeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P981",
+     "name": "Baby Corn - Peeled",
+     "brand": "Fresho",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P982",
+     "name": "Baby Corn - Unpeeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "200 ಗ್ರಾಂ",
+   "parsed": null,
+   "quantity": 200,
+   "unit": "g",
+   "match": "besan",
+   "confidence": 0.27,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ಮತ್ತು ಕಠಿಣ ಪತ್ತಾ",
+   "parsed": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "match": "curry leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P940",
+     "name": "Curry Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 50 g)",
+     "count": 1,
+     "price_inr": 6,
+     "reason": "1 x 1 bunch (about 50 g) = 1 bunch"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "ಬೇಕಾದ ಬೆಸನ್ ಕಾ ಹಿಟ್ಟಾ",
+   "parsed": "besan flour",
+   "quantity": null,
+   "unit": null,
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P205",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P206",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": null,
+   "parsed": null,
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 7.77,
+   "audio_seconds": 77.9,
+   "pages": "",
+   "cost_inr": 0.636,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 7.29,
+   "tokens_in": 984,
+   "tokens_out": 4258,
+   "cost_inr": 0.2702,
+   "retries": 1
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 2.93,
+   "new_embeddings": 5,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 17.99,
+ "cost_inr": 0.906
+}

@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "written": "Akki hittu",
+   "product_en": "Rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Jola hittu",
+   "product_en": "Jowar flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Besan",
+   "product_en": "Gram flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Godhi hittu",
+   "product_en": "Wheat flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Rave",
+   "product_en": "Semolina",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Akki - basmati",
+   "product_en": "Basmati rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Rave - sanna rave",
+   "product_en": "Fine semolina",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Akki hittu",
+   "product_en": "Rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Avalakki - paper",
+   "product_en": "Thin flattened rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 7.9,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 477,
+  "totalTokenCount": 2383,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 477
+   }
+  ],
+  "thoughtsTokenCount": 454,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

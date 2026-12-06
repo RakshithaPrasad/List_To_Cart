@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "written": "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product_en": "cashews",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+   "product_en": "chickpeas",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product_en": "almonds",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product_en": "raisins",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+   "product_en": "dates",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "product_en": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "product_en": "bay leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "ಸೋಪ್",
+   "product_en": "soap",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+   "product_en": "apple",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+   "product_en": "avocado",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product_en": "baby corn",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.5,
+ "usage": {
+  "promptTokenCount": 1455,
+  "candidatesTokenCount": 691,
+  "totalTokenCount": 2619,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 420
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 1035
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 691
+   }
+  ],
+  "thoughtsTokenCount": 473,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

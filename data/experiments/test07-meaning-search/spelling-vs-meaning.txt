@@ -1,0 +1,32 @@
+written            | spelling only                    | spelling + meaning              
+panir              | paneer               CHECK 0.52 | paneer               READY 0.89
+paner              | paneer               CHECK 0.65 | paneer               READY 0.96
+paneeer            | paneer               CHECK 0.66 | paneer               READY 1.00
+dahee              | ghee                 CHECK 0.47 | curd                 N/A   0.38
+tamatar            | tomato               READY 1.00 | tomato               READY 1.00
+tamaato            | tomato               CHECK 0.55 | tomato               CHECK 0.62
+shakkar            | sugar                READY 1.00 | sugar                READY 1.00
+sugr               | sugar                CHECK 0.63 | sugar                CHECK 0.70
+atta               | wheat atta           READY 1.00 | wheat atta           READY 1.00
+aata               | wheat atta           CHECK 0.53 | wheat atta           READY 1.00
+haldi              | turmeric powder      READY 1.00 | turmeric powder      READY 1.00
+turmric            | sabja                CHECK 0.47 | turmeric powder      CHECK 0.45
+dhaniya            | coriander powder     READY 0.91 | coriander powder     CHECK 0.91
+kothmir            | coriander leaves     CHECK 0.51 | coriander leaves     READY 0.97
+ಪನೀರ್              | dishwash bar         N/A   0.17 | paneer               CHECK 0.72
+पनीर               | dishwash bar         N/A   0.17 | paneer               READY 0.90
+दही                | ziplock bags         N/A   0.00 | curd                 READY 0.88
+ಹಾಲು               | dishwash bar         N/A   0.19 | milk                 READY 0.81
+दूध                | dishwash bar         N/A   0.19 | milk                 READY 0.94
+ಸಕ್ಕರೆ             | dishwash bar         N/A   0.16 | sugar                CHECK 0.79
+ಅಕ್ಕಿ ಹಿಟ್ಟು       | tissues              N/A   0.23 | rice flour           READY 0.83
+godhi hittu        | wheat atta           READY 1.00 | wheat atta           READY 1.00
+menasina pudi      | chilli powder        READY 1.00 | chilli powder        READY 1.00
+cottage cheese     | paneer               READY 1.00 | paneer               READY 1.00
+bada wala tamatar  | tomato               CHECK 0.67 | tomato               READY 0.99
+brinjol            | brinjal              CHECK 0.61 | brinjal              READY 1.00
+ladyfinger         | ladies finger        CHECK 0.68 | ladies finger        READY 1.00
+toothpaste         | eggs                 N/A   0.38 | mosquito vaporiser refill N/A   0.38
+biscuits           | pistachios           N/A   0.40 | dry apricots         N/A   0.38
+akka baruvu        | batteries            N/A   0.41 | rice flour           N/A   0.34
+sover atta         | wheat atta           CHECK 0.67 | wheat atta           CHECK 0.74

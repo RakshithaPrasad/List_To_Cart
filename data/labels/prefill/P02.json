@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "written": "ಅಕ್ಕಿ ಹಿಟ್ಟು - 2 kg",
+   "product_en": "rice flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "3 pack - dahi",
+   "product_en": "curd",
+   "quantity": 3,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Groundnut oil - five litre",
+   "product_en": "groundnut oil",
+   "quantity": 5,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Tuppa - 2 litre",
+   "product_en": "ghee",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "ಪನೀರ್ - 200 gms",
+   "product_en": "paneer",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Tofu",
+   "product_en": "tofu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Coffee powder - 500 gms",
+   "product_en": "coffee powder",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "1 kg - poha",
+   "product_en": "poha",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 8.2,
+ "usage": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 447,
+  "totalTokenCount": 2232,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 447
+   }
+  ],
+  "thoughtsTokenCount": 350,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

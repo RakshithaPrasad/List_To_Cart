@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "5 ಕೆಜಿ ಅರಿ",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "product_en": "jaggery",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "product_en": "sugar",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "product_en": "semolina",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "product_en": "toor dal",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "product_en": "moong dal",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "product_en": "tea powder",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "product_en": "cumin",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "product_en": "coffee powder",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product_en": "coriander",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product_en": "red chilli",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 7.9,
+ "usage": {
+  "promptTokenCount": 1804,
+  "candidatesTokenCount": 641,
+  "totalTokenCount": 3511,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 442
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 1362
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 641
+   }
+  ],
+  "thoughtsTokenCount": 1066,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

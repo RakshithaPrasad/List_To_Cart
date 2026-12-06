@@ -1,0 +1,23 @@
+{
+ "test02 (photo, Kannada script + English)": {
+  "input": "అక్క బరువు - 2 kg.\n3 pack - dahi\nGroundnut oil - five litre\nTuppa - 2 litre\nపనీర్ - 200 gms\nTofu.\nCoffee powder - 500 gms\n1 kg - poha",
+  "seconds": 0.6,
+  "usage": {
+   "completion_tokens": 316,
+   "prompt_tokens": 310,
+   "total_tokens": 626,
+   "completion_tokens_details": {
+    "accepted_prediction_tokens": null,
+    "audio_tokens": null,
+    "reasoning_tokens": 0,
+    "rejected_prediction_tokens": null
+   },
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cached_tokens": 288
+   }
+  },
+  "finish": "stop",
+  "content": "{\"items\": [\n  {\"original\": \"అక్క బరువు - 2 kg.\", \"product\": \"rice\", \"quantity\": 2, \"unit\": \"kg\", \"unsure\": false},\n  {\"original\": \"3 pack - dahi\", \"product\": \"curd\", \"quantity\": 3, \"unit\": \"pack\", \"unsure\": false},\n  {\"original\": \"Groundnut oil - five litre\", \"product\": \"groundnut oil\", \"quantity\": 5, \"unit\": \"l\", \"unsure\": false},\n  {\"original\": \"Tuppa - 2 litre\", \"product\": \"ghee\", \"quantity\": 2, \"unit\": \"l\", \"unsure\": false},\n  {\"original\": \"పనీర్ - 200 gms\", \"product\": \"paneer\", \"quantity\": 200, \"unit\": \"g\", \"unsure\": false},\n  {\"original\": \"Tofu.\", \"product\": \"tofu\", \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"original\": \"Coffee powder - 500 gms\", \"product\": \"coffee powder\", \"quantity\": 500, \"unit\": \"g\", \"unsure\": false},\n  {\"original\": \"1 kg - poha\", \"product\": \"poha\", \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}\n]}"
+ }
+}

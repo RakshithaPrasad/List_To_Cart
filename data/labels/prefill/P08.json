@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "written": "Sourdough bread",
+   "product_en": "Sourdough bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "A2 Milk - 1 litre",
+   "product_en": "A2 milk",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Greek yogurt - 2",
+   "product_en": "Greek yogurt",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Avocado - 2",
+   "product_en": "Avocado",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Cheri tomato - 1 box",
+   "product_en": "Cherry tomato",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false
+  },
+  {
+   "written": "Mirch -",
+   "product_en": "Chilli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Pasta",
+   "product_en": "Pasta",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Mozzarella (fresh)",
+   "product_en": "Fresh mozzarella",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Brocolli",
+   "product_en": "Broccoli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Oats",
+   "product_en": "Oats",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Pudina",
+   "product_en": "Mint",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Lal Gajar",
+   "product_en": "Red carrot",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "seconds": 136.3,
+ "usage": {
+  "promptTokenCount": 1437,
+  "candidatesTokenCount": 605,
+  "totalTokenCount": 2638,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1102
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 605
+   }
+  ],
+  "thoughtsTokenCount": 596,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

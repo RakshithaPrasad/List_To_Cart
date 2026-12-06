@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "written": "Badaami 250 gms",
+   "product_en": "almonds",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "kaju 250 gms",
+   "product_en": "cashews",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "pista 250 gms",
+   "product_en": "pistachios",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Anjeer 250 gms",
+   "product_en": "figs",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Eggs - 1 dozen",
+   "product_en": "eggs",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "100 gm - menasina pudi",
+   "product_en": "chilli powder",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "jeerige - 100 gms",
+   "product_en": "cumin seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Sambar powder 100 gms",
+   "product_en": "sambar powder",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "apple - 500 gms. * 2",
+   "product_en": "apples",
+   "quantity": 1000,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.9,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 530,
+  "totalTokenCount": 2344,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 530
+   }
+  ],
+  "thoughtsTokenCount": 362,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

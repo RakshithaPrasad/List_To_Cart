@@ -1,0 +1,808 @@
+{
+ "variant": "A",
+ "list_id": "P14",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "<table>\n  <tbody>\n    <tr>\n      <td>Tissue paper - 2 box</td>\n    </tr>\n    <tr>\n      <td>Aluminium foil.</td>\n    </tr>\n    <tr>\n      <td>Haalu Mosaru → 1 pack each.</td>\n    </tr>\n    <tr>\n      <td>Enne Olive oil.</td>\n    </tr>\n    <tr>\n      <td>Mint leaves / pudina</td>\n    </tr>\n    <tr>\n      <td>Yogurt - greek - 2</td>\n    </tr>\n    <tr>\n      <td>Sweet lassi - 200 ml</td>\n    </tr>\n    <tr>\n      <td>Besan ka atta - 1kg.</td>\n    </tr>\n  </tbody>\n</table>",
+ "lines": [
+  {
+   "original": "<table>",
+   "product": "<table>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tbody>",
+   "product": "<tbody>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Tissue paper - 2 box</td>",
+   "product": "<td>Tissue paper box</td>",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Aluminium foil.</td>",
+   "product": "<td>Aluminium foil.</td>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Haalu Mosaru → 1 pack each.</td>",
+   "product": "<td>Haalu Mosaru → each.</td>",
+   "quantity": 1.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Enne Olive oil.</td>",
+   "product": "<td>Enne Olive oil.</td>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Mint leaves / pudina</td>",
+   "product": "<td>Mint leaves / pudina</td>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Yogurt - greek - 2</td>",
+   "product": "<td>Yogurt greek 2</td>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Sweet lassi - 200 ml</td>",
+   "product": "<td>Sweet lassi ml</td>",
+   "quantity": 200.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Besan ka atta - 1kg.</td>",
+   "product": "<td>Besan ka atta kg.</td>",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tbody>",
+   "product": "</tbody>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</table>",
+   "product": "</table>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "<table>",
+   "parsed": "<table>",
+   "quantity": null,
+   "unit": null,
+   "match": "salt",
+   "confidence": 0.88,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P336",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P338",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "<tbody>",
+   "parsed": "<tbody>",
+   "quantity": null,
+   "unit": null,
+   "match": "watermelon",
+   "confidence": 0.36,
+   "runner_up": "toor dal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "<td>Tissue paper - 2 box</td>",
+   "parsed": "<td>Tissue paper box</td>",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.91,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1245",
+     "name": "Lotioned Perfumed Pocket Hanky Tissue",
+     "brand": "Selpak",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 242,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1246",
+     "name": "Facial Tissue - 2 Ply, Soft Pack",
+     "brand": "Paseo",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 204,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1247",
+     "name": "So Soft 2 Ply Face Tissue Box",
+     "brand": "Origami",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 246,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "<td>Aluminium foil.</td>",
+   "parsed": "<td>Aluminium foil.</td>",
+   "quantity": null,
+   "unit": null,
+   "match": "aluminium foil",
+   "confidence": 0.92,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1217",
+     "name": "Aluminium Foil - 18 Microns",
+     "brand": "BB Home",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 145,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1218",
+     "name": "Freshwrapp - Standard Aluminium Foil",
+     "brand": "Hindalco",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 142,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "<td>Haalu Mosaru → 1 pack each.</td>",
+   "parsed": "<td>Haalu Mosaru → each.</td>",
+   "quantity": 1.0,
+   "unit": "pack",
+   "match": "curd",
+   "confidence": 0.66,
+   "runner_up": "milk",
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "you ordered this before (2x)"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be milk",
+   "line_no": 10
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "<td>Enne Olive oil.</td>",
+   "parsed": "<td>Enne Olive oil.</td>",
+   "quantity": null,
+   "unit": null,
+   "match": "olive oil",
+   "confidence": 0.89,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P369",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 1098,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P370",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "250 ml",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P371",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 549,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 13
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "<td>Mint leaves / pudina</td>",
+   "parsed": "<td>Mint leaves / pudina</td>",
+   "quantity": null,
+   "unit": null,
+   "match": "mint",
+   "confidence": 0.89,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P941",
+     "name": "Mint Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 9,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P942",
+     "name": "Mint - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 16
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 18
+  },
+  {
+   "original": "<td>Yogurt - greek - 2</td>",
+   "parsed": "<td>Yogurt greek 2</td>",
+   "quantity": null,
+   "unit": null,
+   "match": "pear",
+   "confidence": 0.34,
+   "runner_up": "methi seeds",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 19
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 20
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 21
+  },
+  {
+   "original": "<td>Sweet lassi - 200 ml</td>",
+   "parsed": "<td>Sweet lassi ml</td>",
+   "quantity": 200.0,
+   "unit": null,
+   "match": "lassi",
+   "confidence": 0.91,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P064",
+     "name": "Lassi",
+     "brand": "Amul",
+     "pack_size": "200 ml",
+     "count": 200,
+     "price_inr": 4400,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P065",
+     "name": "Lassi",
+     "brand": "Amul",
+     "pack_size": "1 l",
+     "count": 200,
+     "price_inr": 22000,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P066",
+     "name": "Lassi",
+     "brand": "Paper Boat",
+     "pack_size": "200 ml",
+     "count": 200,
+     "price_inr": 5200,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 22
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 23
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 24
+  },
+  {
+   "original": "<td>Besan ka atta - 1kg.</td>",
+   "parsed": "<td>Besan ka atta kg.</td>",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "besan",
+   "confidence": 0.88,
+   "runner_up": "wheat atta",
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P205",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P206",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be wheat atta",
+   "line_no": 25
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 26
+  },
+  {
+   "original": "</tbody>",
+   "parsed": "</tbody>",
+   "quantity": null,
+   "unit": null,
+   "match": "watermelon",
+   "confidence": 0.44,
+   "runner_up": "toor dal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 27
+  },
+  {
+   "original": "</table>",
+   "parsed": "</table>",
+   "quantity": null,
+   "unit": null,
+   "match": "orange",
+   "confidence": 0.58,
+   "runner_up": "toor dal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 28
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.85,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.03,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 3.88,
+ "cost_inr": 0.5
+}

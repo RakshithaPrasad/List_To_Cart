@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "Godhi hittu - 5 kg.",
+   "product_en": "wheat flour",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Akki hithi - 2 kg",
+   "product_en": "rice flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Bread - 1 pack",
+   "product_en": "bread",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Cream cheese",
+   "product_en": "cream cheese",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "500gm - Paneer",
+   "product_en": "paneer",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Oil - 500ml .",
+   "product_en": "oil",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "Ghee - organic - 1 kg.",
+   "product_en": "organic ghee",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ಮೊಸರು - arda litre",
+   "product_en": "curd",
+   "quantity": 0.5,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "kaal kg kadle",
+   "product_en": "chickpeas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "aada kilo besan",
+   "product_en": "gram flour",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "chawal basmati 1kg.",
+   "product_en": "basmati rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.8,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 434,
+  "totalTokenCount": 2533,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 434
+   }
+  ],
+  "thoughtsTokenCount": 647,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

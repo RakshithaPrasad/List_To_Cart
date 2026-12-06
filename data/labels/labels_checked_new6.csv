@@ -1,0 +1,78 @@
+list_id,split,input_type,edge_case,line_no,written_text,product_type,quantity,unit,not_in_catalog,wanted_item_id,check_status,notes,prefill_hint
+P20,tuning,photo,yes,1,Godhi hittu - 5 kg.,wheat atta,5,kg,,,to check,,Gemini: wheat flour; match 1.00
+P20,tuning,photo,yes,2,Akki hithi - 2 kg,rice flour,2,kg,,,to check,,Gemini: rice flour; match 1.00
+P20,tuning,photo,yes,3,Bread - 1 pack,bread,1,pack,,,to check,,Gemini: bread; match 1.00
+P20,tuning,photo,yes,4,Cream cheese,,,,yes,,to check,cream cheese is a kind of cheese not cream which is used for cooking ,"Gemini: cream cheese; match 0.89, could be cheese slices"
+P20,tuning,photo,yes,5,500gm - Paneer,paneer,500,g,,,to check,,Gemini: paneer; match 1.00
+P20,tuning,photo,yes,6,Oil - 500ml .,,500,ml,,,to check,oilve oil wasnt specified. do not give olive oil as a only recommendation. give top 3 types pf oil. ,Gemini: oil; match 0.98
+P20,tuning,photo,yes,7,Ghee - organic - 1 kg.,,1,kg,,,to check,organic ghee not available. but recommend ghee,Gemini: organic ghee; match 0.98
+P20,tuning,photo,yes,8,ಮೊಸರು - arda litre,curd,0.5,l,,,to check,,Gemini: curd; match 1.00
+P20,tuning,photo,yes,9,kaal kg kadle,groundnut/peanut,0.25,kg,,,to check,kadle means ground nut,Gemini: chickpeas; match 0.78
+P20,tuning,photo,yes,10,aada kilo besan,besan,0.5,kg,,,to check,,Gemini: gram flour; match 1.00
+P20,tuning,photo,yes,11,chawal basmati 1kg.,basmati rice,1,kg,,,to check,,Gemini: basmati rice; match 1.00
+P21,test,photo,yes,1,Onions,onion,,,,,to check,,Gemini: Onions; match 0.96
+P21,test,photo,yes,2,Oats,oats,,,,,to check,,Gemini: Oats; match 1.00
+P21,test,photo,yes,3,Chicken,chicken,,,,,to check,,Gemini: Chicken; match 1.00
+P21,test,photo,yes,4,Lemon Juice,,,,yes,,to check,lemon juice is juice of lemon not whole lemon,Gemini: Lemon Juice; match 0.75
+P21,test,photo,yes,5,Vinegar,vinegar,,,,,to check,,Gemini: Vinegar; match 1.00
+P21,test,photo,yes,6,Tomato Puree,,,,yes,,to check,it is fresh puree of fresh tomatoes. not sauce,"Gemini: Tomato Puree; match 0.72, could be tomato"
+P21,test,photo,yes,7,Dessert,,,,yes,,to check,,Gemini: Dessert; no close product in the catalog
+P21,test,photo,yes,8,Atta,wheat atta,,,,,to check,,Gemini: Wheat Flour; match 1.00
+P22,tuning,photo,yes,1,Lime dishwash liquid - 500ml.,dishwash liquid,500,ml,,,to check,,Gemini: Lime dishwash liquid; match 1.00
+P22,tuning,photo,yes,2,Washing powder - Surf excel.,detergent powder,,,,,to check,,Gemini: Washing powder (Surf Excel); match 1.00
+P22,tuning,photo,yes,3,Dettol,,,,yes,,to check,,Gemini: Dettol; no close product in the catalog
+P22,tuning,photo,yes,4,Comfort conditioner - fabric,fabric conditioner,,,,,to check,,Gemini: Comfort fabric conditioner; match 1.00
+P22,tuning,photo,yes,5,Scrubber,scrub pad,,,,,to check,,Gemini: Scrubber; match 1.00
+P22,tuning,photo,yes,6,Harpic - 3l.,toilet cleaner,3,l,,,to check,,Gemini: Harpic; match 1.00
+P22,tuning,photo,yes,7,kiwi - 1 box,kiwi,1,box,,,to check,,Gemini: Kiwi; match 1.00
+P22,tuning,photo,yes,8,charmuri,murmura,,,,,to check,,Gemini: Puffed rice (charmuri); match 0.75
+P22,tuning,photo,yes,9,makhana,makhana,,,,,to check,,Gemini: Fox nuts (makhana); match 1.00
+P22,tuning,photo,yes,10,mosquito coil - 1 piece.,mosquito coil,1,piece,,,to check,,Gemini: Mosquito coil; match 0.75
+V10,test,voice,yes,1,5 ಕೆಜಿ ಅರಿ,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V10,test,voice,yes,2,2 ಕೆಜಿ ಬೆಲ್ಲ,jaggery,2,kg,,,to check,,Gemini: jaggery; match 1.00
+V10,test,voice,yes,3,2 ಕೆಜಿ ಸಕ್ಕರೆ,sugar,2,kg,,,to check,,Gemini: sugar; match 1.00
+V10,test,voice,yes,4,1 ಕೆಜಿ ಬಾಂಬೆ ರವ,sooji,1,kg,,,to check,wrong tagging to vermicelli,"Gemini: semolina; match 0.68, could be sooji / rava"
+V10,test,voice,yes,5,ಅರ್ಧ ತೊಗರಿಬೇಳೆ,toor dal,0.5,,,,to check,,Gemini: toor dal; match 1.00
+V10,test,voice,yes,6,ಅರ್ಧ ಹೆಸರುಬೇಳೆ,moong dal,0.5,,,,to check,,Gemini: moong dal; match 1.00
+V10,test,voice,yes,7,ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ,tea,1,pack,,,to check,,Gemini: tea powder; match 1.00
+V10,test,voice,yes,8,100 ಗ್ರಾಂ ಜೀರಿಗೆ,cumin seeds,100,g,,,to check,,Gemini: cumin; match 1.00
+V10,test,voice,yes,9,ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ,coffee powder,0.25,kg,,,to check,,Gemini: coffee powder; match 1.00
+V10,test,voice,yes,10,ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ,,0.5,kg,yes,,to check,it is whole coriander . not powder. show not available and recommend powder,"Gemini: coriander; match 1.00, could be coriander powder"
+V10,test,voice,yes,11,ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ,,0.25,kg,yes,,to check,ghaati menasu is red chilli - not in catalague.,"Gemini: red chilli; match 0.91, could be chilli flakes"
+V11,tuning,voice,yes,1,baby corn chahiye 200 gram,baby corn,200,g,,,to check,,Gemini: baby corn; match 1.00
+V11,tuning,voice,yes,2,kadi patta chahiye ek bunch,curry leaves,1,bunch,,,to check,,Gemini: curry leaves; match 1.00
+V11,tuning,voice,yes,3,besan ka atta,besan,,,,,to check,,Gemini: gram flour; match 1.00
+V11,tuning,voice,yes,4,biscuit ek packet,biscuits,1,pack,,,to check,,Gemini: biscuit; match 1.00
+V11,tuning,voice,yes,5,bread sandwich ke liye,bread,,,,,to check,,Gemini: bread; match 0.75
+V11,tuning,voice,yes,6,broccoli 250 grams,broccoli,250,g,,,to check,,Gemini: broccoli; match 1.00
+V11,tuning,voice,yes,7,makhan,butter,,,,,to check,,Gemini: butter; match 1.00
+V11,tuning,voice,yes,8,chaas paanch packet,buttermilk,5,pack,,,to check,,Gemini: buttermilk; match 0.75
+V11,tuning,voice,yes,9,mombatti,candles,,,,,to check,,Gemini: candle; match 1.00
+V11,tuning,voice,yes,10,gajar,carrot,,,,,to check,,Gemini: carrot; match 1.00
+V11,tuning,voice,yes,11,chaat masala,chaat masala,,,,,to check,,Gemini: chaat masala; match 1.00
+V11,tuning,voice,yes,12,gud,jaggery,,,,,to check,,Gemini: jaggery; match 1.00
+V11,tuning,voice,yes,13,honey,honey,,,,,to check,,Gemini: honey; match 1.00
+V11,tuning,voice,yes,14,matchbox ek packet,matchbox,1,pack,,,to check,,Gemini: matchbox; match 1.00
+V11,tuning,voice,yes,15,doodh 500 ml,milk,500,ml,,,to check,,Gemini: milk; match 1.00
+V11,tuning,voice,yes,16,achaar,mixed veg pickle,,,,,to check,,Gemini: pickle; match 1.00
+V11,tuning,voice,yes,17,mutton ek kg,mutton,1,kg,,,to check,,Gemini: mutton; match 1.00
+V11,tuning,voice,yes,18,papaya ek piece,papaya,1,piece,,,to check,,Gemini: papaya; match 0.75
+V11,tuning,voice,yes,19,peanut butter,,,,,,to check,it was cancelled at the end of th audio. didnt listen to it properly,Gemini: peanut butter; match 1.00
+V11,tuning,voice,yes,20,pineapple,pineapple,,,,,to check,,Gemini: pineapple; match 1.00
+V11,tuning,voice,yes,21,pista half kilo,pistachios,0.5,kg,,,to check,,Gemini: pistachio; match 1.00
+V11,tuning,voice,yes,22,avalakki ondu kg,poha,1,kg,,,to check,,Gemini: flattened rice; match 1.00
+V11,tuning,voice,yes,23,ona drakshi innoora aivattu gram,raisins,250,g,,,to check,,Gemini: raisins; match 1.00
+V11,tuning,voice,yes,24,akki hattu kg,rice (sona masoori),10,kg,,,to check,,Gemini: rice; match 0.75
+V11,tuning,voice,yes,25,uppu ondu kg,salt,1,kg,,,to check,,Gemini: salt; match 1.00
+V12,test,voice,yes,1,ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ,cashews,1,kg,,,to check,,Gemini: cashews; match 1.00
+V12,test,voice,yes,2,ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ,chana dal,1,kg,,,to check,,Gemini: chickpeas; match 0.78
+V12,test,voice,yes,3,ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ,almonds,1,kg,,,to check,,Gemini: almonds; match 1.00
+V12,test,voice,yes,4,ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ,raisins,1,kg,,,to check,,Gemini: raisins; match 1.00
+V12,test,voice,yes,5,ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ,dates,1,kg,,,to check,,Gemini: dates; match 1.00
+V12,test,voice,yes,6,ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್,coriander leaves,1,pack,,,to check,,Gemini: coriander leaves; match 1.00
+V12,test,voice,yes,7,ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್,bay leaves,1,pack,,,to check,,Gemini: bay leaves; match 1.00
+V12,test,voice,yes,8,ಸೋಪ್,bath soap,,,,,to check,,Gemini: soap; match 1.00
+V12,test,voice,yes,9,ಅಕ್ಕಿ ಐದು ಕೆಜಿ,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V12,test,voice,yes,10,ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್,apple,1,piece,,,to check,,Gemini: apple; match 1.00
+V12,test,voice,yes,11,ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್,avocado,1,piece,,,to check,,Gemini: avocado; match 1.00
+V12,test,voice,yes,12,ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್,baby corn,1,pack,,,to check,,Gemini: baby corn; match 1.00

@@ -1,0 +1,78 @@
+{
+ "items": [
+  {
+   "written": "ondu kg akki",
+   "product_en": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "half kg sugar",
+   "product_en": "sugar",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "jola",
+   "product_en": "sorghum",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "peanut butter",
+   "product_en": "peanut butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "clarified butter",
+   "product_en": "clarified butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "kottambari soppu",
+   "product_en": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Jeerige - 200 gms.",
+   "product_en": "cumin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "seconds": 4.8,
+ "usage": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 368,
+  "totalTokenCount": 2002,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 335
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 368
+   }
+  ],
+  "thoughtsTokenCount": 199,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

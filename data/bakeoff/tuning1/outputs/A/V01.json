@@ -1,0 +1,200 @@
+{
+ "variant": "A",
+ "list_id": "V01",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು, 2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು, 1 ಪ್ಯಾಕ್ ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್, 500 ಗ್ರಾಮ್ಸ್ ಪೋಹಾ, ದಹಿ, ಮಿಲ್ಕ್, ಹನಿ, ಪೀನಟ್ ಬಟರ್ 1 ಬಾಕ್ಸ್.",
+ "lines": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+   "product": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 ಪ್ಯಾಕ್ ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್",
+   "product": "ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್",
+   "quantity": 1.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "500 ಗ್ರಾಮ್ಸ್ ಪೋಹಾ",
+   "product": "ಪೋಹಾ",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ದಹಿ",
+   "product": "ದಹಿ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಮಿಲ್ಕ್",
+   "product": "ಮಿಲ್ಕ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಹನಿ",
+   "product": "ಹನಿ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಪೀನಟ್ ಬಟರ್ 1 ಬಾಕ್ಸ್",
+   "product": "ಪೀನಟ್ ಬಟರ್",
+   "quantity": 1.0,
+   "unit": "box",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+   "parsed": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "1 ಪ್ಯಾಕ್ ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್",
+   "parsed": "ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್",
+   "quantity": 1.0,
+   "unit": "pack",
+   "match": "noodles",
+   "confidence": 0.23,
+   "runner_up": "honey",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "500 ಗ್ರಾಮ್ಸ್ ಪೋಹಾ",
+   "parsed": "ಪೋಹಾ",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ದಹಿ",
+   "parsed": "ದಹಿ",
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಮಿಲ್ಕ್",
+   "parsed": "ಮಿಲ್ಕ್",
+   "quantity": null,
+   "unit": null,
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಹನಿ",
+   "parsed": "ಹನಿ",
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಪೀನಟ್ ಬಟರ್ 1 ಬಾಕ್ಸ್",
+   "parsed": "ಪೀನಟ್ ಬಟರ್",
+   "quantity": 1.0,
+   "unit": "box",
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "dishwash bar",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "rest",
+   "seconds": 0.63,
+   "audio_seconds": 18.7,
+   "pages": "",
+   "cost_inr": 0.153,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.003,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.49,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 1.12,
+ "cost_inr": 0.153
+}

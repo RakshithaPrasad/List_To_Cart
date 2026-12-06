@@ -1,0 +1,1414 @@
+item_id,product_type,name,brand,pack_size,price_inr,category,also_called,in_stock,source,pack_weight_g
+P001,milk,Toned Milk,Nandini,500 ml,26,dairy,"doodh, dudh, haalu, paalu",yes,manual,500
+P002,milk,Shubham Standardised Milk,Nandini,1 l,55,dairy,"doodh, dudh, haalu, paalu",yes,manual,1000
+P003,milk,Homogenized Milk,Amul,500 ml,25,dairy,"doodh, dudh, haalu, paalu",yes,bigbasket:12057,500
+P004,curd,Curd - Pouch,Nandini,400 g,27,dairy,"dahi, mosaru, thayir",yes,manual,400
+P005,curd,Curd - Pouch,Nandini,200 g,14,dairy,"dahi, mosaru, thayir",yes,manual,200
+P006,curd,Curd - Pouch,Nandini,500 g,34,dairy,"dahi, mosaru, thayir",yes,manual,500
+P007,curd,Curd - Pouch,Nandini,1 kg,68,dairy,"dahi, mosaru, thayir",yes,manual,1000
+P008,curd,Probiotic Curd,Milky Mist,400 g,38,dairy,"dahi, mosaru, thayir",yes,bigbasket:17763,400
+P009,curd,Probiotic Curd,Milky Mist,200 g,19,dairy,"dahi, mosaru, thayir",yes,bigbasket:17763,200
+P010,curd,Probiotic Curd,Milky Mist,500 g,47,dairy,"dahi, mosaru, thayir",yes,bigbasket:17763,500
+P011,curd,Probiotic Curd,Milky Mist,1 kg,94,dairy,"dahi, mosaru, thayir",yes,bigbasket:17763,1000
+P012,curd,Curd,MilkLane,400 g,28,dairy,"dahi, mosaru, thayir",yes,bigbasket:1335,400
+P013,curd,Curd,MilkLane,200 g,14,dairy,"dahi, mosaru, thayir",yes,bigbasket:1335,200
+P014,curd,Curd,MilkLane,500 g,35,dairy,"dahi, mosaru, thayir",yes,bigbasket:1335,500
+P015,curd,Curd,MilkLane,1 kg,70,dairy,"dahi, mosaru, thayir",yes,bigbasket:1335,1000
+P016,paneer,Paneer,Nandini,200 g,92,dairy,"paneer, cottage cheese",yes,bigbasket:16433,200
+P017,paneer,Paneer,Nandini,100 g,46,dairy,"paneer, cottage cheese",yes,bigbasket:16433,100
+P018,paneer,Paneer,Nandini,500 g,230,dairy,"paneer, cottage cheese",yes,bigbasket:16433,500
+P019,paneer,Paneer,Nandini,1 kg,459,dairy,"paneer, cottage cheese",yes,bigbasket:16433,1000
+P020,paneer,Malai Paneer,Amul,200 g,80,dairy,"paneer, cottage cheese",yes,bigbasket:8266,200
+P021,paneer,Malai Paneer,Amul,100 g,40,dairy,"paneer, cottage cheese",yes,bigbasket:8266,100
+P022,paneer,Malai Paneer,Amul,500 g,200,dairy,"paneer, cottage cheese",yes,bigbasket:8266,500
+P023,paneer,Malai Paneer,Amul,1 kg,400,dairy,"paneer, cottage cheese",yes,bigbasket:8266,1000
+P024,paneer,Paneer - Premium Fresh,Milky Mist,200 g,86,dairy,"paneer, cottage cheese",yes,bigbasket:3279,200
+P025,paneer,Paneer - Premium Fresh,Milky Mist,100 g,43,dairy,"paneer, cottage cheese",yes,bigbasket:3279,100
+P026,paneer,Paneer - Premium Fresh,Milky Mist,500 g,214,dairy,"paneer, cottage cheese",yes,bigbasket:3279,500
+P027,paneer,Paneer - Premium Fresh,Milky Mist,1 kg,428,dairy,"paneer, cottage cheese",yes,bigbasket:3279,1000
+P028,tofu,Organic Masala Tofu - Soy Paneer,MOOZ,200 g,150,plant-based,"soya paneer, soy paneer",yes,bigbasket:9206,200
+P029,tofu,Organic Masala Tofu - Soy Paneer,MOOZ,400 g,300,plant-based,"soya paneer, soy paneer",yes,bigbasket:9206,400
+P030,tofu,Organic Vegetable Tofu - Soy Paneer,Murginns,200 g,164,plant-based,"soya paneer, soy paneer",yes,bigbasket:5599,200
+P031,tofu,Organic Vegetable Tofu - Soy Paneer,Murginns,400 g,328,plant-based,"soya paneer, soy paneer",yes,bigbasket:5599,400
+P032,tofu,Mori-Naga-Silken-Tofu-Firm,Tofu,200 g,99,plant-based,"soya paneer, soy paneer",yes,bigbasket:24197,200
+P033,tofu,Mori-Naga-Silken-Tofu-Firm,Tofu,400 g,198,plant-based,"soya paneer, soy paneer",yes,bigbasket:24197,400
+P034,butter,Butter Chiplets (Cubes),Amul,100 g,64,dairy,"makhan, benne",yes,bigbasket:9718,100
+P035,butter,Butter - Salted,Nandini,500 g,244,dairy,"makhan, benne",yes,bigbasket:17617,500
+P036,butter,Organic Unsalted Butter,Happy Milk,100 g,97,dairy,"makhan, benne",yes,bigbasket:16680,100
+P037,cheese slices,Processed Slices,Amul,200 g,161,dairy,"cheese, cheese slice",yes,bigbasket:16402,200
+P038,cheese slices,Processed Slices,Amul,100 g,80,dairy,"cheese, cheese slice",yes,bigbasket:16402,100
+P039,cheese slices,Processed Slices,Amul,750 g,604,dairy,"cheese, cheese slice",yes,bigbasket:16402,750
+P040,cheese slices,Cheese Slices,Britannia,200 g,157,dairy,"cheese, cheese slice",yes,bigbasket:6117,200
+P041,cheese slices,Cheese Slices,Britannia,100 g,78,dairy,"cheese, cheese slice",yes,bigbasket:6117,100
+P042,cheese slices,Cheese Slices,Britannia,750 g,588,dairy,"cheese, cheese slice",yes,bigbasket:6117,750
+P043,cheese slices,Cheese - Slices,mother dairy,200 g,127,dairy,"cheese, cheese slice",no,bigbasket:24468,200
+P044,cheese slices,Cheese - Slices,mother dairy,100 g,64,dairy,"cheese, cheese slice",no,bigbasket:24468,100
+P045,cheese slices,Cheese - Slices,mother dairy,750 g,478,dairy,"cheese, cheese slice",no,bigbasket:24468,750
+P046,ghee,Ghee/Tuppa,Amul,500 ml,318,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:8417,500
+P047,ghee,Ghee/Tuppa,Amul,200 ml,127,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:8417,200
+P048,ghee,Ghee/Tuppa,Amul,1 l,637,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:8417,1000
+P049,ghee,Ghee/Tuppa,Grb,500 ml,370,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:11463,500
+P050,ghee,Ghee/Tuppa,Grb,200 ml,148,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:11463,200
+P051,ghee,Ghee/Tuppa,Grb,1 l,741,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:11463,1000
+P052,ghee,Pure Ghee/Tuppa,Nandini,500 ml,341,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:24708,500
+P053,ghee,Pure Ghee/Tuppa,Nandini,200 ml,136,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:24708,200
+P054,ghee,Pure Ghee/Tuppa,Nandini,1 l,682,dairy,"tuppa, desi ghee, neyyi, clarified butter",yes,bigbasket:24708,1000
+P055,buttermilk,Butter Milk - Spiced,Nandini,200 ml,15,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:5616,200
+P056,buttermilk,Butter Milk - Spiced,Nandini,500 ml,36,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:5616,500
+P057,buttermilk,Butter Milk - Spiced,Nandini,1 l,73,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:5616,1000
+P058,buttermilk,Masti Buttermilk - Spice,Amul,200 ml,13,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:10541,200
+P059,buttermilk,Masti Buttermilk - Spice,Amul,500 ml,33,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:10541,500
+P060,buttermilk,Masti Buttermilk - Spice,Amul,1 l,66,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:10541,1000
+P061,buttermilk,Coriander Buttermilk,Paper Boat,200 ml,18,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:24141,200
+P062,buttermilk,Coriander Buttermilk,Paper Boat,500 ml,44,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:24141,500
+P063,buttermilk,Coriander Buttermilk,Paper Boat,1 l,88,dairy,"chaas, chhach, majjige, mor",yes,bigbasket:24141,1000
+P064,lassi,Lassi,Amul,200 ml,22,dairy,"lassi, sweet lassi",yes,bigbasket:7340,200
+P065,lassi,Lassi,Amul,1 l,110,dairy,"lassi, sweet lassi",yes,bigbasket:7340,1000
+P066,lassi,Lassi,Paper Boat,200 ml,26,dairy,"lassi, sweet lassi",yes,bigbasket:13484,200
+P067,lassi,Lassi,Paper Boat,1 l,129,dairy,"lassi, sweet lassi",yes,bigbasket:13484,1000
+P068,cream,Cream - Fresh,Milky Mist,200 ml,65,dairy,"fresh cream, malai",yes,bigbasket:15111,200
+P069,cream,Cream - Fresh,Milky Mist,1 l,323,dairy,"fresh cream, malai",yes,bigbasket:15111,1000
+P070,cream,Cream,D'Lecta,200 ml,71,dairy,"fresh cream, malai",yes,bigbasket:8887,200
+P071,cream,Cream,D'Lecta,1 l,353,dairy,"fresh cream, malai",yes,bigbasket:8887,1000
+P072,cream,Cream - Fresh,Go,200 ml,89,dairy,"fresh cream, malai",yes,bigbasket:26829,200
+P073,cream,Cream - Fresh,Go,1 l,445,dairy,"fresh cream, malai",yes,bigbasket:26829,1000
+P074,eggs,Eggs,Ayur Plus,6 pc,36,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:2202,
+P075,eggs,Eggs,Ayur Plus,12 pc,71,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:2202,
+P076,eggs,Eggs,Ayur Plus,30 pc,178,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:2202,
+P077,eggs,Eggs - White,CP EVERYDAY,6 pc,49,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:19647,
+P078,eggs,Eggs - White,CP EVERYDAY,12 pc,97,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:19647,
+P079,eggs,Eggs - White,CP EVERYDAY,30 pc,244,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:19647,
+P080,eggs,Eggs - Regular,Fresho,6 pc,44,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:17651,
+P081,eggs,Eggs - Regular,Fresho,12 pc,88,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:17651,
+P082,eggs,Eggs - Regular,Fresho,30 pc,220,"eggs, meat & fish","anda, motte, egg",yes,bigbasket:17651,
+P083,seer fish,"Seer Fish - Small, Curry Cut, Preservative Free, 8-12 pcs",Fresho,500 g,682,"eggs, meat & fish","surmai, anjal, vanjaram, king fish",yes,bigbasket:3510,500
+P084,seer fish,"Seer Fish - Small, Curry Cut, Preservative Free, 8-12 pcs",Fresho,250 g,341,"eggs, meat & fish","surmai, anjal, vanjaram, king fish",yes,bigbasket:3510,250
+P085,seer fish,"Seer Fish - Small, Curry Cut, Preservative Free, 8-12 pcs",Fresho,1 kg,1364,"eggs, meat & fish","surmai, anjal, vanjaram, king fish",yes,bigbasket:3510,1000
+P086,seer fish,"Seer Fish Large - Steak/Slice, Preservative Free, 6-8 pcs",Fresho,500 g,495,"eggs, meat & fish","surmai, anjal, vanjaram, king fish",yes,bigbasket:7644,500
+P087,seer fish,"Seer Fish Large - Steak/Slice, Preservative Free, 6-8 pcs",Fresho,250 g,248,"eggs, meat & fish","surmai, anjal, vanjaram, king fish",yes,bigbasket:7644,250
+P088,seer fish,"Seer Fish Large - Steak/Slice, Preservative Free, 6-8 pcs",Fresho,1 kg,990,"eggs, meat & fish","surmai, anjal, vanjaram, king fish",yes,bigbasket:7644,1000
+P089,rohu,"Rohu Fish (Large) - Curry Cut/Bengali Cut, Preservative Free",Fresho,500 g,142,"eggs, meat & fish","rui, rohu fish",yes,bigbasket:16556,500
+P090,rohu,"Rohu Fish (Large) - Curry Cut/Bengali Cut, Preservative Free",Fresho,250 g,71,"eggs, meat & fish","rui, rohu fish",yes,bigbasket:16556,250
+P091,rohu,"Rohu Fish (Large) - Curry Cut/Bengali Cut, Preservative Free",Fresho,1 kg,285,"eggs, meat & fish","rui, rohu fish",yes,bigbasket:16556,1000
+P092,mackerel,"Mackerel Fish - Medium Whole Cleaned, Preservative Free",Fresho,500 g,142,"eggs, meat & fish","bangda, bangude, ayala",yes,bigbasket:20372,500
+P093,mackerel,"Mackerel Fish - Medium Whole Cleaned, Preservative Free",Fresho,250 g,71,"eggs, meat & fish","bangda, bangude, ayala",yes,bigbasket:20372,250
+P094,mackerel,"Mackerel Fish - Medium Whole Cleaned, Preservative Free",Fresho,1 kg,285,"eggs, meat & fish","bangda, bangude, ayala",yes,bigbasket:20372,1000
+P095,mackerel,"Mackerel Fish - Large, Whole Cleaned, Preservative Free, 3-4 pcs",Fresho,500 g,130,"eggs, meat & fish","bangda, bangude, ayala",yes,bigbasket:22832,500
+P096,mackerel,"Mackerel Fish - Large, Whole Cleaned, Preservative Free, 3-4 pcs",Fresho,250 g,65,"eggs, meat & fish","bangda, bangude, ayala",yes,bigbasket:22832,250
+P097,mackerel,"Mackerel Fish - Large, Whole Cleaned, Preservative Free, 3-4 pcs",Fresho,1 kg,261,"eggs, meat & fish","bangda, bangude, ayala",yes,bigbasket:22832,1000
+P098,prawns,"Prawns, Peeled & Deveined",Fresho,250 g,238,"eggs, meat & fish","jhinga, sigadi, chemmeen, shrimp",yes,bigbasket:821,250
+P099,prawns,"Prawns, Peeled & Deveined",Fresho,500 g,476,"eggs, meat & fish","jhinga, sigadi, chemmeen, shrimp",yes,bigbasket:821,500
+P100,basa,Frozen Basa Fish - Fillets,Big Sams,500 g,274,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:4572,500
+P101,basa,Frozen Basa Fish - Fillets,Big Sams,250 g,137,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:4572,250
+P102,basa,Frozen Basa Fish - Fillets,Big Sams,1 kg,549,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:4572,1000
+P103,basa,Fresh Catch Basa Fish Fillets,Ifb,500 g,272,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:13612,500
+P104,basa,Fresh Catch Basa Fish Fillets,Ifb,250 g,136,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:13612,250
+P105,basa,Fresh Catch Basa Fish Fillets,Ifb,1 kg,544,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:13612,1000
+P106,basa,Basa Fish - Fillet Family Pack,Seastar,500 g,196,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:370,500
+P107,basa,Basa Fish - Fillet Family Pack,Seastar,250 g,98,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:370,250
+P108,basa,Basa Fish - Fillet Family Pack,Seastar,1 kg,392,"eggs, meat & fish","basa fillet, fish fillet",yes,bigbasket:370,1000
+P109,mutton,"Mutton - Boneless, 2-3 pcs, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,500 g,356,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:23715,500
+P110,mutton,"Mutton - Boneless, 2-3 pcs, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,250 g,178,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:23715,250
+P111,mutton,"Mutton - Boneless, 2-3 pcs, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,1 kg,712,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:23715,1000
+P112,mutton,"Mutton - Biryani Pieces, 8-10 pcs, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,500 g,436,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:23263,500
+P113,mutton,"Mutton - Biryani Pieces, 8-10 pcs, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,250 g,218,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:23263,250
+P114,mutton,"Mutton - Biryani Pieces, 8-10 pcs, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,1 kg,872,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:23263,1000
+P115,mutton,"Mutton - Curry Cut, From Whole Carcass 8-10 Kgs. Antibiotic Residue-Free, Growth Hormone-Free",Fresho,500 g,352,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:7147,500
+P116,mutton,"Mutton - Curry Cut, From Whole Carcass 8-10 Kgs. Antibiotic Residue-Free, Growth Hormone-Free",Fresho,250 g,176,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:7147,250
+P117,mutton,"Mutton - Curry Cut, From Whole Carcass 8-10 Kgs. Antibiotic Residue-Free, Growth Hormone-Free",Fresho,1 kg,704,"eggs, meat & fish","gosht, kuri mamsa, mutton curry cut",yes,bigbasket:7147,1000
+P118,mutton keema,"Mutton - Mince, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,500 g,387,"eggs, meat & fish","keema, kheema, mutton mince",yes,bigbasket:1587,500
+P119,mutton keema,"Mutton - Mince, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,250 g,193,"eggs, meat & fish","keema, kheema, mutton mince",yes,bigbasket:1587,250
+P120,mutton keema,"Mutton - Mince, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,1 kg,773,"eggs, meat & fish","keema, kheema, mutton mince",yes,bigbasket:1587,1000
+P121,mutton liver,"Mutton - Liver, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,250 g,138,"eggs, meat & fish","kaleji, mutton liver",yes,bigbasket:4030,250
+P122,mutton liver,"Mutton - Liver, Antibiotic Residue-Free, Growth Hormone-Free",Fresho,500 g,275,"eggs, meat & fish","kaleji, mutton liver",yes,bigbasket:4030,500
+P123,rice (sona masoori),"Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",Safe Harvest,5 kg,274,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:4716,5000
+P124,rice (sona masoori),"Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",Safe Harvest,1 kg,60,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:4716,1000
+P125,rice (sona masoori),"Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",Safe Harvest,2 kg,114,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:4716,2000
+P126,rice (sona masoori),"Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",Safe Harvest,10 kg,547,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:4716,10000
+P127,rice (sona masoori),Sona Masuri - Unpolished Rice/Akki,Himalayan Natives,5 kg,354,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:7322,5000
+P128,rice (sona masoori),Sona Masuri - Unpolished Rice/Akki,Himalayan Natives,1 kg,77,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:7322,1000
+P129,rice (sona masoori),Sona Masuri - Unpolished Rice/Akki,Himalayan Natives,2 kg,148,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:7322,2000
+P130,rice (sona masoori),Sona Masuri - Unpolished Rice/Akki,Himalayan Natives,10 kg,708,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:7322,10000
+P131,rice (sona masoori),Sona Masoori Raw Rice/Akki,Super Saver,5 kg,316,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:14499,5000
+P132,rice (sona masoori),Sona Masoori Raw Rice/Akki,Super Saver,1 kg,69,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:14499,1000
+P133,rice (sona masoori),Sona Masoori Raw Rice/Akki,Super Saver,2 kg,132,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:14499,2000
+P134,rice (sona masoori),Sona Masoori Raw Rice/Akki,Super Saver,10 kg,631,staples,"chawal, akki, sona masoori, rice",yes,bigbasket:14499,10000
+P135,basmati rice,Basmati Rice/Basmati Akki - Biryani,Daawat,1 kg,114,staples,"basmati chawal, basmati akki",yes,bigbasket:13366,1000
+P136,basmati rice,Basmati Rice/Basmati Akki - Biryani,Daawat,500 g,57,staples,"basmati chawal, basmati akki",yes,bigbasket:13366,500
+P137,basmati rice,Basmati Rice/Basmati Akki - Biryani,Daawat,2 kg,220,staples,"basmati chawal, basmati akki",yes,bigbasket:13366,2000
+P138,basmati rice,Basmati Rice/Basmati Akki - Biryani,Daawat,5 kg,526,staples,"basmati chawal, basmati akki",yes,bigbasket:13366,5000
+P139,basmati rice,Basmati Rice/Basmati Akki - Super,India Gate,1 kg,121,staples,"basmati chawal, basmati akki",yes,bigbasket:23665,1000
+P140,basmati rice,Basmati Rice/Basmati Akki - Super,India Gate,500 g,60,staples,"basmati chawal, basmati akki",yes,bigbasket:23665,500
+P141,basmati rice,Basmati Rice/Basmati Akki - Super,India Gate,2 kg,232,staples,"basmati chawal, basmati akki",yes,bigbasket:23665,2000
+P142,basmati rice,Basmati Rice/Basmati Akki - Super,India Gate,5 kg,556,staples,"basmati chawal, basmati akki",yes,bigbasket:23665,5000
+P143,basmati rice,Biryani Basmati Rice/Basmati Akki - Extra Long,bb Royal,1 kg,153,staples,"basmati chawal, basmati akki",yes,bigbasket:16237,1000
+P144,basmati rice,Biryani Basmati Rice/Basmati Akki - Extra Long,bb Royal,500 g,77,staples,"basmati chawal, basmati akki",yes,bigbasket:16237,500
+P145,basmati rice,Biryani Basmati Rice/Basmati Akki - Extra Long,bb Royal,2 kg,295,staples,"basmati chawal, basmati akki",yes,bigbasket:16237,2000
+P146,basmati rice,Biryani Basmati Rice/Basmati Akki - Extra Long,bb Royal,5 kg,706,staples,"basmati chawal, basmati akki",yes,bigbasket:16237,5000
+P147,wheat atta,Select Atta/Godihittu,Aashirvaad,5 kg,276,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:17464,5000
+P148,wheat atta,Select Atta/Godihittu,Aashirvaad,1 kg,60,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:17464,1000
+P149,wheat atta,Select Atta/Godihittu,Aashirvaad,2 kg,115,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:17464,2000
+P150,wheat atta,Select Atta/Godihittu,Aashirvaad,10 kg,552,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:17464,10000
+P151,wheat atta,Atta/Godihittu - Chakki Fresh,Pillsbury,5 kg,260,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:5558,5000
+P152,wheat atta,Atta/Godihittu - Chakki Fresh,Pillsbury,1 kg,56,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:5558,1000
+P153,wheat atta,Atta/Godihittu - Chakki Fresh,Pillsbury,2 kg,108,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:5558,2000
+P154,wheat atta,Atta/Godihittu - Chakki Fresh,Pillsbury,10 kg,520,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:5558,10000
+P155,wheat atta,Chakki Fresh Atta/Godihittu,Fortune,5 kg,251,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:26441,5000
+P156,wheat atta,Chakki Fresh Atta/Godihittu,Fortune,1 kg,54,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:26441,1000
+P157,wheat atta,Chakki Fresh Atta/Godihittu,Fortune,2 kg,105,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:26441,2000
+P158,wheat atta,Chakki Fresh Atta/Godihittu,Fortune,10 kg,501,staples,"atta, gehun atta, godhi hittu, godihittu, wheat flour",yes,bigbasket:26441,10000
+P159,rice flour,Rice Flour/Akki Hittu,Manna,1 kg,82,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:10282,1000
+P160,rice flour,Rice Flour/Akki Hittu,Manna,250 g,21,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:10282,250
+P161,rice flour,Rice Flour/Akki Hittu,Manna,500 g,41,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:10282,500
+P162,rice flour,Rice Flour/Akki Hittu,Manna,2 kg,158,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:10282,2000
+P163,rice flour,Rice Flour/Akki Hittu,Manna,5 kg,379,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:10282,5000
+P164,rice flour,Rice Flour/Akki Hittu - Pesticide Free,Safe Harvest,1 kg,70,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:11431,1000
+P165,rice flour,Rice Flour/Akki Hittu - Pesticide Free,Safe Harvest,250 g,17,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:11431,250
+P166,rice flour,Rice Flour/Akki Hittu - Pesticide Free,Safe Harvest,500 g,35,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:11431,500
+P167,rice flour,Rice Flour/Akki Hittu - Pesticide Free,Safe Harvest,2 kg,134,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:11431,2000
+P168,rice flour,Rice Flour/Akki Hittu - Pesticide Free,Safe Harvest,5 kg,320,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:11431,5000
+P169,rice flour,Rice Flour/Akki Hittu,Super Saver,1 kg,96,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:12291,1000
+P170,rice flour,Rice Flour/Akki Hittu,Super Saver,250 g,24,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:12291,250
+P171,rice flour,Rice Flour/Akki Hittu,Super Saver,500 g,48,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:12291,500
+P172,rice flour,Rice Flour/Akki Hittu,Super Saver,2 kg,184,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:12291,2000
+P173,rice flour,Rice Flour/Akki Hittu,Super Saver,5 kg,442,staples,"chawal ka atta, akki hittu, rice powder",yes,bigbasket:12291,5000
+P174,jowar flour,Organic - Jowar Flour/Jolada Hittu,Phalada Pure & Sure,1 kg,113,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:13629,1000
+P175,jowar flour,Organic - Jowar Flour/Jolada Hittu,Phalada Pure & Sure,250 g,28,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:13629,250
+P176,jowar flour,Organic - Jowar Flour/Jolada Hittu,Phalada Pure & Sure,500 g,57,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:13629,500
+P177,jowar flour,Organic - Jowar Flour/Jolada Hittu,Phalada Pure & Sure,2 kg,218,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:13629,2000
+P178,jowar flour,Organic - Jowar Flour/Jolada Hittu,Phalada Pure & Sure,5 kg,522,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:13629,5000
+P179,jowar flour,Organic Flour - Jowar,24 Mantra,1 kg,117,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:7413,1000
+P180,jowar flour,Organic Flour - Jowar,24 Mantra,250 g,29,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:7413,250
+P181,jowar flour,Organic Flour - Jowar,24 Mantra,500 g,59,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:7413,500
+P182,jowar flour,Organic Flour - Jowar,24 Mantra,2 kg,225,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:7413,2000
+P183,jowar flour,Organic Flour - Jowar,24 Mantra,5 kg,539,staples,"jowar atta, jola hittu, jola, sorghum flour",yes,bigbasket:7413,5000
+P184,jowar flour,Jowar Atta - Pesticide Free,Safe Harvest,1 kg,103,staples,"jowar atta, jola hittu, jola, sorghum flour",no,bigbasket:19200,1000
+P185,jowar flour,Jowar Atta - Pesticide Free,Safe Harvest,250 g,26,staples,"jowar atta, jola hittu, jola, sorghum flour",no,bigbasket:19200,250
+P186,jowar flour,Jowar Atta - Pesticide Free,Safe Harvest,500 g,51,staples,"jowar atta, jola hittu, jola, sorghum flour",no,bigbasket:19200,500
+P187,jowar flour,Jowar Atta - Pesticide Free,Safe Harvest,2 kg,197,staples,"jowar atta, jola hittu, jola, sorghum flour",no,bigbasket:19200,2000
+P188,jowar flour,Jowar Atta - Pesticide Free,Safe Harvest,5 kg,472,staples,"jowar atta, jola hittu, jola, sorghum flour",no,bigbasket:19200,5000
+P189,ragi flour,Ragi - Huri Hittu,Indira's,1 kg,90,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:27361,1000
+P190,ragi flour,Ragi - Huri Hittu,Indira's,250 g,23,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:27361,250
+P191,ragi flour,Ragi - Huri Hittu,Indira's,500 g,45,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:27361,500
+P192,ragi flour,Ragi - Huri Hittu,Indira's,2 kg,174,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:27361,2000
+P193,ragi flour,Ragi - Huri Hittu,Indira's,5 kg,416,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:27361,5000
+P194,ragi flour,Sprouted Ragi Flour/Ragi Hittu,Manna,1 kg,75,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:10812,1000
+P195,ragi flour,Sprouted Ragi Flour/Ragi Hittu,Manna,250 g,19,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:10812,250
+P196,ragi flour,Sprouted Ragi Flour/Ragi Hittu,Manna,500 g,38,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:10812,500
+P197,ragi flour,Sprouted Ragi Flour/Ragi Hittu,Manna,2 kg,144,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:10812,2000
+P198,ragi flour,Sprouted Ragi Flour/Ragi Hittu,Manna,5 kg,346,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:10812,5000
+P199,ragi flour,Ragi Flour/Ragi Hittu,Organic Tattva,1 kg,69,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:15757,1000
+P200,ragi flour,Ragi Flour/Ragi Hittu,Organic Tattva,250 g,17,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:15757,250
+P201,ragi flour,Ragi Flour/Ragi Hittu,Organic Tattva,500 g,34,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:15757,500
+P202,ragi flour,Ragi Flour/Ragi Hittu,Organic Tattva,2 kg,132,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:15757,2000
+P203,ragi flour,Ragi Flour/Ragi Hittu,Organic Tattva,5 kg,316,staples,"ragi hittu, nachni atta, finger millet flour",yes,bigbasket:15757,5000
+P204,besan,Besan/Kadale Hittu - Fine,Tata Sampann,1 kg,135,staples,"besan, kadale hittu, gram flour",yes,bigbasket:17904,1000
+P205,besan,Besan/Kadale Hittu - Fine,Tata Sampann,250 g,34,staples,"besan, kadale hittu, gram flour",yes,bigbasket:17904,250
+P206,besan,Besan/Kadale Hittu - Fine,Tata Sampann,500 g,68,staples,"besan, kadale hittu, gram flour",yes,bigbasket:17904,500
+P207,besan,Besan/Kadale Hittu - Fine,Tata Sampann,2 kg,260,staples,"besan, kadale hittu, gram flour",yes,bigbasket:17904,2000
+P208,besan,Besan/Kadale Hittu - Fine,Tata Sampann,5 kg,622,staples,"besan, kadale hittu, gram flour",yes,bigbasket:17904,5000
+P209,besan,Gram Flour - Besan/Kadale Hittu,Elite,1 kg,124,staples,"besan, kadale hittu, gram flour",yes,bigbasket:8771,1000
+P210,besan,Gram Flour - Besan/Kadale Hittu,Elite,250 g,31,staples,"besan, kadale hittu, gram flour",yes,bigbasket:8771,250
+P211,besan,Gram Flour - Besan/Kadale Hittu,Elite,500 g,62,staples,"besan, kadale hittu, gram flour",yes,bigbasket:8771,500
+P212,besan,Gram Flour - Besan/Kadale Hittu,Elite,2 kg,239,staples,"besan, kadale hittu, gram flour",yes,bigbasket:8771,2000
+P213,besan,Gram Flour - Besan/Kadale Hittu,Elite,5 kg,572,staples,"besan, kadale hittu, gram flour",yes,bigbasket:8771,5000
+P214,besan,Besan/Kadale Hittu - Pesticide Free,Safe Harvest,1 kg,123,staples,"besan, kadale hittu, gram flour",yes,bigbasket:7930,1000
+P215,besan,Besan/Kadale Hittu - Pesticide Free,Safe Harvest,250 g,31,staples,"besan, kadale hittu, gram flour",yes,bigbasket:7930,250
+P216,besan,Besan/Kadale Hittu - Pesticide Free,Safe Harvest,500 g,62,staples,"besan, kadale hittu, gram flour",yes,bigbasket:7930,500
+P217,besan,Besan/Kadale Hittu - Pesticide Free,Safe Harvest,2 kg,237,staples,"besan, kadale hittu, gram flour",yes,bigbasket:7930,2000
+P218,besan,Besan/Kadale Hittu - Pesticide Free,Safe Harvest,5 kg,567,staples,"besan, kadale hittu, gram flour",yes,bigbasket:7930,5000
+P219,sooji / rava,Idli Rava,India Gate,1 kg,72,staples,"suji, rava, rave, bombay rava",yes,bigbasket:15701,1000
+P220,sooji / rava,Idli Rava,India Gate,250 g,18,staples,"suji, rava, rave, bombay rava",yes,bigbasket:15701,250
+P221,sooji / rava,Idli Rava,India Gate,500 g,36,staples,"suji, rava, rave, bombay rava",yes,bigbasket:15701,500
+P222,sooji / rava,Idli Rava,India Gate,2 kg,138,staples,"suji, rava, rave, bombay rava",yes,bigbasket:15701,2000
+P223,sooji / rava,Idli Rava,India Gate,5 kg,331,staples,"suji, rava, rave, bombay rava",yes,bigbasket:15701,5000
+P224,sooji / rava,Roasted Rava,Double Horse,1 kg,52,staples,"suji, rava, rave, bombay rava",yes,bigbasket:17060,1000
+P225,sooji / rava,Roasted Rava,Double Horse,250 g,13,staples,"suji, rava, rave, bombay rava",yes,bigbasket:17060,250
+P226,sooji / rava,Roasted Rava,Double Horse,500 g,26,staples,"suji, rava, rave, bombay rava",yes,bigbasket:17060,500
+P227,sooji / rava,Roasted Rava,Double Horse,2 kg,99,staples,"suji, rava, rave, bombay rava",yes,bigbasket:17060,2000
+P228,sooji / rava,Roasted Rava,Double Horse,5 kg,237,staples,"suji, rava, rave, bombay rava",yes,bigbasket:17060,5000
+P229,sooji / rava,Roasted Sooji/Rava,bb Royal,1 kg,63,staples,"suji, rava, rave, bombay rava",yes,bigbasket:7439,1000
+P230,sooji / rava,Roasted Sooji/Rava,bb Royal,250 g,16,staples,"suji, rava, rave, bombay rava",yes,bigbasket:7439,250
+P231,sooji / rava,Roasted Sooji/Rava,bb Royal,500 g,32,staples,"suji, rava, rave, bombay rava",yes,bigbasket:7439,500
+P232,sooji / rava,Roasted Sooji/Rava,bb Royal,2 kg,121,staples,"suji, rava, rave, bombay rava",yes,bigbasket:7439,2000
+P233,sooji / rava,Roasted Sooji/Rava,bb Royal,5 kg,290,staples,"suji, rava, rave, bombay rava",yes,bigbasket:7439,5000
+P234,poha,Organic Poha/Avalakki,Earthon,1 kg,98,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:22735,1000
+P235,poha,Organic Poha/Avalakki,Earthon,250 g,24,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:22735,250
+P236,poha,Organic Poha/Avalakki,Earthon,500 g,49,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:22735,500
+P237,poha,Organic Poha/Avalakki,Earthon,2 kg,188,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:22735,2000
+P238,poha,Organic Poha/Avalakki,Earthon,5 kg,451,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:22735,5000
+P239,poha,Poha - Flattened Rice,JK,1 kg,64,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:2974,1000
+P240,poha,Poha - Flattened Rice,JK,250 g,16,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:2974,250
+P241,poha,Poha - Flattened Rice,JK,500 g,32,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:2974,500
+P242,poha,Poha - Flattened Rice,JK,2 kg,122,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:2974,2000
+P243,poha,Poha - Flattened Rice,JK,5 kg,293,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:2974,5000
+P244,poha,Thick Poha,Tata Sampann,1 kg,73,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:4571,1000
+P245,poha,Thick Poha,Tata Sampann,250 g,18,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:4571,250
+P246,poha,Thick Poha,Tata Sampann,500 g,36,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:4571,500
+P247,poha,Thick Poha,Tata Sampann,2 kg,140,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:4571,2000
+P248,poha,Thick Poha,Tata Sampann,5 kg,335,staples,"poha, avalakki, aval, flattened rice",yes,bigbasket:4571,5000
+P249,toor dal,Toor Dal/Togari Bele,Tata Sampann,1 kg,160,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:15852,1000
+P250,toor dal,Toor Dal/Togari Bele,Tata Sampann,250 g,40,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:15852,250
+P251,toor dal,Toor Dal/Togari Bele,Tata Sampann,500 g,80,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:15852,500
+P252,toor dal,Toor Dal/Togari Bele,Tata Sampann,2 kg,307,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:15852,2000
+P253,toor dal,Toor Dal/Togari Bele,Tata Sampann,5 kg,736,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:15852,5000
+P254,toor dal,Natives Toor Dal//Togari Bele,Himalayan Natives,1 kg,195,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:12709,1000
+P255,toor dal,Natives Toor Dal//Togari Bele,Himalayan Natives,250 g,49,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:12709,250
+P256,toor dal,Natives Toor Dal//Togari Bele,Himalayan Natives,500 g,98,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:12709,500
+P257,toor dal,Natives Toor Dal//Togari Bele,Himalayan Natives,2 kg,375,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:12709,2000
+P258,toor dal,Natives Toor Dal//Togari Bele,Himalayan Natives,5 kg,898,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:12709,5000
+P259,toor dal,Tur Dal - Pesticide Free,Safe Harvest,1 kg,181,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:4373,1000
+P260,toor dal,Tur Dal - Pesticide Free,Safe Harvest,250 g,45,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:4373,250
+P261,toor dal,Tur Dal - Pesticide Free,Safe Harvest,500 g,90,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:4373,500
+P262,toor dal,Tur Dal - Pesticide Free,Safe Harvest,2 kg,347,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:4373,2000
+P263,toor dal,Tur Dal - Pesticide Free,Safe Harvest,5 kg,832,staples,"arhar dal, togari bele, tuvar dal",yes,bigbasket:4373,5000
+P264,moong dal,Moong Dal/Hesaru Bele,Tata Sampann,1 kg,162,staples,"moong dal, hesaru bele",yes,bigbasket:1032,1000
+P265,moong dal,Moong Dal/Hesaru Bele,Tata Sampann,250 g,41,staples,"moong dal, hesaru bele",yes,bigbasket:1032,250
+P266,moong dal,Moong Dal/Hesaru Bele,Tata Sampann,500 g,81,staples,"moong dal, hesaru bele",yes,bigbasket:1032,500
+P267,moong dal,Moong Dal/Hesaru Bele,Tata Sampann,2 kg,312,staples,"moong dal, hesaru bele",yes,bigbasket:1032,2000
+P268,moong dal,Moong Dal/Hesaru Bele,Tata Sampann,5 kg,747,staples,"moong dal, hesaru bele",yes,bigbasket:1032,5000
+P269,moong dal,"Natives Moong Dal/Hesaru Bele, Skinless Split",Himalayan Natives,1 kg,161,staples,"moong dal, hesaru bele",yes,bigbasket:19113,1000
+P270,moong dal,"Natives Moong Dal/Hesaru Bele, Skinless Split",Himalayan Natives,250 g,40,staples,"moong dal, hesaru bele",yes,bigbasket:19113,250
+P271,moong dal,"Natives Moong Dal/Hesaru Bele, Skinless Split",Himalayan Natives,500 g,80,staples,"moong dal, hesaru bele",yes,bigbasket:19113,500
+P272,moong dal,"Natives Moong Dal/Hesaru Bele, Skinless Split",Himalayan Natives,2 kg,309,staples,"moong dal, hesaru bele",yes,bigbasket:19113,2000
+P273,moong dal,"Natives Moong Dal/Hesaru Bele, Skinless Split",Himalayan Natives,5 kg,741,staples,"moong dal, hesaru bele",yes,bigbasket:19113,5000
+P274,moong dal,Green Moong//Hesaru Kaalu - Split,Super Saver,1 kg,136,staples,"moong dal, hesaru bele",no,bigbasket:729,1000
+P275,moong dal,Green Moong//Hesaru Kaalu - Split,Super Saver,250 g,34,staples,"moong dal, hesaru bele",no,bigbasket:729,250
+P276,moong dal,Green Moong//Hesaru Kaalu - Split,Super Saver,500 g,68,staples,"moong dal, hesaru bele",no,bigbasket:729,500
+P277,moong dal,Green Moong//Hesaru Kaalu - Split,Super Saver,2 kg,261,staples,"moong dal, hesaru bele",no,bigbasket:729,2000
+P278,moong dal,Green Moong//Hesaru Kaalu - Split,Super Saver,5 kg,625,staples,"moong dal, hesaru bele",no,bigbasket:729,5000
+P279,chana dal,Unpolished Chana Dal,Tata Sampann,1 kg,118,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:22765,1000
+P280,chana dal,Unpolished Chana Dal,Tata Sampann,250 g,30,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:22765,250
+P281,chana dal,Unpolished Chana Dal,Tata Sampann,500 g,59,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:22765,500
+P282,chana dal,Unpolished Chana Dal,Tata Sampann,2 kg,227,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:22765,2000
+P283,chana dal,Unpolished Chana Dal,Tata Sampann,5 kg,543,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:22765,5000
+P284,chana dal,Chana Dal,Super Saver,1 kg,122,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:17089,1000
+P285,chana dal,Chana Dal,Super Saver,250 g,30,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:17089,250
+P286,chana dal,Chana Dal,Super Saver,500 g,61,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:17089,500
+P287,chana dal,Chana Dal,Super Saver,2 kg,234,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:17089,2000
+P288,chana dal,Chana Dal,Super Saver,5 kg,561,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:17089,5000
+P289,chana dal,Channa Dal/Kadale Bele,bb Popular,1 kg,92,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:12712,1000
+P290,chana dal,Channa Dal/Kadale Bele,bb Popular,250 g,23,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:12712,250
+P291,chana dal,Channa Dal/Kadale Bele,bb Popular,500 g,46,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:12712,500
+P292,chana dal,Channa Dal/Kadale Bele,bb Popular,2 kg,177,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:12712,2000
+P293,chana dal,Channa Dal/Kadale Bele,bb Popular,5 kg,423,staples,"chana dal, kadale bele, bengal gram",yes,bigbasket:12712,5000
+P294,urad dal,Urad Gota,Safe Harvest,1 kg,180,staples,"urad dal, uddina bele",yes,bigbasket:21859,1000
+P295,urad dal,Urad Gota,Safe Harvest,250 g,45,staples,"urad dal, uddina bele",yes,bigbasket:21859,250
+P296,urad dal,Urad Gota,Safe Harvest,500 g,90,staples,"urad dal, uddina bele",yes,bigbasket:21859,500
+P297,urad dal,Urad Gota,Safe Harvest,2 kg,346,staples,"urad dal, uddina bele",yes,bigbasket:21859,2000
+P298,urad dal,Urad Gota,Safe Harvest,5 kg,828,staples,"urad dal, uddina bele",yes,bigbasket:21859,5000
+P299,urad dal,Urad Dal/Uddina Bele,Tata Sampann,1 kg,140,staples,"urad dal, uddina bele",yes,bigbasket:10441,1000
+P300,urad dal,Urad Dal/Uddina Bele,Tata Sampann,250 g,35,staples,"urad dal, uddina bele",yes,bigbasket:10441,250
+P301,urad dal,Urad Dal/Uddina Bele,Tata Sampann,500 g,70,staples,"urad dal, uddina bele",yes,bigbasket:10441,500
+P302,urad dal,Urad Dal/Uddina Bele,Tata Sampann,2 kg,268,staples,"urad dal, uddina bele",yes,bigbasket:10441,2000
+P303,urad dal,Urad Dal/Uddina Bele,Tata Sampann,5 kg,642,staples,"urad dal, uddina bele",yes,bigbasket:10441,5000
+P304,urad dal,Urad Dal/Uddina Bele - Split,bb Popular,1 kg,154,staples,"urad dal, uddina bele",yes,bigbasket:4356,1000
+P305,urad dal,Urad Dal/Uddina Bele - Split,bb Popular,250 g,39,staples,"urad dal, uddina bele",yes,bigbasket:4356,250
+P306,urad dal,Urad Dal/Uddina Bele - Split,bb Popular,500 g,77,staples,"urad dal, uddina bele",yes,bigbasket:4356,500
+P307,urad dal,Urad Dal/Uddina Bele - Split,bb Popular,2 kg,297,staples,"urad dal, uddina bele",yes,bigbasket:4356,2000
+P308,urad dal,Urad Dal/Uddina Bele - Split,bb Popular,5 kg,711,staples,"urad dal, uddina bele",yes,bigbasket:4356,5000
+P309,sugar,Country Sugar/Sakkare,Ammi Samayal,1 kg,44,staples,"cheeni, shakkar, sakkare",yes,bigbasket:23100,1000
+P310,sugar,Country Sugar/Sakkare,Ammi Samayal,500 g,22,staples,"cheeni, shakkar, sakkare",yes,bigbasket:23100,500
+P311,sugar,Country Sugar/Sakkare,Ammi Samayal,2 kg,85,staples,"cheeni, shakkar, sakkare",yes,bigbasket:23100,2000
+P312,sugar,Country Sugar/Sakkare,Ammi Samayal,5 kg,203,staples,"cheeni, shakkar, sakkare",yes,bigbasket:23100,5000
+P313,sugar,Sunehra Mineral Sugar/Sakkare,Trust,1 kg,42,staples,"cheeni, shakkar, sakkare",yes,bigbasket:5170,1000
+P314,sugar,Sunehra Mineral Sugar/Sakkare,Trust,500 g,21,staples,"cheeni, shakkar, sakkare",yes,bigbasket:5170,500
+P315,sugar,Sunehra Mineral Sugar/Sakkare,Trust,2 kg,81,staples,"cheeni, shakkar, sakkare",yes,bigbasket:5170,2000
+P316,sugar,Sunehra Mineral Sugar/Sakkare,Trust,5 kg,194,staples,"cheeni, shakkar, sakkare",yes,bigbasket:5170,5000
+P317,sugar,Sugar/Sakkare - Castor,Eagle,1 kg,44,staples,"cheeni, shakkar, sakkare",yes,bigbasket:3183,1000
+P318,sugar,Sugar/Sakkare - Castor,Eagle,500 g,22,staples,"cheeni, shakkar, sakkare",yes,bigbasket:3183,500
+P319,sugar,Sugar/Sakkare - Castor,Eagle,2 kg,85,staples,"cheeni, shakkar, sakkare",yes,bigbasket:3183,2000
+P320,sugar,Sugar/Sakkare - Castor,Eagle,5 kg,203,staples,"cheeni, shakkar, sakkare",yes,bigbasket:3183,5000
+P321,jaggery,Palm Jaggery/Bella Crystals,Draft,1 kg,71,staples,"gud, bella, vellam",yes,bigbasket:27509,1000
+P322,jaggery,Palm Jaggery/Bella Crystals,Draft,250 g,18,staples,"gud, bella, vellam",yes,bigbasket:27509,250
+P323,jaggery,Palm Jaggery/Bella Crystals,Draft,500 g,36,staples,"gud, bella, vellam",yes,bigbasket:27509,500
+P324,jaggery,Palm Jaggery/Bella Crystals,Draft,2 kg,137,staples,"gud, bella, vellam",yes,bigbasket:27509,2000
+P325,jaggery,Palm Jaggery/Bella Crystals,Draft,5 kg,328,staples,"gud, bella, vellam",yes,bigbasket:27509,5000
+P326,jaggery,Organic Jaggery/Bella Powder,Praakritik,1 kg,112,staples,"gud, bella, vellam",yes,bigbasket:26081,1000
+P327,jaggery,Organic Jaggery/Bella Powder,Praakritik,250 g,28,staples,"gud, bella, vellam",yes,bigbasket:26081,250
+P328,jaggery,Organic Jaggery/Bella Powder,Praakritik,500 g,56,staples,"gud, bella, vellam",yes,bigbasket:26081,500
+P329,jaggery,Organic Jaggery/Bella Powder,Praakritik,2 kg,215,staples,"gud, bella, vellam",yes,bigbasket:26081,2000
+P330,jaggery,Organic Jaggery/Bella Powder,Praakritik,5 kg,515,staples,"gud, bella, vellam",yes,bigbasket:26081,5000
+P331,jaggery,Jaggery Bucket,bb Royal,1 kg,88,staples,"gud, bella, vellam",yes,bigbasket:20797,1000
+P332,jaggery,Jaggery Bucket,bb Royal,250 g,22,staples,"gud, bella, vellam",yes,bigbasket:20797,250
+P333,jaggery,Jaggery Bucket,bb Royal,500 g,44,staples,"gud, bella, vellam",yes,bigbasket:20797,500
+P334,jaggery,Jaggery Bucket,bb Royal,2 kg,169,staples,"gud, bella, vellam",yes,bigbasket:20797,2000
+P335,jaggery,Jaggery Bucket,bb Royal,5 kg,405,staples,"gud, bella, vellam",yes,bigbasket:20797,5000
+P336,salt,Iodised Crystal Salt/Uppu,Tata Salt,1 kg,34,staples,"namak, uppu",yes,bigbasket:16924,1000
+P337,salt,Iodised Crystal Salt/Uppu,Tata Salt,500 g,17,staples,"namak, uppu",yes,bigbasket:16924,500
+P338,salt,Iodised Crystal Salt/Uppu,Tata Salt,2 kg,65,staples,"namak, uppu",yes,bigbasket:16924,2000
+P339,salt,Table Salt/Uppu,Keya,1 kg,25,staples,"namak, uppu",yes,bigbasket:5328,1000
+P340,salt,Table Salt/Uppu,Keya,500 g,12,staples,"namak, uppu",yes,bigbasket:5328,500
+P341,salt,Table Salt/Uppu,Keya,2 kg,48,staples,"namak, uppu",yes,bigbasket:5328,2000
+P342,salt,Sprinklers - Iodised Table Salt/Uppu,Catch,1 kg,34,staples,"namak, uppu",yes,bigbasket:7131,1000
+P343,salt,Sprinklers - Iodised Table Salt/Uppu,Catch,500 g,17,staples,"namak, uppu",yes,bigbasket:7131,500
+P344,salt,Sprinklers - Iodised Table Salt/Uppu,Catch,2 kg,65,staples,"namak, uppu",yes,bigbasket:7131,2000
+P345,sunflower oil,Refined - Sunflower Oil,Gold Winner,1 l,197,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:5571,1000
+P346,sunflower oil,Refined - Sunflower Oil,Gold Winner,500 ml,98,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:5571,500
+P347,sunflower oil,Refined - Sunflower Oil,Gold Winner,2 l,378,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:5571,2000
+P348,sunflower oil,Refined - Sunflower Oil,Gold Winner,5 l,905,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:5571,5000
+P349,sunflower oil,Refined Oil - Sunflower,Freedom,1 l,168,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:11028,1000
+P350,sunflower oil,Refined Oil - Sunflower,Freedom,500 ml,84,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:11028,500
+P351,sunflower oil,Refined Oil - Sunflower,Freedom,2 l,323,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:11028,2000
+P352,sunflower oil,Refined Oil - Sunflower,Freedom,5 l,773,staples,"refined oil, sunflower enne, surajmukhi tel",yes,bigbasket:11028,5000
+P353,sunflower oil,Sun Lite - Sunflower Refined Oil,Fortune,1 l,190,staples,"refined oil, sunflower enne, surajmukhi tel",no,bigbasket:6749,1000
+P354,sunflower oil,Sun Lite - Sunflower Refined Oil,Fortune,500 ml,95,staples,"refined oil, sunflower enne, surajmukhi tel",no,bigbasket:6749,500
+P355,sunflower oil,Sun Lite - Sunflower Refined Oil,Fortune,2 l,366,staples,"refined oil, sunflower enne, surajmukhi tel",no,bigbasket:6749,2000
+P356,sunflower oil,Sun Lite - Sunflower Refined Oil,Fortune,5 l,876,staples,"refined oil, sunflower enne, surajmukhi tel",no,bigbasket:6749,5000
+P357,groundnut oil,Organic Food Groundnut Oil,Eco Fresh,1 l,342,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:5257,1000
+P358,groundnut oil,Organic Food Groundnut Oil,Eco Fresh,500 ml,171,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:5257,500
+P359,groundnut oil,Organic Food Groundnut Oil,Eco Fresh,2 l,656,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:5257,2000
+P360,groundnut oil,Organic Food Groundnut Oil,Eco Fresh,5 l,1571,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:5257,5000
+P361,groundnut oil,Groundnut Filter Oil,Engine,1 l,188,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:17637,1000
+P362,groundnut oil,Groundnut Filter Oil,Engine,500 ml,94,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:17637,500
+P363,groundnut oil,Groundnut Filter Oil,Engine,2 l,361,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:17637,2000
+P364,groundnut oil,Groundnut Filter Oil,Engine,5 l,865,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:17637,5000
+P365,groundnut oil,Groundnut Oil - Cold Pressed,Pro Nature,1 l,222,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:26589,1000
+P366,groundnut oil,Groundnut Oil - Cold Pressed,Pro Nature,500 ml,111,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:26589,500
+P367,groundnut oil,Groundnut Oil - Cold Pressed,Pro Nature,2 l,426,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:26589,2000
+P368,groundnut oil,Groundnut Oil - Cold Pressed,Pro Nature,5 l,1021,staples,"kadlekai enne, moongphali tel, peanut oil",yes,bigbasket:26589,5000
+P369,olive oil,100% Pure Olive Oil,Olitalia,1 l,1098,staples,olive oil,yes,bigbasket:4720,1000
+P370,olive oil,100% Pure Olive Oil,Olitalia,250 ml,274,staples,olive oil,yes,bigbasket:4720,250
+P371,olive oil,100% Pure Olive Oil,Olitalia,500 ml,549,staples,olive oil,yes,bigbasket:4720,500
+P372,olive oil,100% Pure Olive Oil,Olitalia,2 l,2108,staples,olive oil,yes,bigbasket:4720,2000
+P373,olive oil,Extra Light Olive Oil,Orino,1 l,837,staples,olive oil,yes,bigbasket:6299,1000
+P374,olive oil,Extra Light Olive Oil,Orino,250 ml,209,staples,olive oil,yes,bigbasket:6299,250
+P375,olive oil,Extra Light Olive Oil,Orino,500 ml,418,staples,olive oil,yes,bigbasket:6299,500
+P376,olive oil,Extra Light Olive Oil,Orino,2 l,1607,staples,olive oil,yes,bigbasket:6299,2000
+P377,olive oil,Extra Virgin Olive Oil,Pietro Coricelli,1 l,909,staples,olive oil,yes,bigbasket:7604,1000
+P378,olive oil,Extra Virgin Olive Oil,Pietro Coricelli,250 ml,227,staples,olive oil,yes,bigbasket:7604,250
+P379,olive oil,Extra Virgin Olive Oil,Pietro Coricelli,500 ml,454,staples,olive oil,yes,bigbasket:7604,500
+P380,olive oil,Extra Virgin Olive Oil,Pietro Coricelli,2 l,1745,staples,olive oil,yes,bigbasket:7604,2000
+P381,coconut oil,Organic Coconut Oil/Narial Tel,Earthon,500 ml,225,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:12726,500
+P382,coconut oil,Organic Coconut Oil/Narial Tel,Earthon,250 ml,112,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:12726,250
+P383,coconut oil,Organic Coconut Oil/Narial Tel,Earthon,1 l,449,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:12726,1000
+P384,coconut oil,Organic Coconut Oil/Narial Tel,Earthon,2 l,863,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:12726,2000
+P385,coconut oil,Coconut Oil,Pavizham,500 ml,140,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:8134,500
+P386,coconut oil,Coconut Oil,Pavizham,250 ml,70,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:8134,250
+P387,coconut oil,Coconut Oil,Pavizham,1 l,279,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:8134,1000
+P388,coconut oil,Coconut Oil,Pavizham,2 l,536,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:8134,2000
+P389,coconut oil,Cold Pressed Oil - Coconut,Chekko,500 ml,162,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:10518,500
+P390,coconut oil,Cold Pressed Oil - Coconut,Chekko,250 ml,81,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:10518,250
+P391,coconut oil,Cold Pressed Oil - Coconut,Chekko,1 l,324,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:10518,1000
+P392,coconut oil,Cold Pressed Oil - Coconut,Chekko,2 l,622,staples,"kobbari enne, nariyal tel, thengai ennai",yes,bigbasket:10518,2000
+P393,tea,Tea,Tata Tea Premium,500 g,220,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:3763,500
+P394,tea,Tea,Tata Tea Premium,250 g,110,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:3763,250
+P395,tea,Tea,Tata Tea Premium,1 kg,440,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:3763,1000
+P396,tea,Tea - Gold Dust,Tata Tea Chakra,500 g,300,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:3879,500
+P397,tea,Tea - Gold Dust,Tata Tea Chakra,250 g,150,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:3879,250
+P398,tea,Tea - Gold Dust,Tata Tea Chakra,1 kg,600,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:3879,1000
+P399,tea,Tea,Red Label,500 g,240,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:8525,500
+P400,tea,Tea,Red Label,250 g,120,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:8525,250
+P401,tea,Tea,Red Label,1 kg,480,staples,"chai, chai patti, tea pudi, red label",yes,bigbasket:8525,1000
+P402,coffee powder,"Coffee - Powder, Extra Strong",Cothas Coffee,200 g,167,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:9381,200
+P403,coffee powder,"Coffee - Powder, Extra Strong",Cothas Coffee,100 g,84,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:9381,100
+P404,coffee powder,"Coffee - Powder, Extra Strong",Cothas Coffee,500 g,418,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:9381,500
+P405,coffee powder,"Coffee - Powder, Extra Strong",Cothas Coffee,1 kg,837,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:9381,1000
+P406,coffee powder,"Coffee - 100% Pure Filter, Without Chicory",Delight Foods,200 g,209,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:22142,200
+P407,coffee powder,"Coffee - 100% Pure Filter, Without Chicory",Delight Foods,100 g,104,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:22142,100
+P408,coffee powder,"Coffee - 100% Pure Filter, Without Chicory",Delight Foods,500 g,522,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:22142,500
+P409,coffee powder,"Coffee - 100% Pure Filter, Without Chicory",Delight Foods,1 kg,1044,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:22142,1000
+P410,coffee powder,Freshly Roasted & Ground Filter Coffee Powder,Blv Fine Blend,200 g,220,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:5728,200
+P411,coffee powder,Freshly Roasted & Ground Filter Coffee Powder,Blv Fine Blend,100 g,110,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:5728,100
+P412,coffee powder,Freshly Roasted & Ground Filter Coffee Powder,Blv Fine Blend,500 g,549,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:5728,500
+P413,coffee powder,Freshly Roasted & Ground Filter Coffee Powder,Blv Fine Blend,1 kg,1098,staples,"coffee pudi, filter coffee, kaapi",yes,bigbasket:5728,1000
+P414,honey,Pure Honey - Super Saver Pack,Saffola,500 g,342,staples,"shahad, jenu tuppa, jenu",yes,bigbasket:15811,500
+P415,honey,Pure Honey - Super Saver Pack,Saffola,250 g,171,staples,"shahad, jenu tuppa, jenu",yes,bigbasket:15811,250
+P416,honey,Pure Honey - Super Saver Pack,Saffola,1 kg,684,staples,"shahad, jenu tuppa, jenu",yes,bigbasket:15811,1000
+P417,honey,100% Pure Honey - Worlds No.1 Honey Brand With No Sugar Adulteration,Dabur,500 g,297,staples,"shahad, jenu tuppa, jenu",yes,bigbasket:699,500
+P418,honey,100% Pure Honey - Worlds No.1 Honey Brand With No Sugar Adulteration,Dabur,250 g,148,staples,"shahad, jenu tuppa, jenu",yes,bigbasket:699,250
+P419,honey,100% Pure Honey - Worlds No.1 Honey Brand With No Sugar Adulteration,Dabur,1 kg,594,staples,"shahad, jenu tuppa, jenu",yes,bigbasket:699,1000
+P420,honey,Forest Honey - Wild,Organic Nation,500 g,255,staples,"shahad, jenu tuppa, jenu",no,bigbasket:27503,500
+P421,honey,Forest Honey - Wild,Organic Nation,250 g,128,staples,"shahad, jenu tuppa, jenu",no,bigbasket:27503,250
+P422,honey,Forest Honey - Wild,Organic Nation,1 kg,510,staples,"shahad, jenu tuppa, jenu",no,bigbasket:27503,1000
+P423,peanut butter,Peanut Butter - Natural (No Hydrogenated Oils),Future Organics,500 g,218,staples,"peanut butter, kadlekai butter",yes,bigbasket:8139,500
+P424,peanut butter,Peanut Butter - Natural (No Hydrogenated Oils),Future Organics,350 g,152,staples,"peanut butter, kadlekai butter",yes,bigbasket:8139,350
+P425,peanut butter,Peanut Butter - Natural (No Hydrogenated Oils),Future Organics,1 kg,435,staples,"peanut butter, kadlekai butter",yes,bigbasket:8139,1000
+P426,peanut butter,"Natural Peanut Butter - Crunch, Unsweetened, Gluten Free, Non-GMO, Vegan",Alpino,500 g,258,staples,"peanut butter, kadlekai butter",yes,bigbasket:6240,500
+P427,peanut butter,"Natural Peanut Butter - Crunch, Unsweetened, Gluten Free, Non-GMO, Vegan",Alpino,350 g,180,staples,"peanut butter, kadlekai butter",yes,bigbasket:6240,350
+P428,peanut butter,"Natural Peanut Butter - Crunch, Unsweetened, Gluten Free, Non-GMO, Vegan",Alpino,1 kg,515,staples,"peanut butter, kadlekai butter",yes,bigbasket:6240,1000
+P429,peanut butter,Peanut Butter,Kissan,500 g,260,staples,"peanut butter, kadlekai butter",yes,bigbasket:13795,500
+P430,peanut butter,Peanut Butter,Kissan,350 g,182,staples,"peanut butter, kadlekai butter",yes,bigbasket:13795,350
+P431,peanut butter,Peanut Butter,Kissan,1 kg,520,staples,"peanut butter, kadlekai butter",yes,bigbasket:13795,1000
+P432,noodles,Instant Noodles - 2 Minute Special Masala,MAGGI,280 g,68,staples,"maggi, noodles",yes,bigbasket:9896,280
+P433,noodles,Instant Noodles - 2 Minute Special Masala,MAGGI,70 g,17,staples,"maggi, noodles",yes,bigbasket:9896,70
+P434,noodles,Instant Noodles - 2 Minute Special Masala,MAGGI,560 g,136,staples,"maggi, noodles",yes,bigbasket:9896,560
+P435,noodles,Little Millet Noodles,Some More,280 g,54,staples,"maggi, noodles",yes,bigbasket:24559,280
+P436,noodles,Little Millet Noodles,Some More,70 g,14,staples,"maggi, noodles",yes,bigbasket:24559,70
+P437,noodles,Little Millet Noodles,Some More,560 g,108,staples,"maggi, noodles",yes,bigbasket:24559,560
+P438,noodles,"Oodles Ring Noodles - Yummy Masala, No Maida, Ready In 5 Mins",Saffola,280 g,58,staples,"maggi, noodles",yes,bigbasket:17718,280
+P439,noodles,"Oodles Ring Noodles - Yummy Masala, No Maida, Ready In 5 Mins",Saffola,70 g,14,staples,"maggi, noodles",yes,bigbasket:17718,70
+P440,noodles,"Oodles Ring Noodles - Yummy Masala, No Maida, Ready In 5 Mins",Saffola,560 g,115,staples,"maggi, noodles",yes,bigbasket:17718,560
+P441,bread,Milk Bread,Britannia,400 g,54,staples,"bread, double roti",yes,bigbasket:16208,400
+P442,bread,Milk Bread,Britannia,200 g,27,staples,"bread, double roti",yes,bigbasket:16208,200
+P443,bread,Milk Bread,Britannia,800 g,107,staples,"bread, double roti",yes,bigbasket:16208,800
+P444,bread,Atta Bread,English Oven,400 g,40,staples,"bread, double roti",yes,bigbasket:21635,400
+P445,bread,Atta Bread,English Oven,200 g,20,staples,"bread, double roti",yes,bigbasket:21635,200
+P446,bread,Atta Bread,English Oven,800 g,81,staples,"bread, double roti",yes,bigbasket:21635,800
+P447,bread,"Milk Bread - Safe, Preservative Free",Fresho,400 g,52,staples,"bread, double roti",yes,bigbasket:7503,400
+P448,bread,"Milk Bread - Safe, Preservative Free",Fresho,200 g,26,staples,"bread, double roti",yes,bigbasket:7503,200
+P449,bread,"Milk Bread - Safe, Preservative Free",Fresho,800 g,105,staples,"bread, double roti",yes,bigbasket:7503,800
+P450,masoor dal,Organic Masoor Dal/Mysore Bele,Tata Sampann,1 kg,161,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:10132,1000
+P451,masoor dal,Organic Masoor Dal/Mysore Bele,Tata Sampann,250 g,40,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:10132,250
+P452,masoor dal,Organic Masoor Dal/Mysore Bele,Tata Sampann,500 g,81,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:10132,500
+P453,masoor dal,Organic Masoor Dal/Mysore Bele,Tata Sampann,2 kg,310,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:10132,2000
+P454,masoor dal,Organic Masoor Dal/Mysore Bele,Tata Sampann,5 kg,742,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:10132,5000
+P455,masoor dal,Masoor Dal/Mysore Bele,Himalayan Natives,1 kg,118,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:4366,1000
+P456,masoor dal,Masoor Dal/Mysore Bele,Himalayan Natives,250 g,29,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:4366,250
+P457,masoor dal,Masoor Dal/Mysore Bele,Himalayan Natives,500 g,59,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:4366,500
+P458,masoor dal,Masoor Dal/Mysore Bele,Himalayan Natives,2 kg,226,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:4366,2000
+P459,masoor dal,Masoor Dal/Mysore Bele,Himalayan Natives,5 kg,541,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:4366,5000
+P460,masoor dal,Organic - Masoor Dal/Mysore Bele,24 Mantra,1 kg,178,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:7073,1000
+P461,masoor dal,Organic - Masoor Dal/Mysore Bele,24 Mantra,250 g,45,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:7073,250
+P462,masoor dal,Organic - Masoor Dal/Mysore Bele,24 Mantra,500 g,89,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:7073,500
+P463,masoor dal,Organic - Masoor Dal/Mysore Bele,24 Mantra,2 kg,342,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:7073,2000
+P464,masoor dal,Organic - Masoor Dal/Mysore Bele,24 Mantra,5 kg,819,staples,"masur dal, mysore bele, red lentils, lal masoor",yes,bigbasket:7073,5000
+P465,rajma,Chitra Rajma/Capparadavare,Natureland Organics,1 kg,160,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:6193,1000
+P466,rajma,Chitra Rajma/Capparadavare,Natureland Organics,250 g,40,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:6193,250
+P467,rajma,Chitra Rajma/Capparadavare,Natureland Organics,500 g,80,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:6193,500
+P468,rajma,Chitra Rajma/Capparadavare,Natureland Organics,2 kg,307,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:6193,2000
+P469,rajma,Organic Rajma/Capparadavare - Chitra,Organic Tattva,1 kg,262,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13095,1000
+P470,rajma,Organic Rajma/Capparadavare - Chitra,Organic Tattva,250 g,66,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13095,250
+P471,rajma,Organic Rajma/Capparadavare - Chitra,Organic Tattva,500 g,131,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13095,500
+P472,rajma,Organic Rajma/Capparadavare - Chitra,Organic Tattva,2 kg,503,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13095,2000
+P473,rajma,Rajma/Capparadavare Jammu,Turn Organic,1 kg,187,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13640,1000
+P474,rajma,Rajma/Capparadavare Jammu,Turn Organic,250 g,47,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13640,250
+P475,rajma,Rajma/Capparadavare Jammu,Turn Organic,500 g,94,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13640,500
+P476,rajma,Rajma/Capparadavare Jammu,Turn Organic,2 kg,359,staples,"kidney beans, capparadavare, rajmah",yes,bigbasket:13640,2000
+P477,tamarind,Organic - Tamarind/Hunisehannu,24 Mantra,500 g,147,staples,"imli, hunase hannu, hunisehannu, puli",yes,bigbasket:23112,500
+P478,tamarind,Organic - Tamarind/Hunisehannu,24 Mantra,200 g,59,staples,"imli, hunase hannu, hunisehannu, puli",yes,bigbasket:23112,200
+P479,tamarind,Organic - Tamarind/Hunisehannu,24 Mantra,1 kg,294,staples,"imli, hunase hannu, hunisehannu, puli",yes,bigbasket:23112,1000
+P480,tamarind,Organic - Tamarind/Hunisehannu Whole,Phalada Pure & Sure,500 g,130,staples,"imli, hunase hannu, hunisehannu, puli",yes,bigbasket:1050,500
+P481,tamarind,Organic - Tamarind/Hunisehannu Whole,Phalada Pure & Sure,200 g,52,staples,"imli, hunase hannu, hunisehannu, puli",yes,bigbasket:1050,200
+P482,tamarind,Organic - Tamarind/Hunisehannu Whole,Phalada Pure & Sure,1 kg,260,staples,"imli, hunase hannu, hunisehannu, puli",yes,bigbasket:1050,1000
+P483,tamarind,Tamarind/Hunisehannu - Indian,Double Horse,500 g,115,staples,"imli, hunase hannu, hunisehannu, puli",no,bigbasket:22853,500
+P484,tamarind,Tamarind/Hunisehannu - Indian,Double Horse,200 g,46,staples,"imli, hunase hannu, hunisehannu, puli",no,bigbasket:22853,200
+P485,tamarind,Tamarind/Hunisehannu - Indian,Double Horse,1 kg,230,staples,"imli, hunase hannu, hunisehannu, puli",no,bigbasket:22853,1000
+P486,garlic pickle,Pickle - Garlic,Mother's Recipe,300 g,146,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:8895,300
+P487,garlic pickle,Pickle - Garlic,Mother's Recipe,200 g,98,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:8895,200
+P488,garlic pickle,Pickle - Garlic,Mother's Recipe,500 g,244,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:8895,500
+P489,garlic pickle,Pickle - Garlic,Mother's Recipe,1 kg,488,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:8895,1000
+P490,garlic pickle,Pickle - Garlic,MTR,300 g,130,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:5035,300
+P491,garlic pickle,Pickle - Garlic,MTR,200 g,86,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:5035,200
+P492,garlic pickle,Pickle - Garlic,MTR,500 g,216,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:5035,500
+P493,garlic pickle,Pickle - Garlic,MTR,1 kg,432,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:5035,1000
+P494,garlic pickle,Pickle - Garlic,Double Horse,300 g,130,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:21897,300
+P495,garlic pickle,Pickle - Garlic,Double Horse,200 g,86,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:21897,200
+P496,garlic pickle,Pickle - Garlic,Double Horse,500 g,216,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:21897,500
+P497,garlic pickle,Pickle - Garlic,Double Horse,1 kg,432,staples,"lehsun achar, garlic achar, bellulli uppinakayi",yes,bigbasket:21897,1000
+P498,mixed veg pickle,Pickle - Mixed,Mother's Recipe,300 g,105,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:27049,300
+P499,mixed veg pickle,Pickle - Mixed,Mother's Recipe,200 g,70,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:27049,200
+P500,mixed veg pickle,Pickle - Mixed,Mother's Recipe,500 g,175,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:27049,500
+P501,mixed veg pickle,Pickle - Mixed,Mother's Recipe,1 kg,350,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:27049,1000
+P502,mixed veg pickle,Pickle - Mix Vegetable,MTR,300 g,116,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:17934,300
+P503,mixed veg pickle,Pickle - Mix Vegetable,MTR,200 g,77,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:17934,200
+P504,mixed veg pickle,Pickle - Mix Vegetable,MTR,500 g,193,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:17934,500
+P505,mixed veg pickle,Pickle - Mix Vegetable,MTR,1 kg,385,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:17934,1000
+P506,mixed veg pickle,Pickle - Mixed Vegetable,Nirapara,300 g,124,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:21303,300
+P507,mixed veg pickle,Pickle - Mixed Vegetable,Nirapara,200 g,83,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:21303,200
+P508,mixed veg pickle,Pickle - Mixed Vegetable,Nirapara,500 g,206,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:21303,500
+P509,mixed veg pickle,Pickle - Mixed Vegetable,Nirapara,1 kg,413,staples,"mix achar, mixed pickle, mix uppinakayi",yes,bigbasket:21303,1000
+P510,vinegar,Vinegar - White,Neo foods,500 ml,58,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:22609,500
+P511,vinegar,Vinegar - White,Neo foods,200 ml,23,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:22609,200
+P512,vinegar,Vinegar - White,Neo foods,1 l,117,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:22609,1000
+P513,vinegar,Natural Vinegar - White,American Garden,500 ml,55,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:17482,500
+P514,vinegar,Natural Vinegar - White,American Garden,200 ml,22,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:17482,200
+P515,vinegar,Natural Vinegar - White,American Garden,1 l,111,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:17482,1000
+P516,vinegar,Naturally Brewed White Vinegar,Disano,500 ml,61,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:19199,500
+P517,vinegar,Naturally Brewed White Vinegar,Disano,200 ml,24,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:19199,200
+P518,vinegar,Naturally Brewed White Vinegar,Disano,1 l,122,staples,"sirka, white vinegar, synthetic vinegar",yes,bigbasket:19199,1000
+P519,soy sauce,FunFoods Soya Sauce,Dr. Oetker,200 ml,88,staples,"soya sauce, dark soy sauce",yes,bigbasket:15637,200
+P520,soy sauce,FunFoods Soya Sauce,Dr. Oetker,100 ml,44,staples,"soya sauce, dark soy sauce",yes,bigbasket:15637,100
+P521,soy sauce,FunFoods Soya Sauce,Dr. Oetker,500 ml,220,staples,"soya sauce, dark soy sauce",yes,bigbasket:15637,500
+P522,soy sauce,FunFoods Soya Sauce,Dr. Oetker,1 l,440,staples,"soya sauce, dark soy sauce",yes,bigbasket:15637,1000
+P523,soy sauce,Secret Dark Soy Sauce,Chings,200 ml,90,staples,"soya sauce, dark soy sauce",yes,bigbasket:10570,200
+P524,soy sauce,Secret Dark Soy Sauce,Chings,100 ml,45,staples,"soya sauce, dark soy sauce",yes,bigbasket:10570,100
+P525,soy sauce,Secret Dark Soy Sauce,Chings,500 ml,226,staples,"soya sauce, dark soy sauce",yes,bigbasket:10570,500
+P526,soy sauce,Secret Dark Soy Sauce,Chings,1 l,452,staples,"soya sauce, dark soy sauce",yes,bigbasket:10570,1000
+P527,soy sauce,Dark Soya Sauce,Navya Food Art,200 ml,87,staples,"soya sauce, dark soy sauce",yes,bigbasket:5283,200
+P528,soy sauce,Dark Soya Sauce,Navya Food Art,100 ml,44,staples,"soya sauce, dark soy sauce",yes,bigbasket:5283,100
+P529,soy sauce,Dark Soya Sauce,Navya Food Art,500 ml,218,staples,"soya sauce, dark soy sauce",yes,bigbasket:5283,500
+P530,soy sauce,Dark Soya Sauce,Navya Food Art,1 l,436,staples,"soya sauce, dark soy sauce",yes,bigbasket:5283,1000
+P531,chilli sauce,Red Chilli Sauce,Weikfield,200 g,79,staples,red chilli sauce,yes,bigbasket:8538,200
+P532,chilli sauce,Red Chilli Sauce,Weikfield,500 g,198,staples,red chilli sauce,yes,bigbasket:8538,500
+P533,chilli sauce,Red Chilli Sauce,Weikfield,1 kg,395,staples,red chilli sauce,yes,bigbasket:8538,1000
+P534,chilli sauce,Red Chilli Sauce,Ching'S Secret,200 g,72,staples,red chilli sauce,yes,bigbasket:12357,200
+P535,chilli sauce,Red Chilli Sauce,Ching'S Secret,500 g,180,staples,red chilli sauce,yes,bigbasket:12357,500
+P536,chilli sauce,Red Chilli Sauce,Ching'S Secret,1 kg,360,staples,red chilli sauce,yes,bigbasket:12357,1000
+P537,chilli sauce,FunFoods Red Chilli Sauce,Dr. Oetker,200 g,69,staples,red chilli sauce,yes,bigbasket:23993,200
+P538,chilli sauce,FunFoods Red Chilli Sauce,Dr. Oetker,500 g,172,staples,red chilli sauce,yes,bigbasket:23993,500
+P539,chilli sauce,FunFoods Red Chilli Sauce,Dr. Oetker,1 kg,343,staples,red chilli sauce,yes,bigbasket:23993,1000
+P540,tomato sauce,Twist Sweet & Spicy Sauce,Kissan,500 g,116,staples,"sauce, hot & sweet sauce",yes,bigbasket:5771,500
+P541,tomato sauce,Twist Sweet & Spicy Sauce,Kissan,200 g,46,staples,"sauce, hot & sweet sauce",yes,bigbasket:5771,200
+P542,tomato sauce,Twist Sweet & Spicy Sauce,Kissan,1 kg,232,staples,"sauce, hot & sweet sauce",yes,bigbasket:5771,1000
+P543,tomato sauce,Hot & Sweet Tomato Chilli Sauce,MAGGI,500 g,98,staples,"sauce, hot & sweet sauce",yes,bigbasket:7004,500
+P544,tomato sauce,Hot & Sweet Tomato Chilli Sauce,MAGGI,200 g,39,staples,"sauce, hot & sweet sauce",yes,bigbasket:7004,200
+P545,tomato sauce,Hot & Sweet Tomato Chilli Sauce,MAGGI,1 kg,196,staples,"sauce, hot & sweet sauce",yes,bigbasket:7004,1000
+P546,tomato sauce,Tomato Sauce - No Added Sugar,Veeba,500 g,88,staples,"sauce, hot & sweet sauce",no,bigbasket:3198,500
+P547,tomato sauce,Tomato Sauce - No Added Sugar,Veeba,200 g,35,staples,"sauce, hot & sweet sauce",no,bigbasket:3198,200
+P548,tomato sauce,Tomato Sauce - No Added Sugar,Veeba,1 kg,176,staples,"sauce, hot & sweet sauce",no,bigbasket:3198,1000
+P549,ketchup,Tomato Ketchup,Heinz,500 g,114,staples,"tomato ketchup, sauce",yes,bigbasket:21238,500
+P550,ketchup,Tomato Ketchup,Heinz,200 g,46,staples,"tomato ketchup, sauce",yes,bigbasket:21238,200
+P551,ketchup,Tomato Ketchup,Heinz,1 kg,228,staples,"tomato ketchup, sauce",yes,bigbasket:21238,1000
+P552,ketchup,"Ketchup - Squeezo, Fresh Tomato",Kissan,500 g,120,staples,"tomato ketchup, sauce",yes,bigbasket:26714,500
+P553,ketchup,"Ketchup - Squeezo, Fresh Tomato",Kissan,200 g,48,staples,"tomato ketchup, sauce",yes,bigbasket:26714,200
+P554,ketchup,"Ketchup - Squeezo, Fresh Tomato",Kissan,1 kg,240,staples,"tomato ketchup, sauce",yes,bigbasket:26714,1000
+P555,ketchup,Rich Tomato Ketchup,MAGGI,500 g,89,staples,"tomato ketchup, sauce",yes,bigbasket:11499,500
+P556,ketchup,Rich Tomato Ketchup,MAGGI,200 g,36,staples,"tomato ketchup, sauce",yes,bigbasket:11499,200
+P557,ketchup,Rich Tomato Ketchup,MAGGI,1 kg,178,staples,"tomato ketchup, sauce",yes,bigbasket:11499,1000
+P558,vermicelli,Vermicelli - Roasted,MTR,400 g,57,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:8684,400
+P559,vermicelli,Vermicelli - Roasted,MTR,200 g,28,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:8684,200
+P560,vermicelli,Vermicelli - Roasted,MTR,1 kg,142,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:8684,1000
+P561,vermicelli,Vermicelli,Anil,400 g,53,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:11875,400
+P562,vermicelli,Vermicelli,Anil,200 g,26,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:11875,200
+P563,vermicelli,Vermicelli,Anil,1 kg,132,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:11875,1000
+P564,vermicelli,Vermicelli,Bambino,400 g,54,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:19636,400
+P565,vermicelli,Vermicelli,Bambino,200 g,27,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:19636,200
+P566,vermicelli,Vermicelli,Bambino,1 kg,136,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:19636,1000
+P567,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,250 g,37,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:12023,250
+P568,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,500 g,74,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:12023,500
+P569,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,1 kg,148,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:12023,1000
+P570,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,250 g,39,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:8294,250
+P571,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,500 g,78,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:8294,500
+P572,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,1 kg,156,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:8294,1000
+P573,papad,Papad - Jeera,Lijjat,200 g,62,staples,"happala, appalam, pappadam",yes,bigbasket:22105,200
+P574,papad,Papad - Jeera,Lijjat,100 g,31,staples,"happala, appalam, pappadam",yes,bigbasket:22105,100
+P575,papad,Papad - Jeera,Lijjat,400 g,125,staples,"happala, appalam, pappadam",yes,bigbasket:22105,400
+P576,papad,Rice Papad - Jeera,Mothers Recipe,200 g,55,staples,"happala, appalam, pappadam",yes,bigbasket:5477,200
+P577,papad,Rice Papad - Jeera,Mothers Recipe,100 g,27,staples,"happala, appalam, pappadam",yes,bigbasket:5477,100
+P578,papad,Rice Papad - Jeera,Mothers Recipe,400 g,109,staples,"happala, appalam, pappadam",yes,bigbasket:5477,400
+P579,papad,Appalam No 5,Atish Papad,200 g,74,staples,"happala, appalam, pappadam",yes,bigbasket:12437,200
+P580,papad,Appalam No 5,Atish Papad,100 g,37,staples,"happala, appalam, pappadam",yes,bigbasket:12437,100
+P581,papad,Appalam No 5,Atish Papad,400 g,149,staples,"happala, appalam, pappadam",yes,bigbasket:12437,400
+P582,sabudana,"Sabudana - White, Medium",bb Royal,1 kg,140,staples,"sago, sabakki, javvarisi, tapioca pearls",yes,bigbasket:23251,1000
+P583,sabudana,"Sabudana - White, Medium",bb Royal,250 g,35,staples,"sago, sabakki, javvarisi, tapioca pearls",yes,bigbasket:23251,250
+P584,sabudana,"Sabudana - White, Medium",bb Royal,500 g,70,staples,"sago, sabakki, javvarisi, tapioca pearls",yes,bigbasket:23251,500
+P585,sabudana,"Sabudana - White, Medium",bb Royal,2 kg,270,staples,"sago, sabakki, javvarisi, tapioca pearls",yes,bigbasket:23251,2000
+P586,oats,Oats,Kelloggs,1 kg,189,staples,"rolled oats, jai, oatmeal",yes,bigbasket:2086,1000
+P587,oats,Oats,Kelloggs,250 g,47,staples,"rolled oats, jai, oatmeal",yes,bigbasket:2086,250
+P588,oats,Oats,Kelloggs,500 g,94,staples,"rolled oats, jai, oatmeal",yes,bigbasket:2086,500
+P589,oats,Oats,Kelloggs,2 kg,363,staples,"rolled oats, jai, oatmeal",yes,bigbasket:2086,2000
+P590,oats,Oats,Quaker,1 kg,207,staples,"rolled oats, jai, oatmeal",yes,bigbasket:11786,1000
+P591,oats,Oats,Quaker,250 g,52,staples,"rolled oats, jai, oatmeal",yes,bigbasket:11786,250
+P592,oats,Oats,Quaker,500 g,103,staples,"rolled oats, jai, oatmeal",yes,bigbasket:11786,500
+P593,oats,Oats,Quaker,2 kg,397,staples,"rolled oats, jai, oatmeal",yes,bigbasket:11786,2000
+P594,oats,Oats,Saffola,1 kg,220,staples,"rolled oats, jai, oatmeal",no,bigbasket:5002,1000
+P595,oats,Oats,Saffola,250 g,55,staples,"rolled oats, jai, oatmeal",no,bigbasket:5002,250
+P596,oats,Oats,Saffola,500 g,110,staples,"rolled oats, jai, oatmeal",no,bigbasket:5002,500
+P597,oats,Oats,Saffola,2 kg,422,staples,"rolled oats, jai, oatmeal",no,bigbasket:5002,2000
+P598,turmeric powder,Turmeric Powder/Arisina Pudi,Mdh,100 g,42,masalas,"haldi, arishina, manjal",yes,bigbasket:22944,100
+P599,turmeric powder,Turmeric Powder/Arisina Pudi,Mdh,50 g,21,masalas,"haldi, arishina, manjal",yes,bigbasket:22944,50
+P600,turmeric powder,Turmeric Powder/Arisina Pudi,Mdh,200 g,84,masalas,"haldi, arishina, manjal",yes,bigbasket:22944,200
+P601,turmeric powder,Turmeric Powder/Arisina Pudi,Mdh,500 g,210,masalas,"haldi, arishina, manjal",yes,bigbasket:22944,500
+P602,turmeric powder,Turmeric Powder/Arisina Pudi,Everest,100 g,30,masalas,"haldi, arishina, manjal",yes,bigbasket:12232,100
+P603,turmeric powder,Turmeric Powder/Arisina Pudi,Everest,50 g,15,masalas,"haldi, arishina, manjal",yes,bigbasket:12232,50
+P604,turmeric powder,Turmeric Powder/Arisina Pudi,Everest,200 g,60,masalas,"haldi, arishina, manjal",yes,bigbasket:12232,200
+P605,turmeric powder,Turmeric Powder/Arisina Pudi,Everest,500 g,150,masalas,"haldi, arishina, manjal",yes,bigbasket:12232,500
+P606,turmeric powder,Turmeric Powder/Arisina Pudi,Eastern,100 g,30,masalas,"haldi, arishina, manjal",yes,bigbasket:16703,100
+P607,turmeric powder,Turmeric Powder/Arisina Pudi,Eastern,50 g,15,masalas,"haldi, arishina, manjal",yes,bigbasket:16703,50
+P608,turmeric powder,Turmeric Powder/Arisina Pudi,Eastern,200 g,60,masalas,"haldi, arishina, manjal",yes,bigbasket:16703,200
+P609,turmeric powder,Turmeric Powder/Arisina Pudi,Eastern,500 g,149,masalas,"haldi, arishina, manjal",yes,bigbasket:16703,500
+P610,chilli powder,Powder - Deggi Mirch,Mdh,100 g,35,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:19574,100
+P611,chilli powder,Powder - Deggi Mirch,Mdh,50 g,17,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:19574,50
+P612,chilli powder,Powder - Deggi Mirch,Mdh,200 g,70,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:19574,200
+P613,chilli powder,Powder - Deggi Mirch,Mdh,500 g,174,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:19574,500
+P614,chilli powder,Chilli Powder/Menasina Pudi,Ravi,100 g,36,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:5768,100
+P615,chilli powder,Chilli Powder/Menasina Pudi,Ravi,50 g,18,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:5768,50
+P616,chilli powder,Chilli Powder/Menasina Pudi,Ravi,200 g,72,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:5768,200
+P617,chilli powder,Chilli Powder/Menasina Pudi,Ravi,500 g,180,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:5768,500
+P618,chilli powder,Chilli Powder/Menasina Pudi,ella Spices,100 g,44,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:25152,100
+P619,chilli powder,Chilli Powder/Menasina Pudi,ella Spices,50 g,22,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:25152,50
+P620,chilli powder,Chilli Powder/Menasina Pudi,ella Spices,200 g,88,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:25152,200
+P621,chilli powder,Chilli Powder/Menasina Pudi,ella Spices,500 g,220,masalas,"red chilli powder, lal mirch, menasina pudi, khara pudi",yes,bigbasket:25152,500
+P622,coriander powder,Powder - Coriander,Everest,100 g,36,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:9841,100
+P623,coriander powder,Powder - Coriander,Everest,50 g,18,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:9841,50
+P624,coriander powder,Powder - Coriander,Everest,200 g,72,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:9841,200
+P625,coriander powder,Powder - Coriander,Everest,500 g,180,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:9841,500
+P626,coriander powder,Dhania,Mdh,100 g,35,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:4883,100
+P627,coriander powder,Dhania,Mdh,50 g,17,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:4883,50
+P628,coriander powder,Dhania,Mdh,200 g,70,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:4883,200
+P629,coriander powder,Dhania,Mdh,500 g,174,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:4883,500
+P630,coriander powder,Powder - Coriander,Double Horse,100 g,32,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:23464,100
+P631,coriander powder,Powder - Coriander,Double Horse,50 g,16,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:23464,50
+P632,coriander powder,Powder - Coriander,Double Horse,200 g,64,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:23464,200
+P633,coriander powder,Powder - Coriander,Double Horse,500 g,159,masalas,"dhania powder, dhaniya pudi, dhaniya masala, dhania masala",yes,bigbasket:23464,500
+P634,cumin seeds,Cumin - Whole,Orika,100 g,71,masalas,"jeera, jeerige",yes,bigbasket:15116,100
+P635,cumin seeds,Cumin - Whole,Orika,50 g,36,masalas,"jeera, jeerige",yes,bigbasket:15116,50
+P636,cumin seeds,Cumin - Whole,Orika,200 g,143,masalas,"jeera, jeerige",yes,bigbasket:15116,200
+P637,cumin seeds,Cumin - Whole,Orika,500 g,357,masalas,"jeera, jeerige",yes,bigbasket:15116,500
+P638,cumin seeds,Jeera/Jeerige - Whole,Catch,100 g,54,masalas,"jeera, jeerige",yes,bigbasket:15585,100
+P639,cumin seeds,Jeera/Jeerige - Whole,Catch,50 g,27,masalas,"jeera, jeerige",yes,bigbasket:15585,50
+P640,cumin seeds,Jeera/Jeerige - Whole,Catch,200 g,108,masalas,"jeera, jeerige",yes,bigbasket:15585,200
+P641,cumin seeds,Jeera/Jeerige - Whole,Catch,500 g,270,masalas,"jeera, jeerige",yes,bigbasket:15585,500
+P642,cumin seeds,Cumin/Jeera/Jeerige - Whole,bb Popular,100 g,59,masalas,"jeera, jeerige",yes,bigbasket:2733,100
+P643,cumin seeds,Cumin/Jeera/Jeerige - Whole,bb Popular,50 g,29,masalas,"jeera, jeerige",yes,bigbasket:2733,50
+P644,cumin seeds,Cumin/Jeera/Jeerige - Whole,bb Popular,200 g,118,masalas,"jeera, jeerige",yes,bigbasket:2733,200
+P645,cumin seeds,Cumin/Jeera/Jeerige - Whole,bb Popular,500 g,294,masalas,"jeera, jeerige",yes,bigbasket:2733,500
+P646,mustard seeds,Mustard/Sasive/Rai - Big,bb Royal,100 g,17,masalas,"rai, sarson, sasive",yes,bigbasket:267,100
+P647,mustard seeds,Mustard/Sasive/Rai - Big,bb Royal,50 g,9,masalas,"rai, sarson, sasive",yes,bigbasket:267,50
+P648,mustard seeds,Mustard/Sasive/Rai - Big,bb Royal,200 g,35,masalas,"rai, sarson, sasive",yes,bigbasket:267,200
+P649,mustard seeds,Mustard/Sasive/Rai - Big,bb Royal,500 g,87,masalas,"rai, sarson, sasive",yes,bigbasket:267,500
+P650,mustard seeds,Mustard/Sasive/Rai - Big,bb Popular,100 g,25,masalas,"rai, sarson, sasive",yes,bigbasket:21231,100
+P651,mustard seeds,Mustard/Sasive/Rai - Big,bb Popular,50 g,12,masalas,"rai, sarson, sasive",yes,bigbasket:21231,50
+P652,mustard seeds,Mustard/Sasive/Rai - Big,bb Popular,200 g,50,masalas,"rai, sarson, sasive",yes,bigbasket:21231,200
+P653,mustard seeds,Mustard/Sasive/Rai - Big,bb Popular,500 g,124,masalas,"rai, sarson, sasive",yes,bigbasket:21231,500
+P654,mustard seeds,Mustard/Sasive - Pesticide Free,Safe Harvest,100 g,18,masalas,"rai, sarson, sasive",yes,bigbasket:7138,100
+P655,mustard seeds,Mustard/Sasive - Pesticide Free,Safe Harvest,50 g,9,masalas,"rai, sarson, sasive",yes,bigbasket:7138,50
+P656,mustard seeds,Mustard/Sasive - Pesticide Free,Safe Harvest,200 g,35,masalas,"rai, sarson, sasive",yes,bigbasket:7138,200
+P657,mustard seeds,Mustard/Sasive - Pesticide Free,Safe Harvest,500 g,88,masalas,"rai, sarson, sasive",yes,bigbasket:7138,500
+P658,garam masala,Garam Masala,Everest,100 g,91,masalas,garam masala,yes,bigbasket:21738,100
+P659,garam masala,Garam Masala,Everest,50 g,45,masalas,garam masala,yes,bigbasket:21738,50
+P660,garam masala,Garam Masala,Everest,200 g,182,masalas,garam masala,yes,bigbasket:21738,200
+P661,garam masala,Garam Masala,Everest,500 g,454,masalas,garam masala,yes,bigbasket:21738,500
+P662,garam masala,Garam Masala,Annapoorna,100 g,81,masalas,garam masala,yes,bigbasket:9989,100
+P663,garam masala,Garam Masala,Annapoorna,50 g,40,masalas,garam masala,yes,bigbasket:9989,50
+P664,garam masala,Garam Masala,Annapoorna,200 g,162,masalas,garam masala,yes,bigbasket:9989,200
+P665,garam masala,Garam Masala,Annapoorna,500 g,405,masalas,garam masala,yes,bigbasket:9989,500
+P666,garam masala,Garam Masala,Nirapara,100 g,82,masalas,garam masala,no,bigbasket:1326,100
+P667,garam masala,Garam Masala,Nirapara,50 g,41,masalas,garam masala,no,bigbasket:1326,50
+P668,garam masala,Garam Masala,Nirapara,200 g,164,masalas,garam masala,no,bigbasket:1326,200
+P669,garam masala,Garam Masala,Nirapara,500 g,409,masalas,garam masala,no,bigbasket:1326,500
+P670,sambar powder,Spicy Sambar Powder,Eastern,100 g,57,masalas,"sambar pudi, sambar masala",yes,bigbasket:21688,100
+P671,sambar powder,Spicy Sambar Powder,Eastern,50 g,28,masalas,"sambar pudi, sambar masala",yes,bigbasket:21688,50
+P672,sambar powder,Spicy Sambar Powder,Eastern,200 g,114,masalas,"sambar pudi, sambar masala",yes,bigbasket:21688,200
+P673,sambar powder,Spicy Sambar Powder,Eastern,500 g,285,masalas,"sambar pudi, sambar masala",yes,bigbasket:21688,500
+P674,sambar powder,Masala - Spicy Sambar Powder,MTR,100 g,67,masalas,"sambar pudi, sambar masala",yes,bigbasket:11826,100
+P675,sambar powder,Masala - Spicy Sambar Powder,MTR,50 g,34,masalas,"sambar pudi, sambar masala",yes,bigbasket:11826,50
+P676,sambar powder,Masala - Spicy Sambar Powder,MTR,200 g,134,masalas,"sambar pudi, sambar masala",yes,bigbasket:11826,200
+P677,sambar powder,Masala - Spicy Sambar Powder,MTR,500 g,336,masalas,"sambar pudi, sambar masala",yes,bigbasket:11826,500
+P678,sambar powder,Powder - Sambar,Sakthi,100 g,62,masalas,"sambar pudi, sambar masala",yes,bigbasket:2457,100
+P679,sambar powder,Powder - Sambar,Sakthi,50 g,31,masalas,"sambar pudi, sambar masala",yes,bigbasket:2457,50
+P680,sambar powder,Powder - Sambar,Sakthi,200 g,124,masalas,"sambar pudi, sambar masala",yes,bigbasket:2457,200
+P681,sambar powder,Powder - Sambar,Sakthi,500 g,309,masalas,"sambar pudi, sambar masala",yes,bigbasket:2457,500
+P682,jeera powder,Jeera Powder,Catch,100 g,65,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:224,100
+P683,jeera powder,Jeera Powder,Catch,50 g,33,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:224,50
+P684,jeera powder,Jeera Powder,Catch,200 g,130,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:224,200
+P685,jeera powder,Jeera Powder,Catch,500 g,326,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:224,500
+P686,jeera powder,Jeera/Cumin Powder,Ravi,100 g,65,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:4842,100
+P687,jeera powder,Jeera/Cumin Powder,Ravi,50 g,33,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:4842,50
+P688,jeera powder,Jeera/Cumin Powder,Ravi,200 g,130,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:4842,200
+P689,jeera powder,Jeera/Cumin Powder,Ravi,500 g,326,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:4842,500
+P690,jeera powder,Cumin Powder - Organic,Organic Tattva,100 g,100,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:6650,100
+P691,jeera powder,Cumin Powder - Organic,Organic Tattva,50 g,50,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:6650,50
+P692,jeera powder,Cumin Powder - Organic,Organic Tattva,200 g,200,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:6650,200
+P693,jeera powder,Cumin Powder - Organic,Organic Tattva,500 g,500,masalas,"cumin powder, jeera pudi, jeerige pudi",yes,bigbasket:6650,500
+P694,hing,Hing,Mdh,50 g,101,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:1869,50
+P695,hing,Hing,Mdh,25 g,50,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:1869,25
+P696,hing,Hing,Mdh,100 g,202,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:1869,100
+P697,hing,Hing,Mdh,200 g,404,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:1869,200
+P698,hing,Powder - Asafoetida,LG,50 g,104,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:11051,50
+P699,hing,Powder - Asafoetida,LG,25 g,52,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:11051,25
+P700,hing,Powder - Asafoetida,LG,100 g,208,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:11051,100
+P701,hing,Powder - Asafoetida,LG,200 g,416,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:11051,200
+P702,hing,Hing - Yellow,Everest,50 g,87,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:7064,50
+P703,hing,Hing - Yellow,Everest,25 g,44,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:7064,25
+P704,hing,Hing - Yellow,Everest,100 g,174,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:7064,100
+P705,hing,Hing - Yellow,Everest,200 g,348,masalas,"hing, asafoetida, ingu, perungayam",yes,bigbasket:7064,200
+P706,methi seeds,Methi/Menthya Dana - Whole,Catch,100 g,13,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:6966,100
+P707,methi seeds,Methi/Menthya Dana - Whole,Catch,50 g,6,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:6966,50
+P708,methi seeds,Methi/Menthya Dana - Whole,Catch,200 g,26,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:6966,200
+P709,methi seeds,Methi/Menthya Dana - Whole,Catch,500 g,64,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:6966,500
+P710,methi seeds,Fenugreek,Organic Tattva,100 g,13,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:113,100
+P711,methi seeds,Fenugreek,Organic Tattva,50 g,6,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:113,50
+P712,methi seeds,Fenugreek,Organic Tattva,200 g,26,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:113,200
+P713,methi seeds,Fenugreek,Organic Tattva,500 g,64,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:113,500
+P714,methi seeds,Organic Fenugreek,Pro Nature,100 g,23,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:3119,100
+P715,methi seeds,Organic Fenugreek,Pro Nature,50 g,11,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:3119,50
+P716,methi seeds,Organic Fenugreek,Pro Nature,200 g,45,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:3119,200
+P717,methi seeds,Organic Fenugreek,Pro Nature,500 g,113,masalas,"methi dana, menthya, menthe, fenugreek seeds, vendhayam",yes,bigbasket:3119,500
+P718,ajwain,Organic - Ajwain/Om Kalu,24 Mantra,100 g,43,masalas,"om kalu, carom seeds, omam",yes,bigbasket:19689,100
+P719,ajwain,Organic - Ajwain/Om Kalu,24 Mantra,50 g,21,masalas,"om kalu, carom seeds, omam",yes,bigbasket:19689,50
+P720,ajwain,Organic - Ajwain/Om Kalu,24 Mantra,200 g,86,masalas,"om kalu, carom seeds, omam",yes,bigbasket:19689,200
+P721,ajwain,Organic - Ajwain/Om Kalu,24 Mantra,500 g,214,masalas,"om kalu, carom seeds, omam",yes,bigbasket:19689,500
+P722,ajwain,Organic Seeds - Ajwain/Om Kalu,Organic Tattva,100 g,38,masalas,"om kalu, carom seeds, omam",yes,bigbasket:7030,100
+P723,ajwain,Organic Seeds - Ajwain/Om Kalu,Organic Tattva,50 g,19,masalas,"om kalu, carom seeds, omam",yes,bigbasket:7030,50
+P724,ajwain,Organic Seeds - Ajwain/Om Kalu,Organic Tattva,200 g,76,masalas,"om kalu, carom seeds, omam",yes,bigbasket:7030,200
+P725,ajwain,Organic Seeds - Ajwain/Om Kalu,Organic Tattva,500 g,189,masalas,"om kalu, carom seeds, omam",yes,bigbasket:7030,500
+P726,ajwain,Ajwain/Om Kalu - Whole,bb Popular,100 g,30,masalas,"om kalu, carom seeds, omam",yes,bigbasket:21448,100
+P727,ajwain,Ajwain/Om Kalu - Whole,bb Popular,50 g,15,masalas,"om kalu, carom seeds, omam",yes,bigbasket:21448,50
+P728,ajwain,Ajwain/Om Kalu - Whole,bb Popular,200 g,61,masalas,"om kalu, carom seeds, omam",yes,bigbasket:21448,200
+P729,ajwain,Ajwain/Om Kalu - Whole,bb Popular,500 g,152,masalas,"om kalu, carom seeds, omam",yes,bigbasket:21448,500
+P730,fennel seeds,Organic Fennel/Sauf,Earthon,100 g,45,masalas,"saunf, sompu, badi saunf",yes,bigbasket:9072,100
+P731,fennel seeds,Organic Fennel/Sauf,Earthon,50 g,22,masalas,"saunf, sompu, badi saunf",yes,bigbasket:9072,50
+P732,fennel seeds,Organic Fennel/Sauf,Earthon,200 g,89,masalas,"saunf, sompu, badi saunf",yes,bigbasket:9072,200
+P733,fennel seeds,Organic Fennel/Sauf,Earthon,500 g,223,masalas,"saunf, sompu, badi saunf",yes,bigbasket:9072,500
+P734,fennel seeds,Organic - Fennel,24 Mantra,100 g,42,masalas,"saunf, sompu, badi saunf",yes,bigbasket:18990,100
+P735,fennel seeds,Organic - Fennel,24 Mantra,50 g,21,masalas,"saunf, sompu, badi saunf",yes,bigbasket:18990,50
+P736,fennel seeds,Organic - Fennel,24 Mantra,200 g,85,masalas,"saunf, sompu, badi saunf",yes,bigbasket:18990,200
+P737,fennel seeds,Organic - Fennel,24 Mantra,500 g,212,masalas,"saunf, sompu, badi saunf",yes,bigbasket:18990,500
+P738,fennel seeds,Organic - Saunf/Sompu,bb Royal,100 g,48,masalas,"saunf, sompu, badi saunf",no,bigbasket:24408,100
+P739,fennel seeds,Organic - Saunf/Sompu,bb Royal,50 g,24,masalas,"saunf, sompu, badi saunf",no,bigbasket:24408,50
+P740,fennel seeds,Organic - Saunf/Sompu,bb Royal,200 g,97,masalas,"saunf, sompu, badi saunf",no,bigbasket:24408,200
+P741,fennel seeds,Organic - Saunf/Sompu,bb Royal,500 g,241,masalas,"saunf, sompu, badi saunf",no,bigbasket:24408,500
+P742,cardamom,Organic - Cardamom Whole/Elakki,Phalada Pure & Sure,50 g,233,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:1106,50
+P743,cardamom,Organic - Cardamom Whole/Elakki,Phalada Pure & Sure,25 g,117,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:1106,25
+P744,cardamom,Organic - Cardamom Whole/Elakki,Phalada Pure & Sure,100 g,466,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:1106,100
+P745,cardamom,Organic - Cardamom Whole/Elakki,Phalada Pure & Sure,200 g,932,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:1106,200
+P746,cardamom,Organic - Cardamom Green/Elakki,MeraKisan,50 g,256,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:19566,50
+P747,cardamom,Organic - Cardamom Green/Elakki,MeraKisan,25 g,128,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:19566,25
+P748,cardamom,Organic - Cardamom Green/Elakki,MeraKisan,100 g,512,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:19566,100
+P749,cardamom,Organic - Cardamom Green/Elakki,MeraKisan,200 g,1025,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:19566,200
+P750,cardamom,Organic - Cardamom Green/Elakki,bb Royal,50 g,204,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:2133,50
+P751,cardamom,Organic - Cardamom Green/Elakki,bb Royal,25 g,102,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:2133,25
+P752,cardamom,Organic - Cardamom Green/Elakki,bb Royal,100 g,407,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:2133,100
+P753,cardamom,Organic - Cardamom Green/Elakki,bb Royal,200 g,815,masalas,"elaichi, elakki, yelakki, choti elaichi",yes,bigbasket:2133,200
+P754,cinnamon,Cinnamon/Chakke,Grocery Farm,50 g,41,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:14149,50
+P755,cinnamon,Cinnamon/Chakke,Grocery Farm,25 g,21,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:14149,25
+P756,cinnamon,Cinnamon/Chakke,Grocery Farm,100 g,82,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:14149,100
+P757,cinnamon,Cinnamon/Chakke,Grocery Farm,200 g,165,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:14149,200
+P758,cinnamon,True Cinnamon - Alba Variety,Sprig,50 g,49,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:19204,50
+P759,cinnamon,True Cinnamon - Alba Variety,Sprig,25 g,24,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:19204,25
+P760,cinnamon,True Cinnamon - Alba Variety,Sprig,100 g,98,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:19204,100
+P761,cinnamon,True Cinnamon - Alba Variety,Sprig,200 g,195,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:19204,200
+P762,cinnamon,Organic - Cinnamon/Chakke Bark,Phalada Pure & Sure,50 g,67,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:26195,50
+P763,cinnamon,Organic - Cinnamon/Chakke Bark,Phalada Pure & Sure,25 g,34,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:26195,25
+P764,cinnamon,Organic - Cinnamon/Chakke Bark,Phalada Pure & Sure,100 g,134,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:26195,100
+P765,cinnamon,Organic - Cinnamon/Chakke Bark,Phalada Pure & Sure,200 g,269,masalas,"dalchini, chakke, lavanga chakke",yes,bigbasket:26195,200
+P766,cloves,Organic - Cloves/Lavanga,24 Mantra,50 g,97,masalas,"laung, lavanga",yes,bigbasket:5673,50
+P767,cloves,Organic - Cloves/Lavanga,24 Mantra,25 g,48,masalas,"laung, lavanga",yes,bigbasket:5673,25
+P768,cloves,Organic - Cloves/Lavanga,24 Mantra,100 g,193,masalas,"laung, lavanga",yes,bigbasket:5673,100
+P769,cloves,Organic - Cloves/Lavanga,24 Mantra,200 g,386,masalas,"laung, lavanga",yes,bigbasket:5673,200
+P770,cloves,Organic Cloves/Lavanga Buds,MeraKisan,50 g,127,masalas,"laung, lavanga",yes,bigbasket:3834,50
+P771,cloves,Organic Cloves/Lavanga Buds,MeraKisan,25 g,64,masalas,"laung, lavanga",yes,bigbasket:3834,25
+P772,cloves,Organic Cloves/Lavanga Buds,MeraKisan,100 g,254,masalas,"laung, lavanga",yes,bigbasket:3834,100
+P773,cloves,Organic Cloves/Lavanga Buds,MeraKisan,200 g,508,masalas,"laung, lavanga",yes,bigbasket:3834,200
+P774,cloves,Cloves/Lavanga,bb Royal,50 g,88,masalas,"laung, lavanga",yes,bigbasket:13047,50
+P775,cloves,Cloves/Lavanga,bb Royal,25 g,44,masalas,"laung, lavanga",yes,bigbasket:13047,25
+P776,cloves,Cloves/Lavanga,bb Royal,100 g,176,masalas,"laung, lavanga",yes,bigbasket:13047,100
+P777,cloves,Cloves/Lavanga,bb Royal,200 g,351,masalas,"laung, lavanga",yes,bigbasket:13047,200
+P778,bay leaves,Organic - Bay Leaf/Lavangada Ele,bb Royal,50 g,28,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:25448,50
+P779,bay leaves,Organic - Bay Leaf/Lavangada Ele,bb Royal,25 g,14,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:25448,25
+P780,bay leaves,Organic - Bay Leaf/Lavangada Ele,bb Royal,100 g,57,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:25448,100
+P781,bay leaves,Organic - Bay Leaf/Lavangada Ele,bb Royal,200 g,113,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:25448,200
+P782,bay leaves,Bay Leaves,Natureland Organics,50 g,18,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:1035,50
+P783,bay leaves,Bay Leaves,Natureland Organics,25 g,9,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:1035,25
+P784,bay leaves,Bay Leaves,Natureland Organics,100 g,36,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:1035,100
+P785,bay leaves,Bay Leaves,Natureland Organics,200 g,72,masalas,"tej patta, pulao ele, lavangada ele",yes,bigbasket:1035,200
+P786,black pepper,Organic Black Pepper/Kali Mirch/Kari Menasu,Earthon,100 g,135,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:11432,100
+P787,black pepper,Organic Black Pepper/Kali Mirch/Kari Menasu,Earthon,50 g,67,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:11432,50
+P788,black pepper,Organic Black Pepper/Kali Mirch/Kari Menasu,Earthon,200 g,270,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:11432,200
+P789,black pepper,Organic Black Pepper/Kali Mirch/Kari Menasu,Earthon,500 g,674,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:11432,500
+P790,black pepper,"Spices - Whole Black Pepper/Kari Menasu, Jumbo",Malabar Coast,100 g,86,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:21306,100
+P791,black pepper,"Spices - Whole Black Pepper/Kari Menasu, Jumbo",Malabar Coast,50 g,43,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:21306,50
+P792,black pepper,"Spices - Whole Black Pepper/Kari Menasu, Jumbo",Malabar Coast,200 g,171,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:21306,200
+P793,black pepper,"Spices - Whole Black Pepper/Kari Menasu, Jumbo",Malabar Coast,500 g,428,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:21306,500
+P794,black pepper,Black Pepper/Kari Menasu - Pesticide Free,Safe Harvest,100 g,85,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:6166,100
+P795,black pepper,Black Pepper/Kari Menasu - Pesticide Free,Safe Harvest,50 g,42,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:6166,50
+P796,black pepper,Black Pepper/Kari Menasu - Pesticide Free,Safe Harvest,200 g,169,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:6166,200
+P797,black pepper,Black Pepper/Kari Menasu - Pesticide Free,Safe Harvest,500 g,423,masalas,"kali mirch, kari menasu, menasu, milagu, whole pepper",yes,bigbasket:6166,500
+P798,pepper powder,Black Pepper Powder,Catch,100 g,100,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:21162,100
+P799,pepper powder,Black Pepper Powder,Catch,50 g,50,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:21162,50
+P800,pepper powder,Black Pepper Powder,Catch,200 g,200,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:21162,200
+P801,pepper powder,Black Pepper Powder,Catch,500 g,500,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:21162,500
+P802,pepper powder,Black Pepper Powder,Orika,100 g,113,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:25057,100
+P803,pepper powder,Black Pepper Powder,Orika,50 g,56,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:25057,50
+P804,pepper powder,Black Pepper Powder,Orika,200 g,226,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:25057,200
+P805,pepper powder,Black Pepper Powder,Orika,500 g,565,masalas,"black pepper powder, kali mirch powder, menasu pudi",yes,bigbasket:25057,500
+P806,pepper powder,Organic - Black Pepper Powder,Phalada Pure & Sure,100 g,153,masalas,"black pepper powder, kali mirch powder, menasu pudi",no,bigbasket:2099,100
+P807,pepper powder,Organic - Black Pepper Powder,Phalada Pure & Sure,50 g,76,masalas,"black pepper powder, kali mirch powder, menasu pudi",no,bigbasket:2099,50
+P808,pepper powder,Organic - Black Pepper Powder,Phalada Pure & Sure,200 g,305,masalas,"black pepper powder, kali mirch powder, menasu pudi",no,bigbasket:2099,200
+P809,pepper powder,Organic - Black Pepper Powder,Phalada Pure & Sure,500 g,763,masalas,"black pepper powder, kali mirch powder, menasu pudi",no,bigbasket:2099,500
+P810,chaat masala,Chaat Masala,Everest,100 g,56,masalas,chat masala,yes,bigbasket:13454,100
+P811,chaat masala,Chaat Masala,Everest,50 g,28,masalas,chat masala,yes,bigbasket:13454,50
+P812,chaat masala,Chaat Masala,Everest,200 g,113,masalas,chat masala,yes,bigbasket:13454,200
+P813,chaat masala,Chaat Masala,Everest,500 g,282,masalas,chat masala,yes,bigbasket:13454,500
+P814,chaat masala,Sprinklers - Chat Masala,Catch,100 g,59,masalas,chat masala,yes,bigbasket:21550,100
+P815,chaat masala,Sprinklers - Chat Masala,Catch,50 g,29,masalas,chat masala,yes,bigbasket:21550,50
+P816,chaat masala,Sprinklers - Chat Masala,Catch,200 g,118,masalas,chat masala,yes,bigbasket:21550,200
+P817,chaat masala,Sprinklers - Chat Masala,Catch,500 g,294,masalas,chat masala,yes,bigbasket:21550,500
+P818,chaat masala,Powder - Chat Masala,Udupi Ruchi,100 g,53,masalas,chat masala,yes,bigbasket:23549,100
+P819,chaat masala,Powder - Chat Masala,Udupi Ruchi,50 g,27,masalas,chat masala,yes,bigbasket:23549,50
+P820,chaat masala,Powder - Chat Masala,Udupi Ruchi,200 g,107,masalas,chat masala,yes,bigbasket:23549,200
+P821,chaat masala,Powder - Chat Masala,Udupi Ruchi,500 g,267,masalas,chat masala,yes,bigbasket:23549,500
+P822,amchur powder,Amchur Powder,Catch,100 g,46,masalas,"amchoor, dry mango powder",yes,bigbasket:20740,100
+P823,amchur powder,Amchur Powder,Catch,50 g,23,masalas,"amchoor, dry mango powder",yes,bigbasket:20740,50
+P824,amchur powder,Amchur Powder,Catch,200 g,92,masalas,"amchoor, dry mango powder",yes,bigbasket:20740,200
+P825,amchur powder,Amchur Powder,Catch,500 g,230,masalas,"amchoor, dry mango powder",yes,bigbasket:20740,500
+P826,amchur powder,Powder - Amchoor,Mdh,100 g,48,masalas,"amchoor, dry mango powder",yes,bigbasket:5307,100
+P827,amchur powder,Powder - Amchoor,Mdh,50 g,24,masalas,"amchoor, dry mango powder",yes,bigbasket:5307,50
+P828,amchur powder,Powder - Amchoor,Mdh,200 g,97,masalas,"amchoor, dry mango powder",yes,bigbasket:5307,200
+P829,amchur powder,Powder - Amchoor,Mdh,500 g,242,masalas,"amchoor, dry mango powder",yes,bigbasket:5307,500
+P830,amchur powder,Organic - Amchur/Amchoor Powder,bb Royal,100 g,70,masalas,"amchoor, dry mango powder",yes,bigbasket:1801,100
+P831,amchur powder,Organic - Amchur/Amchoor Powder,bb Royal,50 g,35,masalas,"amchoor, dry mango powder",yes,bigbasket:1801,50
+P832,amchur powder,Organic - Amchur/Amchoor Powder,bb Royal,200 g,140,masalas,"amchoor, dry mango powder",yes,bigbasket:1801,200
+P833,amchur powder,Organic - Amchur/Amchoor Powder,bb Royal,500 g,350,masalas,"amchoor, dry mango powder",yes,bigbasket:1801,500
+P834,oregano,Oregano,Puramate,25 g,82,masalas,"pizza herbs, oregano leaves",yes,bigbasket:11037,25
+P835,oregano,Oregano,Puramate,50 g,163,masalas,"pizza herbs, oregano leaves",yes,bigbasket:11037,50
+P836,oregano,Oregano,Puramate,100 g,327,masalas,"pizza herbs, oregano leaves",yes,bigbasket:11037,100
+P837,oregano,Oregano Leaves,Wingreens Farms,25 g,89,masalas,"pizza herbs, oregano leaves",yes,bigbasket:12252,25
+P838,oregano,Oregano Leaves,Wingreens Farms,50 g,178,masalas,"pizza herbs, oregano leaves",yes,bigbasket:12252,50
+P839,oregano,Oregano Leaves,Wingreens Farms,100 g,357,masalas,"pizza herbs, oregano leaves",yes,bigbasket:12252,100
+P840,oregano,"Oregano - Pizza, Italian",Keya,25 g,76,masalas,"pizza herbs, oregano leaves",yes,bigbasket:18331,25
+P841,oregano,"Oregano - Pizza, Italian",Keya,50 g,153,masalas,"pizza herbs, oregano leaves",yes,bigbasket:18331,50
+P842,oregano,"Oregano - Pizza, Italian",Keya,100 g,306,masalas,"pizza herbs, oregano leaves",yes,bigbasket:18331,100
+P843,chilli flakes,Chilli Flakes,Puramate,25 g,52,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:3300,25
+P844,chilli flakes,Chilli Flakes,Puramate,50 g,105,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:3300,50
+P845,chilli flakes,Chilli Flakes,Puramate,100 g,210,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:3300,100
+P846,chilli flakes,Red Chilli Flakes,Orika,25 g,52,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:23327,25
+P847,chilli flakes,Red Chilli Flakes,Orika,50 g,103,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:23327,50
+P848,chilli flakes,Red Chilli Flakes,Orika,100 g,206,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:23327,100
+P849,chilli flakes,Chilli Flakes,On1y,25 g,57,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:234,25
+P850,chilli flakes,Chilli Flakes,On1y,50 g,115,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:234,50
+P851,chilli flakes,Chilli Flakes,On1y,100 g,230,masalas,"red chilli flakes, pizza chilli",yes,bigbasket:234,100
+P852,kala namak,Black Salt/Uppu,Organic Nation,100 g,32,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:10199,100
+P853,kala namak,Black Salt/Uppu,Organic Nation,50 g,16,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:10199,50
+P854,kala namak,Black Salt/Uppu,Organic Nation,200 g,65,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:10199,200
+P855,kala namak,Black Salt/Uppu,Organic Nation,500 g,162,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:10199,500
+P856,kala namak,Himalayan Kala Namak,Keya,100 g,37,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:25606,100
+P857,kala namak,Himalayan Kala Namak,Keya,50 g,18,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:25606,50
+P858,kala namak,Himalayan Kala Namak,Keya,200 g,74,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:25606,200
+P859,kala namak,Himalayan Kala Namak,Keya,500 g,184,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:25606,500
+P860,kala namak,Black Salt/Uppu Powder,Grocery Farm,100 g,34,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,100
+P861,kala namak,Black Salt/Uppu Powder,Grocery Farm,50 g,17,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,50
+P862,kala namak,Black Salt/Uppu Powder,Grocery Farm,200 g,69,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,200
+P863,kala namak,Black Salt/Uppu Powder,Grocery Farm,500 g,172,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,500
+P864,onion,Onion,Fresho,1 kg,34,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,1000
+P865,onion,Onion,Fresho,500 g,17,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,500
+P866,onion,Onion,Fresho,2 kg,65,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,2000
+P867,onion,Onion,Fresho,5 kg,156,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,5000
+P868,onion,Onion - Organically Grown,Fresho,1 kg,49,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,1000
+P869,onion,Onion - Organically Grown,Fresho,500 g,24,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,500
+P870,onion,Onion - Organically Grown,Fresho,2 kg,94,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,2000
+P871,onion,Onion - Organically Grown,Fresho,5 kg,224,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,5000
+P872,onion,Sambhar Onion (Small Onion),Fresho,1 kg,42,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,1000
+P873,onion,Sambhar Onion (Small Onion),Fresho,500 g,21,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,500
+P874,onion,Sambhar Onion (Small Onion),Fresho,2 kg,81,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,2000
+P875,onion,Sambhar Onion (Small Onion),Fresho,5 kg,195,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,5000
+P876,tomato,Tomato - Local,Fresho,1 kg,49,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:14005,1000
+P877,tomato,Tomato - Local,Fresho,500 g,25,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:14005,500
+P878,tomato,Tomato - Local,Fresho,2 kg,94,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:14005,2000
+P879,tomato,Tomato - Hybrid,Fresho,1 kg,38,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:9736,1000
+P880,tomato,Tomato - Hybrid,Fresho,500 g,19,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:9736,500
+P881,tomato,Tomato - Hybrid,Fresho,2 kg,73,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:9736,2000
+P882,tomato,"Tomato - Local, Organically Grown",Fresho,1 kg,54,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:9972,1000
+P883,tomato,"Tomato - Local, Organically Grown",Fresho,500 g,27,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:9972,500
+P884,tomato,"Tomato - Local, Organically Grown",Fresho,2 kg,103,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:9972,2000
+P885,potato,Potato,Fresho,1 kg,46,vegetables,"aloo, aloogadde, batata",yes,bigbasket:20577,1000
+P886,potato,Potato,Fresho,500 g,23,vegetables,"aloo, aloogadde, batata",yes,bigbasket:20577,500
+P887,potato,Potato,Fresho,2 kg,89,vegetables,"aloo, aloogadde, batata",yes,bigbasket:20577,2000
+P888,potato,Potato,Fresho,5 kg,213,vegetables,"aloo, aloogadde, batata",yes,bigbasket:20577,5000
+P889,potato,Ooty Potato - Medium,Fresho,1 kg,39,vegetables,"aloo, aloogadde, batata",yes,bigbasket:3173,1000
+P890,potato,Ooty Potato - Medium,Fresho,500 g,20,vegetables,"aloo, aloogadde, batata",yes,bigbasket:3173,500
+P891,potato,Ooty Potato - Medium,Fresho,2 kg,75,vegetables,"aloo, aloogadde, batata",yes,bigbasket:3173,2000
+P892,potato,Ooty Potato - Medium,Fresho,5 kg,180,vegetables,"aloo, aloogadde, batata",yes,bigbasket:3173,5000
+P893,potato,Potato - Organically Grown,Fresho,1 kg,59,vegetables,"aloo, aloogadde, batata",yes,bigbasket:5287,1000
+P894,potato,Potato - Organically Grown,Fresho,500 g,29,vegetables,"aloo, aloogadde, batata",yes,bigbasket:5287,500
+P895,potato,Potato - Organically Grown,Fresho,2 kg,113,vegetables,"aloo, aloogadde, batata",yes,bigbasket:5287,2000
+P896,potato,Potato - Organically Grown,Fresho,5 kg,270,vegetables,"aloo, aloogadde, batata",yes,bigbasket:5287,5000
+P897,green chilli,"Chilli - Green Long, Medium",Fresho,100 g,10,vegetables,"hari mirch, hasi menasinakai, mirchi",yes,bigbasket:9867,100
+P898,green chilli,"Chilli - Green Long, Medium",Fresho,250 g,24,vegetables,"hari mirch, hasi menasinakai, mirchi",yes,bigbasket:9867,250
+P899,green chilli,"Chilli - Green Long, Medium",Fresho,500 g,48,vegetables,"hari mirch, hasi menasinakai, mirchi",yes,bigbasket:9867,500
+P900,green chilli,"Chilli - Green, Organically Grown",Fresho,100 g,11,vegetables,"hari mirch, hasi menasinakai, mirchi",yes,bigbasket:16281,100
+P901,green chilli,"Chilli - Green, Organically Grown",Fresho,250 g,27,vegetables,"hari mirch, hasi menasinakai, mirchi",yes,bigbasket:16281,250
+P902,green chilli,"Chilli - Green, Organically Grown",Fresho,500 g,55,vegetables,"hari mirch, hasi menasinakai, mirchi",yes,bigbasket:16281,500
+P903,ginger,Ginger,Fresho,100 g,18,vegetables,"adrak, shunti, inji",yes,bigbasket:8634,100
+P904,ginger,Ginger,Fresho,250 g,45,vegetables,"adrak, shunti, inji",yes,bigbasket:8634,250
+P905,ginger,Ginger,Fresho,500 g,91,vegetables,"adrak, shunti, inji",yes,bigbasket:8634,500
+P906,ginger,Ginger - Organically Grown,Fresho,100 g,22,vegetables,"adrak, shunti, inji",yes,bigbasket:1220,100
+P907,ginger,Ginger - Organically Grown,Fresho,250 g,55,vegetables,"adrak, shunti, inji",yes,bigbasket:1220,250
+P908,ginger,Ginger - Organically Grown,Fresho,500 g,110,vegetables,"adrak, shunti, inji",yes,bigbasket:1220,500
+P909,garlic,Garlic,Fresho,100 g,24,vegetables,"lehsun, bellulli, poondu",yes,bigbasket:9507,100
+P910,garlic,Garlic,Fresho,250 g,61,vegetables,"lehsun, bellulli, poondu",yes,bigbasket:9507,250
+P911,garlic,Garlic,Fresho,500 g,122,vegetables,"lehsun, bellulli, poondu",yes,bigbasket:9507,500
+P912,garlic,Garlic - Organically Grown,Fresho,100 g,30,vegetables,"lehsun, bellulli, poondu",yes,bigbasket:1363,100
+P913,garlic,Garlic - Organically Grown,Fresho,250 g,75,vegetables,"lehsun, bellulli, poondu",yes,bigbasket:1363,250
+P914,garlic,Garlic - Organically Grown,Fresho,500 g,150,vegetables,"lehsun, bellulli, poondu",yes,bigbasket:1363,500
+P915,lemon,Lemon,Fresho,250 g,34,vegetables,"nimbu, nimbe hannu",yes,bigbasket:8260,250
+P916,lemon,Lemon,Fresho,500 g,68,vegetables,"nimbu, nimbe hannu",yes,bigbasket:8260,500
+P917,lemon,Lemon,Fresho,1 kg,137,vegetables,"nimbu, nimbe hannu",yes,bigbasket:8260,1000
+P918,lemon,Lemon - Organically Grown,Fresho,250 g,51,vegetables,"nimbu, nimbe hannu",yes,bigbasket:226,250
+P919,lemon,Lemon - Organically Grown,Fresho,500 g,102,vegetables,"nimbu, nimbe hannu",yes,bigbasket:226,500
+P920,lemon,Lemon - Organically Grown,Fresho,1 kg,203,vegetables,"nimbu, nimbe hannu",yes,bigbasket:226,1000
+P921,carrot,Carrot - Ooty,Fresho,500 g,36,vegetables,"gajar, carrot",yes,bigbasket:5173,500
+P922,carrot,Carrot - Ooty,Fresho,250 g,18,vegetables,"gajar, carrot",yes,bigbasket:5173,250
+P923,carrot,Carrot - Ooty,Fresho,1 kg,72,vegetables,"gajar, carrot",yes,bigbasket:5173,1000
+P924,carrot,Carrot - Orange,Fresho,500 g,35,vegetables,"gajar, carrot",yes,bigbasket:23287,500
+P925,carrot,Carrot - Orange,Fresho,250 g,17,vegetables,"gajar, carrot",yes,bigbasket:23287,250
+P926,carrot,Carrot - Orange,Fresho,1 kg,70,vegetables,"gajar, carrot",yes,bigbasket:23287,1000
+P927,carrot,Carrot - Organically Grown,Fresho,500 g,37,vegetables,"gajar, carrot",yes,bigbasket:4068,500
+P928,carrot,Carrot - Organically Grown,Fresho,250 g,19,vegetables,"gajar, carrot",yes,bigbasket:4068,250
+P929,carrot,Carrot - Organically Grown,Fresho,1 kg,75,vegetables,"gajar, carrot",yes,bigbasket:4068,1000
+P930,beans,Beans - Broad,Fresho,500 g,36,vegetables,"french beans, hurali kai",yes,bigbasket:6658,500
+P931,beans,Beans - Broad,Fresho,250 g,18,vegetables,"french beans, hurali kai",yes,bigbasket:6658,250
+P932,beans,Beans - Broad,Fresho,1 kg,73,vegetables,"french beans, hurali kai",yes,bigbasket:6658,1000
+P933,beans,Beans - Cowpea,Fresho,500 g,42,vegetables,"french beans, hurali kai",yes,bigbasket:14973,500
+P934,beans,Beans - Cowpea,Fresho,250 g,21,vegetables,"french beans, hurali kai",yes,bigbasket:14973,250
+P935,beans,Beans - Cowpea,Fresho,1 kg,83,vegetables,"french beans, hurali kai",yes,bigbasket:14973,1000
+P936,beans,Beans - Haricot,Fresho,500 g,46,vegetables,"french beans, hurali kai",yes,bigbasket:1819,500
+P937,beans,Beans - Haricot,Fresho,250 g,23,vegetables,"french beans, hurali kai",yes,bigbasket:1819,250
+P938,beans,Beans - Haricot,Fresho,1 kg,93,vegetables,"french beans, hurali kai",yes,bigbasket:1819,1000
+P939,coriander leaves,Coriander Leaves,Fresho,1 bunch,11,green leafy vegetables,"dhania patta, hara dhania, kottambari soppu, kotmbri, kothamalli",yes,bigbasket:20902,100
+P940,curry leaves,Curry Leaves,Fresho,1 bunch,6,green leafy vegetables,"kadi patta, karibevu, karuveppilai",yes,bigbasket:22565,50
+P941,mint,Mint Leaves,Fresho,1 bunch,9,green leafy vegetables,"pudina, pudina soppu",yes,bigbasket:5582,100
+P942,mint,Mint - Organically Grown,Fresho,1 bunch,14,green leafy vegetables,"pudina, pudina soppu",yes,bigbasket:12837,100
+P943,basil,Basil Leaves - Italian,Fresho,100 g,43,green leafy vegetables,"tulsi, tulasi, italian basil",yes,manual,100
+P944,basil,Basil Leaves - Italian,Fresho,50 g,22,green leafy vegetables,"tulsi, tulasi, italian basil",yes,manual,50
+P945,basil,Basil Leaves - Italian,Fresho,250 g,108,green leafy vegetables,"tulsi, tulasi, italian basil",yes,manual,250
+P946,basil,Tulsi Leaves,Fresho,100 g,43,green leafy vegetables,"tulsi, tulasi, italian basil",yes,bigbasket:13120,100
+P947,basil,Tulsi Leaves,Fresho,50 g,21,green leafy vegetables,"tulsi, tulasi, italian basil",yes,bigbasket:13120,50
+P948,basil,Tulsi Leaves,Fresho,250 g,107,green leafy vegetables,"tulsi, tulasi, italian basil",yes,bigbasket:13120,250
+P949,spring onion,Spring Onion,Fresho,1 bunch,17,green leafy vegetables,"hara pyaz, eerulli soppu, scallion",yes,bigbasket:9735,200
+P950,spinach,Palak,Fresho,1 bunch,25,green leafy vegetables,"palak, palak soppu, spinach",yes,bigbasket:14981,250
+P951,spinach,Palak - Organically Grown,Fresho,1 bunch,31,green leafy vegetables,"palak, palak soppu, spinach",yes,bigbasket:4319,250
+P952,methi,Methi/Venthaya Keerai,Fresho,1 bunch,17,green leafy vegetables,"menthya soppu, fenugreek leaves, methi saag",yes,bigbasket:11804,200
+P953,amaranthus,Amaranthus - Red,Fresho,1 bunch,24,green leafy vegetables,"chaulai, harive soppu, dantu soppu, rajgira",yes,bigbasket:1478,250
+P954,amaranthus,Amaranthus - Green,Fresho,1 bunch,25,green leafy vegetables,"chaulai, harive soppu, dantu soppu, rajgira",yes,bigbasket:22553,250
+P955,broccoli,Broccoli,Fresho,250 g,62,vegetables,broccoli,yes,bigbasket:1042,250
+P956,broccoli,Broccoli,Fresho,500 g,125,vegetables,broccoli,yes,bigbasket:1042,500
+P957,ladies finger,Ladies Finger,Fresho,500 g,29,vegetables,"bhindi, okra, bende kai, lady finger",yes,bigbasket:435,500
+P958,ladies finger,Ladies Finger,Fresho,250 g,15,vegetables,"bhindi, okra, bende kai, lady finger",yes,bigbasket:435,250
+P959,ladies finger,Ladies Finger,Fresho,1 kg,58,vegetables,"bhindi, okra, bende kai, lady finger",yes,bigbasket:435,1000
+P960,ladies finger,Ladies Finger - Organically Grown,Fresho,500 g,50,vegetables,"bhindi, okra, bende kai, lady finger",yes,bigbasket:19772,500
+P961,ladies finger,Ladies Finger - Organically Grown,Fresho,250 g,25,vegetables,"bhindi, okra, bende kai, lady finger",yes,bigbasket:19772,250
+P962,ladies finger,Ladies Finger - Organically Grown,Fresho,1 kg,99,vegetables,"bhindi, okra, bende kai, lady finger",yes,bigbasket:19772,1000
+P963,capsicum,Capsicum - Green,Fresho,500 g,33,vegetables,"shimla mirch, donne menasinakai, green capsicum",yes,bigbasket:24545,500
+P964,capsicum,Capsicum - Green,Fresho,250 g,17,vegetables,"shimla mirch, donne menasinakai, green capsicum",yes,bigbasket:24545,250
+P965,capsicum,Capsicum - Green,Fresho,1 kg,66,vegetables,"shimla mirch, donne menasinakai, green capsicum",yes,bigbasket:24545,1000
+P966,capsicum,"Capsicum - Green, Organically Grown",Fresho,500 g,50,vegetables,"shimla mirch, donne menasinakai, green capsicum",yes,bigbasket:6454,500
+P967,capsicum,"Capsicum - Green, Organically Grown",Fresho,250 g,25,vegetables,"shimla mirch, donne menasinakai, green capsicum",yes,bigbasket:6454,250
+P968,capsicum,"Capsicum - Green, Organically Grown",Fresho,1 kg,101,vegetables,"shimla mirch, donne menasinakai, green capsicum",yes,bigbasket:6454,1000
+P969,red bell pepper,Capsicum - Red,Fresho,250 g,57,vegetables,"red capsicum, lal shimla mirch",yes,bigbasket:12376,250
+P970,red bell pepper,Capsicum - Red,Fresho,500 g,114,vegetables,"red capsicum, lal shimla mirch",yes,bigbasket:12376,500
+P971,red bell pepper,"Capsicum - Red, Organically Grown",Fresho,250 g,76,vegetables,"red capsicum, lal shimla mirch",yes,bigbasket:2082,250
+P972,red bell pepper,"Capsicum - Red, Organically Grown",Fresho,500 g,153,vegetables,"red capsicum, lal shimla mirch",yes,bigbasket:2082,500
+P973,yellow bell pepper,Capsicum - Yellow,Fresho,250 g,59,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:19347,250
+P974,yellow bell pepper,Capsicum - Yellow,Fresho,500 g,118,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:19347,500
+P975,yellow bell pepper,"Capsicum - Yellow, Organically Grown",Fresho,250 g,91,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:10100,250
+P976,yellow bell pepper,"Capsicum - Yellow, Organically Grown",Fresho,500 g,181,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:10100,500
+P977,sweet corn,Sweet Corn,Fresho,2 pc,42,vegetables,"bhutta, makai, musukina jola, corn",yes,bigbasket:24291,
+P978,sweet corn,Sweet Corn,Fresho,1 pc,21,vegetables,"bhutta, makai, musukina jola, corn",yes,bigbasket:24291,
+P979,sweet corn,Sweet Corn,Fresho,4 pc,84,vegetables,"bhutta, makai, musukina jola, corn",yes,bigbasket:24291,
+P980,baby corn,Baby Corn - Peeled,Fresho,200 g,40,vegetables,baby corn,yes,bigbasket:5519,200
+P981,baby corn,Baby Corn - Peeled,Fresho,400 g,80,vegetables,baby corn,yes,bigbasket:5519,400
+P982,baby corn,Baby Corn - Unpeeled,Fresho,200 g,45,vegetables,baby corn,yes,bigbasket:10455,200
+P983,baby corn,Baby Corn - Unpeeled,Fresho,400 g,90,vegetables,baby corn,yes,bigbasket:10455,400
+P984,brinjal,Brinjal - Varikatri,Fresho,500 g,28,vegetables,"baingan, badanekai, eggplant, vankaya",yes,bigbasket:2942,500
+P985,brinjal,Brinjal - Varikatri,Fresho,250 g,14,vegetables,"baingan, badanekai, eggplant, vankaya",yes,bigbasket:2942,250
+P986,brinjal,Brinjal - Varikatri,Fresho,1 kg,55,vegetables,"baingan, badanekai, eggplant, vankaya",yes,bigbasket:2942,1000
+P987,brinjal,"Brinjal - Green, Long",Fresho,500 g,23,vegetables,"baingan, badanekai, eggplant, vankaya",yes,bigbasket:22741,500
+P988,brinjal,"Brinjal - Green, Long",Fresho,250 g,12,vegetables,"baingan, badanekai, eggplant, vankaya",yes,bigbasket:22741,250
+P989,brinjal,"Brinjal - Green, Long",Fresho,1 kg,46,vegetables,"baingan, badanekai, eggplant, vankaya",yes,bigbasket:22741,1000
+P990,brinjal,"Brinjal - Green, Round",Fresho,500 g,24,vegetables,"baingan, badanekai, eggplant, vankaya",no,bigbasket:1710,500
+P991,brinjal,"Brinjal - Green, Round",Fresho,250 g,12,vegetables,"baingan, badanekai, eggplant, vankaya",no,bigbasket:1710,250
+P992,brinjal,"Brinjal - Green, Round",Fresho,1 kg,48,vegetables,"baingan, badanekai, eggplant, vankaya",no,bigbasket:1710,1000
+P993,cauliflower,Cauliflower,Fresho,1 pc,43,vegetables,"gobi, phool gobi, hookosu",yes,bigbasket:26625,
+P994,cauliflower,Cauliflower,Fresho,2 pc,86,vegetables,"gobi, phool gobi, hookosu",yes,bigbasket:26625,
+P995,cabbage,Cabbage,Fresho,1 pc,26,vegetables,"patta gobi, band gobi, kosu, ele kosu",yes,bigbasket:12440,
+P996,cabbage,Cabbage,Fresho,2 pc,53,vegetables,"patta gobi, band gobi, kosu, ele kosu",yes,bigbasket:12440,
+P997,cabbage,Cabbage - Organically Grown,Fresho,1 pc,42,vegetables,"patta gobi, band gobi, kosu, ele kosu",yes,bigbasket:16810,
+P998,cabbage,Cabbage - Organically Grown,Fresho,2 pc,83,vegetables,"patta gobi, band gobi, kosu, ele kosu",yes,bigbasket:16810,
+P999,green peas,Green Peas - Fresh,Fresho,500 g,68,vegetables,"matar, batani, hasi batani, peas",yes,manual,500
+P1000,green peas,Green Peas - Fresh,Fresho,250 g,34,vegetables,"matar, batani, hasi batani, peas",yes,manual,250
+P1001,green peas,Green Peas - Fresh,Fresho,1 kg,136,vegetables,"matar, batani, hasi batani, peas",yes,manual,1000
+P1002,green peas,Frozen Vegetables - Green Peas,Farmland,500 g,67,vegetables,"matar, batani, hasi batani, peas",yes,bigbasket:1536,500
+P1003,green peas,Frozen Vegetables - Green Peas,Farmland,250 g,34,vegetables,"matar, batani, hasi batani, peas",yes,bigbasket:1536,250
+P1004,green peas,Frozen Vegetables - Green Peas,Farmland,1 kg,134,vegetables,"matar, batani, hasi batani, peas",yes,bigbasket:1536,1000
+P1005,green peas,Frozen Green Peas With Slider Zip Standy Pouch,Fresho,500 g,61,vegetables,"matar, batani, hasi batani, peas",yes,bigbasket:12996,500
+P1006,green peas,Frozen Green Peas With Slider Zip Standy Pouch,Fresho,250 g,30,vegetables,"matar, batani, hasi batani, peas",yes,bigbasket:12996,250
+P1007,green peas,Frozen Green Peas With Slider Zip Standy Pouch,Fresho,1 kg,121,vegetables,"matar, batani, hasi batani, peas",yes,bigbasket:12996,1000
+P1008,lauki,Bottle Gourd,Fresho,1 pc,31,vegetables,"bottle gourd, ghiya, dudhi, sorekai",yes,bigbasket:25961,
+P1009,lauki,Bottle Gourd,Fresho,2 pc,62,vegetables,"bottle gourd, ghiya, dudhi, sorekai",yes,bigbasket:25961,
+P1010,lauki,Bottle Gourd - Organically Grown,Fresho,1 pc,56,vegetables,"bottle gourd, ghiya, dudhi, sorekai",yes,bigbasket:7656,
+P1011,lauki,Bottle Gourd - Organically Grown,Fresho,2 pc,113,vegetables,"bottle gourd, ghiya, dudhi, sorekai",yes,bigbasket:7656,
+P1012,radish,Radish - White,Fresho,500 g,25,vegetables,"mooli, moolangi, mullangi",yes,bigbasket:19268,500
+P1013,radish,Radish - White,Fresho,250 g,13,vegetables,"mooli, moolangi, mullangi",yes,bigbasket:19268,250
+P1014,radish,Radish - White,Fresho,1 kg,50,vegetables,"mooli, moolangi, mullangi",yes,bigbasket:19268,1000
+P1015,radish,Radish - Organically Grown,Fresho,500 g,41,vegetables,"mooli, moolangi, mullangi",yes,bigbasket:18689,500
+P1016,radish,Radish - Organically Grown,Fresho,250 g,21,vegetables,"mooli, moolangi, mullangi",yes,bigbasket:18689,250
+P1017,radish,Radish - Organically Grown,Fresho,1 kg,83,vegetables,"mooli, moolangi, mullangi",yes,bigbasket:18689,1000
+P1018,beetroot,Beetroot,Fresho,500 g,35,vegetables,"chukandar, beet, beetroot",yes,bigbasket:14109,500
+P1019,beetroot,Beetroot,Fresho,250 g,17,vegetables,"chukandar, beet, beetroot",yes,bigbasket:14109,250
+P1020,beetroot,Beetroot,Fresho,1 kg,70,vegetables,"chukandar, beet, beetroot",yes,bigbasket:14109,1000
+P1021,beetroot,Beetroot - Organically Grown,Fresho,500 g,52,vegetables,"chukandar, beet, beetroot",yes,bigbasket:24306,500
+P1022,beetroot,Beetroot - Organically Grown,Fresho,250 g,26,vegetables,"chukandar, beet, beetroot",yes,bigbasket:24306,250
+P1023,beetroot,Beetroot - Organically Grown,Fresho,1 kg,104,vegetables,"chukandar, beet, beetroot",yes,bigbasket:24306,1000
+P1024,banana,Banana - Red,Fresho,6 pc,56,fruits,"kela, bale hannu, balehannu, yelakki, elakki, vazhaipazham",yes,bigbasket:132,
+P1025,banana,Banana - Red,Fresho,12 pc,111,fruits,"kela, bale hannu, balehannu, yelakki, elakki, vazhaipazham",yes,bigbasket:132,
+P1026,banana,Banana - Poovan,Fresho,6 pc,55,fruits,"kela, bale hannu, balehannu, yelakki, elakki, vazhaipazham",yes,bigbasket:4829,
+P1027,banana,Banana - Poovan,Fresho,12 pc,110,fruits,"kela, bale hannu, balehannu, yelakki, elakki, vazhaipazham",yes,bigbasket:4829,
+P1028,banana,Banana - Robusta,Fresho,6 pc,44,fruits,"kela, bale hannu, balehannu, yelakki, elakki, vazhaipazham",yes,bigbasket:4696,
+P1029,banana,Banana - Robusta,Fresho,12 pc,87,fruits,"kela, bale hannu, balehannu, yelakki, elakki, vazhaipazham",yes,bigbasket:4696,
+P1030,apple,Apple - Shimla,Fresho,1 kg,207,fruits,"seb, sebu, saeb",yes,bigbasket:9137,1000
+P1031,apple,Apple - Shimla,Fresho,500 g,103,fruits,"seb, sebu, saeb",yes,bigbasket:9137,500
+P1032,apple,Apple - Shimla,Fresho,2 kg,397,fruits,"seb, sebu, saeb",yes,bigbasket:9137,2000
+P1033,apple,"Apple - Green, Premium",Fresho,1 kg,262,fruits,"seb, sebu, saeb",yes,bigbasket:855,1000
+P1034,apple,"Apple - Green, Premium",Fresho,500 g,131,fruits,"seb, sebu, saeb",yes,bigbasket:855,500
+P1035,apple,"Apple - Green, Premium",Fresho,2 kg,503,fruits,"seb, sebu, saeb",yes,bigbasket:855,2000
+P1036,apple,"Apple - Shimla, Premium",Fresho,1 kg,251,fruits,"seb, sebu, saeb",yes,bigbasket:3771,1000
+P1037,apple,"Apple - Shimla, Premium",Fresho,500 g,125,fruits,"seb, sebu, saeb",yes,bigbasket:3771,500
+P1038,apple,"Apple - Shimla, Premium",Fresho,2 kg,482,fruits,"seb, sebu, saeb",yes,bigbasket:3771,2000
+P1039,pomegranate,Pomegranate,Fresho,1 kg,223,fruits,"anar, anaar, dalimbe",yes,bigbasket:13838,1000
+P1040,pomegranate,Pomegranate,Fresho,500 g,112,fruits,"anar, anaar, dalimbe",yes,bigbasket:13838,500
+P1041,pomegranate,Pomegranate,Fresho,2 kg,428,fruits,"anar, anaar, dalimbe",yes,bigbasket:13838,2000
+P1042,pomegranate,Pomegranate - Small,Fresho,1 kg,269,fruits,"anar, anaar, dalimbe",yes,bigbasket:9471,1000
+P1043,pomegranate,Pomegranate - Small,Fresho,500 g,135,fruits,"anar, anaar, dalimbe",yes,bigbasket:9471,500
+P1044,pomegranate,Pomegranate - Small,Fresho,2 kg,517,fruits,"anar, anaar, dalimbe",yes,bigbasket:9471,2000
+P1045,pomegranate,Pomegranate - Premium,Fresho,1 kg,221,fruits,"anar, anaar, dalimbe",yes,bigbasket:11121,1000
+P1046,pomegranate,Pomegranate - Premium,Fresho,500 g,110,fruits,"anar, anaar, dalimbe",yes,bigbasket:11121,500
+P1047,pomegranate,Pomegranate - Premium,Fresho,2 kg,424,fruits,"anar, anaar, dalimbe",yes,bigbasket:11121,2000
+P1048,mosambi,Mosambi,Fresho,1 kg,98,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:2946,1000
+P1049,mosambi,Mosambi,Fresho,500 g,49,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:2946,500
+P1050,mosambi,Mosambi,Fresho,2 kg,188,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:2946,2000
+P1051,mosambi,Mosambi - Economy,Fresho,1 kg,102,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:3418,1000
+P1052,mosambi,Mosambi - Economy,Fresho,500 g,51,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:3418,500
+P1053,mosambi,Mosambi - Economy,Fresho,2 kg,195,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:3418,2000
+P1054,mosambi,Mosambi - Premium,Fresho,1 kg,86,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:24565,1000
+P1055,mosambi,Mosambi - Premium,Fresho,500 g,43,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:24565,500
+P1056,mosambi,Mosambi - Premium,Fresho,2 kg,164,fruits,"sweet lime, musambi, mosumbi",yes,bigbasket:24565,2000
+P1057,orange,Orange - Imported,Fresho,1 kg,150,fruits,"santra, kittale, narangi",yes,bigbasket:16241,1000
+P1058,orange,Orange - Imported,Fresho,500 g,75,fruits,"santra, kittale, narangi",yes,bigbasket:16241,500
+P1059,orange,Orange - Imported,Fresho,2 kg,289,fruits,"santra, kittale, narangi",yes,bigbasket:16241,2000
+P1060,papaya,Papaya - Large,Fresho,1 pc,67,fruits,"papita, parangi hannu, papaya",yes,bigbasket:14861,
+P1061,papaya,Papaya - Large,Fresho,2 pc,134,fruits,"papita, parangi hannu, papaya",yes,bigbasket:14861,
+P1062,papaya,Papaya - Small,Fresho,1 pc,64,fruits,"papita, parangi hannu, papaya",yes,bigbasket:19369,
+P1063,papaya,Papaya - Small,Fresho,2 pc,128,fruits,"papita, parangi hannu, papaya",yes,bigbasket:19369,
+P1064,papaya,Papaya - Medium,Fresho,1 pc,64,fruits,"papita, parangi hannu, papaya",no,bigbasket:26768,
+P1065,papaya,Papaya - Medium,Fresho,2 pc,127,fruits,"papita, parangi hannu, papaya",no,bigbasket:26768,
+P1066,watermelon,Watermelon  - Small,Fresho,1 pc,61,fruits,"tarbooz, tarbuj, kallangadi",yes,bigbasket:22816,
+P1067,watermelon,Watermelon  - Small,Fresho,2 pc,122,fruits,"tarbooz, tarbuj, kallangadi",yes,bigbasket:22816,
+P1068,watermelon,"Watermelon - Striped, Large",Fresho,1 pc,69,fruits,"tarbooz, tarbuj, kallangadi",yes,bigbasket:27210,
+P1069,watermelon,"Watermelon - Striped, Large",Fresho,2 pc,139,fruits,"tarbooz, tarbuj, kallangadi",yes,bigbasket:27210,
+P1070,watermelon,Watermelon - Organically Grown,Fresho,1 pc,94,fruits,"tarbooz, tarbuj, kallangadi",yes,bigbasket:3207,
+P1071,watermelon,Watermelon - Organically Grown,Fresho,2 pc,188,fruits,"tarbooz, tarbuj, kallangadi",yes,bigbasket:3207,
+P1072,muskmelon,Muskmelon - Striped,Fresho,1 pc,62,fruits,"kharbooja, kharbuja, kharbuj",yes,bigbasket:8531,
+P1073,muskmelon,Muskmelon - Striped,Fresho,2 pc,124,fruits,"kharbooja, kharbuja, kharbuj",yes,bigbasket:8531,
+P1074,muskmelon,Muskmelon -  Netted Small,Fresho,1 pc,60,fruits,"kharbooja, kharbuja, kharbuj",yes,bigbasket:5524,
+P1075,muskmelon,Muskmelon -  Netted Small,Fresho,2 pc,120,fruits,"kharbooja, kharbuja, kharbuj",yes,bigbasket:5524,
+P1076,muskmelon,Muskmelon - Organically Grown,Fresho,1 pc,91,fruits,"kharbooja, kharbuja, kharbuj",yes,bigbasket:2542,
+P1077,muskmelon,Muskmelon - Organically Grown,Fresho,2 pc,181,fruits,"kharbooja, kharbuja, kharbuj",yes,bigbasket:2542,
+P1078,grapes,Grapes - Sonaka Seedless,Fresho,500 g,78,fruits,"angoor, angur, drakshi",yes,bigbasket:10538,500
+P1079,grapes,Grapes - Sonaka Seedless,Fresho,250 g,39,fruits,"angoor, angur, drakshi",yes,bigbasket:10538,250
+P1080,grapes,Grapes - Sonaka Seedless,Fresho,1 kg,156,fruits,"angoor, angur, drakshi",yes,bigbasket:10538,1000
+P1081,grapes,Grapes - Thompson Seedless,Fresho,500 g,69,fruits,"angoor, angur, drakshi",yes,bigbasket:7088,500
+P1082,grapes,Grapes - Thompson Seedless,Fresho,250 g,34,fruits,"angoor, angur, drakshi",yes,bigbasket:7088,250
+P1083,grapes,Grapes - Thompson Seedless,Fresho,1 kg,138,fruits,"angoor, angur, drakshi",yes,bigbasket:7088,1000
+P1084,grapes,Grapes - Red Globe  Indian,Fresho,500 g,63,fruits,"angoor, angur, drakshi",yes,bigbasket:19083,500
+P1085,grapes,Grapes - Red Globe  Indian,Fresho,250 g,32,fruits,"angoor, angur, drakshi",yes,bigbasket:19083,250
+P1086,grapes,Grapes - Red Globe  Indian,Fresho,1 kg,126,fruits,"angoor, angur, drakshi",yes,bigbasket:19083,1000
+P1087,guava,Guava,Fresho,500 g,68,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:12644,500
+P1088,guava,Guava,Fresho,250 g,34,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:12644,250
+P1089,guava,Guava,Fresho,1 kg,135,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:12644,1000
+P1090,guava,Guava - Thai,Fresho,500 g,65,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:4342,500
+P1091,guava,Guava - Thai,Fresho,250 g,32,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:4342,250
+P1092,guava,Guava - Thai,Fresho,1 kg,130,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:4342,1000
+P1093,guava,Guava - Organically Grown,Fresho,500 g,95,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:3627,500
+P1094,guava,Guava - Organically Grown,Fresho,250 g,48,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:3627,250
+P1095,guava,Guava - Organically Grown,Fresho,1 kg,191,fruits,"amrood, amrud, seebe hannu, perala",yes,bigbasket:3627,1000
+P1096,pineapple,Pineapple,Fresho,1 pc,70,fruits,"ananas, anaanas",yes,bigbasket:7532,
+P1097,pineapple,Pineapple,Fresho,2 pc,141,fruits,"ananas, anaanas",yes,bigbasket:7532,
+P1098,pineapple,Pineapple - Organically Grown,Fresho,1 pc,115,fruits,"ananas, anaanas",yes,bigbasket:1999,
+P1099,pineapple,Pineapple - Organically Grown,Fresho,2 pc,231,fruits,"ananas, anaanas",yes,bigbasket:1999,
+P1100,sapota,Sapota,Fresho,500 g,48,fruits,"chikoo, chiku, sapota",yes,bigbasket:15027,500
+P1101,sapota,Sapota,Fresho,250 g,24,fruits,"chikoo, chiku, sapota",yes,bigbasket:15027,250
+P1102,sapota,Sapota,Fresho,1 kg,95,fruits,"chikoo, chiku, sapota",yes,bigbasket:15027,1000
+P1103,sapota,Sapota - Organically Grown,Fresho,500 g,86,fruits,"chikoo, chiku, sapota",yes,bigbasket:116,500
+P1104,sapota,Sapota - Organically Grown,Fresho,250 g,43,fruits,"chikoo, chiku, sapota",yes,bigbasket:116,250
+P1105,sapota,Sapota - Organically Grown,Fresho,1 kg,172,fruits,"chikoo, chiku, sapota",yes,bigbasket:116,1000
+P1106,mango,Kesar Mango,Fresho,1 kg,134,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:1247,1000
+P1107,mango,Kesar Mango,Fresho,500 g,67,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:1247,500
+P1108,mango,Kesar Mango,Fresho,2 kg,256,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:1247,2000
+P1109,mango,Malgoa Mango,Fresho,1 kg,146,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:2175,1000
+P1110,mango,Malgoa Mango,Fresho,500 g,73,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:2175,500
+P1111,mango,Malgoa Mango,Fresho,2 kg,279,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:2175,2000
+P1112,mango,Neelam Mango,Fresho,1 kg,150,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:22693,1000
+P1113,mango,Neelam Mango,Fresho,500 g,75,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:22693,500
+P1114,mango,Neelam Mango,Fresho,2 kg,288,fruits,"aam, mavina hannu, alphonso, banganapalli",yes,bigbasket:22693,2000
+P1115,kiwi,Kiwi - Green,Fresho,3 pc,85,fruits,kiwi fruit,yes,bigbasket:4349,
+P1116,kiwi,Kiwi - Green,Fresho,6 pc,171,fruits,kiwi fruit,yes,bigbasket:4349,
+P1117,kiwi,Kiwi - Sun Gold,Fresho,3 pc,68,fruits,kiwi fruit,yes,bigbasket:1698,
+P1118,kiwi,Kiwi - Sun Gold,Fresho,6 pc,136,fruits,kiwi fruit,yes,bigbasket:1698,
+P1119,pear,"Pear - Green, Imported",Fresho,500 g,108,fruits,"nashpati, naspati, pear",yes,bigbasket:2400,500
+P1120,pear,"Pear - Green, Imported",Fresho,250 g,54,fruits,"nashpati, naspati, pear",yes,bigbasket:2400,250
+P1121,pear,"Pear - Green, Imported",Fresho,1 kg,215,fruits,"nashpati, naspati, pear",yes,bigbasket:2400,1000
+P1122,avocado,Avocado,Fresho,1 pc,102,fruits,"butter fruit, avacado",yes,bigbasket:221,
+P1123,avocado,Avocado,Fresho,2 pc,204,fruits,"butter fruit, avacado",yes,bigbasket:221,
+P1124,avocado,"Avocado - Imported, Medium",Fresho,1 pc,137,fruits,"butter fruit, avacado",yes,bigbasket:6640,
+P1125,avocado,"Avocado - Imported, Medium",Fresho,2 pc,274,fruits,"butter fruit, avacado",yes,bigbasket:6640,
+P1126,health drink,Health Drink - Original,Horlicks,500 g,191,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:14276,500
+P1127,health drink,Health Drink - Original,Horlicks,200 g,76,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:14276,200
+P1128,health drink,Health Drink - Original,Horlicks,1 kg,382,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:14276,1000
+P1129,health drink,Chocolate Health Drink - Bournvita,Bournvita,500 g,223,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:16506,500
+P1130,health drink,Chocolate Health Drink - Bournvita,Bournvita,200 g,89,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:16506,200
+P1131,health drink,Chocolate Health Drink - Bournvita,Bournvita,1 kg,446,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:16506,1000
+P1132,health drink,"Nutrition Drink - Health, Energy & Sports",Boost,500 g,227,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:4886,500
+P1133,health drink,"Nutrition Drink - Health, Energy & Sports",Boost,200 g,91,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:4886,200
+P1134,health drink,"Nutrition Drink - Health, Energy & Sports",Boost,1 kg,454,snacks & drinks,"bournvita, horlicks, boost, complan, malt drink, chocolate health drink",yes,bigbasket:4886,1000
+P1135,biscuits,Dark Fantasy Choco Fills,Sunfeast,200 g,60,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",yes,manual,200
+P1136,biscuits,Dark Fantasy Choco Fills,Sunfeast,75 g,22,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",yes,manual,75
+P1137,biscuits,Dark Fantasy Choco Fills,Sunfeast,500 g,149,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",yes,manual,500
+P1138,biscuits,Nutricrunch Classic Digestive Cookies,Parle Platina,200 g,65,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",yes,bigbasket:23796,200
+P1139,biscuits,Nutricrunch Classic Digestive Cookies,Parle Platina,75 g,24,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",yes,bigbasket:23796,75
+P1140,biscuits,Nutricrunch Classic Digestive Cookies,Parle Platina,500 g,163,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",yes,bigbasket:23796,500
+P1141,biscuits,"Good Day Butter Cookies, (Get Extra)",Britannia,200 g,64,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",no,bigbasket:6353,200
+P1142,biscuits,"Good Day Butter Cookies, (Get Extra)",Britannia,75 g,24,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",no,bigbasket:6353,75
+P1143,biscuits,"Good Day Butter Cookies, (Get Extra)",Britannia,500 g,159,snacks & drinks,"biscuit, biscuits, cookies, dark fantasy, good day, marie, parle-g",no,bigbasket:6353,500
+P1144,bath soap,Soap,Mysore Sandal,1 pc,39,personal care,"soap, bathing soap, sabun, snana sopu, lux, santoor, mysore sandal",yes,bigbasket:178,
+P1145,bath soap,Soap,Mysore Sandal,4 pc,157,personal care,"soap, bathing soap, sabun, snana sopu, lux, santoor, mysore sandal",yes,bigbasket:178,
+P1146,bath soap,PureGlo Glycerine Soap,Santoor,1 pc,50,personal care,"soap, bathing soap, sabun, snana sopu, lux, santoor, mysore sandal",yes,bigbasket:19211,
+P1147,bath soap,PureGlo Glycerine Soap,Santoor,4 pc,198,personal care,"soap, bathing soap, sabun, snana sopu, lux, santoor, mysore sandal",yes,bigbasket:19211,
+P1148,bath soap,International Creamy Perfection Soap Bar,Lux,1 pc,49,personal care,"soap, bathing soap, sabun, snana sopu, lux, santoor, mysore sandal",yes,bigbasket:3372,
+P1149,bath soap,International Creamy Perfection Soap Bar,Lux,4 pc,195,personal care,"soap, bathing soap, sabun, snana sopu, lux, santoor, mysore sandal",yes,bigbasket:3372,
+P1150,candles,Candles - White,Raju Candles,6 pc,55,household,"candle, mombatti, mombathi, wax candle",yes,bigbasket:12017,
+P1151,candles,Candles - White,Raju Candles,12 pc,109,household,"candle, mombatti, mombathi, wax candle",yes,bigbasket:12017,
+P1152,candles,Tea Light Candle - White,B Vishal,6 pc,60,household,"candle, mombatti, mombathi, wax candle",yes,bigbasket:27359,
+P1153,candles,Tea Light Candle - White,B Vishal,12 pc,120,household,"candle, mombatti, mombathi, wax candle",yes,bigbasket:27359,
+P1154,candles,Spiral Candle - Multicolored,Unique Arts & Interiors,6 pc,57,household,"candle, mombatti, mombathi, wax candle",yes,bigbasket:15803,
+P1155,candles,Spiral Candle - Multicolored,Unique Arts & Interiors,12 pc,114,household,"candle, mombatti, mombathi, wax candle",yes,bigbasket:15803,
+P1156,dishwash bar,Dishwash Bar - Lime,Pril,500 g,61,household,"vim bar, bartan sabun, pathre sopu",yes,bigbasket:25040,500
+P1157,dishwash bar,Dishwash Bar - Lime,Pril,300 g,36,household,"vim bar, bartan sabun, pathre sopu",yes,bigbasket:25040,300
+P1158,dishwash bar,Dishwash Bar,Vim,500 g,55,household,"vim bar, bartan sabun, pathre sopu",yes,bigbasket:26697,500
+P1159,dishwash bar,Dishwash Bar,Vim,300 g,33,household,"vim bar, bartan sabun, pathre sopu",yes,bigbasket:26697,300
+P1160,dishwash bar,"Dishwash Bar - Round, Touch & Shine",Exo,500 g,71,household,"vim bar, bartan sabun, pathre sopu",yes,bigbasket:5522,500
+P1161,dishwash bar,"Dishwash Bar - Round, Touch & Shine",Exo,300 g,43,household,"vim bar, bartan sabun, pathre sopu",yes,bigbasket:5522,300
+P1162,dishwash liquid,Dishwash Liquid - Lime,Pril,500 ml,94,household,"vim liquid, dish soap",yes,bigbasket:26791,500
+P1163,dishwash liquid,Dishwash Liquid - Lime,Pril,250 ml,47,household,"vim liquid, dish soap",yes,bigbasket:26791,250
+P1164,dishwash liquid,Dishwash Liquid - Lime,Pril,750 ml,140,household,"vim liquid, dish soap",yes,bigbasket:26791,750
+P1165,dishwash liquid,Dishwash Liquid - Lime,Pril,2 l,359,household,"vim liquid, dish soap",yes,bigbasket:26791,2000
+P1166,dishwash liquid,Dishwash Liquid - Gel Lemon,Vim,500 ml,122,household,"vim liquid, dish soap",yes,bigbasket:1205,500
+P1167,dishwash liquid,Dishwash Liquid - Gel Lemon,Vim,250 ml,61,household,"vim liquid, dish soap",yes,bigbasket:1205,250
+P1168,dishwash liquid,Dishwash Liquid - Gel Lemon,Vim,750 ml,183,household,"vim liquid, dish soap",yes,bigbasket:1205,750
+P1169,dishwash liquid,Dishwash Liquid - Gel Lemon,Vim,2 l,469,household,"vim liquid, dish soap",yes,bigbasket:1205,2000
+P1170,dishwash liquid,Dishwash Liquid - Sweet Orange & Lemon,PureCult,500 ml,129,household,"vim liquid, dish soap",yes,bigbasket:20883,500
+P1171,dishwash liquid,Dishwash Liquid - Sweet Orange & Lemon,PureCult,250 ml,64,household,"vim liquid, dish soap",yes,bigbasket:20883,250
+P1172,dishwash liquid,Dishwash Liquid - Sweet Orange & Lemon,PureCult,750 ml,193,household,"vim liquid, dish soap",yes,bigbasket:20883,750
+P1173,dishwash liquid,Dishwash Liquid - Sweet Orange & Lemon,PureCult,2 l,494,household,"vim liquid, dish soap",yes,bigbasket:20883,2000
+P1174,detergent powder,Anti-Germ Matic Detergent Washing Powder,Ariel,1 kg,120,household,"surf, washing powder, sabun pudi",yes,bigbasket:22409,1000
+P1175,detergent powder,Anti-Germ Matic Detergent Washing Powder,Ariel,500 g,60,household,"surf, washing powder, sabun pudi",yes,bigbasket:22409,500
+P1176,detergent powder,Anti-Germ Matic Detergent Washing Powder,Ariel,2 kg,230,household,"surf, washing powder, sabun pudi",yes,bigbasket:22409,2000
+P1177,detergent powder,Anti-Germ Matic Detergent Washing Powder,Ariel,4 kg,461,household,"surf, washing powder, sabun pudi",yes,bigbasket:22409,4000
+P1178,detergent powder,Ultra Anti-Germ Detergent Washing Powder,Tide,1 kg,138,household,"surf, washing powder, sabun pudi",yes,bigbasket:21806,1000
+P1179,detergent powder,Ultra Anti-Germ Detergent Washing Powder,Tide,500 g,69,household,"surf, washing powder, sabun pudi",yes,bigbasket:21806,500
+P1180,detergent powder,Ultra Anti-Germ Detergent Washing Powder,Tide,2 kg,265,household,"surf, washing powder, sabun pudi",yes,bigbasket:21806,2000
+P1181,detergent powder,Ultra Anti-Germ Detergent Washing Powder,Tide,4 kg,530,household,"surf, washing powder, sabun pudi",yes,bigbasket:21806,4000
+P1182,detergent powder,Easy Wash Detergent Powder,Surf Excel,1 kg,128,household,"surf, washing powder, sabun pudi",yes,bigbasket:20468,1000
+P1183,detergent powder,Easy Wash Detergent Powder,Surf Excel,500 g,64,household,"surf, washing powder, sabun pudi",yes,bigbasket:20468,500
+P1184,detergent powder,Easy Wash Detergent Powder,Surf Excel,2 kg,247,household,"surf, washing powder, sabun pudi",yes,bigbasket:20468,2000
+P1185,detergent powder,Easy Wash Detergent Powder,Surf Excel,4 kg,493,household,"surf, washing powder, sabun pudi",yes,bigbasket:20468,4000
+P1186,floor cleaner,Disinfectant Surface & Floor Cleaner Liquid - Lavender,Lizol,1 l,174,household,"lizol, phenyl, floor liquid",yes,bigbasket:26955,1000
+P1187,floor cleaner,Disinfectant Surface & Floor Cleaner Liquid - Lavender,Lizol,500 ml,87,household,"lizol, phenyl, floor liquid",yes,bigbasket:26955,500
+P1188,floor cleaner,Disinfectant Surface & Floor Cleaner Liquid - Lavender,Lizol,2 l,334,household,"lizol, phenyl, floor liquid",yes,bigbasket:26955,2000
+P1189,floor cleaner,Floor Cleaner,Domex,1 l,238,household,"lizol, phenyl, floor liquid",yes,bigbasket:7926,1000
+P1190,floor cleaner,Floor Cleaner,Domex,500 ml,119,household,"lizol, phenyl, floor liquid",yes,bigbasket:7926,500
+P1191,floor cleaner,Floor Cleaner,Domex,2 l,457,household,"lizol, phenyl, floor liquid",yes,bigbasket:7926,2000
+P1192,floor cleaner,Floor Cleaner,PureCult,1 l,186,household,"lizol, phenyl, floor liquid",no,bigbasket:26430,1000
+P1193,floor cleaner,Floor Cleaner,PureCult,500 ml,93,household,"lizol, phenyl, floor liquid",no,bigbasket:26430,500
+P1194,floor cleaner,Floor Cleaner,PureCult,2 l,357,household,"lizol, phenyl, floor liquid",no,bigbasket:26430,2000
+P1195,toilet cleaner,Power Plus Disinfectant Toilet Cleaner,Harpic,500 ml,94,household,"harpic, toilet liquid",yes,bigbasket:11946,500
+P1196,toilet cleaner,Power Plus Disinfectant Toilet Cleaner,Harpic,1 l,189,household,"harpic, toilet liquid",yes,bigbasket:11946,1000
+P1197,toilet cleaner,Toilet Cleaner Expert - Original,Domex,500 ml,96,household,"harpic, toilet liquid",yes,bigbasket:20945,500
+P1198,toilet cleaner,Toilet Cleaner Expert - Original,Domex,1 l,193,household,"harpic, toilet liquid",yes,bigbasket:20945,1000
+P1199,toilet cleaner,Toilet Cleaner,Hi-clean,500 ml,94,household,"harpic, toilet liquid",yes,bigbasket:25897,500
+P1200,toilet cleaner,Toilet Cleaner,Hi-clean,1 l,187,household,"harpic, toilet liquid",yes,bigbasket:25897,1000
+P1201,garbage bags,"Home Mate Garbage Bag - Blue, Oxo-Bio-Degradable Roll, 36X48, 50 Micron",Home Mate,30 pc,102,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:12938,
+P1202,garbage bags,"Home Mate Garbage Bag - Blue, Oxo-Bio-Degradable Roll, 36X48, 50 Micron",Home Mate,15 pc,51,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:12938,
+P1203,garbage bags,"Home Mate Garbage Bag - Blue, Oxo-Bio-Degradable Roll, 36X48, 50 Micron",Home Mate,60 pc,203,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:12938,
+P1204,garbage bags,Oxo -Bio-Degradable Garbage Bag - Xtra Large,Pearl Luxury,30 pc,105,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:8498,
+P1205,garbage bags,Oxo -Bio-Degradable Garbage Bag - Xtra Large,Pearl Luxury,15 pc,53,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:8498,
+P1206,garbage bags,Oxo -Bio-Degradable Garbage Bag - Xtra Large,Pearl Luxury,60 pc,211,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:8498,
+P1207,garbage bags,Compostable Garbage bag-Medium Green,BB Home,30 pc,105,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:16748,
+P1208,garbage bags,Compostable Garbage bag-Medium Green,BB Home,15 pc,53,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:16748,
+P1209,garbage bags,Compostable Garbage bag-Medium Green,BB Home,60 pc,211,household,"dustbin bags, dustbin cover, kasa cover",yes,bigbasket:16748,
+P1210,scrub pad,Scrub Sponge - Large,Scotch brite,3 pc,70,household,"scrubber, bartan scrubber, steel wool, scotch brite, paatre tikkuva",yes,bigbasket:13394,
+P1211,scrub pad,Safal Steel Scrubber,Exo,3 pc,67,household,"scrubber, bartan scrubber, steel wool, scotch brite, paatre tikkuva",yes,bigbasket:6882,
+P1212,scrub pad,Scrub Pad - Medium,Scrubit,3 pc,64,household,"scrubber, bartan scrubber, steel wool, scotch brite, paatre tikkuva",yes,bigbasket:5870,
+P1213,kitchen towel,Calorie Absorber Kitchen Towel - 3 Ply,Selpak,2 pc,138,household,"kitchen roll, paper towel, tissue roll",yes,bigbasket:2686,
+P1214,kitchen towel,Kitchen Towel,Paseo,2 pc,140,household,"kitchen roll, paper towel, tissue roll",yes,bigbasket:5273,
+P1215,kitchen towel,Kitchen Towels - 2 Ply,Origami,2 pc,120,household,"kitchen roll, paper towel, tissue roll",yes,bigbasket:20379,
+P1216,butter paper,Eco Bake Cooking & Parchment Paper,Oddy,1 pc,166,household,"baking paper, parchment paper",yes,bigbasket:16898,
+P1217,aluminium foil,Aluminium Foil - 18 Microns,BB Home,1 pc,145,household,"foil, silver foil, foil paper",yes,bigbasket:8198,
+P1218,aluminium foil,Freshwrapp - Standard Aluminium Foil,Hindalco,1 pc,142,household,"foil, silver foil, foil paper",yes,bigbasket:7403,
+P1219,aluminium foil,Silver Aluminium Foil 14 Micron,Ezee Alka,1 pc,120,household,"foil, silver foil, foil paper",no,bigbasket:3029,
+P1220,ziplock bags,Zipper Storage - Gallon,Glad,1 pc,230,household,"zip lock, zipper bags, ziploc, freezer bags",yes,bigbasket:27304,
+P1221,ziplock bags,Greener - Sandwich Bag,Multix,1 pc,180,household,"zip lock, zipper bags, ziploc, freezer bags",yes,bigbasket:3161,
+P1222,fabric conditioner,Perfume Deluxe - Glamour Fabric Conditioner,Comfort,860 ml,203,household,"comfort, fabric softener, softener",yes,bigbasket:19715,860
+P1223,fabric conditioner,Perfume Deluxe - Glamour Fabric Conditioner,Comfort,430 ml,102,household,"comfort, fabric softener, softener",yes,bigbasket:19715,430
+P1224,fabric conditioner,Perfume Deluxe - Glamour Fabric Conditioner,Comfort,2 l,454,household,"comfort, fabric softener, softener",yes,bigbasket:19715,2000
+P1225,fabric conditioner,2X French Perfume Fabric Conditioner Refill Pack,Softouch,860 ml,212,household,"comfort, fabric softener, softener",yes,bigbasket:20419,860
+P1226,fabric conditioner,2X French Perfume Fabric Conditioner Refill Pack,Softouch,430 ml,106,household,"comfort, fabric softener, softener",yes,bigbasket:20419,430
+P1227,fabric conditioner,2X French Perfume Fabric Conditioner Refill Pack,Softouch,2 l,474,household,"comfort, fabric softener, softener",yes,bigbasket:20419,2000
+P1228,fabric conditioner,After-Wash Fabric Conditioner - Cool Blossom,Mugi Fresh,860 ml,228,household,"comfort, fabric softener, softener",yes,bigbasket:15389,860
+P1229,fabric conditioner,After-Wash Fabric Conditioner - Cool Blossom,Mugi Fresh,430 ml,114,household,"comfort, fabric softener, softener",yes,bigbasket:15389,430
+P1230,fabric conditioner,After-Wash Fabric Conditioner - Cool Blossom,Mugi Fresh,2 l,509,household,"comfort, fabric softener, softener",yes,bigbasket:15389,2000
+P1231,air freshener,"Spray - Premium Air Freshener, Alive",Aer,1 pc,156,household,"room freshener, room spray, odonil",yes,bigbasket:3242,
+P1232,air freshener,Zipper Soulful Jasmine,Odonil,1 pc,180,household,"room freshener, room spray, odonil",yes,bigbasket:8188,
+P1233,air freshener,Air Effects Air Freshener - Sandalwood,Ambi pur,1 pc,165,household,"room freshener, room spray, odonil",yes,bigbasket:4577,
+P1234,mosquito vaporiser refill,Sattva Refill,All Out,1 pc,70,household,"good knight refill, all out refill, liquidator, mosquito liquid, machine refill",yes,bigbasket:19778,
+P1235,mosquito vaporiser refill,Gold Flash - Mosquito Repellent Refill,Good knight,1 pc,93,household,"good knight refill, all out refill, liquidator, mosquito liquid, machine refill",yes,bigbasket:15979,
+P1236,mosquito vaporiser refill,Insta Mosquito Repellent Liquid Refill,Mortein,1 pc,94,household,"good knight refill, all out refill, liquidator, mosquito liquid, machine refill",yes,bigbasket:22452,
+P1237,mosquito coil,Mosquito Repellent Coil,Good knight,10 pc,36,household,"machar coil, soll coil, mosquito batti",yes,manual,
+P1238,mosquito coil,Mosquito Coil - Jumbo,Mortein,10 pc,46,household,"machar coil, soll coil, mosquito batti",yes,manual,
+P1239,cockroach gel,Anti Roach Gel,HIT,1 pc,103,household,"roach gel, cockroach killer gel, jirale gel",yes,manual,
+P1240,cockroach gel,Cockroach Killer Gel - Herbal,RED LINE,1 pc,125,household,"roach gel, cockroach killer gel, jirale gel",yes,bigbasket:15153,
+P1241,cockroach gel,Fipronil Gel - For Cockroaches,Krazy Lines,1 pc,121,household,"roach gel, cockroach killer gel, jirale gel",no,bigbasket:2515,
+P1242,cockroach chalk,Insecticidal Chalk,Lakshman Rekha,1 pc,29,household,"lakshman rekha, chalk, jirale chalk",yes,manual,
+P1243,cockroach chalk,Chalk Strong - For Cockroaches,Krazy Lines,1 pc,27,household,"lakshman rekha, chalk, jirale chalk",yes,bigbasket:14802,
+P1244,cockroach chalk,Chalk Cockroach Killer,HIT,1 pc,26,household,"lakshman rekha, chalk, jirale chalk",yes,bigbasket:7481,
+P1245,tissues,Lotioned Perfumed Pocket Hanky Tissue,Selpak,1 pc,121,household,"tissue paper, napkins, facial tissue, tissue box",yes,bigbasket:18312,
+P1246,tissues,"Facial Tissue - 2 Ply, Soft Pack",Paseo,1 pc,102,household,"tissue paper, napkins, facial tissue, tissue box",yes,bigbasket:21327,
+P1247,tissues,So Soft 2 Ply Face Tissue Box,Origami,1 pc,123,household,"tissue paper, napkins, facial tissue, tissue box",yes,bigbasket:278,
+P1248,batteries,Alkaline Battery AAA-1B6,Panasonic,4 pc,108,household,"cell, pencil cell, AA battery, AAA battery",yes,bigbasket:26145,
+P1249,batteries,Ultra Alkaline Battery AA,Duracell,4 pc,119,household,"cell, pencil cell, AA battery, AAA battery",yes,bigbasket:19880,
+P1250,batteries,Carbon Zinc Battery Red AA 1015,Eveready,4 pc,133,household,"cell, pencil cell, AA battery, AAA battery",yes,bigbasket:23856,
+P1251,matchbox,Safety Matches - Pack of 10,Ship,10 pc,21,household,"match box, maachis, benki potna, kaddi potna, theepetti",yes,manual,
+P1252,matchbox,Safety Matches - Pack of 10,Homelites,10 pc,17,household,"match box, maachis, benki potna, kaddi potna, theepetti",yes,manual,
+P1253,cashews,Organic Cashew/Godambis,Organic Tattva,250 g,343,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:14826,250
+P1254,cashews,Organic Cashew/Godambis,Organic Tattva,100 g,137,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:14826,100
+P1255,cashews,Organic Cashew/Godambis,Organic Tattva,500 g,687,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:14826,500
+P1256,cashews,Organic Cashew/Godambis,Organic Tattva,1 kg,1373,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:14826,1000
+P1257,cashews,Cashews,Super Saver,250 g,202,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:23601,250
+P1258,cashews,Cashews,Super Saver,100 g,81,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:23601,100
+P1259,cashews,Cashews,Super Saver,500 g,405,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:23601,500
+P1260,cashews,Cashews,Super Saver,1 kg,810,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:23601,1000
+P1261,cashews,Organic - Cashew/Godambi Whole Extra Bold,bb Royal,250 g,378,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:16260,250
+P1262,cashews,Organic - Cashew/Godambi Whole Extra Bold,bb Royal,100 g,151,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:16260,100
+P1263,cashews,Organic - Cashew/Godambi Whole Extra Bold,bb Royal,500 g,756,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:16260,500
+P1264,cashews,Organic - Cashew/Godambi Whole Extra Bold,bb Royal,1 kg,1512,dry fruits & seeds,"kaju, godambi, mundiri",yes,bigbasket:16260,1000
+P1265,almonds,Organic - Almond,Turn Organic,250 g,333,dry fruits & seeds,"badam, baadami",yes,bigbasket:3452,250
+P1266,almonds,Organic - Almond,Turn Organic,100 g,133,dry fruits & seeds,"badam, baadami",yes,bigbasket:3452,100
+P1267,almonds,Organic - Almond,Turn Organic,500 g,666,dry fruits & seeds,"badam, baadami",yes,bigbasket:3452,500
+P1268,almonds,Organic - Almond,Turn Organic,1 kg,1333,dry fruits & seeds,"badam, baadami",yes,bigbasket:3452,1000
+P1269,almonds,Fields Of Gold Organic Almonds,PRISTINE,250 g,295,dry fruits & seeds,"badam, baadami",yes,bigbasket:24190,250
+P1270,almonds,Fields Of Gold Organic Almonds,PRISTINE,100 g,118,dry fruits & seeds,"badam, baadami",yes,bigbasket:24190,100
+P1271,almonds,Fields Of Gold Organic Almonds,PRISTINE,500 g,589,dry fruits & seeds,"badam, baadami",yes,bigbasket:24190,500
+P1272,almonds,Fields Of Gold Organic Almonds,PRISTINE,1 kg,1178,dry fruits & seeds,"badam, baadami",yes,bigbasket:24190,1000
+P1273,almonds,Naturals - Almonds,24 Mantra,250 g,225,dry fruits & seeds,"badam, baadami",no,bigbasket:1621,250
+P1274,almonds,Naturals - Almonds,24 Mantra,100 g,90,dry fruits & seeds,"badam, baadami",no,bigbasket:1621,100
+P1275,almonds,Naturals - Almonds,24 Mantra,500 g,450,dry fruits & seeds,"badam, baadami",no,bigbasket:1621,500
+P1276,almonds,Naturals - Almonds,24 Mantra,1 kg,901,dry fruits & seeds,"badam, baadami",no,bigbasket:1621,1000
+P1277,raisins,Organic - Raisins/Ona Drakshi,Turn Organic,250 g,153,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:15567,250
+P1278,raisins,Organic - Raisins/Ona Drakshi,Turn Organic,100 g,61,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:15567,100
+P1279,raisins,Organic - Raisins/Ona Drakshi,Turn Organic,500 g,305,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:15567,500
+P1280,raisins,Organic - Raisins/Ona Drakshi,Turn Organic,1 kg,610,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:15567,1000
+P1281,raisins,Organic Raisins,MeraKisan,250 g,151,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:21286,250
+P1282,raisins,Organic Raisins,MeraKisan,100 g,60,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:21286,100
+P1283,raisins,Organic Raisins,MeraKisan,500 g,302,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:21286,500
+P1284,raisins,Organic Raisins,MeraKisan,1 kg,605,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:21286,1000
+P1285,raisins,Raisins/Ona Drakshi - Indian,bb Popular,250 g,121,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:17475,250
+P1286,raisins,Raisins/Ona Drakshi - Indian,bb Popular,100 g,48,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:17475,100
+P1287,raisins,Raisins/Ona Drakshi - Indian,bb Popular,500 g,242,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:17475,500
+P1288,raisins,Raisins/Ona Drakshi - Indian,bb Popular,1 kg,484,dry fruits & seeds,"kishmish, ona drakshi, dry grapes",yes,bigbasket:17475,1000
+P1289,walnuts,Organic Walnut/Akrodu Kernels,bb Royal,250 g,454,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:9601,250
+P1290,walnuts,Organic Walnut/Akrodu Kernels,bb Royal,100 g,181,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:9601,100
+P1291,walnuts,Organic Walnut/Akrodu Kernels,bb Royal,500 g,907,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:9601,500
+P1292,walnuts,Organic Walnut/Akrodu Kernels,bb Royal,1 kg,1814,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:9601,1000
+P1293,walnuts,Walnut/Akrodus,Pro Nature,250 g,345,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:20206,250
+P1294,walnuts,Walnut/Akrodus,Pro Nature,100 g,138,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:20206,100
+P1295,walnuts,Walnut/Akrodus,Pro Nature,500 g,690,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:20206,500
+P1296,walnuts,Walnut/Akrodus,Pro Nature,1 kg,1380,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:20206,1000
+P1297,walnuts,Organic Walnut/Akrodus,Organic Tattva,250 g,361,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:25314,250
+P1298,walnuts,Organic Walnut/Akrodus,Organic Tattva,100 g,144,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:25314,100
+P1299,walnuts,Organic Walnut/Akrodus,Organic Tattva,500 g,722,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:25314,500
+P1300,walnuts,Organic Walnut/Akrodus,Organic Tattva,1 kg,1445,dry fruits & seeds,"akhrot, akrodu",yes,bigbasket:25314,1000
+P1301,pistachios,Pista - Roasted & Salted,Grocery Farm,250 g,309,dry fruits & seeds,pista,yes,bigbasket:7104,250
+P1302,pistachios,Pista - Roasted & Salted,Grocery Farm,100 g,124,dry fruits & seeds,pista,yes,bigbasket:7104,100
+P1303,pistachios,Pista - Roasted & Salted,Grocery Farm,500 g,618,dry fruits & seeds,pista,yes,bigbasket:7104,500
+P1304,pistachios,Pista - Roasted & Salted,Grocery Farm,1 kg,1235,dry fruits & seeds,pista,yes,bigbasket:7104,1000
+P1305,pistachios,Pistachios - Roasted & Salted,Delicious,250 g,335,dry fruits & seeds,pista,yes,bigbasket:26616,250
+P1306,pistachios,Pistachios - Roasted & Salted,Delicious,100 g,134,dry fruits & seeds,pista,yes,bigbasket:26616,100
+P1307,pistachios,Pistachios - Roasted & Salted,Delicious,500 g,670,dry fruits & seeds,pista,yes,bigbasket:26616,500
+P1308,pistachios,Pistachios - Roasted & Salted,Delicious,1 kg,1339,dry fruits & seeds,pista,yes,bigbasket:26616,1000
+P1309,pistachios,"Pista - Irani, Roasted & Salted",bb Royal,250 g,358,dry fruits & seeds,pista,yes,bigbasket:3222,250
+P1310,pistachios,"Pista - Irani, Roasted & Salted",bb Royal,100 g,143,dry fruits & seeds,pista,yes,bigbasket:3222,100
+P1311,pistachios,"Pista - Irani, Roasted & Salted",bb Royal,500 g,715,dry fruits & seeds,pista,yes,bigbasket:3222,500
+P1312,pistachios,"Pista - Irani, Roasted & Salted",bb Royal,1 kg,1430,dry fruits & seeds,pista,yes,bigbasket:3222,1000
+P1313,dates,Dates/Kharjura - Omani,bb Royal,250 g,111,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:16930,250
+P1314,dates,Dates/Kharjura - Omani,bb Royal,100 g,44,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:16930,100
+P1315,dates,Dates/Kharjura - Omani,bb Royal,500 g,222,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:16930,500
+P1316,dates,Dates/Kharjura - Omani,bb Royal,1 kg,444,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:16930,1000
+P1317,dates,Dates/Kharjura - Deseeded,Lion,250 g,110,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:143,250
+P1318,dates,Dates/Kharjura - Deseeded,Lion,100 g,44,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:143,100
+P1319,dates,Dates/Kharjura - Deseeded,Lion,500 g,220,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:143,500
+P1320,dates,Dates/Kharjura - Deseeded,Lion,1 kg,440,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:143,1000
+P1321,dates,"Dates/Kharjura - Ek, Seeded",Falcon,250 g,91,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:14660,250
+P1322,dates,"Dates/Kharjura - Ek, Seeded",Falcon,100 g,36,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:14660,100
+P1323,dates,"Dates/Kharjura - Ek, Seeded",Falcon,500 g,182,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:14660,500
+P1324,dates,"Dates/Kharjura - Ek, Seeded",Falcon,1 kg,364,dry fruits & seeds,"khajur, kharjura, kharjoor",yes,bigbasket:14660,1000
+P1325,figs,Organic - Anjeer/Figs/Atti Hannu,bb Royal,250 g,407,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:6305,250
+P1326,figs,Organic - Anjeer/Figs/Atti Hannu,bb Royal,100 g,163,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:6305,100
+P1327,figs,Organic - Anjeer/Figs/Atti Hannu,bb Royal,500 g,815,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:6305,500
+P1328,figs,Organic - Anjeer/Figs/Atti Hannu,bb Royal,1 kg,1630,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:6305,1000
+P1329,figs,Anjeer/Figs/Atti Hannu,bb Popular,250 g,345,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:23807,250
+P1330,figs,Anjeer/Figs/Atti Hannu,bb Popular,100 g,138,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:23807,100
+P1331,figs,Anjeer/Figs/Atti Hannu,bb Popular,500 g,690,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:23807,500
+P1332,figs,Anjeer/Figs/Atti Hannu,bb Popular,1 kg,1380,dry fruits & seeds,"anjeer, anjura, atti hannu",yes,bigbasket:23807,1000
+P1333,makhana,Foxnuts/Makhana,Soulfit,100 g,122,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",yes,bigbasket:24462,100
+P1334,makhana,Foxnuts/Makhana,Soulfit,200 g,244,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",yes,bigbasket:24462,200
+P1335,makhana,Foxnuts/Makhana,Soulfit,500 g,610,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",yes,bigbasket:24462,500
+P1336,makhana,Phool Makhana,bb Popular,100 g,116,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",yes,bigbasket:17866,100
+P1337,makhana,Phool Makhana,bb Popular,200 g,232,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",yes,bigbasket:17866,200
+P1338,makhana,Phool Makhana,bb Popular,500 g,580,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",yes,bigbasket:17866,500
+P1339,makhana,Phool Makhana,bb Royal,100 g,91,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",no,bigbasket:24763,100
+P1340,makhana,Phool Makhana,bb Royal,200 g,182,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",no,bigbasket:24763,200
+P1341,makhana,Phool Makhana,bb Royal,500 g,455,dry fruits & seeds,"foxnuts, phool makhana, lotus seeds",no,bigbasket:24763,500
+P1342,pumpkin seeds,Roasted Pumpkin Seeds - Kaddoo Beej,Earthon,200 g,171,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:19578,200
+P1343,pumpkin seeds,Roasted Pumpkin Seeds - Kaddoo Beej,Earthon,100 g,86,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:19578,100
+P1344,pumpkin seeds,Roasted Pumpkin Seeds - Kaddoo Beej,Earthon,500 g,428,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:19578,500
+P1345,pumpkin seeds,Raw Pumpkin Seeds,Abbies,200 g,178,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:5420,200
+P1346,pumpkin seeds,Raw Pumpkin Seeds,Abbies,100 g,89,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:5420,100
+P1347,pumpkin seeds,Raw Pumpkin Seeds,Abbies,500 g,444,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:5420,500
+P1348,pumpkin seeds,Pumpkin Seeds - Roasted,Cornitos,200 g,182,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:24738,200
+P1349,pumpkin seeds,Pumpkin Seeds - Roasted,Cornitos,100 g,91,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:24738,100
+P1350,pumpkin seeds,Pumpkin Seeds - Roasted,Cornitos,500 g,456,dry fruits & seeds,"kaddu beej, kumbalakayi beeja",yes,bigbasket:24738,500
+P1351,sunflower seeds,Sunflower Seeds - Raw,Abbies,200 g,121,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:11948,200
+P1352,sunflower seeds,Sunflower Seeds - Raw,Abbies,100 g,61,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:11948,100
+P1353,sunflower seeds,Sunflower Seeds - Raw,Abbies,500 g,303,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:11948,500
+P1354,sunflower seeds,Premium Raw Sunflower Seeds  - No Shells,Happilo,200 g,143,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:16157,200
+P1355,sunflower seeds,Premium Raw Sunflower Seeds  - No Shells,Happilo,100 g,71,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:16157,100
+P1356,sunflower seeds,Premium Raw Sunflower Seeds  - No Shells,Happilo,500 g,357,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:16157,500
+P1357,sunflower seeds,Natives Sunflower Seeds/Suryakanti Bija,Himalayan Natives,200 g,118,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:9830,200
+P1358,sunflower seeds,Natives Sunflower Seeds/Suryakanti Bija,Himalayan Natives,100 g,59,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:9830,100
+P1359,sunflower seeds,Natives Sunflower Seeds/Suryakanti Bija,Himalayan Natives,500 g,294,dry fruits & seeds,"surajmukhi beej, suryakanti beeja",yes,bigbasket:9830,500
+P1360,chia seeds,Chia Seeds,Voila,200 g,134,dry fruits & seeds,chia beej,yes,bigbasket:17618,200
+P1361,chia seeds,Chia Seeds,Voila,100 g,67,dry fruits & seeds,chia beej,yes,bigbasket:17618,100
+P1362,chia seeds,Chia Seeds,Voila,500 g,336,dry fruits & seeds,chia beej,yes,bigbasket:17618,500
+P1363,chia seeds,Seeds - Chia,Delight Nuts,200 g,134,dry fruits & seeds,chia beej,yes,bigbasket:4646,200
+P1364,chia seeds,Seeds - Chia,Delight Nuts,100 g,67,dry fruits & seeds,chia beej,yes,bigbasket:4646,100
+P1365,chia seeds,Seeds - Chia,Delight Nuts,500 g,336,dry fruits & seeds,chia beej,yes,bigbasket:4646,500
+P1366,chia seeds,Chia Seeds - Dark,Dhatu Organics & Naturals,200 g,126,dry fruits & seeds,chia beej,yes,bigbasket:21608,200
+P1367,chia seeds,Chia Seeds - Dark,Dhatu Organics & Naturals,100 g,63,dry fruits & seeds,chia beej,yes,bigbasket:21608,100
+P1368,chia seeds,Chia Seeds - Dark,Dhatu Organics & Naturals,500 g,315,dry fruits & seeds,chia beej,yes,bigbasket:21608,500
+P1369,melon seeds,Certified Organic - Watermelon Seeds/Kallangadi Bija,Nourish You,200 g,260,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:25928,200
+P1370,melon seeds,Certified Organic - Watermelon Seeds/Kallangadi Bija,Nourish You,100 g,130,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:25928,100
+P1371,melon seeds,Certified Organic - Watermelon Seeds/Kallangadi Bija,Nourish You,500 g,650,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:25928,500
+P1372,melon seeds,Roasted Watermelon Seeds,True Elements,200 g,155,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:24578,200
+P1373,melon seeds,Roasted Watermelon Seeds,True Elements,100 g,78,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:24578,100
+P1374,melon seeds,Roasted Watermelon Seeds,True Elements,500 g,388,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:24578,500
+P1375,melon seeds,Watermelon Seeds/Kallangadi Bija,bb Royal,200 g,170,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:11467,200
+P1376,melon seeds,Watermelon Seeds/Kallangadi Bija,bb Royal,100 g,85,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:11467,100
+P1377,melon seeds,Watermelon Seeds/Kallangadi Bija,bb Royal,500 g,424,dry fruits & seeds,"magaz, magaj, char magaz, watermelon seeds, kallangadi beeja",yes,bigbasket:11467,500
+P1378,flaxseeds,Flax Seeds,Mantra,200 g,71,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:23849,200
+P1379,flaxseeds,Flax Seeds,Mantra,100 g,35,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:23849,100
+P1380,flaxseeds,Flax Seeds,Mantra,500 g,177,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:23849,500
+P1381,flaxseeds,Raw Flax Seeds,Abbies,200 g,65,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:4425,200
+P1382,flaxseeds,Raw Flax Seeds,Abbies,100 g,32,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:4425,100
+P1383,flaxseeds,Raw Flax Seeds,Abbies,500 g,162,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:4425,500
+P1384,flaxseeds,Roasted Flax Seeds,True Elements,200 g,58,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:25295,200
+P1385,flaxseeds,Roasted Flax Seeds,True Elements,100 g,29,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:25295,100
+P1386,flaxseeds,Roasted Flax Seeds,True Elements,500 g,146,dry fruits & seeds,"alsi, agase, agase beeja, linseed, flax seeds",yes,bigbasket:25295,500
+P1387,sabja,Fields of Gold - Basil Seeds,PRISTINE,100 g,45,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",yes,bigbasket:24431,100
+P1388,sabja,Fields of Gold - Basil Seeds,PRISTINE,200 g,90,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",yes,bigbasket:24431,200
+P1389,sabja,Fields of Gold - Basil Seeds,PRISTINE,500 g,225,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",yes,bigbasket:24431,500
+P1390,sabja,Basil Seeds - Premium,NUTRIWISH,100 g,60,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",yes,bigbasket:18442,100
+P1391,sabja,Basil Seeds - Premium,NUTRIWISH,200 g,121,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",yes,bigbasket:18442,200
+P1392,sabja,Basil Seeds - Premium,NUTRIWISH,500 g,302,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",yes,bigbasket:18442,500
+P1393,sabja,Natives Basil Seeds,Himalayan Natives,100 g,57,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",no,bigbasket:3809,100
+P1394,sabja,Natives Basil Seeds,Himalayan Natives,200 g,115,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",no,bigbasket:3809,200
+P1395,sabja,Natives Basil Seeds,Himalayan Natives,500 g,288,dry fruits & seeds,"basil seeds, tukmaria, sabja beeja, falooda seeds",no,bigbasket:3809,500
+P1396,dry apricots,Apricots/Jardalu,Flyberry,200 g,190,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:6350,200
+P1397,dry apricots,Apricots/Jardalu,Flyberry,100 g,95,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:6350,100
+P1398,dry apricots,Apricots/Jardalu,Flyberry,500 g,475,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:6350,500
+P1399,dry apricots,Apricot,SAPPHERO,200 g,216,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:21069,200
+P1400,dry apricots,Apricot,SAPPHERO,100 g,108,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:21069,100
+P1401,dry apricots,Apricot,SAPPHERO,500 g,540,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:21069,500
+P1402,dry apricots,Apricots,The Nibble Box,200 g,230,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:8352,200
+P1403,dry apricots,Apricots,The Nibble Box,100 g,115,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:8352,100
+P1404,dry apricots,Apricots,The Nibble Box,500 g,575,dry fruits & seeds,"khubani, jardalu, apricots",yes,bigbasket:8352,500
+P1405,chicken,"Chicken - Curry Cut, Skinless",Fresho,500 g,150,"eggs, meat & fish","koli, murgi, chicken",yes,manual,500
+P1406,chicken,"Chicken - Curry Cut, Skinless",Fresho,250 g,75,"eggs, meat & fish","koli, murgi, chicken",yes,manual,250
+P1407,chicken,"Chicken - Curry Cut, Skinless",Fresho,1 kg,299,"eggs, meat & fish","koli, murgi, chicken",yes,manual,1000
+P1408,chicken,"Chicken - Breast, Boneless",Fresho,500 g,124,"eggs, meat & fish","koli, murgi, chicken",yes,manual,500
+P1409,chicken,"Chicken - Breast, Boneless",Fresho,250 g,62,"eggs, meat & fish","koli, murgi, chicken",yes,manual,250
+P1410,chicken,"Chicken - Breast, Boneless",Fresho,1 kg,247,"eggs, meat & fish","koli, murgi, chicken",yes,manual,1000
+P1411,chicken,"Chicken - Whole, Skinless",Fresho,500 g,112,"eggs, meat & fish","koli, murgi, chicken",yes,manual,500
+P1412,chicken,"Chicken - Whole, Skinless",Fresho,250 g,56,"eggs, meat & fish","koli, murgi, chicken",yes,manual,250
+P1413,chicken,"Chicken - Whole, Skinless",Fresho,1 kg,224,"eggs, meat & fish","koli, murgi, chicken",yes,manual,1000

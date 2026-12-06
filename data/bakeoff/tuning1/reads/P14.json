@@ -1,0 +1,59 @@
+{
+ "text": "<table>\n  <tbody>\n    <tr>\n      <td>Tissue paper - 2 box</td>\n    </tr>\n    <tr>\n      <td>Aluminium foil.</td>\n    </tr>\n    <tr>\n      <td>Haalu Mosaru → 1 pack each.</td>\n    </tr>\n    <tr>\n      <td>Enne Olive oil.</td>\n    </tr>\n    <tr>\n      <td>Mint leaves / pudina</td>\n    </tr>\n    <tr>\n      <td>Yogurt - greek - 2</td>\n    </tr>\n    <tr>\n      <td>Sweet lassi - 200 ml</td>\n    </tr>\n    <tr>\n      <td>Besan ka atta - 1kg.</td>\n    </tr>\n  </tbody>\n</table>",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a24bd1-a666-761c-908e-fbbcf6907e2c",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P14.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 2160,
+      "image_height": 3840,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "<table>\n  <tbody>\n    <tr>\n      <td>Tissue paper - 2 box</td>\n    </tr>\n    <tr>\n      <td>Aluminium foil.</td>\n    </tr>\n    <tr>\n      <td>Haalu Mosaru → 1 pack each.</td>\n    </tr>\n    <tr>\n      <td>Enne Olive oil.</td>\n    </tr>\n    <tr>\n      <td>Mint leaves / pudina</td>\n    </tr>\n    <tr>\n      <td>Yogurt - greek - 2</td>\n    </tr>\n    <tr>\n      <td>Sweet lassi - 200 ml</td>\n    </tr>\n    <tr>\n      <td>Besan ka atta - 1kg.</td>\n    </tr>\n  </tbody>\n</table>",
+        "layout_tag": "table",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 2,
+         "y1": 84,
+         "x2": 2160,
+         "y2": 3310
+        },
+        "bbox_norm": [
+         0.000925925925925926,
+         0.021875,
+         1,
+         0.8619791666666666
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 2.85,
+ "retries": 0,
+ "cost_inr": 0.5
+}

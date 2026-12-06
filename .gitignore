@@ -1,0 +1,12 @@
+# Secrets: API keys live only on this Mac
+.env
+.env.*
+
+# Third-party dataset (Kaggle "BigBasket Entire Product List"); download it into data/raw/ to rebuild the catalog
+data/raw/
+
+# Local clutter
+.DS_Store
+__pycache__/
+*.pyc
+.claude/settings.local.json

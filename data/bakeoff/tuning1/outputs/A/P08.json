@@ -1,0 +1,519 @@
+{
+ "variant": "A",
+ "list_id": "P08",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "① Sourdough bread\n② A2 Milk - 1 litre\n③ Greek yogurt - 2\n④ Avocado - 2\n⑤ Cheri tomato - 1 box\n⑥ Mirch -\n⑦ Pasta\n⑧ Mozzarella (fresh)\n⑨ Brocolli\n⑩ oats\n⑪ Pudina\n⑫ Lal Gajer",
+ "lines": [
+  {
+   "original": "① Sourdough bread",
+   "product": "① Sourdough bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "② A2 Milk - 1 litre",
+   "product": "② A2 Milk",
+   "quantity": 1.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "③ Greek yogurt - 2",
+   "product": "③ Greek yogurt",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "④ Avocado - 2",
+   "product": "④ Avocado",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑤ Cheri tomato - 1 box",
+   "product": "⑤ Cheri tomato",
+   "quantity": 1.0,
+   "unit": "box",
+   "unsure": false
+  },
+  {
+   "original": "⑥ Mirch -",
+   "product": "⑥ Mirch",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑦ Pasta",
+   "product": "⑦ Pasta",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑧ Mozzarella (fresh)",
+   "product": "⑧ Mozzarella fresh",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑨ Brocolli",
+   "product": "⑨ Brocolli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑩ oats",
+   "product": "⑩ oats",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑪ Pudina",
+   "product": "⑪ Pudina",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑫ Lal Gajer",
+   "product": "⑫ Lal Gajer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "① Sourdough bread",
+   "parsed": "① Sourdough bread",
+   "quantity": null,
+   "unit": null,
+   "match": "bread",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P441",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P442",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P443",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "800 g",
+     "count": 1,
+     "price_inr": 107,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: sourdough",
+   "line_no": 1
+  },
+  {
+   "original": "② A2 Milk - 1 litre",
+   "parsed": "② A2 Milk",
+   "quantity": 1.0,
+   "unit": "l",
+   "match": "milk",
+   "confidence": 0.9,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand; 1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 50,
+     "reason": "2 x 500 ml = 1 l"
+    },
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 52,
+     "reason": "you ordered this before (1x); 2 x 500 ml = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "③ Greek yogurt - 2",
+   "parsed": "③ Greek yogurt",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "pear",
+   "confidence": 0.39,
+   "runner_up": "brinjal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "④ Avocado - 2",
+   "parsed": "④ Avocado",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "avocado",
+   "confidence": 0.93,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1122",
+     "name": "Avocado",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 204,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1123",
+     "name": "Avocado",
+     "brand": "Fresho",
+     "pack_size": "2 pc",
+     "count": 2,
+     "price_inr": 408,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1124",
+     "name": "Avocado - Imported, Medium",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 274,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "⑤ Cheri tomato - 1 box",
+   "parsed": "⑤ Cheri tomato",
+   "quantity": 1.0,
+   "unit": "box",
+   "match": "tomato",
+   "confidence": 0.67,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x)"
+    },
+    {
+     "item_id": "P877",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P878",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: cheri",
+   "line_no": 5
+  },
+  {
+   "original": "⑥ Mirch -",
+   "parsed": "⑥ Mirch",
+   "quantity": null,
+   "unit": null,
+   "match": "green chilli",
+   "confidence": 0.73,
+   "runner_up": "chilli powder",
+   "picks": [
+    {
+     "item_id": "P897",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 10,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P898",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P899",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be chilli powder",
+   "line_no": 6
+  },
+  {
+   "original": "⑦ Pasta",
+   "parsed": "⑦ Pasta",
+   "quantity": null,
+   "unit": null,
+   "match": "pistachios",
+   "confidence": 0.47,
+   "runner_up": "bay leaves",
+   "picks": [
+    {
+     "item_id": "P1301",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 309,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1302",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 124,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1303",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 618,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be bay leaves",
+   "line_no": 7
+  },
+  {
+   "original": "⑧ Mozzarella (fresh)",
+   "parsed": "⑧ Mozzarella fresh",
+   "quantity": null,
+   "unit": null,
+   "match": "cream",
+   "confidence": 0.44,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "⑨ Brocolli",
+   "parsed": "⑨ Brocolli",
+   "quantity": null,
+   "unit": null,
+   "match": "broccoli",
+   "confidence": 0.55,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P956",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 125,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: brocolli",
+   "line_no": 9
+  },
+  {
+   "original": "⑩ oats",
+   "parsed": "⑩ oats",
+   "quantity": null,
+   "unit": null,
+   "match": "oats",
+   "confidence": 0.92,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P586",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 189,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P587",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P588",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "⑪ Pudina",
+   "parsed": "⑪ Pudina",
+   "quantity": null,
+   "unit": null,
+   "match": "mint",
+   "confidence": 0.93,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P941",
+     "name": "Mint Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 9,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P942",
+     "name": "Mint - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "⑫ Lal Gajer",
+   "parsed": "⑫ Lal Gajer",
+   "quantity": null,
+   "unit": null,
+   "match": "masoor dal",
+   "confidence": 0.41,
+   "runner_up": "ladies finger",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.87,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.62,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 3.49,
+ "cost_inr": 0.5
+}

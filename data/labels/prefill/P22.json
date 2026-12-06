@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "written": "Lime dishwash liquid - 500ml.",
+   "product_en": "Lime dishwash liquid",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "Washing powder - Surf excel.",
+   "product_en": "Washing powder (Surf Excel)",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Dettol",
+   "product_en": "Dettol",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Comfort conditioner - fabric",
+   "product_en": "Comfort fabric conditioner",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Scrubber",
+   "product_en": "Scrubber",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Harpic - 3l.",
+   "product_en": "Harpic",
+   "quantity": 3,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "kiwi - 1 box",
+   "product_en": "Kiwi",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false
+  },
+  {
+   "written": "charmuri",
+   "product_en": "Puffed rice (charmuri)",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "makhana",
+   "product_en": "Fox nuts (makhana)",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "mosquito coil - 1 piece.",
+   "product_en": "Mosquito coil",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  }
+ ],
+ "seconds": 7.9,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 534,
+  "totalTokenCount": 2560,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 534
+   }
+  ],
+  "thoughtsTokenCount": 574,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

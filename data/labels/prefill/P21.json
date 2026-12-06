@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "written": "Onions",
+   "product_en": "Onions",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Oats",
+   "product_en": "Oats",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Chicken",
+   "product_en": "Chicken",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Lemon Juice",
+   "product_en": "Lemon Juice",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Vinegar",
+   "product_en": "Vinegar",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Tomato Puree",
+   "product_en": "Tomato Puree",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Dessert",
+   "product_en": "Dessert",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Atta",
+   "product_en": "Wheat Flour",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "seconds": 4.6,
+ "usage": {
+  "promptTokenCount": 1432,
+  "candidatesTokenCount": 387,
+  "totalTokenCount": 2055,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1080
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 387
+   }
+  ],
+  "thoughtsTokenCount": 236,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

@@ -1,0 +1,134 @@
+{
+ "items": [
+  {
+   "written": "Rice 5 kg",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Wheat flour 2 kg",
+   "product_en": "wheat flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Sugar 1 kg",
+   "product_en": "sugar",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Milk 2 liters",
+   "product_en": "milk",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Curd 500 gram",
+   "product_en": "curd",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Toor dal 1 kg",
+   "product_en": "toor dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Onion 3 kg",
+   "product_en": "onion",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Potato 1.5 kg",
+   "product_en": "potato",
+   "quantity": 1.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Coconut 2",
+   "product_en": "coconut",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "Cooking oil 1 liter",
+   "product_en": "cooking oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "written": "Tea powder 250 grams",
+   "product_en": "tea powder",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Eggs 1 dozen",
+   "product_en": "eggs",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "Bananas 1 dozen",
+   "product_en": "bananas",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "written": "Coriander leaves 2 bunches",
+   "product_en": "coriander leaves",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "written": "Ghee 500 ml",
+   "product_en": "ghee",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.0,
+ "usage": {
+  "promptTokenCount": 1354,
+  "candidatesTokenCount": 564,
+  "totalTokenCount": 2309,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 414
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 940
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 564
+   }
+  ],
+  "thoughtsTokenCount": 391,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

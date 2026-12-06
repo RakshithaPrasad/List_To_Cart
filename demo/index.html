@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e5a4f">
+<title>thaili · groceries in minutes</title>
+<style>
+:root {
+  --ink: #14201e; --muted: #5d6b68; --line: #e3e8e6; --bg: #f5f6f4; --card: #fff;
+  --brand: #0e5a4f; --brand-2: #0a463d; --brand-soft: #e4f1ee;
+  --accent: #ff6a3d; --accent-soft: #fff0ea;
+  --warn: #b45309; --warn-soft: #fff6e0; --bad: #b42318; --bad-soft: #fdeceb; --ok: #157347; --ok-soft: #e7f5ec;
+  --r: 14px; --shadow: 0 1px 2px rgba(16,24,20,.06), 0 4px 16px rgba(16,24,20,.06);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Kannada", "Noto Sans Devanagari", sans-serif; color: var(--ink); background: var(--bg); }
+button { font: inherit; cursor: pointer; color: inherit; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.hidden { display: none !important; }
+
+/* header (mobile first) */
+header { position: sticky; top: 0; z-index: 20; background: var(--card); border-bottom: 1px solid var(--line); }
+.bar { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand cart" "find find"; gap: 10px 12px; padding: 10px 14px 12px; align-items: center; }
+.brandbox { grid-area: brand; display: flex; align-items: center; gap: 12px; min-width: 0; }
+.logo { font-weight: 800; font-size: 24px; letter-spacing: -1px; color: var(--brand); }
+.logo span { color: var(--accent); }
+.eta { line-height: 1.15; min-width: 0; }
+.eta b { font-size: 14px; display: block; }
+.eta select { border: 0; background: none; font: inherit; font-size: 12px; color: var(--muted); padding: 0; width: 100%; max-width: 260px; text-overflow: ellipsis; }
+.find { grid-area: find; display: flex; gap: 8px; position: relative; min-width: 0; }
+.search { flex: 1; min-width: 0; position: relative; display: flex; align-items: center; }
+.search svg { position: absolute; left: 12px; color: var(--muted); }
+.search input { width: 100%; padding: 11px 12px 11px 40px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); font: inherit; font-size: 15px; }
+.search input:focus { outline: 2px solid var(--brand); background: #fff; }
+.plus { flex: none; width: 46px; height: 44px; border-radius: 12px; border: 0; background: var(--accent); color: #fff; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(255,106,61,.35); transition: transform .15s; }
+.plus svg { width: 24px; height: 24px; stroke-width: 2.4; transition: transform .2s; }
+.plus.open svg { transform: rotate(45deg); }
+.menu { position: absolute; right: 0; top: calc(100% + 8px); width: min(320px, calc(100vw - 28px)); background: #fff; border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,.18); padding: 6px; z-index: 40; }
+.menu .t { font-size: 12px; color: var(--muted); padding: 8px 12px 4px; }
+.menu button { width: 100%; display: flex; gap: 12px; align-items: center; border: 0; background: none; padding: 10px 12px; border-radius: 12px; text-align: left; }
+.menu button:hover { background: var(--bg); }
+.menu .ic { width: 40px; height: 40px; border-radius: 11px; background: var(--brand-soft); color: var(--brand); display: grid; place-items: center; }
+.menu b { display: block; font-size: 14.5px; }
+.menu small { color: var(--muted); font-size: 12.5px; }
+.cart-btn { grid-area: cart; background: var(--brand); color: #fff; border: 0; border-radius: 12px; padding: 9px 12px; font-weight: 600; display: flex; gap: 8px; align-items: center; }
+.cart-btn small { display: none; font-weight: 400; opacity: .9; font-size: 12px; }
+
+/* layout */
+.wrap { max-width: 1280px; margin: 0 auto; padding: 12px 14px 96px; }
+.layout { display: block; }
+nav.cats { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }
+nav.cats::-webkit-scrollbar { display: none; }
+.cat { display: flex; flex-direction: column; align-items: center; gap: 5px; border: 0; background: none; padding: 4px 2px; width: 74px; flex: none; text-align: center; font-size: 11.5px; line-height: 1.2; color: var(--ink); }
+.cat .ic { width: 58px; height: 58px; border-radius: 16px; overflow: hidden; background: #fff; display: grid; place-items: center; color: var(--brand); box-shadow: var(--shadow); border: 2px solid transparent; }
+.cat .ic img { width: 100%; height: 100%; object-fit: cover; }
+.cat.on { font-weight: 700; color: var(--brand-2); }
+.cat.on .ic { border-color: var(--brand); }
+.cat .n { display: none; }
+h2.sec { font-size: 17px; margin: 6px 0 10px; display: flex; align-items: baseline; gap: 8px; }
+h2.sec small { color: var(--muted); font-weight: 400; font-size: 12.5px; }
+h2.sec button { margin-left: auto; border: 0; background: none; color: var(--brand); font-weight: 600; font-size: 13px; white-space: nowrap; }
+.section { margin-bottom: 22px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.row { display: grid; grid-auto-flow: column; grid-auto-columns: 150px; gap: 10px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+.empty { padding: 36px 20px; text-align: center; color: var(--muted); background: var(--card); border-radius: var(--r); }
+
+/* product card */
+.pc { background: var(--card); border-radius: var(--r); padding: 8px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 5px; position: relative; min-width: 0; }
+.ph { aspect-ratio: 1 / 0.82; border-radius: 10px; overflow: hidden; background: var(--bg); position: relative; }
+.ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph .ini { position: absolute; inset: 0; display: grid; place-items: center; font-size: 30px; font-weight: 800; color: var(--brand); background: var(--brand-soft); }
+.pc .tag { position: absolute; top: 12px; left: 12px; background: rgba(255,255,255,.94); border-radius: 6px; padding: 1px 6px; font-size: 11px; font-weight: 700; color: var(--brand); }
+.pc .brand { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pc .name { font-weight: 600; font-size: 13px; line-height: 1.3; min-height: 34px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pc select, .pc .size { font: inherit; font-size: 12px; border: 1px solid var(--line); border-radius: 8px; padding: 4px 6px; background: #fff; color: var(--ink); width: 100%; }
+.pc .size { color: var(--muted); }
+.pc .foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; gap: 6px; }
+.price { font-weight: 700; }
+.add { border: 1.5px solid var(--brand); color: var(--brand); background: var(--brand-soft); border-radius: 9px; padding: 5px 14px; font-weight: 700; }
+.step { display: inline-flex; align-items: center; background: var(--brand); color: #fff; border-radius: 9px; overflow: hidden; }
+.step button { background: none; border: 0; color: #fff; padding: 5px 10px; font-weight: 700; }
+.step span { min-width: 16px; text-align: center; font-weight: 700; }
+.oos .ph img { filter: grayscale(1); opacity: .55; }
+.oos-label { font-size: 12px; color: var(--bad); font-weight: 600; }
+
+/* sheets (bottom sheet on phones, dialog on desktop) */
+.overlay { position: fixed; inset: 0; background: rgba(10,20,18,.45); z-index: 50; display: flex; align-items: flex-end; justify-content: center; }
+.sheet { background: var(--card); border-radius: 20px 20px 0 0; width: 100%; max-height: 94vh; display: flex; flex-direction: column; box-shadow: 0 -10px 40px rgba(0,0,0,.2); padding-bottom: env(safe-area-inset-bottom); }
+.shead { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.shead h3 { margin: 0; font-size: 17px; }
+.shead .x { margin-left: auto; border: 0; background: var(--bg); border-radius: 50%; width: 32px; height: 32px; display: grid; place-items: center; }
+.sbody { padding: 16px 18px; overflow: auto; }
+.sfoot { padding: 12px 18px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+textarea { width: 100%; min-height: 190px; border: 1px solid var(--line); border-radius: 12px; padding: 12px; font: inherit; font-size: 15px; resize: vertical; }
+textarea:focus { outline: 2px solid var(--brand); }
+.hint { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+.link { border: 0; background: none; color: var(--brand); font-weight: 600; padding: 0; }
+.preview { text-align: center; }
+.preview img { max-width: 100%; max-height: 46vh; border-radius: 12px; border: 1px solid var(--line); }
+.preview audio { width: 100%; margin-top: 6px; }
+.filecard { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; text-align: left; }
+.filecard .ic { width: 44px; height: 44px; border-radius: 12px; background: var(--brand-soft); color: var(--brand); display: grid; place-items: center; }
+.mic { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 0 8px; }
+.mic-btn { width: 96px; height: 96px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; display: grid; place-items: center; box-shadow: 0 6px 20px rgba(255,106,61,.4); }
+.mic-btn svg { width: 38px; height: 38px; }
+.mic-btn.rec { background: var(--bad); animation: pulse 1.2s infinite; }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(180,35,24,.45); } 50% { box-shadow: 0 0 0 16px rgba(180,35,24,0); } }
+.timer { font-variant-numeric: tabular-nums; font-size: 22px; font-weight: 700; }
+.primary-btn { background: var(--brand); color: #fff; border: 0; border-radius: 12px; padding: 12px 20px; font-weight: 700; font-size: 15px; }
+.primary-btn.accent { background: var(--accent); }
+.ghost-btn { background: none; border: 1px solid var(--line); border-radius: 12px; padding: 11px 16px; font-weight: 600; }
+.err { background: var(--bad-soft); color: var(--bad); padding: 10px 12px; border-radius: 10px; margin-top: 12px; }
+.grow { flex: 1; }
+
+/* pipeline strip */
+.pipe { display: flex; gap: 5px; margin: 2px 0 6px; }
+.pipe div { flex: 1; text-align: center; font-size: 11.5px; font-weight: 600; padding: 8px 2px; border-radius: 10px; background: var(--bg); color: var(--muted); position: relative; }
+.pipe div small { display: block; font-weight: 400; font-size: 10.5px; }
+.pipe .active { background: var(--accent-soft); color: var(--accent); }
+.pipe .active::after { content: ""; position: absolute; left: 10%; right: 10%; bottom: 3px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--accent), transparent); background-size: 200% 100%; animation: slide 1.1s linear infinite; }
+@keyframes slide { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.pipe .done { background: var(--ok-soft); color: var(--ok); }
+
+/* review */
+.stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
+.chip { background: var(--bg); border-radius: 999px; padding: 3px 10px; font-size: 12px; color: var(--muted); }
+.chip b { color: var(--ink); }
+.chip.ok { background: var(--ok-soft); color: var(--ok); } .chip.warn { background: var(--warn-soft); color: var(--warn); } .chip.bad { background: var(--bad-soft); color: var(--bad); }
+details.read { background: var(--bg); border-radius: 12px; padding: 10px 14px; margin: 10px 0 6px; }
+details.read summary { cursor: pointer; font-weight: 600; }
+details.read ol { margin: 8px 0 0; padding-left: 22px; }
+.rgroup { margin-top: 16px; }
+.rgroup > h4 { margin: 0 0 8px; font-size: 15px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.rgroup > h4 small { font-weight: 400; color: var(--muted); }
+.ln { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; background: #fff; }
+.ln.check { border-color: #f2d49b; background: #fffdf6; }
+.ln.na { border-color: #f3c7c3; background: #fffafa; }
+.ln .orig { font-size: 16px; font-weight: 700; word-break: break-word; }
+.ln .parsed { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.ln .why { margin-top: 6px; font-size: 12.5px; padding: 4px 9px; border-radius: 8px; display: inline-block; }
+.ln.check .why { background: var(--warn-soft); color: var(--warn); }
+.ln.na .why { background: var(--bad-soft); color: var(--bad); }
+.conf { font-size: 11.5px; color: var(--muted); margin-top: 5px; }
+.picks { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); gap: 8px; overflow-x: auto; padding: 8px 0 4px; }
+.pick { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; text-align: left; display: flex; gap: 9px; align-items: flex-start; position: relative; }
+.pick:hover { border-color: #9cc6be; }
+.pick.on { border-color: var(--brand); background: var(--brand-soft); box-shadow: inset 0 0 0 1px var(--brand); }
+.pick .ph { width: 52px; height: 52px; aspect-ratio: auto; flex: none; border-radius: 9px; }
+.pick .ph .ini { font-size: 18px; }
+.pick .t { font-size: 12.5px; font-weight: 600; line-height: 1.25; }
+.pick .b { font-size: 11.5px; color: var(--muted); }
+.pick .p { font-size: 13px; font-weight: 700; margin-top: 2px; }
+.pick .rs { font-size: 11px; color: var(--brand); margin-top: 3px; line-height: 1.25; }
+.pick .top { position: absolute; top: -8px; right: 8px; background: var(--brand); color: #fff; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 6px; }
+.skip { border: 1.5px dashed var(--line); border-radius: 12px; background: #fff; color: var(--muted); font-size: 12.5px; min-width: 64px; }
+.skip.on { border-color: var(--muted); color: var(--ink); background: var(--bg); font-weight: 600; }
+.sfoot .sum b { font-size: 16px; }
+.sfoot .sum small { display: block; color: var(--warn); }
+
+/* cart drawer + mobile cart bar */
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(420px, 100%); background: var(--card); z-index: 60; box-shadow: -10px 0 40px rgba(0,0,0,.15); display: flex; flex-direction: column; transform: translateX(100%); transition: transform .22s ease; }
+.drawer.open { transform: none; }
+.ci { display: flex; gap: 10px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.ci .ph { width: 48px; height: 48px; aspect-ratio: auto; flex: none; }
+.ci .ph .ini { font-size: 16px; }
+.ci .t { flex: 1; font-size: 13px; min-width: 0; }
+.ci .t b { display: block; font-weight: 600; }
+.ci .t small { color: var(--muted); }
+.bill { background: var(--bg); border-radius: 12px; padding: 12px; margin-top: 14px; }
+.bill div { display: flex; justify-content: space-between; padding: 2px 0; }
+.bill .tot { font-weight: 700; font-size: 16px; border-top: 1px solid var(--line); margin-top: 6px; padding-top: 8px; }
+.cartbar { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 30; background: var(--brand); color: #fff; border: 0; border-radius: 14px; padding: 12px 16px; display: flex; align-items: center; gap: 10px; font-weight: 700; box-shadow: 0 8px 24px rgba(14,90,79,.35); }
+.cartbar small { display: block; font-weight: 400; opacity: .85; font-size: 12px; }
+.cartbar span.go { margin-left: auto; }
+.reopen { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(80px + env(safe-area-inset-bottom)); background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 11px 20px; font-weight: 700; z-index: 31; box-shadow: 0 6px 20px rgba(255,106,61,.4); white-space: nowrap; }
+.toast { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--ink); color: #fff; padding: 11px 18px; border-radius: 12px; z-index: 80; font-weight: 600; box-shadow: var(--shadow); white-space: nowrap; }
+footer { text-align: center; color: var(--muted); font-size: 12px; padding: 10px 0 0; }
+.credits li { margin-bottom: 6px; font-size: 12.5px; }
+.credits a { color: var(--brand); }
+
+/* desktop */
+@media (min-width: 900px) {
+  .bar { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "brand find cart"; gap: 20px; padding: 12px 20px; }
+  .cart-btn small { display: block; }
+  .cart-btn { flex-direction: row; text-align: left; }
+  .wrap { padding: 18px 20px 60px; }
+  .layout { display: grid; grid-template-columns: 220px 1fr; gap: 20px; }
+  nav.cats { position: sticky; top: 84px; align-self: start; flex-direction: column; gap: 2px; background: var(--card); border-radius: var(--r); padding: 8px; box-shadow: var(--shadow); max-height: calc(100vh - 104px); overflow: auto; }
+  .cat { flex-direction: row; width: 100%; padding: 6px 8px; border-radius: 10px; font-size: 13.5px; text-align: left; gap: 10px; }
+  .cat:hover { background: var(--bg); }
+  .cat.on { background: var(--brand-soft); }
+  .cat .ic { width: 36px; height: 36px; border-radius: 10px; box-shadow: none; border-width: 0; background: var(--bg); }
+  .cat .n { display: block; margin-left: auto; color: var(--muted); font-size: 12px; font-weight: 400; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(172px, 1fr)); gap: 12px; }
+  .row { grid-auto-columns: 172px; gap: 12px; }
+  .overlay { align-items: center; padding: 20px; }
+  .sheet { border-radius: 18px; width: min(600px, 100%); max-height: calc(100vh - 40px); }
+  .sheet.wide { width: min(1080px, 100%); }
+  .ln { grid-template-columns: 230px 1fr; gap: 14px; }
+  .picks { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr) 70px; padding: 0; overflow: visible; }
+  .cartbar { display: none; }
+  .reopen, .toast { bottom: 24px; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></symbol>
+</svg>
+
+<header>
+  <div class="bar">
+    <div class="brandbox">
+      <div class="logo">thaili<span>.</span></div>
+      <div class="eta"><b>Delivery in 12 min</b><select id="household" aria-label="Delivering to"></select></div>
+    </div>
+    <div class="find">
+      <label class="search"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search atta, dahi, haldi…" autocomplete="off" enterkeyhint="search"></label>
+      <button class="plus" id="plus" aria-label="Add a whole list" aria-haspopup="menu" title="Add a whole list"><svg class="i"><use href="#i-plus"/></svg></button>
+      <div class="menu hidden" id="menu" role="menu">
+        <div class="t">Add your whole list</div>
+        <button data-mode="text" role="menuitem"><span class="ic"><svg class="i"><use href="#i-text"/></svg></span><span><b>Paste a list</b><small>from Notes, WhatsApp or anywhere</small></span></button>
+        <button data-mode="image" role="menuitem"><span class="ic"><svg class="i"><use href="#i-camera"/></svg></span><span><b>Photo of a list</b><small>take or choose a photo</small></span></button>
+        <button data-mode="audio" role="menuitem"><span class="ic"><svg class="i"><use href="#i-wave"/></svg></span><span><b>Voice note</b><small>upload a forwarded voice message</small></span></button>
+        <button data-mode="mic" role="menuitem"><span class="ic"><svg class="i"><use href="#i-mic"/></svg></span><span><b>Say your list</b><small>speak it all in one go</small></span></button>
+      </div>
+    </div>
+    <button class="cart-btn" id="cartBtn" aria-label="Cart"><svg class="i"><use href="#i-cart"/></svg><span><span id="cartCount">Cart</span><small id="cartSum">empty</small></span></button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="layout">
+    <nav class="cats" id="cats"></nav>
+    <main id="main"><div class="empty">Loading the store…</div></main>
+  </div>
+  <footer><button class="link" id="creditsBtn" style="font-weight:400;font-size:12px">Product photos: Wikimedia Commons (credits)</button></footer>
+</div>
+
+<input type="file" id="imgFile" accept="image/*" hidden>
+<input type="file" id="audFile" accept="audio/*,.opus,.ogg,.m4a,.mp3,.wav,.aac" hidden>
+
+<!-- list sheet: one input mode at a time -->
+<div class="overlay hidden" id="listOverlay">
+  <div class="sheet">
+    <div class="shead"><h3 id="listTitle">Your list</h3><button class="x" data-close="list" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+    <div class="sbody">
+      <div data-pane="text">
+        <textarea id="listText" placeholder="Paste or type your list, one item per line or all in one go.&#10;e.g. 2 packet dahi, akki hittu 1 kg, tomato half kg…"></textarea>
+        <p class="hint">Any mix of Kannada, Hindi and English works. <button class="link" id="sample">Try a sample list</button></p>
+      </div>
+      <div data-pane="image"><div class="preview" id="imgPreview"></div></div>
+      <div data-pane="audio"><div id="audPreview"></div></div>
+      <div data-pane="mic">
+        <div class="mic">
+          <button class="mic-btn" id="micBtn" aria-label="Record"><svg class="i"><use href="#i-mic"/></svg></button>
+          <div class="timer" id="micTimer">0:00</div>
+          <div class="hint" id="micHint" style="text-align:center">Say the whole list in one go. No need to pause between items.</div>
+        </div>
+        <div class="preview" id="micPreview"></div>
+      </div>
+      <div id="progress" class="hidden" style="margin-top:14px"></div>
+      <div id="listErr" class="err hidden"></div>
+    </div>
+    <div class="sfoot">
+      <button class="ghost-btn hidden" id="again">Choose another</button>
+      <span class="grow"></span>
+      <button class="primary-btn accent" id="go">Build my cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- review sheet -->
+<div class="overlay hidden" id="reviewOverlay">
+  <div class="sheet wide">
+    <div class="shead"><h3>Check your list</h3><button class="x" data-close="review" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+    <div class="sbody" id="reviewBody"></div>
+    <div class="sfoot" id="reviewFoot"></div>
+  </div>
+</div>
+
+<!-- photo credits -->
+<div class="overlay hidden" id="creditsOverlay">
+  <div class="sheet">
+    <div class="shead"><h3>Product photo credits</h3><button class="x" data-close="credits" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+    <div class="sbody"><p class="hint" style="margin-top:0">Photos from Wikimedia Commons, shown as an example of each product type, under the licences listed.</p><ol class="credits" id="creditsList"></ol></div>
+  </div>
+</div>
+
+<!-- cart -->
+<div class="overlay hidden" id="cartOverlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="shead"><h3>Your cart</h3><button class="x" data-close="cart" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="sbody" id="cartBody" style="flex:1"></div>
+  <div class="sfoot"><button class="primary-btn" style="width:100%" disabled title="Checkout and payment are out of scope for the demo">Place order (demo: checkout is off)</button></div>
+</aside>
+<button class="cartbar hidden" id="cartbar"><svg class="i"><use href="#i-cart"/></svg><span><span id="barCount"></span><small id="barSum"></small></span><span class="go">View cart ›</span></button>
+<button class="reopen hidden" id="reopen"></button>
+
+<script>
+const CAT_ORDER = ["vegetables", "green leafy vegetables", "fruits", "dairy", "eggs, meat & fish", "staples", "masalas", "dry fruits & seeds",
+  "snacks & drinks", "plant-based", "personal care", "household"];
+const CAT_PHOTO = { "vegetables": "tomato", "green leafy vegetables": "coriander leaves", "fruits": "banana", "dairy": "milk", "eggs, meat & fish": "eggs",
+  "staples": "wheat atta", "masalas": "turmeric powder", "dry fruits & seeds": "cashews", "snacks & drinks": "biscuits", "plant-based": "tofu",
+  "personal care": "bath soap", "household": "dishwash liquid" };
+const MODES = { text: "Paste your list", image: "Photo of your list", audio: "Voice note", mic: "Say your list" };
+
+const S = { items: [], byId: {}, groups: [], households: [], photos: {}, hh: "H1", cart: {}, cat: "all", q: "", mode: "text",
+            upload: { image: null, audio: null, mic: null }, review: null, sel: [] };
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const rupees = n => "₹" + Math.round(n).toLocaleString("en-IN");
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const past = () => (S.households.find(h => h.id === S.hh) || { items: {} }).items;
+const icon = id => `<svg class="i"><use href="#i-${id}"/></svg>`;
+function photo(type, alt) {
+  const p = S.photos[type];
+  return `<div class="ph">${p ? `<img src="${esc(p.file)}" alt="${esc(alt || type)}" loading="lazy">` : `<span class="ini">${esc((type || "?")[0].toUpperCase())}</span>`}</div>`;
+}
+function label(r) { return r.pack_size.endsWith("bunch") && r.pack_weight_g ? `${r.pack_size} (about ${r.pack_weight_g} g)` : r.pack_size; }
+
+/* ---------- store ---------- */
+async function init() {
+  const [data, photos] = await Promise.all([fetch("/api/catalog").then(r => r.json()), fetch("img/credits.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+  S.items = data.items; S.households = data.households; S.photos = photos;
+  S.items.forEach(r => S.byId[r.item_id] = r);
+  const g = {};
+  for (const r of S.items) {
+    const k = r.product_type + "|" + r.brand + "|" + r.name;
+    (g[k] = g[k] || { key: k, type: r.product_type, cat: r.category, brand: r.brand, name: r.name, aka: r.also_called, variants: [] }).variants.push(r);
+  }
+  S.groups = Object.values(g);
+  S.groups.forEach(x => { x.hay = [x.name, x.brand, x.type, x.aka, x.cat].join(" ").toLowerCase(); x.pick = (x.variants.find(v => v.in_stock === "yes") || x.variants[0]).item_id; });
+  $("household").innerHTML = S.households.map(h => { const [name, rest] = h.name.split(" ("); const area = (rest || "").split(",")[0];
+    return `<option value="${h.id}">Home · ${esc(name)}${area ? " · " + esc(area) : ""}</option>`; }).join("");
+  renderCats(); renderMain(); renderCart();
+}
+
+function renderCats() {
+  const counts = {};
+  S.groups.forEach(g => counts[g.cat] = (counts[g.cat] || 0) + 1);
+  const cats = CAT_ORDER.filter(c => counts[c]).concat(Object.keys(counts).filter(c => !CAT_ORDER.includes(c)));
+  const btn = (id, ic, text, n) => `<button class="cat ${S.cat === id && !S.q ? "on" : ""}" data-cat="${esc(id)}"><span class="ic">${ic}</span><span>${esc(text)}</span>${n ? `<span class="n">${n}</span>` : ""}</button>`;
+  $("cats").innerHTML = btn("all", icon("grid"), "All") + btn("again", icon("repeat"), "Buy again") +
+    cats.map(c => { const p = S.photos[CAT_PHOTO[c]]; return btn(c, p ? `<img src="${esc(p.file)}" alt="">` : icon("grid"), cap(c), counts[c]); }).join("");
+}
+
+function card(g) {
+  const v = S.byId[g.pick], inCart = S.cart[v.item_id] || 0, oos = v.in_stock !== "yes", bought = past()[v.item_id];
+  const sizes = g.variants.length > 1
+    ? `<select data-group="${esc(g.key)}" aria-label="Pack size">${g.variants.map(x => `<option value="${x.item_id}" ${x.item_id === v.item_id ? "selected" : ""}>${esc(label(x))}${x.in_stock !== "yes" ? " (out of stock)" : ""}</option>`).join("")}</select>`
+    : `<span class="size">${esc(label(v))}</span>`;
+  const btn = oos ? `<span class="oos-label">Out of stock</span>`
+    : inCart ? `<span class="step"><button data-dec="${v.item_id}" aria-label="Remove one">−</button><span>${inCart}</span><button data-inc="${v.item_id}" aria-label="Add one">+</button></span>`
+    : `<button class="add" data-inc="${v.item_id}">ADD</button>`;
+  return `<div class="pc ${oos ? "oos" : ""}">${photo(v.product_type, v.name)}${bought ? `<span class="tag">Bought ${bought}×</span>` : ""}
+    <div class="brand">${esc(v.brand)}</div><div class="name" title="${esc(v.name)}">${esc(v.name)}</div>${sizes}
+    <div class="foot"><span class="price">${rupees(+v.price_inr)}</span>${btn}</div></div>`;
+}
+
+function search(q) {
+  const toks = q.toLowerCase().split(/\s+/).filter(Boolean), ql = q.toLowerCase();
+  return S.groups.filter(g => toks.every(t => g.hay.includes(t)))
+    .sort((a, b) => (b.type === ql) - (a.type === ql) || (a.variants[0].in_stock === "yes" ? 0 : 1) - (b.variants[0].in_stock === "yes" ? 0 : 1));
+}
+
+function renderMain() {
+  const m = $("main");
+  if (S.q) {
+    const res = search(S.q);
+    m.innerHTML = `<h2 class="sec">Results for “${esc(S.q)}” <small>${res.length} products</small></h2>` +
+      (res.length ? `<div class="grid">${res.map(card).join("")}</div>` : `<div class="empty">Nothing found for “${esc(S.q)}”.<br>Tip: tap <b>+</b> to add a whole list at once.</div>`);
+    return;
+  }
+  const again = Object.entries(past()).sort((a, b) => b[1] - a[1]).map(([id]) => S.groups.find(g => g.variants.some(v => v.item_id === id)))
+    .filter((g, i, a) => g && a.indexOf(g) === i);
+  if (S.cat === "again") { m.innerHTML = `<h2 class="sec">Buy again <small>from your past orders</small></h2><div class="grid">${again.map(card).join("")}</div>`; return; }
+  if (S.cat !== "all") {
+    const gs = S.groups.filter(g => g.cat === S.cat);
+    m.innerHTML = `<h2 class="sec">${esc(cap(S.cat))} <small>${gs.length} products</small></h2><div class="grid">${gs.map(card).join("")}</div>`;
+    return;
+  }
+  let html = again.length ? `<div class="section"><h2 class="sec">Buy again <small>${again.length} items</small><button data-cat="again">See all</button></h2><div class="row">${again.slice(0, 12).map(card).join("")}</div></div>` : "";
+  for (const c of CAT_ORDER) {
+    const gs = S.groups.filter(g => g.cat === c);
+    if (!gs.length) continue;
+    const firstPerType = gs.filter((g, i) => gs.findIndex(x => x.type === g.type) === i);   // variety: one product per type
+    html += `<div class="section"><h2 class="sec">${esc(cap(c))} <small>${gs.length} products</small><button data-cat="${esc(c)}">See all</button></h2><div class="row">${firstPerType.slice(0, 12).map(card).join("")}</div></div>`;
+  }
+  m.innerHTML = html;
+}
+
+/* ---------- cart ---------- */
+function setQty(id, n) { if (n <= 0) delete S.cart[id]; else S.cart[id] = n; renderMain(); renderCart(); }
+function renderCart() {
+  const ids = Object.keys(S.cart), n = ids.reduce((s, id) => s + S.cart[id], 0);
+  const total = ids.reduce((s, id) => s + S.cart[id] * +S.byId[id].price_inr, 0);
+  const count = `${n} item${n === 1 ? "" : "s"}`;
+  $("cartCount").textContent = n ? count : "Cart"; $("cartSum").textContent = n ? rupees(total) : "empty";
+  $("barCount").textContent = count; $("barSum").textContent = rupees(total);
+  $("cartbar").classList.toggle("hidden", !n);
+  $("cartBody").innerHTML = ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r.product_type, r.name)}
+      <div class="t"><b>${esc(r.brand)} ${esc(r.name)}</b><small>${esc(label(r))} · ${rupees(+r.price_inr)} each</small></div>
+      <span class="step"><button data-dec="${id}" aria-label="Remove one">−</button><span>${S.cart[id]}</span><button data-inc="${id}" aria-label="Add one">+</button></span>
+      <b style="width:58px;text-align:right">${rupees(S.cart[id] * +r.price_inr)}</b></div>`; }).join("") +
+      `<div class="bill"><div><span>Items total</span><span>${rupees(total)}</span></div><div><span>Delivery</span><span>${total >= 199 ? "Free" : rupees(30)}</span></div>
+       <div class="tot"><span>To pay</span><span>${rupees(total + (total >= 199 ? 0 : 30))}</span></div></div>`
+    : `<div class="empty" style="box-shadow:none">Your cart is empty.</div>`;
+}
+function openCart(open) { $("drawer").classList.toggle("open", open); $("cartOverlay").classList.toggle("hidden", !open); }
+
+/* ---------- + menu and the list sheet ---------- */
+function toggleMenu(open) { $("menu").classList.toggle("hidden", !open); $("plus").classList.toggle("open", open); }
+
+function chooseMode(mode) {
+  toggleMenu(false); openCart(false);
+  if (mode === "image") return $("imgFile").click();         // straight to camera / gallery, then the sheet
+  if (mode === "audio") return $("audFile").click();
+  openSheet(mode);
+  if (mode === "text") setTimeout(() => $("listText").focus(), 60);
+  if (mode === "mic") startRec();
+}
+function openSheet(mode) {
+  S.mode = mode;
+  $("listTitle").textContent = MODES[mode];
+  document.querySelectorAll("[data-pane]").forEach(p => p.classList.toggle("hidden", p.dataset.pane !== mode));
+  $("again").classList.toggle("hidden", !(mode === "image" || mode === "audio"));
+  $("progress").classList.add("hidden"); $("listErr").classList.add("hidden"); $("go").disabled = false;
+  $("listOverlay").classList.remove("hidden");
+}
+function closeSheet() { stopRec(); $("listOverlay").classList.add("hidden"); }
+
+const SAMPLE = `2 packet dahi
+akki hittu 1 kg
+tomato half kg, eerulli 1 kg
+kottambari soppu 2 kattu
+eggs 1 dozen
+haldi
+Surf excel
+chocolate ice cream`;
+
+function pickFile(kind, file) {
+  if (!file) return;
+  S.upload[kind] = file;
+  const url = URL.createObjectURL(file);
+  if (kind === "image") {
+    $("imgPreview").innerHTML = `<img src="${url}" alt="your list">`;
+    $("imgPreview").querySelector("img").onerror = () => $("imgPreview").innerHTML =
+      `<div class="filecard"><span class="ic">${icon("camera")}</span><span>${esc(file.name)}<br><small class="hint">No preview in this browser; it will still be read.</small></span></div>`;
+  } else {
+    $("audPreview").innerHTML = `<div class="filecard"><span class="ic">${icon("wave")}</span><span style="min-width:0;flex:1"><b style="word-break:break-all">${esc(file.name)}</b><audio controls src="${url}"></audio></span></div>`;
+  }
+  openSheet(kind);
+}
+$("imgFile").addEventListener("change", e => { pickFile("image", e.target.files[0]); e.target.value = ""; });
+$("audFile").addEventListener("change", e => { pickFile("audio", e.target.files[0]); e.target.value = ""; });
+
+const readB64 = blob => new Promise((ok, bad) => { const f = new FileReader(); f.onload = () => ok(f.result.split(",")[1]); f.onerror = bad; f.readAsDataURL(blob); });
+
+async function shrinkImage(file) {      // big phone photos: send a 2000 px JPEG (faster, still sharp enough for handwriting)
+  try {
+    const bmp = await createImageBitmap(file);
+    const k = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas"); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise(r => c.toBlob(r, "image/jpeg", 0.88));
+    return { data: await readB64(blob), mime: "image/jpeg" };
+  } catch (e) {                          // e.g. HEIC in Chrome: send as is
+    return { data: await readB64(file), mime: file.type || "image/heic" };
+  }
+}
+const AUDIO_MIME = { opus: "audio/ogg", ogg: "audio/ogg", m4a: "audio/mp4", mp3: "audio/mpeg", wav: "audio/wav", aac: "audio/aac", flac: "audio/flac" };
+
+async function toWav(blob) {             // browser recordings are webm/mp4; Gemini reads WAV everywhere. 16 kHz mono is plenty for speech.
+  const ctx = new (window.AudioContext || window.webkitAudioContext)();
+  const audio = await ctx.decodeAudioData(await blob.arrayBuffer()); ctx.close();
+  const sr = 16000, off = new OfflineAudioContext(1, Math.ceil(audio.duration * sr), sr);
+  const src = off.createBufferSource(); src.buffer = audio; src.connect(off.destination); src.start();
+  const pcm = (await off.startRendering()).getChannelData(0);
+  const buf = new ArrayBuffer(44 + pcm.length * 2), v = new DataView(buf);
+  const w = (o, s) => [...s].forEach((ch, i) => v.setUint8(o + i, ch.charCodeAt(0)));
+  w(0, "RIFF"); v.setUint32(4, 36 + pcm.length * 2, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
+  v.setUint16(22, 1, true); v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+  w(36, "data"); v.setUint32(40, pcm.length * 2, true);
+  pcm.forEach((x, i) => v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, x)) * 0x7fff, true));
+  return new Blob([buf], { type: "audio/wav" });
+}
+
+/* mic */
+let rec = null, recTimer = null, recDone = Promise.resolve();
+async function startRec() {
+  if (rec) return;
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+  catch (e) { return showErr("Microphone not available. Allow mic access in the browser, or upload a voice note instead."); }
+  const chunks = [], t0 = Date.now();
+  rec = new MediaRecorder(stream);
+  rec.ondataavailable = e => e.data.size && chunks.push(e.data);
+  let finished; recDone = new Promise(r => finished = r);
+  rec.onstop = () => {
+    stream.getTracks().forEach(t => t.stop()); clearInterval(recTimer);
+    S.upload.mic = new Blob(chunks, { type: rec.mimeType || "audio/webm" }); rec = null;
+    $("micBtn").classList.remove("rec"); $("micBtn").innerHTML = icon("mic");
+    $("micHint").textContent = "Got it. Tap the mic to record again, or build your cart.";
+    $("micPreview").innerHTML = `<audio controls src="${URL.createObjectURL(S.upload.mic)}"></audio>`;
+    finished();
+  };
+  rec.start();
+  $("micBtn").classList.add("rec"); $("micBtn").innerHTML = icon("stop"); $("micHint").textContent = "Listening… say the whole list, then tap to stop.";
+  $("micPreview").innerHTML = ""; $("listErr").classList.add("hidden"); $("micTimer").textContent = "0:00";
+  recTimer = setInterval(() => { const s = Math.floor((Date.now() - t0) / 1000); $("micTimer").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; if (s >= 180) stopRec(); }, 250);
+}
+function stopRec() { if (rec && rec.state !== "inactive") rec.stop(); }
+
+function showErr(msg) { $("listErr").textContent = msg; $("listErr").classList.remove("hidden"); }
+
+function pipe(state, stats) {
+  const steps = [["Read", "photo, voice, text"], ["Understand", "item, qty, unit"], ["Match", "find in store"], ["Recommend", "3 picks each"], ["Confirm", "you check"]];
+  const cls = i => state === "done" ? (i < 4 ? "done" : "active") : (i < 2 ? "active" : "");
+  const sub = i => stats ? [`${stats.read_s} s`, "same call", `${stats.match_s} s`, "same step", "now"][i] : steps[i][1];
+  return `<div class="pipe">${steps.map((s, i) => `<div class="${cls(i)}">${s[0]}<small>${sub(i)}</small></div>`).join("")}</div>`;
+}
+
+async function buildCart() {
+  $("listErr").classList.add("hidden");
+  const mode = S.mode;
+  let payload = { household: S.hh };
+  try {
+    if (mode === "text") {
+      const t = $("listText").value.trim();
+      if (!t) return showErr("Paste or type your list first.");
+      payload = { ...payload, kind: "text", text: t };
+    } else if (mode === "image") {
+      if (!S.upload.image) return showErr("Choose a photo of the list first.");
+      payload = { ...payload, kind: "image", ...(await shrinkImage(S.upload.image)) };
+    } else if (mode === "audio") {
+      const f = S.upload.audio;
+      if (!f) return showErr("Choose a voice note first.");
+      const ext = f.name.split(".").pop().toLowerCase();
+      payload = AUDIO_MIME[ext] ? { ...payload, kind: "audio", data: await readB64(f), mime: AUDIO_MIME[ext] }
+                                : { ...payload, kind: "audio", data: await readB64(await toWav(f)), mime: "audio/wav" };
+    } else {
+      stopRec(); await recDone;
+      if (!S.upload.mic) return showErr("Tap the mic and say your list first.");
+      payload = { ...payload, kind: "audio", data: await readB64(await toWav(S.upload.mic)), mime: "audio/wav" };
+    }
+  } catch (e) { return showErr("Could not prepare that file: " + e.message); }
+
+  $("go").disabled = true;
+  $("progress").classList.remove("hidden");
+  $("progress").innerHTML = pipe("busy") + `<p class="hint">Reading your list and splitting it into items…</p>`;
+  try {
+    const res = await fetch("/api/list", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+    const out = await res.json();
+    if (!res.ok) throw new Error(out.error || res.statusText);
+    if (!out.lines.length) throw new Error("No grocery items found in that list.");
+    S.review = { ...out, mode };
+    S.sel = out.lines.map(l => l.status === "ready" && l.picks.length ? 0 : l.status === "not_available" ? -1 : null);
+    $("listOverlay").classList.add("hidden");
+    openReview();
+  } catch (e) {
+    $("progress").classList.add("hidden");
+    showErr("Something went wrong: " + e.message);
+  } finally { $("go").disabled = false; }
+}
+
+/* ---------- review ---------- */
+function openReview() { $("reviewOverlay").classList.remove("hidden"); $("reopen").classList.add("hidden"); renderReview(); }
+function closeReview() {
+  $("reviewOverlay").classList.add("hidden");
+  if (S.review) { $("reopen").textContent = `↩ Back to your list (${S.review.lines.length} items)`; $("reopen").classList.remove("hidden"); }
+}
+const picked = i => S.sel[i] !== null && S.sel[i] >= 0;
+const qtyText = l => l.quantity == null ? "no quantity given" : `${+l.quantity} ${l.unit || ""}`.trim();
+
+function lineHtml(l, i) {
+  let left = `<div class="orig">${esc(l.original)}</div>`;
+  if (l.status === "not_available") {
+    left += `<div class="parsed">${esc(l.parsed || "")}</div><div class="why">Not available in this store</div>`;
+    return `<div class="ln na"><div>${left}</div><div><p class="hint" style="margin:0 0 8px">We couldn't find this in the store. Search for something close, or skip it.</p>
+      <button class="ghost-btn" data-search="${esc(l.parsed || l.original)}">Search “${esc(l.parsed || l.original)}”</button></div></div>`;
+  }
+  left += `<div class="parsed">→ <b>${esc(l.match)}</b> · ${esc(qtyText(l))}</div>`;
+  if (l.status === "check") left += `<div class="why">${esc(l.why || "please check")}</div>` +
+    (l.runner_up ? `<div style="margin-top:6px"><button class="link" data-search="${esc(l.runner_up)}">Or browse ${esc(l.runner_up)}</button></div>` : "");
+  else if (l.note) left += `<div class="conf">${esc(l.note)}</div>`;
+  left += `<div class="conf">match confidence ${Math.round(l.confidence * 100)}%</div>`;
+  const picks = l.picks.map((p, j) => { const r = S.byId[p.item_id];
+    return `<button class="pick ${S.sel[i] === j ? "on" : ""}" data-line="${i}" data-pick="${j}">${j === 0 ? `<span class="top">TOP PICK</span>` : ""}
+      ${photo(r.product_type, p.name)}
+      <span><span class="b">${esc(p.brand)}</span><span class="t" style="display:block">${esc(p.name)}</span><span class="p" style="display:block">${p.count > 1 ? p.count + " × " : ""}${esc(p.pack_size)} · ${rupees(p.price_inr)}</span>
+      <span class="rs" style="display:block">${esc(p.reason)}</span></span></button>`; }).join("");
+  const pad = "<span></span>".repeat(Math.max(0, 3 - l.picks.length));
+  return `<div class="ln ${l.status === "check" ? "check" : ""}"><div>${left}</div><div class="picks">${picks}${pad}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div></div>`;
+}
+
+function renderReview() {
+  const R = S.review, L = R.lines, st = R.stats;
+  const n = s => L.filter(l => l.status === s).length;
+  const groups = [["check", "Check these", "pick one for each, we weren't sure"], ["not_available", "Not in this store", "shown as you wrote them"], ["ready", "Ready", "top pick already selected, swap if you like"]];
+  const src = { text: "pasted list", image: "photo", audio: "voice note", mic: "voice" }[R.mode];
+  $("reviewBody").innerHTML = pipe("done", st) +
+    `<div class="stats"><span class="chip"><b>${L.length}</b> items from your ${src}</span><span class="chip ok">${n("ready")} ready</span>
+      <span class="chip warn">${n("check")} to check</span><span class="chip bad">${n("not_available")} not in store</span>
+      <span class="chip"><b>${st.total_s} s</b></span><span class="chip" title="${st.tokens_in} tokens in, ${st.tokens_out} out (${esc(st.model)})">≈ ₹${st.cost_inr.toFixed(2)} AI cost</span></div>
+    <details class="read"><summary>What we ${R.mode === "image" ? "read" : R.mode === "text" ? "understood" : "heard"} (${R.transcript.length} items, in your words)</summary><ol>${R.transcript.map(t => `<li>${esc(t)}</li>`).join("")}</ol></details>` +
+    groups.map(([s, title, sub]) => { const idx = L.map((l, i) => i).filter(i => L[i].status === s);
+      return idx.length ? `<div class="rgroup"><h4>${title} <small>${idx.length} · ${sub}</small></h4>${idx.map(i => lineHtml(L[i], i)).join("")}</div>` : ""; }).join("");
+  renderReviewFoot();
+}
+function renderReviewFoot() {
+  const L = S.review.lines;
+  const chosen = L.map((l, i) => picked(i) ? l.picks[S.sel[i]] : null).filter(Boolean);
+  const total = chosen.reduce((s, p) => s + p.price_inr, 0);
+  const open = L.filter((l, i) => l.status === "check" && S.sel[i] === null).length;
+  $("reviewFoot").innerHTML = `<div class="sum grow"><b>${chosen.length} of ${L.length} items · ${rupees(total)}</b>${open ? `<small>${open} in Check these still need a pick</small>` : ""}</div>
+    <button class="primary-btn" id="addAll" ${chosen.length ? "" : "disabled"}>Add ${chosen.length} to cart</button>`;
+}
+function addAll() {
+  const L = S.review.lines; let n = 0;
+  L.forEach((l, i) => { if (picked(i)) { const p = l.picks[S.sel[i]]; S.cart[p.item_id] = (S.cart[p.item_id] || 0) + p.count; n++; } });
+  S.review = null; $("reviewOverlay").classList.add("hidden"); $("reopen").classList.add("hidden");
+  renderMain(); renderCart(); toast(`${n} items added to your cart`); openCart(true);
+}
+function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
+
+function showCredits() {
+  $("creditsList").innerHTML = Object.entries(S.photos).filter(([t, c]) => !c.own).sort().map(([t, c]) =>
+    `<li><b>${esc(t)}</b>: <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.title.replace(/^File:/, ""))}</a>${c.author ? " by " + esc(c.author) : ""}${c.license ? ", " + esc(c.license) : ""}</li>`).join("");
+  $("creditsOverlay").classList.remove("hidden");
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  if (!e.target.closest("#menu, #plus")) toggleMenu(false);
+  const b = e.target.closest("button"); if (!b) return;
+  const d = b.dataset;
+  if (d.inc) setQty(d.inc, (S.cart[d.inc] || 0) + 1);
+  else if (d.dec) setQty(d.dec, (S.cart[d.dec] || 0) - 1);
+  else if (d.cat) { S.cat = d.cat; S.q = ""; $("q").value = ""; renderCats(); renderMain(); window.scrollTo({ top: 0 }); }
+  else if (d.mode) chooseMode(d.mode);
+  else if (d.close === "list") closeSheet();
+  else if (d.close === "review") closeReview();
+  else if (d.close === "cart") openCart(false);
+  else if (d.close === "credits") $("creditsOverlay").classList.add("hidden");
+  else if (d.line !== undefined) { S.sel[+d.line] = +d.pick; renderReview(); }
+  else if (d.search) { closeReview(); S.q = d.search; $("q").value = d.search; renderCats(); renderMain(); window.scrollTo({ top: 0 }); }
+  else if (b.id === "plus") toggleMenu($("menu").classList.contains("hidden"));
+  else if (b.id === "go") buildCart();
+  else if (b.id === "again") (S.mode === "image" ? $("imgFile") : $("audFile")).click();
+  else if (b.id === "micBtn") rec ? stopRec() : startRec();
+  else if (b.id === "sample") $("listText").value = SAMPLE;
+  else if (b.id === "cartBtn" || b.id === "cartbar") openCart(true);
+  else if (b.id === "addAll") addAll();
+  else if (b.id === "reopen") openReview();
+  else if (b.id === "creditsBtn") showCredits();
+});
+document.addEventListener("change", e => {
+  if (e.target.dataset.group) { S.groups.find(g => g.key === e.target.dataset.group).pick = e.target.value; renderMain(); }
+});
+$("cartOverlay").addEventListener("click", () => openCart(false));
+$("household").addEventListener("change", e => { S.hh = e.target.value; renderMain(); });
+let qT; $("q").addEventListener("input", e => { clearTimeout(qT); qT = setTimeout(() => { S.q = e.target.value.trim(); renderCats(); renderMain(); }, 120); });
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape") return;
+  toggleMenu(false); openCart(false); $("creditsOverlay").classList.add("hidden");
+  if (!$("reviewOverlay").classList.contains("hidden")) closeReview(); else closeSheet();
+});
+init();
+</script>
+</body>
+</html>

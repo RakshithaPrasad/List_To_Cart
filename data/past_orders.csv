@@ -1,0 +1,29 @@
+household_id,household,item_id,product_type,times_ordered
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P001,milk,1
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P004,curd,2
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P147,wheat atta,6
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P052,ghee,4
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P123,rice (sona masoori),5
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P249,toor dal,3
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P345,sunflower oil,1
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P402,coffee powder,1
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P309,sugar,5
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P864,onion,1
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P876,tomato,3
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P939,coriander leaves,4
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P074,eggs,3
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P1158,dishwash bar,3
+H1,"Ananya & Karthik (Bengaluru, cook writes the list)",P1182,detergent powder,1
+H2,Priya (orders for her parents' household),P001,milk,5
+H2,Priya (orders for her parents' household),P008,curd,2
+H2,Priya (orders for her parents' household),P151,wheat atta,1
+H2,Priya (orders for her parents' household),P046,ghee,6
+H2,Priya (orders for her parents' household),P135,basmati rice,4
+H2,Priya (orders for her parents' household),P357,groundnut oil,2
+H2,Priya (orders for her parents' household),P393,tea,4
+H2,Priya (orders for her parents' household),P321,jaggery,2
+H2,Priya (orders for her parents' household),P598,turmeric powder,2
+H2,Priya (orders for her parents' household),P674,sambar powder,6
+H2,Priya (orders for her parents' household),P885,potato,5
+H2,Priya (orders for her parents' household),P897,green chilli,6
+H2,Priya (orders for her parents' household),P1186,floor cleaner,5

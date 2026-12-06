@@ -1,0 +1,424 @@
+list_id,split,input_type,edge_case,line_no,written_text,product_type,quantity,unit,not_in_catalog,wanted_item_id,check_status,notes,prefill_hint
+P01,tuning,photo,no,1,ondu kg akki,rice (sona masoori),1,kg,,,to check,,Gemini: rice; match 1.00
+P01,tuning,photo,no,2,half kg sugar,sugar,0.5,kg,,,to check,,Gemini: sugar; match 1.00
+P01,tuning,photo,no,3,jola,jowar flour,,,,,to check,,Gemini: sorghum; match 1.00
+P01,tuning,photo,no,4,peanut butter,peanut butter,,,,,to check,,Gemini: peanut butter; match 1.00
+P01,tuning,photo,no,5,clarified butter,ghee,,,,,to check,,Gemini: clarified butter; match 1.00
+P01,tuning,photo,no,6,kottambari soppu,coriander leaves,,,,,to check,,Gemini: coriander leaves; match 1.00
+P01,tuning,photo,no,7,Jeerige - 200 gms.,cumin seeds,200,g,,,to check,,Gemini: cumin seeds; match 1.00
+P02,tuning,photo,no,1,ಅಕ್ಕಿ ಹಿಟ್ಟು - 2 kg,rice flour,2,kg,,,to check,,Gemini: rice flour; match 1.00
+P02,tuning,photo,no,2,3 pack - dahi,curd,3,pack,,,to check,,Gemini: curd; match 1.00
+P02,tuning,photo,no,3,Groundnut oil - five litre,groundnut oil,5,l,,,to check,,Gemini: groundnut oil; match 1.00
+P02,tuning,photo,no,4,Tuppa - 2 litre,ghee,2,l,,,to check,,Gemini: ghee; match 1.00
+P02,tuning,photo,no,5,ಪನೀರ್ - 200 gms,paneer,200,g,,,to check,,Gemini: paneer; match 1.00
+P02,tuning,photo,no,6,Tofu,tofu,,,,,to check,,Gemini: tofu; match 1.00
+P02,tuning,photo,no,7,Coffee powder - 500 gms,coffee powder,500,g,,,to check,,Gemini: coffee powder; match 1.00
+P02,tuning,photo,no,8,1 kg - poha,poha,1,kg,,,to check,,Gemini: poha; match 1.00
+V01,tuning,voice,no,1,1 kg akki hittu,rice flour,1,kg,,,to check,,Gemini: rice flour; match 1.00
+V01,tuning,voice,no,2,eradu kg godhi hittu,wheat atta,2,kg,,,to check,,Gemini: wheat flour; match 1.00
+V01,tuning,voice,no,3,one pack coriander leaves,coriander leaves,1,pack,,,to check,,Gemini: coriander leaves; match 1.00
+V01,tuning,voice,no,4,500 grams poha,poha,500,g,,,to check,,Gemini: poha; match 1.00
+V01,tuning,voice,no,5,dahi,curd,,,,,to check,,Gemini: curd; match 1.00
+V01,tuning,voice,no,6,milk,milk,,,,,to check,,Gemini: milk; match 1.00
+V01,tuning,voice,no,7,honey,honey,,,,,to check,,Gemini: honey; match 1.00
+V01,tuning,voice,no,8,peanut butter one box,peanut butter,1,box,,,to check,,Gemini: peanut butter; match 1.00
+V02,tuning,voice,no,1,egg one dozen,eggs,1,dozen,,,to check,,Gemini: egg; match 1.00
+V02,tuning,voice,no,2,chicken 1 kg,chicken,1,kg,,,to check,,Gemini: chicken; match 1.00
+V02,tuning,voice,no,3,olive oil 500 ml,olive oil,500,ml,,,to check,,Gemini: olive oil; match 1.00
+V02,tuning,voice,no,4,peanut butter one box,peanut butter,1,box,,,to check,,Gemini: peanut butter; match 1.00
+V02,tuning,voice,no,5,noodles 500 grams,noodles,500,g,,,to check,,Gemini: noodles; match 1.00
+V02,tuning,voice,no,6,jowar atta 2 kg,jowar flour,2,kg,,,to check,,Gemini: jowar flour; match 1.00
+V02,tuning,voice,no,7,ghee 500 grams,ghee,500,g,,,to check,,Gemini: ghee; match 1.00
+V02,tuning,voice,no,8,1 kg sakkare,sugar,1,kg,,,to check,,Gemini: sugar; match 1.00
+P03,test,photo,no,1,Toned Milk,milk,,,,,to check,,Gemini: Toned Milk; match 1.00
+P03,test,photo,no,2,Tea leaves,tea,,,,,to check,,Gemini: Tea leaves; match 0.98
+P03,test,photo,no,3,Chapathi Atta,wheat atta,,,,,to check,,Gemini: Chapati flour; match 0.88
+P03,test,photo,no,4,Anda,eggs,,,,,to check,,Gemini: Egg; match 1.00
+P03,test,photo,no,5,Dosa batter,,,,yes,,to check,,Gemini: Dosa batter; no close product in the catalog
+P03,test,photo,no,6,Schejwan Chutney,,,,yes,,to check,,Gemini: Schezwan Chutney; no close product in the catalog
+P03,test,photo,no,7,Kothmir,coriander leaves,,,,,to check,,Gemini: Coriander leaves; match 1.00
+P03,test,photo,no,8,Mirch,green chilli,,,,,to check,,"Gemini: Chilli; match 0.90, could be chilli powder"
+P03,test,photo,no,9,Banana,banana,,,,,to check,,Gemini: Banana; match 1.00
+P03,test,photo,no,10,Dhosa batter,,,,yes,,to check,,Gemini: Dosa batter; no close product in the catalog
+P03,test,photo,no,11,Paneer,paneer,,,,,to check,,Gemini: Paneer; match 1.00
+P03,test,photo,no,12,Onion,onion,,,,,to check,,Gemini: Onion; match 1.00
+P04,test,photo,no,1,Ek kilo maida,rice flour,1,kg,,,to check,,"Gemini: all-purpose flour; match 0.65, could be besan"
+P04,test,photo,no,2,Do kilo tamatar,tomato,2,kg,,,to check,,Gemini: tomato; match 0.75
+P04,test,photo,no,3,Dhai kilo pyaaz,onion,2.5,kg,,,to check,,Gemini: onion; match 0.75
+P04,test,photo,no,4,Paanch kilo chaaval,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 0.75
+P04,test,photo,no,5,1 ltr sarson ka tail,mustard seeds,1,l,,,to check,,Gemini: mustard oil; match 0.74
+P04,test,photo,no,6,2 ltr nariyal tail,coconut oil,2,l,,,to check,,Gemini: coconut oil; match 1.00
+P04,test,photo,no,7,Aadha kilo chole,chana dal,0.5,kg,,,to check,,Gemini: chickpeas; match 0.58
+P04,test,photo,no,8,Ragi hittu - 1 kg,ragi flour,1,kg,,,to check,,Gemini: ragi flour; match 1.00
+P04,test,photo,no,9,Laal mirch masala,chilli powder,,,,,to check,,Gemini: red chilli powder; match 1.00
+P04,test,photo,no,10,0.5 kilo namak,salt,0.5,kg,,,to check,,Gemini: salt; match 1.00
+P04,test,photo,no,11,1 kilo bhujiya,,1,kg,yes,,to check,,Gemini: bhujiya; no close product in the catalog
+P04,test,photo,no,12,0.5 kilo coffee powder,coffee powder,0.5,kg,,,to check,,Gemini: coffee powder; match 1.00
+P05,test,photo,no,1,Rice brand oil - 1 l.,rice (sona masoori),1,l,,,to check,,Gemini: Rice bran oil; match 0.98
+P05,test,photo,no,2,Turmeric - 100g,turmeric powder,100,g,,,to check,,Gemini: Turmeric; match 1.00
+P05,test,photo,no,3,Jaggery - 1 kg.,jaggery,1,kg,,,to check,,Gemini: Jaggery; match 1.00
+P05,test,photo,no,4,Onion - 1 kg.,onion,1,kg,,,to check,,Gemini: Onion; match 1.00
+P05,test,photo,no,5,Garlic - 1/4 kg.,garlic,0.25,kg,,,to check,,Gemini: Garlic; match 1.00
+P05,test,photo,no,6,Atta - 1 kg.,wheat atta,1,kg,,,to check,,Gemini: Wheat flour; match 1.00
+P05,test,photo,no,7,Sabudana - 1/2 kg,sabudana,0.5,kg,,,to check,,Gemini: Sago; match 1.00
+P05,test,photo,no,8,Peas - 1/4 kg.,green peas,0.25,kg,,,to check,,Gemini: Peas; match 1.00
+P05,test,photo,no,9,Roasted channa - 1/2 kg.,chana dal,0.5,kg,,,to check,,"Gemini: Roasted gram; match 0.75, could be melon seeds"
+P05,test,photo,no,10,Badam - 1/4 kg.,almonds,0.25,kg,,,to check,,Gemini: Almonds; match 1.00
+P05,test,photo,no,11,Flax seeds - 100 gr.,flaxseeds,100,g,,,to check,,Gemini: Flax seeds; match 1.00
+P05,test,photo,no,12,Ragi - 1 kg.,ragi flour,1,kg,,,to check,,Gemini: Finger millet; match 1.00
+P05,test,photo,no,13,Ginger powder - 50 gr,ginger,50,g,,,to check,,Gemini: Ginger powder; match 1.00
+P05,test,photo,no,14,Jeera - 1/4 kg.,cumin seeds,0.25,kg,,,to check,,Gemini: Cumin seeds; match 1.00
+P05,test,photo,no,15,Green gram - 1/2 kg.,green peas,0.5,kg,,,to check,,"Gemini: Green gram; match 0.90, could be moong dal"
+P05,test,photo,no,16,Pepper - 100gr,black pepper,100,g,,,to check,,Gemini: Pepper; match 1.00
+P05,test,photo,no,17,Lotus seeds - 100 gr.,makhana,100,g,,,to check,,Gemini: Lotus seeds; match 1.00
+P06,test,photo,no,1,ಅಕ್ಕಿ,rice (sona masoori),,,,,to check,,Gemini: rice; match 1.00
+P06,test,photo,no,2,ತೊಗರಿ ಬೇಳೆ,toor dal,,,,,to check,,Gemini: toor dal; match 1.00
+P06,test,photo,no,3,Moong dal,moong dal,,,,,to check,,Gemini: moong dal; match 1.00
+P06,test,photo,no,4,Paneer,paneer,,,,,to check,,Gemini: paneer; match 1.00
+P06,test,photo,no,5,ತುಪ್ಪ,ghee,,,,,to check,,Gemini: ghee; match 1.00
+P06,test,photo,no,6,2 x Ice Cream,cream,2,,,,to check,,Gemini: ice cream; match 0.75
+P06,test,photo,no,7,Broccoli,broccoli,,,,,to check,,Gemini: broccoli; match 1.00
+P07,tuning,photo,no,1,Deepa oil - 3 l.,groundnut oil,3,l,,,to check,,"Gemini: Deepa oil; match 0.45, could be sunflower oil"
+P07,tuning,photo,no,2,Fortune - 3 l.,sunflower oil,3,l,,,to check,,Gemini: Fortune oil; match 0.45
+P07,tuning,photo,no,3,Coconut oil - 1/2 l.,coconut oil,0.5,l,,,to check,,Gemini: Coconut oil; match 1.00
+P07,tuning,photo,no,4,ಗೋಧಿ ಹಿಟ್ಟು - 3 kg,wheat atta,3,kg,,,to check,,Gemini: Wheat flour; match 1.00
+P07,tuning,photo,no,5,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg,rice flour,1,kg,,,to check,,Gemini: Rice flour; match 1.00
+P07,tuning,photo,no,6,Sugar - 3 kg.,sugar,3,kg,,,to check,,Gemini: Sugar; match 1.00
+P07,tuning,photo,no,7,Ganesha shavige - 1/2 kg,vermicelli,0.5,kg,,,to check,,Gemini: Ganesha vermicelli; match 0.75
+P07,tuning,photo,no,8,Bambino - 1/2 kg,vermicelli,0.5,kg,,,to check,,Gemini: Bambino vermicelli; match 0.75
+P07,tuning,photo,no,9,Ragi ಹಿಟ್ಟು - 1 kg,ragi flour,1,kg,,,to check,,Gemini: Ragi flour; match 1.00
+P07,tuning,photo,no,10,ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg,sooji / rava,1,kg,,,to check,,"Gemini: Semolina; match 0.67, could be vermicelli"
+P07,tuning,photo,no,11,ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.,rice (sona masoori),2,kg,,,to check,,Gemini: Thick rice; match 0.99
+P07,tuning,photo,no,12,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1,kg,,,to check,,Gemini: Thick flattened rice; match 1.00
+P07,tuning,photo,no,13,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5,kg,,,to check,,Gemini: Thin flattened rice; match 1.00
+P07,tuning,photo,no,14,Livesta powder - 1/2 kg.,coffee powder,0.5,kg,,,to check,,Gemini: Livesta coffee powder; match 0.75
+P07,tuning,photo,no,15,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10,kg,,,to check,,Gemini: Meal rice; match 0.99
+P07,tuning,photo,no,16,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2,kg,,,to check,,Gemini: Jeera rice; match 1.00
+P07,tuning,photo,no,17,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1,kg,,,to check,,Gemini: Urad dal; match 1.00
+P07,tuning,photo,no,18,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5,kg,,,to check,,Gemini: Toor dal; match 1.00
+P07,tuning,photo,no,19,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,,,to check,,Gemini: Rock salt; match 0.99
+P07,tuning,photo,no,20,Barnavita - 500 g.,health drink,500,g,,,to check,,Gemini: Bournvita; match 0.75
+P07,tuning,photo,no,21,Gayathri powder - 1/2 kg.,,0.5,kg,yes,,to check,"local item, not in this store (user: leave as unsure)",Gemini: Gayathri powder; no close product in the catalog
+P07,tuning,photo,no,22,Red label - 1/4 kg.,red bell pepper,0.25,kg,,,to check,,"Gemini: Red Label tea; match 0.47, could be tea"
+P07,tuning,photo,no,23,ಸಾಸಿವೆ - 200 g.,mustard seeds,200,g,,,to check,,Gemini: Mustard seeds; match 1.00
+P07,tuning,photo,no,24,ಜೀರಿಗೆ - 200 g.,cumin seeds,200,g,,,to check,,Gemini: Cumin seeds; match 1.00
+P07,tuning,photo,no,25,Sabudana - 1 kg.,sabudana,1,kg,,,to check,,Gemini: Sago; match 1.00
+P07,tuning,photo,no,26,Maggi - pack of 8.,noodles,1,pack,,,to check,,Gemini: Maggi noodles; match 1.00
+P07,tuning,photo,no,27,Dark fantasy - 2 pack.,biscuits,2,pack,,,to check,,Gemini: Dark Fantasy biscuits; match 1.00
+P07,tuning,photo,no,28,Cashew - 1/4 kg.,cashews,0.25,kg,,,to check,,Gemini: Cashew nuts; match 1.00
+P07,tuning,photo,no,29,Surf Top load - 2 l.,detergent powder,2,l,,,to check,,Gemini: Surf Excel Top Load liquid detergent; match 0.73
+P07,tuning,photo,no,30,Comfort - 1 l.,fabric conditioner,1,l,,,to check,,Gemini: Comfort fabric conditioner; match 1.00
+P07,tuning,photo,no,31,Vim bar - 2 big,dishwash bar,2,piece,,,to check,,Gemini: Vim dishwash bar; match 1.00
+P07,tuning,photo,no,32,Lux - 5.,bath soap,5,piece,,,to check,,Gemini: Lux soap; match 1.00
+P07,tuning,photo,no,33,ಹೆಸರು ಬೇಳೆ - 1/4 kg.,moong dal,0.25,kg,,,to check,,Gemini: Moong dal; match 1.00
+P07,tuning,photo,no,34,Bansi rave - 1/4 kg.,sooji / rava,0.25,kg,,,to check,,Gemini: Bansi rava; match 0.99
+P07,tuning,photo,no,35,Garlic ginger paste - 200 g.,ginger,200,g,,,to check,,Gemini: Ginger garlic paste; match 0.73
+P08,tuning,photo,no,1,Sourdough bread,bread,,,,,to check,,Gemini: Sourdough bread; match 0.73
+P08,tuning,photo,no,2,A2 Milk - 1 litre,milk,1,l,,,to check,,Gemini: A2 milk; match 1.00
+P08,tuning,photo,no,3,Greek yogurt - 2,,2,,yes,,to check,,Gemini: Greek yogurt; no close product in the catalog
+P08,tuning,photo,no,4,Avocado - 2,avocado,2,,,,to check,,Gemini: Avocado; match 1.00
+P08,tuning,photo,no,5,Cheri tomato - 1 box,tomato,1,box,,,to check,,Gemini: Cherry tomato; match 0.75
+P08,tuning,photo,no,6,Mirch -,green chilli,,,,,to check,,"Gemini: Chilli; match 0.90, could be chilli powder"
+P08,tuning,photo,no,7,Pasta,noodles,,,,,to check,,"Gemini: Pasta; match 0.76, could be pistachios"
+P08,tuning,photo,no,8,Mozzarella (fresh),,,,yes,,to check,,Gemini: Fresh mozzarella; no close product in the catalog
+P08,tuning,photo,no,9,Brocolli,broccoli,,,,,to check,,Gemini: Broccoli; match 1.00
+P08,tuning,photo,no,10,Oats,oats,,,,,to check,,Gemini: Oats; match 1.00
+P08,tuning,photo,no,11,Pudina,mint,,,,,to check,,Gemini: Mint; match 1.00
+P08,tuning,photo,no,12,Lal Gajar,carrot,,,,,to check,,Gemini: Red carrot; match 1.00
+P09,test,photo,yes,1,Bread,bread,,,,,to check,,Gemini: Bread; match 1.00
+P09,test,photo,yes,2,Tomato,tomato,,,,,to check,,Gemini: Tomato; match 1.00
+P09,test,photo,yes,3,Eggs,eggs,,,,,to check,,Gemini: Eggs; match 1.00
+P09,test,photo,yes,4,Vegetables,broccoli,,,,,to check,,"Gemini: Vegetables; match 0.72, could be green peas"
+P09,test,photo,yes,5,Tofu,tofu,,,,,to check,,Gemini: Tofu; match 1.00
+P09,test,photo,yes,6,Chicken,chicken,,,,,to check,,Gemini: Chicken; match 1.00
+P09,test,photo,yes,7,Potato,potato,,,,,to check,,Gemini: Potato; match 1.00
+P09,test,photo,yes,8,Butter,butter,,,,,to check,,Gemini: Butter; match 1.00
+P09,test,photo,yes,9,Cheese,cheese slices,,,,,to check,,Gemini: Cheese; match 1.00
+P09,test,photo,yes,10,Salt,salt,,,,,to check,,Gemini: Salt; match 1.00
+P09,test,photo,yes,11,Fruits,kiwi,,,,,to check,,"Gemini: Fruits; match 0.65, could be grapes"
+P10,tuning,photo,yes,1,2 brocoli,broccoli,2,piece,,,to check,,Gemini: broccoli; match 1.00
+P10,tuning,photo,yes,2,chaas 5 pack.,buttermilk,5,pack,,,to check,,Gemini: buttermilk; match 1.00
+P10,tuning,photo,yes,3,salted benne - 200 gms.,butter,200,g,,,to check,,Gemini: salted butter; match 1.00
+P10,tuning,photo,yes,4,dhaniya masala - 2 packets,coriander leaves,2,pack,,,to check,,"Gemini: coriander masala; match 0.54, could be coriander powder"
+P10,tuning,photo,yes,5,paneer,paneer,200,g,,,to check,,Gemini: paneer; match 1.00
+P10,tuning,photo,yes,6,tofu - 200 gm each,tofu,200,g,,,to check,,Gemini: tofu; match 1.00
+P10,tuning,photo,yes,7,doodh - 500 ml.,milk,500,ml,,,to check,,Gemini: milk; match 1.00
+P10,tuning,photo,yes,8,cheese,cheese slices,,,,,to check,,Gemini: cheese; match 1.00
+P10,tuning,photo,yes,9,soy sauce - 500 ml.,soy sauce,500,ml,,,to check,,Gemini: soy sauce; match 1.00
+P10,tuning,photo,yes,10,tumeric,turmeric powder,,,,,to check,,Gemini: turmeric; match 1.00
+P10,tuning,photo,yes,11,sompu - 50 gm,fennel seeds,50,g,,,to check,,Gemini: fennel seeds; match 1.00
+P11,tuning,photo,yes,1,Nimbu - 5,lemon,5,piece,,,to check,,Gemini: lemon; match 1.00
+P11,tuning,photo,yes,2,menthe soppu - 100 gms,methi,100,g,,,to check,,Gemini: fenugreek leaves; match 1.00
+P11,tuning,photo,yes,3,beetroot - 500 gms,beetroot,500,g,,,to check,,Gemini: beetroot; match 1.00
+P11,tuning,photo,yes,4,500 ml dishwash liquid.,dishwash liquid,500,ml,,,to check,,Gemini: dishwash liquid; match 1.00
+P11,tuning,photo,yes,5,ziplock bags,ziplock bags,,,,,to check,,Gemini: ziplock bags; match 1.00
+P11,tuning,photo,yes,6,Batteries.,batteries,,,,,to check,,Gemini: batteries; match 1.00
+P11,tuning,photo,yes,7,200 gms of pumpkin seeds,pumpkin seeds,200,g,,,to check,,Gemini: pumpkin seeds; match 1.00
+P11,tuning,photo,yes,8,100 gms of chia seeds.,chia seeds,100,g,,,to check,,Gemini: chia seeds; match 1.00
+P11,tuning,photo,yes,9,chicken for curry - 1 kg.,chicken,1,kg,,,to check,,Gemini: chicken; match 1.00
+P11,tuning,photo,yes,10,Sabja seeds.,sabja,,,,,to check,,Gemini: basil seeds; match 1.00
+P11,tuning,photo,yes,11,tuppa - 1 litre.,ghee,1,l,,,to check,,Gemini: ghee; match 1.00
+P12,test,photo,yes,1,olive oli - 1 litre,olive oil,1,l,,,to check,,Gemini: olive oil; match 1.00
+P12,test,photo,yes,2,penne pasta - 1 pack.,,1,pack,yes,,to check,,Gemini: penne pasta; no close product in the catalog
+P12,test,photo,yes,3,garlic,garlic,,,,,to check,,Gemini: garlic; match 1.00
+P12,test,photo,yes,4,butter,butter,,,,,to check,,Gemini: butter; match 1.00
+P12,test,photo,yes,5,peeled corn,sweet corn,,,,,to check,,Gemini: peeled corn; match 0.89
+P12,test,photo,yes,6,ragi hittu - 1 kg,ragi flour,1,kg,,,to check,,Gemini: ragi flour; match 1.00
+P12,test,photo,yes,7,200 gms - ginger,ginger,200,g,,,to check,,Gemini: ginger; match 1.00
+P12,test,photo,yes,8,nutmeg - 50 gms.,,50,g,yes,,to check,,Gemini: nutmeg; no close product in the catalog
+P12,test,photo,yes,9,chilli sauce,chilli sauce,,,,,to check,,Gemini: chilli sauce; match 1.00
+P12,test,photo,yes,10,vinegar,vinegar,,,,,to check,,Gemini: vinegar; match 1.00
+P12,test,photo,yes,11,masala oats - 1/2 kg.,oats,0.5,kg,,,to check,,Gemini: masala oats; match 0.99
+P13,test,photo,yes,1,Thoda dhaniya,coriander leaves,,,,,to check,,Gemini: coriander leaves; match 1.00
+P13,test,photo,yes,2,Bada - coconut.,coconut oil,,,,,to check,,Gemini: coconut; match 1.00
+P13,test,photo,yes,3,Instant noodles - 500 gms.,noodles,500,g,,,to check,,Gemini: instant noodles; match 1.00
+P13,test,photo,yes,4,Oil - coconut - 1 litre.,coconut oil,1,l,,,to check,,Gemini: coconut oil; match 1.00
+P13,test,photo,yes,5,Jenu tuppa - 250 gms.,honey,250,g,,,to check,,Gemini: honey; match 1.00
+P13,test,photo,yes,6,बेसन Atta - 500 gms.,besan,500,g,,,to check,,Gemini: gram flour; match 1.00
+P13,test,photo,yes,7,1 pack paper avalakki,poha,1,pack,,,to check,,Gemini: thin flattened rice; match 1.00
+P14,tuning,photo,yes,1,Tissue paper - 2 box,tissues,2,box,,,to check,,Gemini: tissue paper; match 1.00
+P14,tuning,photo,yes,2,Aluminium foil.,aluminium foil,,,,,to check,,Gemini: aluminium foil; match 1.00
+P14,tuning,photo,yes,3,Haalu -> 1 pack each.,milk,1,pack,,,to check,,Gemini: milk; match 1.00
+P14,tuning,photo,yes,4,Mosaru -> 1 pack each.,curd,1,pack,,,to check,,Gemini: curd; match 1.00
+P14,tuning,photo,yes,5,Olive oil.,olive oil,,,,,to check,,Gemini: olive oil; match 1.00
+P14,tuning,photo,yes,6,Mint leaves. / pudina,mint,,,,,to check,,Gemini: mint leaves; match 1.00
+P14,tuning,photo,yes,7,Yogurt - greek - 2,curd,2,,,,to check,,Gemini: Greek yogurt; match 0.46
+P14,tuning,photo,yes,8,Sweet lassi - 200 ml,lassi,200,ml,,,to check,,Gemini: sweet lassi; match 1.00
+P14,tuning,photo,yes,9,Besan ka atta - 1 kg.,besan,1,kg,,,to check,,Gemini: gram flour; match 1.00
+V03,test,voice,no,1,ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು,rice flour,1,kg,,,to check,,Gemini: rice flour; match 1.00
+V03,test,voice,no,2,ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ,,0.25,kg,yes,,to check,,Gemini: byadagi chilli; no close product in the catalog
+V03,test,voice,no,3,ರವೆ ಅರ್ಧ ಕೆಜಿ,vermicelli,0.5,kg,,,to check,,"Gemini: semolina; match 0.68, could be sooji / rava"
+V03,test,voice,no,4,ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್,oats,1,pack,,,to check,,Gemini: oats; match 1.00
+V03,test,voice,no,5,ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ,vermicelli,0.5,kg,,,to check,,Gemini: roasted vermicelli; match 1.00
+V03,test,voice,no,6,ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ,jaggery,0.5,kg,,,to check,,Gemini: powdered jaggery; match 0.99
+V03,test,voice,no,7,ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್,salt,,,,,to check,,Gemini: crystal salt; match 1.00
+V03,test,voice,no,8,ಟ್ಯಾಮರಿಂಡ್,tamarind,,,,,to check,,Gemini: tamarind; match 1.00
+V03,test,voice,no,9,ಅರಿಶಿನ 50 ಗ್ರಾಂ,turmeric powder,50,g,,,to check,,Gemini: turmeric powder; match 1.00
+V03,test,voice,no,10,ಸಾಸಿವೆ 100 ಗ್ರಾಂ,mustard seeds,100,g,,,to check,,Gemini: mustard seeds; match 1.00
+V03,test,voice,no,11,ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ,coriander leaves,0.25,kg,,,to check,,"Gemini: coriander; match 1.00, could be coriander powder"
+V03,test,voice,no,12,ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ,toor dal,0.5,kg,,,to check,,Gemini: toor dal; match 1.00
+V03,test,voice,no,13,ಉದ್ದು ಒಂದು ಕೆಜಿ,urad dal,1,kg,,,to check,,Gemini: urad dal; match 1.00
+V03,test,voice,no,14,ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ,soy sauce,0.5,kg,,,to check,,Gemini: soya; match 0.99
+V03,test,voice,no,15,ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ,sooji / rava,0.5,kg,,,to check,,Gemini: bansi rava; match 0.99
+V03,test,voice,no,16,ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ,poha,0.25,kg,,,to check,,Gemini: flattened rice; match 1.00
+V03,test,voice,no,17,ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ,ragi flour,1,kg,,,to check,,Gemini: ragi flour; match 1.00
+V03,test,voice,no,18,ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ,mixed veg pickle,0.25,kg,,,to check,,Gemini: pickle; match 1.00
+V03,test,voice,no,19,ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ,groundnut oil,0.25,kg,,,to check,,Gemini: groundnut; match 1.00
+V03,test,voice,no,20,ರೈಸ್ ಐದು ಕೆಜಿ,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V03,test,voice,no,21,ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್,,1,pack,yes,,to check,,Gemini: muesli; no close product in the catalog
+V03,test,voice,no,22,ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ,cashews,0.25,kg,,,to check,,Gemini: cashew; match 1.00
+V04,test,voice,yes,1,एक किलो चावल,rice (sona masoori),1,kg,,,to check,,Gemini: rice; match 1.00
+V04,test,voice,yes,2,आधा किलो गुड़,jaggery,0.5,kg,,,to check,,Gemini: jaggery; match 1.00
+V04,test,voice,yes,3,एक किलो प्याज़,onion,1,kg,,,to check,,Gemini: onion; match 1.00
+V04,test,voice,yes,4,एक किलो टमाटर,tomato,1,kg,,,to check,,Gemini: tomato; match 1.00
+V04,test,voice,yes,5,आधा किलो मैदा,rice flour,0.5,kg,,,to check,,"Gemini: all-purpose flour; match 0.86, could be besan"
+V04,test,voice,yes,6,250 ग्राम जीरा,cumin seeds,250,g,,,to check,,Gemini: cumin; match 1.00
+V04,test,voice,yes,7,आधा किलो बादाम,almonds,0.5,kg,,,to check,,Gemini: almonds; match 1.00
+V04,test,voice,yes,8,प्याज़ दो किलो,onion,2,kg,,,to check,,Gemini: onion; match 1.00
+V04,test,voice,yes,9,दो लीटर नारियल तेल,coconut oil,2,l,,,to check,,Gemini: coconut oil; match 1.00
+V04,test,voice,yes,10,एक लीटर सरसों का तेल,mustard seeds,1,l,,,to check,,Gemini: mustard oil; match 0.99
+V04,test,voice,yes,11,एक केजी रागी,ragi flour,1,kg,,,to check,,Gemini: ragi; match 0.99
+V04,test,voice,yes,12,लाल मिर्च का मसाला,chilli powder,,,,,to check,,Gemini: red chilli powder; match 1.00
+V04,test,voice,yes,13,आधा किलो भुजिया,,0.5,kg,yes,,to check,,Gemini: bhujia; no close product in the catalog
+V04,test,voice,yes,14,50 ग्राम पनीर,paneer,50,g,,,to check,,Gemini: paneer; match 1.00
+V04,test,voice,yes,15,एक लीटर का दोसा बैटर,,1,l,yes,,to check,,Gemini: dosa batter; no close product in the catalog
+V04,test,voice,yes,16,पांच केले,banana,5,piece,,,to check,,Gemini: banana; match 1.00
+V04,test,voice,yes,17,शेज़वान चटनी,,,,yes,,to check,,Gemini: schezwan chutney; no close product in the catalog
+V04,test,voice,yes,18,चाय पत्ती आधा किलो,tea,0.5,kg,,,to check,,Gemini: tea leaves; match 1.00
+V04,test,voice,yes,19,एक किलो कॉफ़ी,coffee powder,1,kg,,,to check,,Gemini: coffee; match 1.00
+V05,tuning,voice,no,1,Rice 5 kg,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V05,tuning,voice,no,2,Wheat flour 2 kg,wheat atta,2,kg,,,to check,,Gemini: wheat flour; match 1.00
+V05,tuning,voice,no,3,Sugar 1 kg,sugar,1,kg,,,to check,,Gemini: sugar; match 1.00
+V05,tuning,voice,no,4,Milk 2 liters,milk,2,l,,,to check,,Gemini: milk; match 1.00
+V05,tuning,voice,no,5,Curd 500 gram,curd,500,g,,,to check,,Gemini: curd; match 1.00
+V05,tuning,voice,no,6,Toor dal 1 kg,toor dal,1,kg,,,to check,,Gemini: toor dal; match 1.00
+V05,tuning,voice,no,7,Onion 3 kg,onion,3,kg,,,to check,,Gemini: onion; match 1.00
+V05,tuning,voice,no,8,Potato 1.5 kg,potato,1.5,kg,,,to check,,Gemini: potato; match 1.00
+V05,tuning,voice,no,9,Coconut 2,coconut oil,2,piece,,,to check,,Gemini: coconut; match 1.00
+V05,tuning,voice,no,10,Cooking oil 1 liter,coconut oil,1,l,,,to check,,"Gemini: cooking oil; match 0.82, could be sunflower oil"
+V05,tuning,voice,no,11,Tea powder 250 grams,tea,250,g,,,to check,,Gemini: tea powder; match 1.00
+V05,tuning,voice,no,12,Eggs 1 dozen,eggs,1,dozen,,,to check,,Gemini: eggs; match 1.00
+V05,tuning,voice,no,13,Bananas 1 dozen,banana,1,dozen,,,to check,,Gemini: bananas; match 1.00
+V05,tuning,voice,no,14,Coriander leaves 2 bunches,coriander leaves,2,bunch,,,to check,,Gemini: coriander leaves; match 1.00
+V05,tuning,voice,no,15,Ghee 500 ml,ghee,500,ml,,,to check,,Gemini: ghee; match 1.00
+V06,test,voice,no,1,ಅಕ್ಕಿ ಐದು ಕೆಜಿ,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V06,test,voice,no,2,ಗೋಧಿ ಹಿಟ್ಟು ಎರಡು ಕೆಜಿ,wheat atta,2,kg,,,to check,,Gemini: wheat flour; match 1.00
+V06,test,voice,no,3,ಸಕ್ಕರೆ ಒಂದು ಕೆಜಿ,sugar,1,kg,,,to check,,Gemini: sugar; match 1.00
+V06,test,voice,no,4,ಹಾಲು ಎರಡು ಲೀಟರ್,milk,2,l,,,to check,,Gemini: milk; match 1.00
+V06,test,voice,no,5,ಮೊಸರು ಐನೂರು ಗ್ರಾಂ,curd,500,g,,,to check,,Gemini: curd; match 1.00
+V06,test,voice,no,6,ತೊಗರಿಬೇಳೆ ಒಂದು ಕೆಜಿ,toor dal,1,kg,,,to check,,Gemini: toor dal; match 1.00
+V06,test,voice,no,7,ಈರುಳ್ಳಿ ಮೂರು ಕೆಜಿ,onion,3,kg,,,to check,,Gemini: onion; match 1.00
+V06,test,voice,no,8,ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ ಕೆಜಿ,potato,1.5,kg,,,to check,,Gemini: potato; match 1.00
+V06,test,voice,no,9,ತೆಂಗಿನಕಾಯಿ ಎರಡು,coconut oil,2,piece,,,to check,,Gemini: coconut; match 1.00
+V06,test,voice,no,10,ಅಡುಗೆ ಎಣ್ಣೆ ಒಂದು ಲೀಟರ್,coconut oil,1,l,,,to check,,"Gemini: cooking oil; match 0.82, could be sunflower oil"
+V06,test,voice,no,11,ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು ಗ್ರಾಂ,tea,250,g,,,to check,,Gemini: tea powder; match 1.00
+V06,test,voice,no,12,ಮೊಟ್ಟೆ ಒಂದು ಡಜನ್,eggs,1,dozen,,,to check,,Gemini: egg; match 1.00
+V06,test,voice,no,13,ಬಾಳೆಹಣ್ಣು ಒಂದು ಡಜನ್,banana,1,dozen,,,to check,,Gemini: banana; match 1.00
+V06,test,voice,no,14,ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎರಡು ಕಟ್ಟು,coriander leaves,2,bunch,,,to check,,Gemini: coriander leaves; match 1.00
+V06,test,voice,no,15,ತುಪ್ಪ ಐನೂರು ಮಿಲಿ,ghee,500,ml,,,to check,,Gemini: ghee; match 1.00
+V07,test,voice,no,1,चावल पांच किलो,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V07,test,voice,no,2,आटा दो किलो,besan,2,kg,,,to check,,Gemini: flour; match 1.00
+V07,test,voice,no,3,चीनी एक किलो,sugar,1,kg,,,to check,,Gemini: sugar; match 1.00
+V07,test,voice,no,4,दूध दो लीटर,milk,2,l,,,to check,,Gemini: milk; match 1.00
+V07,test,voice,no,5,दही पांच सौ ग्राम,curd,500,g,,,to check,,Gemini: curd; match 1.00
+V07,test,voice,no,6,अरहर दाल एक किलो,toor dal,1,kg,,,to check,,Gemini: toor dal; match 1.00
+V07,test,voice,no,7,प्याज तीन किलो,onion,3,kg,,,to check,,Gemini: onion; match 1.00
+V07,test,voice,no,8,आलू डेढ़ किलो,potato,1.5,kg,,,to check,,Gemini: potato; match 1.00
+V07,test,voice,no,9,नारियल दो,coconut oil,2,piece,,,to check,,Gemini: coconut; match 1.00
+V07,test,voice,no,10,खाने का तेल एक लीटर,coconut oil,1,l,,,to check,,"Gemini: cooking oil; match 0.82, could be sunflower oil"
+V07,test,voice,no,11,चाय पत्ती ढाई सौ ग्राम,tea,250,g,,,to check,,Gemini: tea leaves; match 1.00
+V07,test,voice,no,12,अंडे एक दर्जन,eggs,1,dozen,,,to check,,Gemini: eggs; match 1.00
+V07,test,voice,no,13,केले एक दर्जन,banana,1,dozen,,,to check,,Gemini: bananas; match 1.00
+V07,test,voice,no,14,धनिया दो गड्डी,coriander leaves,2,bunch,,,to check,,"Gemini: coriander; match 1.00, could be coriander powder"
+V07,test,voice,no,15,घी पांच सौ मिली,ghee,500,ml,,,to check,,Gemini: ghee; match 1.00
+V08,tuning,voice,yes,1,one candle,candles,1,piece,,,to check,,Gemini: candle; match 1.00
+V08,tuning,voice,yes,2,one ice cream,cream,1,piece,,,to check,,Gemini: ice cream; match 0.75
+V08,tuning,voice,yes,3,one broccoli,broccoli,1,piece,,,to check,,Gemini: broccoli; match 1.00
+V08,tuning,voice,yes,4,5 kg rice,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V08,tuning,voice,yes,5,2 kg atta,wheat atta,2,kg,,,to check,,Gemini: wheat flour; match 1.00
+V08,tuning,voice,yes,6,ondu kg akki hittu,rice flour,1,kg,,,to check,,Gemini: rice flour; match 1.00
+V08,tuning,voice,yes,7,eradu kg ragi,ragi flour,2,kg,,,to check,,Gemini: finger millet; match 1.00
+V08,tuning,voice,yes,8,spinach eradu kante,spinach,2,bunch,,,to check,,Gemini: spinach; match 1.00
+V08,tuning,voice,yes,9,kothambari soppu ondu kante,coriander leaves,1,bunch,,,to check,,Gemini: coriander leaves; match 1.00
+V08,tuning,voice,yes,10,green chillies 500 grams,green chilli,500,g,,,to check,,Gemini: green chillies; match 1.00
+V08,tuning,voice,yes,11,uppu 500 gram,salt,500,g,,,to check,,Gemini: salt; match 1.00
+V09,tuning,voice,no,1,एक किलो प्याज,onion,1,kg,,,to check,,Gemini: onion; match 1.00
+V09,tuning,voice,no,2,एक किलो टमाटर,tomato,1,kg,,,to check,,Gemini: tomato; match 1.00
+V09,tuning,voice,no,3,एक किलो आलू,potato,1,kg,,,to check,,Gemini: potato; match 1.00
+V09,tuning,voice,no,4,हरी मिर्च,green chilli,,,,,to check,,Gemini: green chilli; match 1.00
+V09,tuning,voice,no,5,अदरक,ginger,,,,,to check,,Gemini: ginger; match 1.00
+V09,tuning,voice,no,6,ढाई सौ ग्राम लहसुन,garlic,250,g,,,to check,,Gemini: garlic; match 1.00
+V09,tuning,voice,no,7,धनिया पत्ता,coriander leaves,,,,,to check,,Gemini: coriander leaves; match 1.00
+V09,tuning,voice,no,8,कड़ी पत्ता,curry leaves,,,,,to check,,Gemini: curry leaves; match 1.00
+V09,tuning,voice,no,9,आधा किलो नींबू,lemon,0.5,kg,,,to check,,Gemini: lemon; match 1.00
+V09,tuning,voice,no,10,आधा किलो गाजर,carrot,0.5,kg,,,to check,,Gemini: carrot; match 1.00
+V09,tuning,voice,no,11,आधा किलो बीन्स,beans,0.5,kg,,,to check,,Gemini: beans; match 1.00
+V09,tuning,voice,no,12,शिमला मिर्च,capsicum,,,,,to check,,Gemini: capsicum; match 1.00
+V09,tuning,voice,no,13,दो नारियल,coconut oil,2,piece,,,to check,,Gemini: coconut; match 1.00
+V09,tuning,voice,no,14,कसूरी मेथी,methi seeds,,,,,to check,,"Gemini: dried fenugreek leaves; match 0.89, could be methi"
+V09,tuning,voice,no,15,सब्जी मसाला,sambar powder,,,,,to check,,Gemini: sabzi masala; match 0.86
+P15,tuning,photo,yes,1,Butter 200 gms,butter,200,g,,,to check,,Gemini: butter; match 1.00
+P15,tuning,photo,yes,2,tofu 1 pack,tofu,1,pack,,,to check,,Gemini: tofu; match 1.00
+P15,tuning,photo,yes,3,milk 1 litre,milk,1,l,,,to check,,Gemini: milk; match 1.00
+P15,tuning,photo,yes,4,curd - 500 ml,curd,500,ml,,,to check,,Gemini: curd; match 1.00
+P15,tuning,photo,yes,5,beans & carrot 1/4 kg each,beans,0.25,kg,,,to check,,Gemini: beans; match 0.75
+P15,tuning,photo,yes,6,beans & carrot 1/4 kg each,carrot,0.25,kg,,,to check,,Gemini: carrot; match 1.00
+P15,tuning,photo,yes,7,banana - 4 pcs,banana,4,piece,,,to check,,Gemini: banana; match 1.00
+P15,tuning,photo,yes,8,lemon - 250 gms,lemon,250,g,,,to check,,Gemini: lemon; match 1.00
+P15,tuning,photo,yes,9,erulli - 500 gms,onion,500,g,,,to check,,Gemini: onion; match 0.75
+P15,tuning,photo,yes,10,1 kg godambi,cashews,1,kg,,,to check,,Gemini: cashew nuts; match 1.00
+P15,tuning,photo,yes,11,kishmish - 250 gms,raisins,250,g,,,to check,,Gemini: raisins; match 1.00
+P16,test,photo,yes,1,Badaami 250 gms,almonds,250,g,,,to check,,Gemini: almonds; match 1.00
+P16,test,photo,yes,2,kaju 250 gms,cashews,250,g,,,to check,,Gemini: cashews; match 1.00
+P16,test,photo,yes,3,pista 250 gms,pistachios,250,g,,,to check,,Gemini: pistachios; match 1.00
+P16,test,photo,yes,4,Anjeer 250 gms,figs,250,g,,,to check,,Gemini: figs; match 1.00
+P16,test,photo,yes,5,Eggs - 1 dozen,eggs,1,dozen,,,to check,,Gemini: eggs; match 1.00
+P16,test,photo,yes,6,100 gm - menasina pudi,chilli powder,100,g,,,to check,,Gemini: chilli powder; match 1.00
+P16,test,photo,yes,7,jeerige - 100 gms,cumin seeds,100,g,,,to check,,Gemini: cumin seeds; match 1.00
+P16,test,photo,yes,8,Sambar powder 100 gms,sambar powder,100,g,,,to check,,Gemini: sambar powder; match 1.00
+P16,test,photo,yes,9,apple - 500 gms. * 2,apple,1000,g,,,to check,,Gemini: apples; match 1.00
+P17,test,photo,yes,1,Orange - 200 grams.,orange,200,g,,,to check,,Gemini: Orange; match 1.00
+P17,test,photo,yes,2,Banana 4 piece,banana,4,piece,,,to check,,Gemini: Banana; match 0.75
+P17,test,photo,yes,3,Garam masala 250 gms,garam masala,250,g,,,to check,,Gemini: Garam masala; match 1.00
+P17,test,photo,yes,4,Coriander leaves 1 pack.,coriander leaves,1,pack,,,to check,,Gemini: Coriander leaves; match 1.00
+P17,test,photo,yes,5,Paneer 200 gms x 2,paneer,400,g,,,to check,,Gemini: Paneer; match 1.00
+P17,test,photo,yes,6,Tofu 100 gms,tofu,100,g,,,to check,,Gemini: Tofu; match 1.00
+P17,test,photo,yes,7,Rice 2kg x 5,rice (sona masoori),10,kg,,,to check,,Gemini: Rice; match 1.00
+P17,test,photo,yes,8,Basmati rice 1kg,basmati rice,1,kg,,,to check,,Gemini: Basmati rice; match 1.00
+P17,test,photo,yes,9,Jaada poha 2kg,poha,2,kg,,,to check,,Gemini: Thick poha; match 1.00
+P18,tuning,photo,yes,1,Akki hittu,rice flour,1,kg,,,to check,,Gemini: Rice flour; match 1.00
+P18,tuning,photo,yes,2,Jola hittu,jowar flour,1,kg,,,to check,,Gemini: Jowar flour; match 1.00
+P18,tuning,photo,yes,3,Besan,besan,1,kg,,,to check,,Gemini: Gram flour; match 1.00
+P18,tuning,photo,yes,4,Godhi hittu,wheat atta,1,kg,,,to check,,Gemini: Wheat flour; match 1.00
+P18,tuning,photo,yes,5,Rave,sooji / rava,1,kg,,,to check,,Gemini: Semolina; match 1.00
+P18,tuning,photo,yes,6,Akki - basmati,basmati rice,1,kg,,,to check,,Gemini: Basmati rice; match 1.00
+P18,tuning,photo,yes,7,Rave - sanna rave,sooji / rava,1,kg,,,to check,,Gemini: Fine semolina; match 0.73
+P18,tuning,photo,yes,8,Akki hittu,rice flour,1,kg,,,to check,,Gemini: Rice flour; match 1.00
+P18,tuning,photo,yes,9,Avalakki - paper,poha,1,kg,,,to check,,Gemini: Thin flattened rice; match 1.00
+P19,test,photo,yes,1,Noodles,noodles,,,,,to check,,Gemini: Noodles; match 1.00
+P19,test,photo,yes,2,Soy sauce 200 g,soy sauce,200,g,,,to check,,Gemini: Soy sauce; match 1.00
+P19,test,photo,yes,3,Red sauce 200 g - chilli,chilli sauce,200,g,,,to check,,Gemini: Red chilli sauce; match 1.00
+P19,test,photo,yes,4,Vinegar 500 ml.,vinegar,500,ml,,,to check,,Gemini: Vinegar; match 1.00
+P19,test,photo,yes,5,Tomato sauce - 500 g.,tomato sauce,500,g,,,to check,,Gemini: Tomato sauce; match 1.00
+P19,test,photo,yes,6,Oats . 1 kg .,oats,1,kg,,,to check,,Gemini: Oats; match 1.00
+P19,test,photo,yes,7,Sabudana . 1/2 kg.,sabudana,0.5,kg,,,to check,,Gemini: Sabudana; match 1.00
+P19,test,photo,yes,8,Vermicelli - 500 gm.,vermicelli,500,g,,,to check,,Gemini: Vermicelli; match 1.00
+P19,test,photo,yes,9,Watermelon - 1 big.,watermelon,1,piece,,,to check,,Gemini: Watermelon; match 1.00
+P19,test,photo,yes,10,Pomegranate - 4 pieces.,pomegranate,4,piece,,,to check,,Gemini: Pomegranate; match 1.00
+P20,tuning,photo,yes,1,Godhi hittu - 5 kg.,wheat atta,5,kg,,,to check,,Gemini: wheat flour; match 1.00
+P20,tuning,photo,yes,2,Akki hithi - 2 kg,rice flour,2,kg,,,to check,,Gemini: rice flour; match 1.00
+P20,tuning,photo,yes,3,Bread - 1 pack,bread,1,pack,,,to check,,Gemini: bread; match 1.00
+P20,tuning,photo,yes,4,Cream cheese,cream,,,,,to check,,"Gemini: cream cheese; match 0.89, could be cheese slices"
+P20,tuning,photo,yes,5,500gm - Paneer,paneer,500,g,,,to check,,Gemini: paneer; match 1.00
+P20,tuning,photo,yes,6,Oil - 500ml .,olive oil,500,ml,,,to check,,Gemini: oil; match 0.98
+P20,tuning,photo,yes,7,Ghee - organic - 1 kg.,ghee,1,kg,,,to check,,Gemini: organic ghee; match 0.98
+P20,tuning,photo,yes,8,ಮೊಸರು - arda litre,curd,0.5,l,,,to check,,Gemini: curd; match 1.00
+P20,tuning,photo,yes,9,kaal kg kadle,chana dal,0.25,kg,,,to check,,Gemini: chickpeas; match 0.78
+P20,tuning,photo,yes,10,aada kilo besan,besan,0.5,kg,,,to check,,Gemini: gram flour; match 1.00
+P20,tuning,photo,yes,11,chawal basmati 1kg.,basmati rice,1,kg,,,to check,,Gemini: basmati rice; match 1.00
+P21,test,photo,yes,1,Onions,onion,,,,,to check,,Gemini: Onions; match 0.96
+P21,test,photo,yes,2,Oats,oats,,,,,to check,,Gemini: Oats; match 1.00
+P21,test,photo,yes,3,Chicken,chicken,,,,,to check,,Gemini: Chicken; match 1.00
+P21,test,photo,yes,4,Lemon Juice,lemon,,,,,to check,,Gemini: Lemon Juice; match 0.75
+P21,test,photo,yes,5,Vinegar,vinegar,,,,,to check,,Gemini: Vinegar; match 1.00
+P21,test,photo,yes,6,Tomato Puree,tomato sauce,,,,,to check,,"Gemini: Tomato Puree; match 0.72, could be tomato"
+P21,test,photo,yes,7,Dessert,,,,yes,,to check,,Gemini: Dessert; no close product in the catalog
+P21,test,photo,yes,8,Atta,wheat atta,,,,,to check,,Gemini: Wheat Flour; match 1.00
+P22,tuning,photo,yes,1,Lime dishwash liquid - 500ml.,dishwash liquid,500,ml,,,to check,,Gemini: Lime dishwash liquid; match 1.00
+P22,tuning,photo,yes,2,Washing powder - Surf excel.,detergent powder,,,,,to check,,Gemini: Washing powder (Surf Excel); match 1.00
+P22,tuning,photo,yes,3,Dettol,,,,yes,,to check,,Gemini: Dettol; no close product in the catalog
+P22,tuning,photo,yes,4,Comfort conditioner - fabric,fabric conditioner,,,,,to check,,Gemini: Comfort fabric conditioner; match 1.00
+P22,tuning,photo,yes,5,Scrubber,scrub pad,,,,,to check,,Gemini: Scrubber; match 1.00
+P22,tuning,photo,yes,6,Harpic - 3l.,toilet cleaner,3,l,,,to check,,Gemini: Harpic; match 1.00
+P22,tuning,photo,yes,7,kiwi - 1 box,kiwi,1,box,,,to check,,Gemini: Kiwi; match 1.00
+P22,tuning,photo,yes,8,charmuri,murmura,,,,,to check,,Gemini: Puffed rice (charmuri); match 0.75
+P22,tuning,photo,yes,9,makhana,makhana,,,,,to check,,Gemini: Fox nuts (makhana); match 1.00
+P22,tuning,photo,yes,10,mosquito coil - 1 piece.,mosquito coil,1,piece,,,to check,,Gemini: Mosquito coil; match 0.75
+V10,test,voice,yes,1,5 ಕೆಜಿ ಅರಿ,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V10,test,voice,yes,2,2 ಕೆಜಿ ಬೆಲ್ಲ,jaggery,2,kg,,,to check,,Gemini: jaggery; match 1.00
+V10,test,voice,yes,3,2 ಕೆಜಿ ಸಕ್ಕರೆ,sugar,2,kg,,,to check,,Gemini: sugar; match 1.00
+V10,test,voice,yes,4,1 ಕೆಜಿ ಬಾಂಬೆ ರವ,vermicelli,1,kg,,,to check,,"Gemini: semolina; match 0.68, could be sooji / rava"
+V10,test,voice,yes,5,ಅರ್ಧ ತೊಗರಿಬೇಳೆ,toor dal,0.5,,,,to check,,Gemini: toor dal; match 1.00
+V10,test,voice,yes,6,ಅರ್ಧ ಹೆಸರುಬೇಳೆ,moong dal,0.5,,,,to check,,Gemini: moong dal; match 1.00
+V10,test,voice,yes,7,ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ,tea,1,pack,,,to check,,Gemini: tea powder; match 1.00
+V10,test,voice,yes,8,100 ಗ್ರಾಂ ಜೀರಿಗೆ,cumin seeds,100,g,,,to check,,Gemini: cumin; match 1.00
+V10,test,voice,yes,9,ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ,coffee powder,0.25,kg,,,to check,,Gemini: coffee powder; match 1.00
+V10,test,voice,yes,10,ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ,coriander leaves,0.5,kg,,,to check,,"Gemini: coriander; match 1.00, could be coriander powder"
+V10,test,voice,yes,11,ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ,chilli sauce,0.25,kg,,,to check,,"Gemini: red chilli; match 0.91, could be chilli flakes"
+V11,tuning,voice,yes,1,baby corn chahiye 200 gram,baby corn,200,g,,,to check,,Gemini: baby corn; match 1.00
+V11,tuning,voice,yes,2,kadi patta chahiye ek bunch,curry leaves,1,bunch,,,to check,,Gemini: curry leaves; match 1.00
+V11,tuning,voice,yes,3,besan ka atta,besan,,,,,to check,,Gemini: gram flour; match 1.00
+V11,tuning,voice,yes,4,biscuit ek packet,biscuits,1,pack,,,to check,,Gemini: biscuit; match 1.00
+V11,tuning,voice,yes,5,bread sandwich ke liye,bread,,,,,to check,,Gemini: bread; match 0.75
+V11,tuning,voice,yes,6,broccoli 250 grams,broccoli,250,g,,,to check,,Gemini: broccoli; match 1.00
+V11,tuning,voice,yes,7,makhan,butter,,,,,to check,,Gemini: butter; match 1.00
+V11,tuning,voice,yes,8,chaas paanch packet,buttermilk,5,pack,,,to check,,Gemini: buttermilk; match 0.75
+V11,tuning,voice,yes,9,mombatti,candles,,,,,to check,,Gemini: candle; match 1.00
+V11,tuning,voice,yes,10,gajar,carrot,,,,,to check,,Gemini: carrot; match 1.00
+V11,tuning,voice,yes,11,chaat masala,chaat masala,,,,,to check,,Gemini: chaat masala; match 1.00
+V11,tuning,voice,yes,12,gud,jaggery,,,,,to check,,Gemini: jaggery; match 1.00
+V11,tuning,voice,yes,13,honey,honey,,,,,to check,,Gemini: honey; match 1.00
+V11,tuning,voice,yes,14,matchbox ek packet,matchbox,1,pack,,,to check,,Gemini: matchbox; match 1.00
+V11,tuning,voice,yes,15,doodh 500 ml,milk,500,ml,,,to check,,Gemini: milk; match 1.00
+V11,tuning,voice,yes,16,achaar,mixed veg pickle,,,,,to check,,Gemini: pickle; match 1.00
+V11,tuning,voice,yes,17,mutton ek kg,mutton,1,kg,,,to check,,Gemini: mutton; match 1.00
+V11,tuning,voice,yes,18,papaya ek piece,papaya,1,piece,,,to check,,Gemini: papaya; match 0.75
+V11,tuning,voice,yes,19,peanut butter,peanut butter,,,,,to check,,Gemini: peanut butter; match 1.00
+V11,tuning,voice,yes,20,pineapple,pineapple,,,,,to check,,Gemini: pineapple; match 1.00
+V11,tuning,voice,yes,21,pista half kilo,pistachios,0.5,kg,,,to check,,Gemini: pistachio; match 1.00
+V11,tuning,voice,yes,22,avalakki ondu kg,poha,1,kg,,,to check,,Gemini: flattened rice; match 1.00
+V11,tuning,voice,yes,23,ona drakshi innoora aivattu gram,raisins,250,g,,,to check,,Gemini: raisins; match 1.00
+V11,tuning,voice,yes,24,akki hattu kg,rice (sona masoori),10,kg,,,to check,,Gemini: rice; match 0.75
+V11,tuning,voice,yes,25,uppu ondu kg,salt,1,kg,,,to check,,Gemini: salt; match 1.00
+V12,test,voice,yes,1,ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ,cashews,1,kg,,,to check,,Gemini: cashews; match 1.00
+V12,test,voice,yes,2,ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ,chana dal,1,kg,,,to check,,Gemini: chickpeas; match 0.78
+V12,test,voice,yes,3,ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ,almonds,1,kg,,,to check,,Gemini: almonds; match 1.00
+V12,test,voice,yes,4,ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ,raisins,1,kg,,,to check,,Gemini: raisins; match 1.00
+V12,test,voice,yes,5,ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ,dates,1,kg,,,to check,,Gemini: dates; match 1.00
+V12,test,voice,yes,6,ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್,coriander leaves,1,pack,,,to check,,Gemini: coriander leaves; match 1.00
+V12,test,voice,yes,7,ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್,bay leaves,1,pack,,,to check,,Gemini: bay leaves; match 1.00
+V12,test,voice,yes,8,ಸೋಪ್,bath soap,,,,,to check,,Gemini: soap; match 1.00
+V12,test,voice,yes,9,ಅಕ್ಕಿ ಐದು ಕೆಜಿ,rice (sona masoori),5,kg,,,to check,,Gemini: rice; match 1.00
+V12,test,voice,yes,10,ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್,apple,1,piece,,,to check,,Gemini: apple; match 1.00
+V12,test,voice,yes,11,ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್,avocado,1,piece,,,to check,,Gemini: avocado; match 1.00
+V12,test,voice,yes,12,ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್,baby corn,1,pack,,,to check,,Gemini: baby corn; match 1.00

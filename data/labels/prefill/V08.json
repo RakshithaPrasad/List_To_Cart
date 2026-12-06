@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "written": "one candle",
+   "product_en": "candle",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "one ice cream",
+   "product_en": "ice cream",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "one broccoli",
+   "product_en": "broccoli",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "5 kg rice",
+   "product_en": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "2 kg atta",
+   "product_en": "wheat flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ondu kg akki hittu",
+   "product_en": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "eradu kg ragi",
+   "product_en": "finger millet",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "spinach eradu kante",
+   "product_en": "spinach",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "written": "kothambari soppu ondu kante",
+   "product_en": "coriander leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "written": "green chillies 500 grams",
+   "product_en": "green chillies",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "uppu 500 gram",
+   "product_en": "salt",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "seconds": 6.6,
+ "usage": {
+  "promptTokenCount": 2279,
+  "candidatesTokenCount": 588,
+  "totalTokenCount": 3421,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 472
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 1807
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 588
+   }
+  ],
+  "thoughtsTokenCount": 554,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

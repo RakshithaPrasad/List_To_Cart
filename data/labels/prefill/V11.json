@@ -1,0 +1,204 @@
+{
+ "items": [
+  {
+   "written": "baby corn chahiye 200 gram",
+   "product_en": "baby corn",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "kadi patta chahiye ek bunch",
+   "product_en": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "written": "besan ka atta",
+   "product_en": "gram flour",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "biscuit ek packet",
+   "product_en": "biscuit",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "bread sandwich ke liye",
+   "product_en": "bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "broccoli 250 grams",
+   "product_en": "broccoli",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "makhan",
+   "product_en": "butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "chaas paanch packet",
+   "product_en": "buttermilk",
+   "quantity": 5,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "mombatti",
+   "product_en": "candle",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "gajar",
+   "product_en": "carrot",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "chaat masala",
+   "product_en": "chaat masala",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "gud",
+   "product_en": "jaggery",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "honey",
+   "product_en": "honey",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "matchbox ek packet",
+   "product_en": "matchbox",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "doodh 500 ml",
+   "product_en": "milk",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "achaar",
+   "product_en": "pickle",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "mutton ek kg",
+   "product_en": "mutton",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "papaya ek piece",
+   "product_en": "papaya",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "peanut butter",
+   "product_en": "peanut butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "pineapple",
+   "product_en": "pineapple",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "pista half kilo",
+   "product_en": "pistachio",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "avalakki ondu kg",
+   "product_en": "flattened rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "ona drakshi innoora aivattu gram",
+   "product_en": "raisins",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "akki hattu kg",
+   "product_en": "rice",
+   "quantity": 10,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "uppu ondu kg",
+   "product_en": "salt",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 9.6,
+ "usage": {
+  "promptTokenCount": 2844,
+  "candidatesTokenCount": 893,
+  "totalTokenCount": 4847,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 506
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 2338
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 893
+   }
+  ],
+  "thoughtsTokenCount": 1110,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

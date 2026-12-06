@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "written": "1 kg akki hittu",
+   "product_en": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "eradu kg godhi hittu",
+   "product_en": "wheat flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "one pack coriander leaves",
+   "product_en": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "500 grams poha",
+   "product_en": "poha",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "dahi",
+   "product_en": "curd",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "milk",
+   "product_en": "milk",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "honey",
+   "product_en": "honey",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "peanut butter one box",
+   "product_en": "peanut butter",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false
+  }
+ ],
+ "seconds": 4.0,
+ "usage": {
+  "promptTokenCount": 934,
+  "candidatesTokenCount": 415,
+  "totalTokenCount": 1709,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 371
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 563
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 415
+   }
+  ],
+  "thoughtsTokenCount": 360,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

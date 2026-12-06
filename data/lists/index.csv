@@ -1,0 +1,35 @@
+list_id,input_type,edge_case,file,sha1,already_tested,split,notes
+P01,photo,no,data/experiments/test01-gemini-handwritten/input-list-photo.jpg,68a348a4ed80843268ece1503f691db589fb1346,test01-gemini-handwritten,tuning,
+P02,photo,no,data/experiments/test02-gemini-kannada-script/input-list-photo.jpg,f6daa43cc90d465fb2320ad1d3792f1f5197cd0c,test02-gemini-kannada-script,tuning,
+V01,voice,no,data/experiments/test03-gemini-voice/input-voice-note.opus,6a52b121b91a110eac07a0b6cd0d9af8954c69aa,test03-gemini-voice,tuning,
+V02,voice,no,data/experiments/test04-gemini-voice-fast/input-voice-note.opus,667b349c2399a02d9ca35ecbdf0d4199604b70f3,test04-gemini-voice-fast,tuning,
+P03,photo,no,data/lists/photos/P03.jpeg,29f8bf0245d7e1afa54597b29d0d94cb234c6dab,,test,original name: WhatsApp Image 2026-12-02 at 18.43.06.jpeg
+P04,photo,no,data/lists/photos/P04.jpeg,c0a475a9cf8bc83258d42faa5d13b8b0e57ebffa,,test,original name: WhatsApp Image 2026-12-03 at 12.51.05.jpeg
+P05,photo,no,data/lists/photos/P05.jpeg,f2645ef8cb8d39bf6bdb72704382d2d76761c595,,test,original name: WhatsApp Image 2026-12-03 at 13.02.26.jpeg
+P06,photo,no,data/lists/photos/P06.jpeg,02e2ff352ac431c8884e3e2c7d7a82a253202ae8,,test,original name: WhatsApp Image 2026-12-03 at 21.37.06.jpeg
+P07,photo,no,data/lists/photos/P07.jpeg,a905f0bbc0b6c4685e1ef5b3e39bd179e27357b6,,tuning,original name: WhatsApp Image 2026-12-04 at 14.09.18.jpeg
+P08,photo,no,data/lists/photos/P08.jpeg,8ff2ea470f153cc8293601df2ca1ea50505754e7,,tuning,original name: WhatsApp Image 2026-12-04 at 16.12.24.jpeg
+P09,photo,yes,data/lists/photos/different/P09.jpeg,ad3c4d2788eafbb86397323574c91adac92072f8,,test,original name: WhatsApp Image 2026-12-03 at 21.37.06 (1).jpeg
+P10,photo,yes,data/lists/photos/different/P10.jpeg,b37e769b0e667d206eb73977f31087017ca0e165,,tuning,original name: WhatsApp Image 2026-12-04 at 14.51.51.jpeg
+P11,photo,yes,data/lists/photos/different/P11.jpeg,35c03615fd58428f56734ac87a3a274a58b921fb,,tuning,original name: WhatsApp Image 2026-12-04 at 14.51.52 (1).jpeg
+P12,photo,yes,data/lists/photos/different/P12.jpeg,a788bdd7003c334d8b55f6ffc89fe72b819c0742,,test,original name: WhatsApp Image 2026-12-04 at 14.51.52.jpeg
+P13,photo,yes,data/lists/photos/different/P13.jpeg,69ebf7099e6e731bdd927e8749a5f9d53c9bad59,,test,original name: WhatsApp Image 2026-12-04 at 16.27.26.jpeg
+P14,photo,yes,data/lists/photos/different/P14.jpeg,1beae31d646ae9c22ab809ffd8d5f02be6c82ff1,,tuning,original name: WhatsApp Image 2026-12-04 at 16.27.33.jpeg
+V03,voice,no,data/lists/voice/V03.opus,522903a5b797a7fb313c0a2673d17678f4d7c740,,test,original name: WhatsApp Audio 2026-12-03 at 12.54.36.opus
+V04,voice,yes,data/lists/voice/different/V04.opus,3a5273db27c7e624f43a330680523571a984da64,,test,"edge case (user): Hindi, spoken with an accent, long gaps between items; original name: WhatsApp Audio 2026-12-03 at 13.21.12.opus"
+V05,voice,no,data/lists/voice/V05.opus,29ebfd9a7c24e0bf300f7b3594510d2184bfb2d2,,tuning,original name: WhatsApp Audio 2026-12-03 at 13.40.28.opus
+V06,voice,no,data/lists/voice/V06.opus,dabdc0f643905362c52bf445012994fda59b2f37,,test,original name: WhatsApp Audio 2026-12-03 at 13.40.42.opus
+V07,voice,no,data/lists/voice/V07.opus,daddb21640dc7b9c710c27f63c3d3d347429e2c9,,test,original name: WhatsApp Audio 2026-12-03 at 13.40.51.opus
+V08,voice,yes,data/lists/voice/different/V08.m4a,daa18afdb4708c35448be3f8fab2247292ff7e72,,tuning,"edge case (user): switches language mid-way, cancels an item after asking for it, other talk mixed in with the list; original name: WhatsApp Audio 2026-12-03 at 22.36.20.m4a"
+V09,voice,no,data/lists/voice/V09.opus,be9de93ed27da79123d76945a40d5a2328f6eee0,,tuning,original name: WhatsApp Audio 2026-12-04 at 13.59.50.opus
+P15,photo,yes,data/lists/photos/different/P15.jpeg,79eae4433a9b07bea5e366deea53a0040c13eeec,,tuning,original name: WhatsApp Image 2026-12-04 at 17.55.08.jpeg
+P16,photo,yes,data/lists/photos/different/P16.jpeg,6908f9dd28835cdbbed716fb61d0bc95a3e4b190,,test,original name: WhatsApp Image 2026-12-04 at 17.55.09 (1).jpeg
+P17,photo,yes,data/lists/photos/different/P17.jpeg,d90743470bc73ae5aa0ed39730125961b1db3446,,test,original name: WhatsApp Image 2026-12-04 at 17.55.09.jpeg
+P18,photo,yes,data/lists/photos/different/P18.jpeg,e0cd36f5cc5b69da20290e81b2c3171eaf7d9dd9,,tuning,original name: WhatsApp Image 2026-12-04 at 17.55.10.jpeg
+P19,photo,yes,data/lists/photos/different/P19.jpeg,0e435b391fbb98e123b9f7bff073d4dc0549d45f,,test,original name: WhatsApp Image 2026-12-04 at 17.55.13.jpeg
+P20,photo,yes,data/lists/photos/different/P20.jpeg,727689d83a1d6dafeebc2741e01fc07e19d99345,,tuning,original name: WhatsApp Image 2026-12-06 at 14.41.56.jpeg
+P21,photo,yes,data/lists/photos/different/P21.jpeg,43fd7bdfccbd2c7a3b4ab92ce1d331dc83038a8e,,test,original name: WhatsApp Image 2026-12-06 at 14.42.09.jpeg
+P22,photo,yes,data/lists/photos/different/P22.jpeg,20a0ca0414fb73f59ed97fd3dad0d764be714bc6,,tuning,original name: WhatsApp Image 2026-12-06 at 18.04.54.jpeg
+V10,voice,yes,data/lists/voice/different/V10.opus,7cf42fbd53cd44808c1e347aa7ddcf0cc4404ce5,,test,original name: WhatsApp Audio 2026-12-06 at 14.42.19.opus
+V11,voice,yes,data/lists/voice/different/V11.opus,8a8ba909e06c3c03350a34059111cb84b060b818,,tuning,original name: WhatsApp Audio 2026-12-06 at 16.40.42.opus
+V12,voice,yes,data/lists/voice/different/V12.opus,9c1fa89e8e9fb5832ec8a243905475ddc280541d,,test,original name: WhatsApp Audio 2026-12-06 at 16.42.13.opus

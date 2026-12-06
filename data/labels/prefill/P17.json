@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "written": "Orange - 200 grams.",
+   "product_en": "Orange",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Banana 4 piece",
+   "product_en": "Banana",
+   "quantity": 4,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "Garam masala 250 gms",
+   "product_en": "Garam masala",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Coriander leaves 1 pack.",
+   "product_en": "Coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "written": "Paneer 200 gms x 2",
+   "product_en": "Paneer",
+   "quantity": 400,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Tofu 100 gms",
+   "product_en": "Tofu",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Rice 2kg x 5",
+   "product_en": "Rice",
+   "quantity": 10,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Basmati rice 1kg",
+   "product_en": "Basmati rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Jaada poha 2kg",
+   "product_en": "Thick poha",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "seconds": 8.1,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 508,
+  "totalTokenCount": 2636,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 508
+   }
+  ],
+  "thoughtsTokenCount": 676,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}

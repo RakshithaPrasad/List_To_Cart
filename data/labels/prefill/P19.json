@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "written": "Noodles",
+   "product_en": "Noodles",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "written": "Soy sauce 200 g",
+   "product_en": "Soy sauce",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Red sauce 200 g - chilli",
+   "product_en": "Red chilli sauce",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Vinegar 500 ml.",
+   "product_en": "Vinegar",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "written": "Tomato sauce - 500 g.",
+   "product_en": "Tomato sauce",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Oats . 1 kg .",
+   "product_en": "Oats",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Sabudana . 1/2 kg.",
+   "product_en": "Sabudana",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "written": "Vermicelli - 500 gm.",
+   "product_en": "Vermicelli",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "written": "Watermelon - 1 big.",
+   "product_en": "Watermelon",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "written": "Pomegranate - 4 pieces.",
+   "product_en": "Pomegranate",
+   "quantity": 4,
+   "unit": "piece",
+   "unsure": false
+  }
+ ],
+ "seconds": 8.3,
+ "usage": {
+  "promptTokenCount": 1452,
+  "candidatesTokenCount": 564,
+  "totalTokenCount": 2755,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 352
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1100
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 564
+   }
+  ],
+  "thoughtsTokenCount": 739,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-4-hydrogen"
+}
