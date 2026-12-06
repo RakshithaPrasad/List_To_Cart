@@ -43,4 +43,4 @@ Rebuilding the catalog needs the Kaggle dataset "BigBasket Entire Product List" 
 
 ## Privacy
 
-`data/lists/` and some `data/experiments/` folders hold real households' handwritten lists and voice notes, shared with consent for this project. **Keep this repository private.** Before making it public, remove those files (and their history).
+The real lists (handwritten photos and voice notes from friends and family) are **not** in this repository: consent covered this project, not publishing. Labels, transcripts, findings and bake-off results are included, so every number can be checked. To rerun the pipeline, put your own photos and voice notes in `data/lists/photos/` and `data/lists/voice/` (edge cases in a `different/` sub-folder).

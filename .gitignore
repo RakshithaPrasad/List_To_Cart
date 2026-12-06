@@ -10,3 +10,21 @@ data/raw/
 __pycache__/
 *.pyc
 .claude/settings.local.json
+
+# Real households' lists (handwriting and voices): consent covered this project, not publishing.
+# Labels, transcripts and results stay in the repo.
+data/lists/**/*.jpg
+data/lists/**/*.jpeg
+data/lists/**/*.png
+data/lists/**/*.heic
+data/lists/**/*.webp
+data/lists/**/*.opus
+data/lists/**/*.ogg
+data/lists/**/*.m4a
+data/lists/**/*.mp3
+data/lists/**/*.wav
+data/lists/**/*.aac
+data/experiments/**/input-*
+
+# Shows a delivery address
+data/competitor-check/instamart-test03-voice.png
