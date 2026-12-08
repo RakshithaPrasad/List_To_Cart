@@ -70,6 +70,7 @@ h2.sec button { margin-left: auto; border: 0; background: none; color: var(--bra
 .pc { background: var(--card); border-radius: var(--r); padding: 8px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 5px; position: relative; min-width: 0; }
 .ph { aspect-ratio: 1 / 0.82; border-radius: 10px; overflow: hidden; background: var(--bg); position: relative; }
 .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ph img.pack { object-fit: contain; background: #fff; }
 .ph .ini { position: absolute; inset: 0; display: grid; place-items: center; font-size: 30px; font-weight: 800; color: var(--brand); background: var(--brand-soft); }
 .pc .tag { position: absolute; top: 12px; left: 12px; background: rgba(255,255,255,.94); border-radius: 6px; padding: 1px 6px; font-size: 11px; font-weight: 700; color: var(--brand); }
 .pc .brand { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -325,9 +326,9 @@ const rupees = n => "₹" + Math.round(n).toLocaleString("en-IN");
 const cap = s => s[0].toUpperCase() + s.slice(1);
 const past = () => (S.households.find(h => h.id === S.hh) || { items: {} }).items;
 const icon = id => `<svg class="i"><use href="#i-${id}"/></svg>`;
-function photo(type, alt) {
-  const p = S.photos[type];
-  return `<div class="ph">${p ? `<img src="${esc(p.file)}" alt="${esc(alt || type)}" loading="lazy">` : `<span class="ini">${esc((type || "?")[0].toUpperCase())}</span>`}</div>`;
+function photo(r, alt) {     // the product's own pack photo if there is one, else the photo for its product type
+  const type = r.product_type, pack = S.photos[type + "|" + r.brand + "|" + r.name], p = pack || S.photos[type];
+  return `<div class="ph">${p ? `<img src="${esc(p.file)}" alt="${esc(alt || type)}" loading="lazy"${p.pack ? ' class="pack"' : ""}>` : `<span class="ini">${esc((type || "?")[0].toUpperCase())}</span>`}</div>`;
 }
 function label(r) { return r.pack_size.endsWith("bunch") && r.pack_weight_g ? `${r.pack_size} (about ${r.pack_weight_g} g)` : r.pack_size; }
 
@@ -365,7 +366,7 @@ function card(g) {
   const btn = oos ? `<span class="oos-label">Out of stock</span>`
     : inCart ? `<span class="step"><button data-dec="${v.item_id}" aria-label="Remove one">−</button><span>${inCart}</span><button data-inc="${v.item_id}" aria-label="Add one">+</button></span>`
     : `<button class="add" data-inc="${v.item_id}">ADD</button>`;
-  return `<div class="pc ${oos ? "oos" : ""}">${photo(v.product_type, v.name)}${bought ? `<span class="tag">Bought ${bought}×</span>` : ""}
+  return `<div class="pc ${oos ? "oos" : ""}">${photo(v, v.name)}${bought ? `<span class="tag">Bought ${bought}×</span>` : ""}
     <div class="brand">${esc(v.brand)}</div><div class="name" title="${esc(v.name)}">${esc(v.name)}</div>${sizes}
     <div class="foot"><span class="price">${rupees(+v.price_inr)}</span>${btn}</div></div>`;
 }
@@ -411,7 +412,7 @@ function renderCart() {
   $("cartCount").textContent = n ? count : "Cart"; $("cartSum").textContent = n ? rupees(total) : "empty";
   $("barCount").textContent = count; $("barSum").textContent = rupees(total);
   $("cartbar").classList.toggle("hidden", !n);
-  $("cartBody").innerHTML = ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r.product_type, r.name)}
+  $("cartBody").innerHTML = ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
       <div class="t"><b>${esc(r.brand)} ${esc(r.name)}</b><small>${esc(label(r))} · ${rupees(+r.price_inr)} each</small></div>
       <span class="step"><button data-dec="${id}" aria-label="Remove one">−</button><span>${S.cart[id]}</span><button data-inc="${id}" aria-label="Add one">+</button></span>
       <b style="width:58px;text-align:right">${rupees(S.cart[id] * +r.price_inr)}</b></div>`; }).join("") +
@@ -587,23 +588,26 @@ const qtyText = l => l.quantity == null ? "no quantity given" : `${+l.quantity} 
 
 function lineHtml(l, i) {
   let left = `<div class="orig">${esc(l.original)}</div>`;
-  if (l.status === "not_available") {
-    left += `<div class="parsed">${esc(l.parsed || "")}</div><div class="why">Not available in this store</div>`;
-    return `<div class="ln na"><div>${left}</div><div><p class="hint" style="margin:0 0 8px">We couldn't find this in the store. Search for something close, or skip it.</p>
+  const na = l.status === "not_available";
+  if (na) {
+    left += `<div class="parsed">${esc(l.parsed || "")}</div><div class="why">${esc(l.picks.length && l.why ? l.why : "Not available in this store")}</div>`;
+    if (!l.picks.length)
+      return `<div class="ln na"><div>${left}</div><div><p class="hint" style="margin:0 0 8px">We couldn't find this in the store. Search for something close, or skip it.</p>
       <button class="ghost-btn" data-search="${esc(l.parsed || l.original)}">Search “${esc(l.parsed || l.original)}”</button></div></div>`;
-  }
+    left += `<div class="conf">Closest we have, only if you want it (skipped unless you pick one)</div>`;   // FR14: a suggestion, never pre-selected
+  } else
   left += `<div class="parsed">→ <b>${esc(l.match)}</b> · ${esc(qtyText(l))}</div>`;
   if (l.status === "check") left += `<div class="why">${esc(l.why || "please check")}</div>` +
     (l.runner_up ? `<div style="margin-top:6px"><button class="link" data-search="${esc(l.runner_up)}">Or browse ${esc(l.runner_up)}</button></div>` : "");
   else if (l.note) left += `<div class="conf">${esc(l.note)}</div>`;
-  left += `<div class="conf">match confidence ${Math.round(l.confidence * 100)}%</div>`;
+  if (!na) left += `<div class="conf">match confidence ${Math.round(l.confidence * 100)}%</div>`;
   const picks = l.picks.map((p, j) => { const r = S.byId[p.item_id];
-    return `<button class="pick ${S.sel[i] === j ? "on" : ""}" data-line="${i}" data-pick="${j}">${j === 0 ? `<span class="top">TOP PICK</span>` : ""}
-      ${photo(r.product_type, p.name)}
+    return `<button class="pick ${S.sel[i] === j ? "on" : ""}" data-line="${i}" data-pick="${j}">${j === 0 && !na ? `<span class="top">TOP PICK</span>` : ""}
+      ${photo(r, p.name)}
       <span><span class="b">${esc(p.brand)}</span><span class="t" style="display:block">${esc(p.name)}</span><span class="p" style="display:block">${p.count > 1 ? p.count + " × " : ""}${esc(p.pack_size)} · ${rupees(p.price_inr)}</span>
       <span class="rs" style="display:block">${esc(p.reason)}</span></span></button>`; }).join("");
   const pad = "<span></span>".repeat(Math.max(0, 3 - l.picks.length));
-  return `<div class="ln ${l.status === "check" ? "check" : ""}"><div>${left}</div><div class="picks">${picks}${pad}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div></div>`;
+  return `<div class="ln ${l.status === "check" ? "check" : na ? "na" : ""}"><div>${left}</div><div class="picks">${picks}${pad}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div></div>`;
 }
 
 function renderReview() {
@@ -637,7 +641,7 @@ function addAll() {
 function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
 
 function showCredits() {
-  $("creditsList").innerHTML = Object.entries(S.photos).filter(([t, c]) => !c.own).sort().map(([t, c]) =>
+  $("creditsList").innerHTML = Object.entries(S.photos).filter(([t, c]) => !c.own && !t.includes("|")).sort().map(([t, c]) =>
     `<li><b>${esc(t)}</b>: <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.title.replace(/^File:/, ""))}</a>${c.author ? " by " + esc(c.author) : ""}${c.license ? ", " + esc(c.license) : ""}</li>`).join("");
   $("creditsOverlay").classList.remove("hidden");
 }

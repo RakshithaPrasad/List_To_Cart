@@ -148,6 +148,7 @@ def main():
     credits = {}
     p = os.path.join(IMG, "credits.json")
     old = json.load(open(p)) if os.path.exists(p) else {}
+    credits.update({k: v for k, v in old.items() if "|" in k})   # per-product pack photos ("type|brand|name"): always kept
     for t in types:
         if old.get(t, {}).get("own") or old.get(t, {}).get("keep"):   # own photo, or a hand-edited/hand-picked one: never replaced
             credits[t] = old[t]

@@ -131,7 +131,7 @@ T = [
     ("capsicum", "vegetables", ["Cucumber & Capsicum", "Organic Vegetables", "Exotic Vegetables"], r"capsicum", r"red|yellow|purple|diced|\+", ["500 g"], 70, [], "shimla mirch, donne menasinakai, green capsicum"),
     ("red bell pepper", "vegetables", ["Cucumber & Capsicum", "Organic Vegetables", "Exotic Vegetables"], r"capsicum - red", r"diced|\+", ["250 g"], 240, [], "red capsicum, lal shimla mirch"),
     ("yellow bell pepper", "vegetables", ["Cucumber & Capsicum", "Organic Vegetables", "Exotic Vegetables"], r"capsicum - yellow", r"diced|\+", ["250 g"], 240, [], "yellow capsicum, peeli shimla mirch"),
-    ("sweet corn", "vegetables", ["Exotic Vegetables", "Organic Vegetables"], r"sweet corn", r"kernel|pellet", ["2 pc"], 20, [], "bhutta, makai, musukina jola, corn"),
+    ("sweet corn", "vegetables", ["Exotic Vegetables", "Organic Vegetables"], r"sweet corn", r"kernel|pellet", ["2 pc"], 20, [], "bhutta, makai, makka, mekke jola, musukina jola, corn"),   # plain "jola" stays jowar (user)
     ("baby corn", "vegetables", ["Exotic Vegetables", "Cut & Peeled Veggies"], r"baby corn", r"^$", ["200 g"], 200, [], "baby corn"),
     ("brinjal", "vegetables", ["Beans, Brinjals & Okra", "Organic Vegetables"], r"brinjal", r"\+", ["500 g"], 50, [], "baingan, badanekai, eggplant, vankaya"),
     ("cauliflower", "vegetables", ["Cabbage & Cauliflower", "Organic Vegetables"], r"cauliflower", r"cut|\+", ["1 pc"], 35, [], "gobi, phool gobi, hookosu"),
@@ -209,8 +209,8 @@ T = [
 
 # Added after the bake-off began (Day 6): built after chicken, so every earlier item ID and stock flag stays put.
 LATE = [
-    # whole jowar (user: "jola" on a list means the grain, not the flour; filed under vegetables at the user's request)
-    ("jowar", "vegetables", ["Organic Millet & Flours", "Cereals & Millets"], r"jowar|sorghum", r"flour|atta|daliya|flake|rava|\+|mix",
+    # whole jowar (user: "jola" on a list means the grain, not the flour; moved from vegetables to staples at the user's request)
+    ("jowar", "staples", ["Organic Millet & Flours", "Cereals & Millets"], r"jowar|sorghum", r"flour|atta|daliya|flake|rava|\+|mix",
      ["1 kg"], 70, [], "jola, jolada kaalu, whole jowar, jowar grain, sorghum"),
 ]
 

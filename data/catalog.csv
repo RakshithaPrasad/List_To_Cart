@@ -975,9 +975,9 @@ P973,yellow bell pepper,Capsicum - Yellow,Fresho,250 g,59,vegetables,"yellow cap
 P974,yellow bell pepper,Capsicum - Yellow,Fresho,500 g,118,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:19347,500
 P975,yellow bell pepper,"Capsicum - Yellow, Organically Grown",Fresho,250 g,91,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:10100,250
 P976,yellow bell pepper,"Capsicum - Yellow, Organically Grown",Fresho,500 g,181,vegetables,"yellow capsicum, peeli shimla mirch",yes,bigbasket:10100,500
-P977,sweet corn,Sweet Corn,Fresho,2 pc,42,vegetables,"bhutta, makai, musukina jola, corn",yes,bigbasket:24291,
-P978,sweet corn,Sweet Corn,Fresho,1 pc,21,vegetables,"bhutta, makai, musukina jola, corn",yes,bigbasket:24291,
-P979,sweet corn,Sweet Corn,Fresho,4 pc,84,vegetables,"bhutta, makai, musukina jola, corn",yes,bigbasket:24291,
+P977,sweet corn,Sweet Corn,Fresho,2 pc,42,vegetables,"bhutta, makai, makka, mekke jola, musukina jola, corn",yes,bigbasket:24291,
+P978,sweet corn,Sweet Corn,Fresho,1 pc,21,vegetables,"bhutta, makai, makka, mekke jola, musukina jola, corn",yes,bigbasket:24291,
+P979,sweet corn,Sweet Corn,Fresho,4 pc,84,vegetables,"bhutta, makai, makka, mekke jola, musukina jola, corn",yes,bigbasket:24291,
 P980,baby corn,Baby Corn - Peeled,Fresho,200 g,40,vegetables,baby corn,yes,bigbasket:5519,200
 P981,baby corn,Baby Corn - Peeled,Fresho,400 g,80,vegetables,baby corn,yes,bigbasket:5519,400
 P982,baby corn,Baby Corn - Unpeeled,Fresho,200 g,45,vegetables,baby corn,yes,bigbasket:10455,200
@@ -1412,6 +1412,6 @@ P1410,chicken,"Chicken - Breast, Boneless",Fresho,1 kg,247,"eggs, meat & fish","
 P1411,chicken,"Chicken - Whole, Skinless",Fresho,500 g,112,"eggs, meat & fish","koli, murgi, chicken",yes,manual,500
 P1412,chicken,"Chicken - Whole, Skinless",Fresho,250 g,56,"eggs, meat & fish","koli, murgi, chicken",yes,manual,250
 P1413,chicken,"Chicken - Whole, Skinless",Fresho,1 kg,224,"eggs, meat & fish","koli, murgi, chicken",yes,manual,1000
-P1414,jowar,Organic Jowar/Sorghum Millet,bb Royal,1 kg,109,vegetables,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,1000
-P1415,jowar,Organic Jowar/Sorghum Millet,bb Royal,500 g,54,vegetables,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,500
-P1416,jowar,Organic Jowar/Sorghum Millet,bb Royal,2 kg,209,vegetables,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,2000
+P1414,jowar,Organic Jowar/Sorghum Millet,bb Royal,1 kg,109,staples,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,1000
+P1415,jowar,Organic Jowar/Sorghum Millet,bb Royal,500 g,54,staples,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,500
+P1416,jowar,Organic Jowar/Sorghum Millet,bb Royal,2 kg,209,staples,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,2000
