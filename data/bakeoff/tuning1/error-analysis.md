@@ -119,7 +119,7 @@ Sarvam's Read gave the same transcript both times, and it was good (V05 is clean
 | p95 time | 10 s | 22 s | 78 s | 3 s | 22 s | 34 s |
 | Meets launch threshold | no | yes | no | no | yes | no |
 
-(After the coconut label fix.) Test-half mistakes are for the write-up only, never for fixes.
+(After the coconut and cooking-oil label fixes: cooking oil is a category line, groundnut, sunflower or coconut oil all count for top-3; tuning3 top-3 now A 51%, B 98%, C 72%, A-typed 77%, B-typed 97%, C-typed 90%.) Test-half mistakes are for the write-up only, never for fixes.
 
 ## Still to check
 

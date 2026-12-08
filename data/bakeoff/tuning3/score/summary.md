@@ -7,9 +7,9 @@
 | Line accuracy (target 85%; extra lines count against it) | 39% | 94% | 58% | 68% | 88% | 79% |
 | Labelled lines right | 97 of 215 | 202 of 215 | 133 of 215 | 146 of 215 | 190 of 215 | 170 of 215 |
 | Product type right (product lines) | 53% | 97% | 74% | 78% | 96% | 88% |
-| Top-3 hit (target 90%) | 51% | 99% | 73% | 78% | 98% | 91% |
+| Top-3 hit (target 90%) | 51% | 98% | 72% | 77% | 97% | 90% |
 | "Not available" handled | 7 of 19 | 12 of 19 | 10 of 19 | 4 of 19 | 12 of 19 | 11 of 19 |
-| Category lines handled | 1 of 2 | 1 of 2 | 0 of 2 | 1 of 2 | 1 of 2 | 1 of 2 |
+| Category lines handled | 2 of 3 | 2 of 3 | 1 of 3 | 2 of 3 | 2 of 3 | 2 of 3 |
 | Extra lines (e.g. cancelled item kept) | 31 | 0 | 13 | 0 | 2 | 1 |
 | Missing lines | 23 | 0 | 31 | 0 | 0 | 1 |
 | Confidently wrong (ready but wrong) | 13 | 4 | 33 | 17 | 14 | 21 |

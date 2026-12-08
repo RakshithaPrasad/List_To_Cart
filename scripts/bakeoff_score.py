@@ -8,7 +8,8 @@ Rules (agreed with the user, Day 5; also in CLAUDE.md):
   (no in-stock pack size adds up, e.g. 500 g noodles from 70/280/560 g packs), the type alone is enough (user, Day 6).
 - Not-in-catalog line: right only if the app says "Not available" (option a: the nearest product may be suggested).
 - Category line (notes start "category:", e.g. Vegetables, Oil, Fortune): right only if it lands in Check these,
-  nothing pre-selected.
+  nothing pre-selected. Top-3 hit for a cooking-oil line (user, Day 7): one of the 3 picks is groundnut, sunflower
+  or coconut oil (packs adding up as for a product line). Other category lines (vegetables, fruits) have no top-3.
 - An app line that matches no labelled line (a cancelled item kept, a split gone wrong) is an extra-line error and
   counts against line accuracy.
 - Confidently wrong: a wrong line the app marked "ready" (pre-selected, nobody asked to check it).
@@ -110,6 +111,15 @@ def named_brand(text, brands):
     t = " " + " ".join(norm(text)) + " "
     hits = [b for b in brands if f" {' '.join(norm(b))} " in t]
     return max(hits, key=len) if hits else None
+
+
+GROUPS = {"cooking oil": {"groundnut oil", "sunflower oil", "coconut oil"}}   # category lines with a top-3 (user, Day 7)
+
+
+def group_of(r):
+    """The group a category line names ("category: cooking oil (...)" -> "cooking oil"), if it has a top-3 rule."""
+    g = r["notes"].split(":", 1)[1].split("(")[0].strip().lower()
+    return g if g in GROUPS else None
 
 
 def label_kind(r):
@@ -232,6 +242,10 @@ def main():
                     right = r["status"] == "check"
                     if not right:
                         tags.append("category_forced" if r["status"] == "ready" else "category_said_not_available")
+                    if group_of(l):
+                        top3 = any(t in GROUPS[group_of(l)] and
+                                   (not qty_in_store(t, l["quantity"], l["unit"]) or pick_adds_up(pk, l["quantity"], l["unit"]))
+                                   for pk in r.get("picks", [])[:3] for t in [ITEM.get(pk["item_id"], {}).get("product_type")])
                 elif kind == "not_in_catalog":
                     right = r["status"] == "not_available"
                     if not right:
@@ -249,6 +263,8 @@ def main():
                     qty_sold = qty_in_store(l["product_type"], l["quantity"], l["unit"])
                     top3 = any(ITEM.get(pk["item_id"], {}).get("product_type") == l["product_type"] and
                                (not qty_sold or pick_adds_up(pk, l["quantity"], l["unit"])) for pk in r.get("picks", [])[:3])
+                if kind == "category" and group_of(l) and top3 is None:
+                    top3 = False                     # a missing cooking-oil line is a top-3 miss, like a product line
                 confident_wrong = (not right) and r is not None and r["status"] == "ready"
                 brand = named_brand(l["written_text"], brands)
                 brand_shown = None
@@ -294,6 +310,7 @@ def main():
         P = [x for x in L if x["kind"] == "product"]
         N = [x for x in L if x["kind"] == "not_in_catalog"]
         C = [x for x in L if x["kind"] == "category"]
+        T = P + [x for x in C if x["top3_hit"]]          # top-3 counts product lines and cooking-oil lines
         X = [x for x in R if x["kind"] == "extra"]
         B = [x for x in L if x["named_brand"]]
         lists = [x for x in per_list if x["variant"] == v]
@@ -304,7 +321,7 @@ def main():
             "labelled_lines": len(L), "extra_lines": len(X), "missing_lines": sum("missing_line" in x["tags"] for x in L),
             "line_accuracy": pct(right, len(L) + len(X)), "labelled_lines_right": right,
             "product_type_right": pct(sum(x["app_type"] == x["label_type"] and x["app_status"] != "not_available" for x in P), len(P)),
-            "top3_hit": pct(sum(x["top3_hit"] == "yes" for x in P), len(P)), "product_lines": len(P),
+            "top3_hit": pct(sum(x["top3_hit"] == "yes" for x in T), len(T)), "product_lines": len(P),
             "not_available_handled": f"{sum(x['right'] == 'yes' for x in N)} of {len(N)}",
             "category_handled": f"{sum(x['right'] == 'yes' for x in C)} of {len(C)}",
             "confidently_wrong": sum(x["confidently_wrong"] == "yes" for x in R),
