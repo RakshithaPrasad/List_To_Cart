@@ -114,7 +114,7 @@ Sarvam's Read gave the same transcript both times, and it was good (V05 is clean
 |---|---|---|---|---|---|---|
 | Line accuracy | 35% | 88% | 58% | 49% | 88% | 73% |
 | Top-3 hit | 41% | 95% | 70% | 47% | 95% | 83% |
-| Confidently wrong | 8 | 4 | 12 | 6 | 4 | 14 |
+| Confidently wrong | 8 | 6 | 14 | 6 | 6 | 16 |
 | Cost per list | ₹0.46 | ₹1.21 | ₹0.86 | ₹0 | ₹1.05 | ₹0.19 |
 | p95 time | 10 s | 22 s | 78 s | 3 s | 22 s | 34 s |
 | Meets launch threshold | no | yes | no | no | yes | no |
