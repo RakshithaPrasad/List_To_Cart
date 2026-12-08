@@ -1,0 +1,131 @@
+{
+ "text": "അടി\nತೊಗರಿ ಬೇಳೆ\nPaneer\n2 x Ice Cream\nBroccoli",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a254f5-722f-72d7-9993-4e3ad8307305",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P06.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 870,
+      "image_height": 1598,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "അടി",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 60,
+         "y1": 5,
+         "x2": 311,
+         "y2": 143
+        },
+        "bbox_norm": [
+         0.06896551724137931,
+         0.0031289111389236545,
+         0.35747126436781607,
+         0.08948685857321652
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "ತೊಗರಿ ಬೇಳೆ",
+        "layout_tag": "section-title",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 31,
+         "y1": 247,
+         "x2": 726,
+         "y2": 426
+        },
+        "bbox_norm": [
+         0.035632183908045977,
+         0.15456821026282855,
+         0.8344827586206897,
+         0.2665832290362954
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "Paneer",
+        "layout_tag": "section-title",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 89,
+         "y1": 690,
+         "x2": 482,
+         "y2": 852
+        },
+        "bbox_norm": [
+         0.10229885057471265,
+         0.43178973717146435,
+         0.5540229885057472,
+         0.5331664580725908
+        ]
+       },
+       {
+        "block_id": "p1-b4",
+        "text": "2 x Ice Cream",
+        "layout_tag": "headline",
+        "reading_order": 4,
+        "coordinates": {
+         "x1": 62,
+         "y1": 1189,
+         "x2": 805,
+         "y2": 1333
+        },
+        "bbox_norm": [
+         0.07126436781609195,
+         0.7440550688360451,
+         0.9252873563218391,
+         0.8341677096370463
+        ]
+       },
+       {
+        "block_id": "p1-b5",
+        "text": "Broccoli",
+        "layout_tag": "paragraph",
+        "reading_order": 5,
+        "coordinates": {
+         "x1": 94,
+         "y1": 1372,
+         "x2": 475,
+         "y2": 1493
+        },
+        "bbox_norm": [
+         0.10804597701149425,
+         0.8585732165206508,
+         0.5459770114942529,
+         0.9342928660826032
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 4.84,
+ "retries": 0,
+ "cost_inr": 0.5
+}

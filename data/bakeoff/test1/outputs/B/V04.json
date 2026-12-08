@@ -1,0 +1,903 @@
+{
+ "variant": "B",
+ "list_id": "V04",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "एक किलो चावल",
+  "आधा किलो गुड़",
+  "एक किलो प्याज",
+  "एक किलो टमाटर",
+  "आधा किलो मैदा",
+  "250 ग्राम जीरा",
+  "आधा किलो बादाम",
+  "प्याज दो किलो",
+  "दो लीटर नारियल तेल",
+  "एक लीटर सरसों का तेल",
+  "एक केजी रागी",
+  "लाल मिर्च का मसाला",
+  "आधा किलो भुजिया",
+  "50 ग्राम पनीर",
+  "एक लीटर का डोसा बैटर",
+  "पांच केले",
+  "शेजवान चटनी",
+  "चाय पत्ती आधा किलो",
+  "एक किलो कॉफी"
+ ],
+ "lines": [
+  {
+   "original": "एक किलो चावल",
+   "product": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "आधा किलो गुड़",
+   "product": "jaggery",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "एक किलो प्याज",
+   "product": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "एक किलो टमाटर",
+   "product": "tomato",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "आधा किलो मैदा",
+   "product": "all-purpose flour",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "250 ग्राम जीरा",
+   "product": "cumin seeds",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "आधा किलो बादाम",
+   "product": "almonds",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "प्याज दो किलो",
+   "product": "onion",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "दो लीटर नारियल तेल",
+   "product": "coconut oil",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "एक लीटर सरसों का तेल",
+   "product": "mustard oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "एक केजी रागी",
+   "product": "finger millet",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "लाल मिर्च का मसाला",
+   "product": "red chilli masala",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "आधा किलो भुजिया",
+   "product": "bhujia",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "50 ग्राम पनीर",
+   "product": "paneer",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "एक लीटर का डोसा बैटर",
+   "product": "dosa batter",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "पांच केले",
+   "product": "banana",
+   "quantity": 5,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "शेजवान चटनी",
+   "product": "schezwan chutney",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "चाय पत्ती आधा किलो",
+   "product": "tea leaves",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "एक किलो कॉफी",
+   "product": "coffee",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "एक किलो चावल",
+   "parsed": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P124",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P128",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 77,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P132",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "आधा किलो गुड़",
+   "parsed": "jaggery",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "jaggery",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P323",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P328",
+     "name": "Organic Jaggery/Bella Powder",
+     "brand": "Praakritik",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P333",
+     "name": "Jaggery Bucket",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "एक किलो प्याज",
+   "parsed": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P868",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "your usual brand; 2 x 500 g = 1 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "एक किलो टमाटर",
+   "parsed": "tomato",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tomato",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P879",
+     "name": "Tomato - Hybrid",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 38,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P882",
+     "name": "Tomato - Local, Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "आधा किलो मैदा",
+   "parsed": "all-purpose flour",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 0.86,
+   "runner_up": "besan",
+   "picks": [
+    {
+     "item_id": "P161",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 41,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P166",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P171",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be besan",
+   "line_no": 5
+  },
+  {
+   "original": "250 ग्राम जीरा",
+   "parsed": "cumin seeds",
+   "quantity": 250,
+   "unit": "g",
+   "match": "cumin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P635",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 180,
+     "reason": "5 x 50 g = 250 g"
+    },
+    {
+     "item_id": "P639",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 135,
+     "reason": "5 x 50 g = 250 g"
+    },
+    {
+     "item_id": "P643",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 145,
+     "reason": "5 x 50 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "आधा किलो बादाम",
+   "parsed": "almonds",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "almonds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1267",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 666,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1271",
+     "name": "Fields Of Gold Organic Almonds",
+     "brand": "PRISTINE",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 589,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1265",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 666,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "प्याज दो किलो",
+   "parsed": "onion",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P866",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P870",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 2,
+     "price_inr": 68,
+     "reason": "you ordered this before (1x); 2 x 1 kg = 2 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "दो लीटर नारियल तेल",
+   "parsed": "coconut oil",
+   "quantity": 2,
+   "unit": "l",
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P384",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "2 l",
+     "count": 1,
+     "price_inr": 863,
+     "reason": "1 x 2 l = 2 l"
+    },
+    {
+     "item_id": "P388",
+     "name": "Coconut Oil",
+     "brand": "Pavizham",
+     "pack_size": "2 l",
+     "count": 1,
+     "price_inr": 536,
+     "reason": "1 x 2 l = 2 l"
+    },
+    {
+     "item_id": "P392",
+     "name": "Cold Pressed Oil - Coconut",
+     "brand": "Chekko",
+     "pack_size": "2 l",
+     "count": 1,
+     "price_inr": 622,
+     "reason": "1 x 2 l = 2 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "एक लीटर सरसों का तेल",
+   "parsed": "mustard oil",
+   "quantity": 1,
+   "unit": "l",
+   "match": "mustard seeds",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P649",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 174,
+     "reason": "2 x 500 g = 1 l"
+    },
+    {
+     "item_id": "P653",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Popular",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 248,
+     "reason": "2 x 500 g = 1 l"
+    },
+    {
+     "item_id": "P657",
+     "name": "Mustard/Sasive - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 176,
+     "reason": "2 x 500 g = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "एक केजी रागी",
+   "parsed": "finger millet",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "लाल मिर्च का मसाला",
+   "parsed": "red chilli masala",
+   "quantity": null,
+   "unit": null,
+   "match": "chilli flakes",
+   "confidence": 0.79,
+   "runner_up": "chilli sauce",
+   "picks": [
+    {
+     "item_id": "P843",
+     "name": "Chilli Flakes",
+     "brand": "Puramate",
+     "pack_size": "25 g",
+     "count": 1,
+     "price_inr": 52,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P844",
+     "name": "Chilli Flakes",
+     "brand": "Puramate",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P845",
+     "name": "Chilli Flakes",
+     "brand": "Puramate",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 210,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be chilli sauce",
+   "line_no": 12
+  },
+  {
+   "original": "आधा किलो भुजिया",
+   "parsed": "bhujia",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 0.58,
+   "runner_up": "sweet corn",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "50 ग्राम पनीर",
+   "parsed": "paneer",
+   "quantity": 50,
+   "unit": "g",
+   "match": "paneer",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P017",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P021",
+     "name": "Malai Paneer",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P025",
+     "name": "Paneer - Premium Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 43,
+     "reason": "closest size"
+    }
+   ],
+   "note": "50 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "50 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 14
+  },
+  {
+   "original": "एक लीटर का डोसा बैटर",
+   "parsed": "dosa batter",
+   "quantity": 1,
+   "unit": "l",
+   "match": "curd",
+   "confidence": 0.5,
+   "runner_up": "buttermilk",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "पांच केले",
+   "parsed": "banana",
+   "quantity": 5,
+   "unit": "piece",
+   "match": "banana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1024",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1026",
+     "name": "Banana - Poovan",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1028",
+     "name": "Banana - Robusta",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "closest size"
+    }
+   ],
+   "note": "5 piece isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "5 piece isn't sold here; recommending the closest pack sizes",
+   "line_no": 16
+  },
+  {
+   "original": "शेजवान चटनी",
+   "parsed": "schezwan chutney",
+   "quantity": null,
+   "unit": null,
+   "match": "chilli sauce",
+   "confidence": 0.58,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "चाय पत्ती आधा किलो",
+   "parsed": "tea leaves",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tea",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P393",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 220,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P396",
+     "name": "Tea - Gold Dust",
+     "brand": "Tata Tea Chakra",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 300,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P399",
+     "name": "Tea",
+     "brand": "Red Label",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 240,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 18
+  },
+  {
+   "original": "एक किलो कॉफी",
+   "parsed": "coffee",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "coffee powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P405",
+     "name": "Coffee - Powder, Extra Strong",
+     "brand": "Cothas Coffee",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 837,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P409",
+     "name": "Coffee - 100% Pure Filter, Without Chicory",
+     "brand": "Delight Foods",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1044,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P413",
+     "name": "Freshly Roasted & Ground Filter Coffee Powder",
+     "brand": "Blv Fine Blend",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1098,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 19
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 7.88,
+   "tokens_in": 2482,
+   "tokens_out": 1893,
+   "cost_inr": 1.577,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 6.81,
+   "new_embeddings": 5,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 14.69,
+ "cost_inr": 1.577
+}

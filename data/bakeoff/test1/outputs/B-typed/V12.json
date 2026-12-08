@@ -1,0 +1,607 @@
+{
+ "variant": "B-typed",
+ "list_id": "V12",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+  "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+  "ಸೋಪ್",
+  "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+  "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+  "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+  "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್"
+ ],
+ "lines": [
+  {
+   "original": "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "cashews",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "chickpeas",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "almonds",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "raisins",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "dates",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "bay leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಸೋಪ್",
+   "product": "soap",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "product": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+   "product": "apple",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+   "product": "avocado",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "baby corn",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "cashews",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "cashews",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1256",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1373,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1260",
+     "name": "Cashews",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 810,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1264",
+     "name": "Organic - Cashew/Godambi Whole Extra Bold",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1512,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "chickpeas",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "chana dal",
+   "confidence": 0.78,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P279",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 118,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P284",
+     "name": "Chana Dal",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P289",
+     "name": "Channa Dal/Kadale Bele",
+     "brand": "bb Popular",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 92,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 2
+  },
+  {
+   "original": "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "almonds",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "almonds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1268",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1333,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1272",
+     "name": "Fields Of Gold Organic Almonds",
+     "brand": "PRISTINE",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1178,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1267",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 1332,
+     "reason": "2 x 500 g = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "raisins",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "raisins",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1280",
+     "name": "Organic - Raisins/Ona Drakshi",
+     "brand": "Turn Organic",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 610,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1284",
+     "name": "Organic Raisins",
+     "brand": "MeraKisan",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 605,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1288",
+     "name": "Raisins/Ona Drakshi - Indian",
+     "brand": "bb Popular",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 484,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "dates",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "dates",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1316",
+     "name": "Dates/Kharjura - Omani",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 444,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1320",
+     "name": "Dates/Kharjura - Deseeded",
+     "brand": "Lion",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 440,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1324",
+     "name": "Dates/Kharjura - Ek, Seeded",
+     "brand": "Falcon",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 364,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "bay leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "bay leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P778",
+     "name": "Organic - Bay Leaf/Lavangada Ele",
+     "brand": "bb Royal",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 28,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P779",
+     "name": "Organic - Bay Leaf/Lavangada Ele",
+     "brand": "bb Royal",
+     "pack_size": "25 g",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P780",
+     "name": "Organic - Bay Leaf/Lavangada Ele",
+     "brand": "bb Royal",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 57,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "ಸೋಪ್",
+   "parsed": "soap",
+   "quantity": null,
+   "unit": null,
+   "match": "bath soap",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1144",
+     "name": "Soap",
+     "brand": "Mysore Sandal",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 39,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1145",
+     "name": "Soap",
+     "brand": "Mysore Sandal",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 157,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1146",
+     "name": "PureGlo Glycerine Soap",
+     "brand": "Santoor",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 50,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "parsed": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+   "parsed": "apple",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "apple",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1030",
+     "name": "Apple - Shimla",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 207,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1031",
+     "name": "Apple - Shimla",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 103,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1032",
+     "name": "Apple - Shimla",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 397,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+   "parsed": "avocado",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "avocado",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1122",
+     "name": "Avocado",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 102,
+     "reason": "1 x 1 pc = 1 piece"
+    },
+    {
+     "item_id": "P1124",
+     "name": "Avocado - Imported, Medium",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "1 x 1 pc = 1 piece"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "baby corn",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "baby corn",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P980",
+     "name": "Baby Corn - Peeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P981",
+     "name": "Baby Corn - Peeled",
+     "brand": "Fresho",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P982",
+     "name": "Baby Corn - Unpeeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 5.12,
+   "tokens_in": 637,
+   "tokens_out": 1329,
+   "cost_inr": 0.961,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 2.31,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 7.43,
+ "cost_inr": 0.961
+}

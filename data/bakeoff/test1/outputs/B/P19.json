@@ -1,0 +1,516 @@
+{
+ "variant": "B",
+ "list_id": "P19",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Noodles",
+  "Soy sauce 200 g",
+  "Red sauce 200 g - chilli",
+  "Vinegar 500 ml.",
+  "Tomato sauce - 500 g.",
+  "Oats. 1 kg.",
+  "Sabudana. 1/2 kg.",
+  "Vermicelli - 500 gm.",
+  "Watermelon - 1 big.",
+  "Pomegranate - 4 pieces."
+ ],
+ "lines": [
+  {
+   "original": "Noodles",
+   "product": "noodles",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Soy sauce 200 g",
+   "product": "soy sauce",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Red sauce 200 g - chilli",
+   "product": "chilli sauce",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": "red"
+  },
+  {
+   "original": "Vinegar 500 ml.",
+   "product": "vinegar",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Tomato sauce - 500 g.",
+   "product": "tomato sauce",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Oats. 1 kg.",
+   "product": "oats",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Sabudana. 1/2 kg.",
+   "product": "sabudana",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Vermicelli - 500 gm.",
+   "product": "vermicelli",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Watermelon - 1 big.",
+   "product": "watermelon",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Pomegranate - 4 pieces.",
+   "product": "pomegranate",
+   "quantity": 4,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Noodles",
+   "parsed": "noodles",
+   "quantity": null,
+   "unit": null,
+   "match": "noodles",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P432",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "280 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P433",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "70 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P434",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "560 g",
+     "count": 1,
+     "price_inr": 136,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Soy sauce 200 g",
+   "parsed": "soy sauce",
+   "quantity": 200,
+   "unit": "g",
+   "match": "soy sauce",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P519",
+     "name": "FunFoods Soya Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 88,
+     "reason": "1 x 200 ml = 200 g"
+    },
+    {
+     "item_id": "P523",
+     "name": "Secret Dark Soy Sauce",
+     "brand": "Chings",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 200 ml = 200 g"
+    },
+    {
+     "item_id": "P527",
+     "name": "Dark Soya Sauce",
+     "brand": "Navya Food Art",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 87,
+     "reason": "1 x 200 ml = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Red sauce 200 g - chilli",
+   "parsed": "chilli sauce",
+   "quantity": 200,
+   "unit": "g",
+   "match": "chilli sauce",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P531",
+     "name": "Red Chilli Sauce",
+     "brand": "Weikfield",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 79,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P534",
+     "name": "Red Chilli Sauce",
+     "brand": "Ching'S Secret",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P537",
+     "name": "FunFoods Red Chilli Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Vinegar 500 ml.",
+   "parsed": "vinegar",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "vinegar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P510",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 58,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P513",
+     "name": "Natural Vinegar - White",
+     "brand": "American Garden",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P516",
+     "name": "Naturally Brewed White Vinegar",
+     "brand": "Disano",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Tomato sauce - 500 g.",
+   "parsed": "tomato sauce",
+   "quantity": 500,
+   "unit": "g",
+   "match": "tomato sauce",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P540",
+     "name": "Twist Sweet & Spicy Sauce",
+     "brand": "Kissan",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 116,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P543",
+     "name": "Hot & Sweet Tomato Chilli Sauce",
+     "brand": "MAGGI",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Oats. 1 kg.",
+   "parsed": "oats",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "oats",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P586",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 189,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P590",
+     "name": "Oats",
+     "brand": "Quaker",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 207,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P588",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 188,
+     "reason": "2 x 500 g = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Sabudana. 1/2 kg.",
+   "parsed": "sabudana",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sabudana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P584",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P583",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 70,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "Vermicelli - 500 gm.",
+   "parsed": "vermicelli",
+   "quantity": 500,
+   "unit": "g",
+   "match": "vermicelli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "500 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "500 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 8
+  },
+  {
+   "original": "Watermelon - 1 big.",
+   "parsed": "watermelon",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "watermelon",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1066",
+     "name": "Watermelon  - Small",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 1 pc = 1 piece"
+    },
+    {
+     "item_id": "P1068",
+     "name": "Watermelon - Striped, Large",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 pc = 1 piece"
+    },
+    {
+     "item_id": "P1070",
+     "name": "Watermelon - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "1 x 1 pc = 1 piece"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "Pomegranate - 4 pieces.",
+   "parsed": "pomegranate",
+   "quantity": 4,
+   "unit": "piece",
+   "match": "pomegranate",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1039",
+     "name": "Pomegranate",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 223,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1040",
+     "name": "Pomegranate",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1041",
+     "name": "Pomegranate",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 428,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 6.0,
+   "tokens_in": 1583,
+   "tokens_out": 1275,
+   "cost_inr": 1.05,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 5.65,
+   "new_embeddings": 5,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 11.65,
+ "cost_inr": 1.05
+}

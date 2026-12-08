@@ -1,0 +1,335 @@
+{
+ "run_id": "tuning3",
+ "split": "tuning",
+ "variants": {
+  "A": {
+   "lists": 17,
+   "failed_lists": [],
+   "labelled_lines": 215,
+   "extra_lines": 31,
+   "missing_lines": 23,
+   "line_accuracy": 0.3943089430894309,
+   "labelled_lines_right": 97,
+   "product_type_right": 0.5309278350515464,
+   "top3_hit": 0.5103092783505154,
+   "product_lines": 194,
+   "not_available_handled": "7 of 19",
+   "category_handled": "1 of 2",
+   "confidently_wrong": 13,
+   "ask_back_rate": 0.22869955156950672,
+   "named_brand_shown": "9 of 14",
+   "cost_per_list_inr": 0.433,
+   "cost_per_photo_inr": 0.5,
+   "cost_per_voice_inr": 0.311,
+   "p50_seconds": 4.33,
+   "p95_seconds": 13.49,
+   "tags": {
+    "said_not_available": 57,
+    "wrong_product": 11,
+    "lookalike_picked": 12,
+    "category_said_not_available": 1,
+    "wrong_quantity": 30,
+    "extra_line": 31,
+    "missing_line": 23
+   },
+   "stage_hints": {
+    "read or understand": 54,
+    "match": 13,
+    "understand (quantity)": 27,
+    "understand (extra or cancelled item, or a bad split)": 31,
+    "read or understand (line not found)": 23
+   },
+   "by_group": {
+    "photo, normal": {
+     "lines": 62,
+     "line_accuracy": 0.5396825396825397
+    },
+    "photo, edge case": {
+     "lines": 72,
+     "line_accuracy": 0.40625
+    },
+    "voice, normal": {
+     "lines": 46,
+     "line_accuracy": 0.40425531914893614
+    },
+    "voice, edge case": {
+     "lines": 35,
+     "line_accuracy": 0.125
+    }
+   },
+   "meets_launch_threshold": false
+  },
+  "B": {
+   "lists": 17,
+   "failed_lists": [],
+   "labelled_lines": 215,
+   "extra_lines": 0,
+   "missing_lines": 0,
+   "line_accuracy": 0.9395348837209302,
+   "labelled_lines_right": 202,
+   "product_type_right": 0.9742268041237113,
+   "top3_hit": 0.9896907216494846,
+   "product_lines": 194,
+   "not_available_handled": "12 of 19",
+   "category_handled": "1 of 2",
+   "confidently_wrong": 4,
+   "ask_back_rate": 0.11162790697674418,
+   "named_brand_shown": "10 of 14",
+   "cost_per_list_inr": 1.192,
+   "cost_per_photo_inr": 1.159,
+   "cost_per_voice_inr": 1.252,
+   "p50_seconds": 10.27,
+   "p95_seconds": 22.34,
+   "tags": {
+    "said_not_available": 5,
+    "lookalike_picked": 7,
+    "category_forced": 1
+   },
+   "stage_hints": {
+    "match": 10,
+    "read+understand": 3
+   },
+   "by_group": {
+    "photo, normal": {
+     "lines": 62,
+     "line_accuracy": 0.9354838709677419
+    },
+    "photo, edge case": {
+     "lines": 72,
+     "line_accuracy": 0.9583333333333334
+    },
+    "voice, normal": {
+     "lines": 46,
+     "line_accuracy": 0.9347826086956522
+    },
+    "voice, edge case": {
+     "lines": 35,
+     "line_accuracy": 0.9142857142857143
+    }
+   },
+   "meets_launch_threshold": true
+  },
+  "C": {
+   "lists": 17,
+   "failed_lists": [],
+   "labelled_lines": 215,
+   "extra_lines": 13,
+   "missing_lines": 31,
+   "line_accuracy": 0.5833333333333334,
+   "labelled_lines_right": 133,
+   "product_type_right": 0.7422680412371134,
+   "top3_hit": 0.7319587628865979,
+   "product_lines": 194,
+   "not_available_handled": "10 of 19",
+   "category_handled": "0 of 2",
+   "confidently_wrong": 33,
+   "ask_back_rate": 0.16243654822335024,
+   "named_brand_shown": "4 of 14",
+   "cost_per_list_inr": 0.744,
+   "cost_per_photo_inr": 0.85,
+   "cost_per_voice_inr": 0.548,
+   "p50_seconds": 19.72,
+   "p95_seconds": 50.22,
+   "tags": {
+    "wrong_product": 11,
+    "wrong_quantity": 27,
+    "lookalike_picked": 6,
+    "category_forced": 2,
+    "missing_line": 31,
+    "said_not_available": 11,
+    "extra_line": 13
+   },
+   "stage_hints": {
+    "match": 20,
+    "understand (quantity)": 24,
+    "read or understand (line not found)": 31,
+    "understand (extra or cancelled item, or a bad split)": 13,
+    "read or understand": 7
+   },
+   "by_group": {
+    "photo, normal": {
+     "lines": 62,
+     "line_accuracy": 0.4305555555555556
+    },
+    "photo, edge case": {
+     "lines": 72,
+     "line_accuracy": 0.6027397260273972
+    },
+    "voice, normal": {
+     "lines": 46,
+     "line_accuracy": 0.7446808510638298
+    },
+    "voice, edge case": {
+     "lines": 35,
+     "line_accuracy": 0.6388888888888888
+    }
+   },
+   "meets_launch_threshold": false
+  },
+  "A-typed": {
+   "lists": 17,
+   "failed_lists": [],
+   "labelled_lines": 215,
+   "extra_lines": 0,
+   "missing_lines": 0,
+   "line_accuracy": 0.6790697674418604,
+   "labelled_lines_right": 146,
+   "product_type_right": 0.7835051546391752,
+   "top3_hit": 0.7783505154639175,
+   "product_lines": 194,
+   "not_available_handled": "4 of 19",
+   "category_handled": "1 of 2",
+   "confidently_wrong": 17,
+   "ask_back_rate": 0.25116279069767444,
+   "named_brand_shown": "9 of 14",
+   "cost_per_list_inr": 0.0,
+   "cost_per_photo_inr": 0.0,
+   "cost_per_voice_inr": 0.0,
+   "p50_seconds": 0.83,
+   "p95_seconds": 1.97,
+   "tags": {
+    "said_not_available": 32,
+    "lookalike_picked": 15,
+    "category_said_not_available": 1,
+    "wrong_product": 10,
+    "wrong_quantity": 13
+   },
+   "stage_hints": {
+    "understand (typed list: no read step)": 38,
+    "match": 18,
+    "understand (quantity)": 12
+   },
+   "by_group": {
+    "photo, normal": {
+     "lines": 62,
+     "line_accuracy": 0.5161290322580645
+    },
+    "photo, edge case": {
+     "lines": 72,
+     "line_accuracy": 0.7361111111111112
+    },
+    "voice, normal": {
+     "lines": 46,
+     "line_accuracy": 0.6521739130434783
+    },
+    "voice, edge case": {
+     "lines": 35,
+     "line_accuracy": 0.8857142857142857
+    }
+   },
+   "meets_launch_threshold": false
+  },
+  "B-typed": {
+   "lists": 17,
+   "failed_lists": [],
+   "labelled_lines": 215,
+   "extra_lines": 2,
+   "missing_lines": 0,
+   "line_accuracy": 0.8755760368663594,
+   "labelled_lines_right": 190,
+   "product_type_right": 0.9639175257731959,
+   "top3_hit": 0.979381443298969,
+   "product_lines": 194,
+   "not_available_handled": "12 of 19",
+   "category_handled": "1 of 2",
+   "confidently_wrong": 14,
+   "ask_back_rate": 0.1152073732718894,
+   "named_brand_shown": "9 of 14",
+   "cost_per_list_inr": 1.091,
+   "cost_per_photo_inr": 1.103,
+   "cost_per_voice_inr": 1.068,
+   "p50_seconds": 7.06,
+   "p95_seconds": 22.74,
+   "tags": {
+    "wrong_product": 1,
+    "said_not_available": 6,
+    "lookalike_picked": 7,
+    "wrong_quantity": 10,
+    "extra_line": 2,
+    "category_forced": 1
+   },
+   "stage_hints": {
+    "understand (typed list: no read step)": 5,
+    "match": 10,
+    "understand (quantity)": 10,
+    "understand (extra or cancelled item, or a bad split)": 2
+   },
+   "by_group": {
+    "photo, normal": {
+     "lines": 62,
+     "line_accuracy": 0.9032258064516129
+    },
+    "photo, edge case": {
+     "lines": 72,
+     "line_accuracy": 0.7972972972972973
+    },
+    "voice, normal": {
+     "lines": 46,
+     "line_accuracy": 0.9347826086956522
+    },
+    "voice, edge case": {
+     "lines": 35,
+     "line_accuracy": 0.9142857142857143
+    }
+   },
+   "meets_launch_threshold": true
+  },
+  "C-typed": {
+   "lists": 17,
+   "failed_lists": [],
+   "labelled_lines": 215,
+   "extra_lines": 1,
+   "missing_lines": 1,
+   "line_accuracy": 0.7870370370370371,
+   "labelled_lines_right": 170,
+   "product_type_right": 0.8814432989690721,
+   "top3_hit": 0.9072164948453608,
+   "product_lines": 194,
+   "not_available_handled": "11 of 19",
+   "category_handled": "1 of 2",
+   "confidently_wrong": 21,
+   "ask_back_rate": 0.13488372093023257,
+   "named_brand_shown": "8 of 14",
+   "cost_per_list_inr": 0.135,
+   "cost_per_photo_inr": 0.092,
+   "cost_per_voice_inr": 0.212,
+   "p50_seconds": 4.01,
+   "p95_seconds": 28.04,
+   "tags": {
+    "said_not_available": 13,
+    "wrong_quantity": 18,
+    "lookalike_picked": 8,
+    "wrong_product": 9,
+    "category_forced": 1,
+    "missing_line": 1,
+    "extra_line": 1
+   },
+   "stage_hints": {
+    "match": 13,
+    "understand (quantity)": 17,
+    "understand (typed list: no read step)": 14,
+    "understand (line not found)": 1,
+    "understand (extra or cancelled item, or a bad split)": 1
+   },
+   "by_group": {
+    "photo, normal": {
+     "lines": 62,
+     "line_accuracy": 0.7258064516129032
+    },
+    "photo, edge case": {
+     "lines": 72,
+     "line_accuracy": 0.726027397260274
+    },
+    "voice, normal": {
+     "lines": 46,
+     "line_accuracy": 0.8695652173913043
+    },
+    "voice, edge case": {
+     "lines": 35,
+     "line_accuracy": 0.9142857142857143
+    }
+   },
+   "meets_launch_threshold": false
+  }
+ }
+}

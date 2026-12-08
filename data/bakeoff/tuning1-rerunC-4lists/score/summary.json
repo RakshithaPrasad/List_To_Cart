@@ -1,0 +1,51 @@
+{
+ "run_id": "tuning1-rerunC-4lists",
+ "split": "tuning",
+ "variants": {
+  "C": {
+   "lists": 4,
+   "failed_lists": [],
+   "labelled_lines": 58,
+   "extra_lines": 0,
+   "missing_lines": 32,
+   "line_accuracy": 0.43103448275862066,
+   "labelled_lines_right": 25,
+   "product_type_right": 0.43103448275862066,
+   "top3_hit": 0.43103448275862066,
+   "product_lines": 58,
+   "not_available_handled": "0 of 0",
+   "category_handled": "0 of 0",
+   "confidently_wrong": 0,
+   "ask_back_rate": 0.19230769230769232,
+   "named_brand_shown": "0 of 0",
+   "cost_per_list_inr": 0.539,
+   "cost_per_photo_inr": 1.04,
+   "cost_per_voice_inr": 0.372,
+   "p50_seconds": 13.04,
+   "p95_seconds": 30.88,
+   "tags": {
+    "missing_line": 32,
+    "wrong_product": 1
+   },
+   "stage_hints": {
+    "read or understand (line not found)": 32,
+    "match": 1
+   },
+   "by_group": {
+    "photo, edge case": {
+     "lines": 11,
+     "line_accuracy": 0.7272727272727273
+    },
+    "voice, normal": {
+     "lines": 23,
+     "line_accuracy": 0.6521739130434783
+    },
+    "voice, edge case": {
+     "lines": 24,
+     "line_accuracy": 0.08333333333333333
+    }
+   },
+   "meets_launch_threshold": false
+  }
+ }
+}

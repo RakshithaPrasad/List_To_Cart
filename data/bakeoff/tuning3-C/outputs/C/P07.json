@@ -1,0 +1,25 @@
+{
+ "variant": "C",
+ "list_id": "P07",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "Deepa oil- 3 l.\nfortune - 3 l.\nCoconut oil - 1/2l.\nಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\nಗೋದಿ ಹಲ್ಲು - 3 kg\nDATE : 20/11/26.\nSugal -3kg.\nGanesha shavige - 1/2 kg\nBambino - 1/2 kg\nಉಬ್ಬು ರವೆ - 1kg\nRagi கிஞ்சு - 1kg\nPaper ಅವಲ್ಯ - 1/2 kg.\nದಪ್ಪ ಅಕ್ಕಿ - 2kg.\nದಪ್ಪ ಅವಲಗಿ-1kg\nLivesta pounds - 1/2kg.\nಉದ್ದ ಅಕ್ಕಿ - 10 kg.\nಬೇರಿಗೆ ಅಗ್ಗ-2kg.\nತೂಗಲೀ ಬೆಲೆ- 1/2kg.\nಉದ್ದಿನ ಬೆಲೆ - 1kg.\nಕಲ್ಲು ಉಪ್ಪು - 1\nBarhavita - 500g.\nGayathri powder - 1/2 kg\nRed label - 1/4 kg.\nಸಾಸಿವೆ - 200 g\nಜೀರಿಗೆ - 200g\nSabadana - 1 kg.\nMaggie - pack of 8\nDark fantasy - 2 pack.\nCashew - 1/4 kg\nSurf Top lead- 2 l.\nComfort - 1 l.\nVim bar - 2 big\nLux - 5.\nಹೆಸರು ಬೀಳಿ - 1/4 kg.\nBansi lac - 1/4 kg\nGarlic ginger-parte - 200g",
+ "lines": [],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.73,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  }
+ ],
+ "error": "RuntimeError: Sarvam-105B did not return a readable list; replies: [{\"finish_reason\": \"length\", \"content\": \"{\\\"items\\\": [ {\\\"written\\\": \\\"Deepa oil- 3 l.\\\", \\\"product_en\\\": \\\"oil\\\", \\\"kind\\\": null, \\\"quantity\\\": 3, \\\"unit\\\": \\\"l\\\", \\\"unsure\\\": false}, {\\\"written\\\": \\\"fortune - 3 l.\\\", \\\"product_en\\\": \\\"oil\\\", \\\"kind\\\": null, \\\"kind\\\": null, \\\"quantity\\\": 3, \\\"unit\\\": \\\"l\\\", \\\"unsure\\\": false}, {\\\"written\\\": \\\"Coconut oil - 1/2l.\\\", \\\"product_en\\\": \\\"oil\\\", \\\"kind\\\": null, \\\"kind\\\": null, \\\"quantity\\\": 0.5, \\\"unit\\\": \\\"l\\\", \\\"unsure\\\": false}, {\\\"written\\\": \\\"ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\\\", \\\"product_en\\\": \\\"flour\\\", \\\"kind\\\": null, \\\"quantity\\\": 1, \\\"unit\\\": \\\"kg\\\", \\\"unsure\\\": false}, {\\\"written\\\": \\\"ಗೋದಿ ಹಲ್ಲು - 3 kg\\\", \\\"product_en\\\": \\\"flour\\\", \\\"kind\\\": null, \\\"quantity\\\": 3, \\\"unit\\\": \\\"kg\\\", \\\"unsure\\\": null}, {\\\"written\\\": \\\"DATE : 20/11/26.\\\", \\\"product_en\\\": null, \\\"kind\\\": null, \\\"quantity\\\": null, \\\"unit\\\": null, \\\"unsure\\\": false}, {\\\"written\"}, {\"finish_reason\": \"length\", \"content\": \"{\\\"items\\\": [\\n  {\\n    \\\"written\\\": \\\"Deepa oil- 3 l.\\\",\\n    \\\"product_en\\\": \\\"oil\\\",\\n    \\\"kind\\\": null,\\n    \\\"quantity\\\": 3,\\n    \\\"unit\\\": \\\"l\\\",\\n    \\\"unsure\\\": false\\n  },\\n  {\\n    \\\"item\\\": \\\"written\\\",\\n    \\\"product_en\\\": \\\"oil\\\",\\n    \\\"kind\\\": null,\\n    \\\"quantity\\\": 3,\\n    \\\"unit\\\": \\\"l\\\",\\n    \\\"unsure\\\": false\\n  },\\n  {\\n    \\\"item\\\": \\\"written\\\",\\n    \\\"product_en\\\": \\\"oil\\\",\\n    \\\"kind\\\": \\\"fortune\\\",\\n    \\\"quantity\\\": 3,\\n    \\\"unit\\\": \\\"l\\\",\\n    \\\"unsure\\\": false\\n  },\\n  {\\n    \\\"item\\\": \\\"written\\\",\\n    \\\"product_en\\\": \\\"cocon",
+ "seconds": 3.73,
+ "cost_inr": 0.5
+}

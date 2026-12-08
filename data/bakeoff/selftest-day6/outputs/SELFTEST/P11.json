@@ -1,0 +1,524 @@
+{
+ "variant": "SELFTEST",
+ "list_id": "P11",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": null,
+ "lines": [
+  {
+   "original": "Nimbu - 5",
+   "product": "lemon",
+   "quantity": 5.0,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "original": "menthe soppu - 100 gms",
+   "product": "methi",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "beetroot - 500 gms",
+   "product": "beetroot",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "500 ml dishwash liquid.",
+   "product": "dishwash liquid",
+   "quantity": 500.0,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "original": "ziplock bags",
+   "product": "ziplock bags",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Batteries.",
+   "product": "batteries",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "200 gms of pumpkin seeds",
+   "product": "pumpkin seeds",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "100 gms of chia seeds.",
+   "product": "chia seeds",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "chicken for curry - 1 kg.",
+   "product": "chicken",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Sabja seeds.",
+   "product": "sabja",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "tuppa - 1 litre.",
+   "product": "ghee",
+   "quantity": 1.0,
+   "unit": "l",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Nimbu - 5",
+   "parsed": "lemon",
+   "quantity": 5.0,
+   "unit": "piece",
+   "match": "lemon",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P915",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P916",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P917",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "menthe soppu - 100 gms",
+   "parsed": "methi",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "methi",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P952",
+     "name": "Methi/Venthaya Keerai",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 200 g)",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 1 bunch (about 200 g) = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "beetroot - 500 gms",
+   "parsed": "beetroot",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "beetroot",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1018",
+     "name": "Beetroot",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1021",
+     "name": "Beetroot - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 52,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1019",
+     "name": "Beetroot",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "2 x 250 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "500 ml dishwash liquid.",
+   "parsed": "dishwash liquid",
+   "quantity": 500.0,
+   "unit": "ml",
+   "match": "dishwash liquid",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1162",
+     "name": "Dishwash Liquid - Lime",
+     "brand": "Pril",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P1166",
+     "name": "Dishwash Liquid - Gel Lemon",
+     "brand": "Vim",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P1170",
+     "name": "Dishwash Liquid - Sweet Orange & Lemon",
+     "brand": "PureCult",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 129,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ziplock bags",
+   "parsed": "ziplock bags",
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1220",
+     "name": "Zipper Storage - Gallon",
+     "brand": "Glad",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1221",
+     "name": "Greener - Sandwich Bag",
+     "brand": "Multix",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 180,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Batteries.",
+   "parsed": "batteries",
+   "quantity": null,
+   "unit": null,
+   "match": "batteries",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1248",
+     "name": "Alkaline Battery AAA-1B6",
+     "brand": "Panasonic",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1249",
+     "name": "Ultra Alkaline Battery AA",
+     "brand": "Duracell",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 119,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1250",
+     "name": "Carbon Zinc Battery Red AA 1015",
+     "brand": "Eveready",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 133,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "200 gms of pumpkin seeds",
+   "parsed": "pumpkin seeds",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "pumpkin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1342",
+     "name": "Roasted Pumpkin Seeds - Kaddoo Beej",
+     "brand": "Earthon",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P1345",
+     "name": "Raw Pumpkin Seeds",
+     "brand": "Abbies",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 178,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P1348",
+     "name": "Pumpkin Seeds - Roasted",
+     "brand": "Cornitos",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 182,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "100 gms of chia seeds.",
+   "parsed": "chia seeds",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "chia seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1361",
+     "name": "Chia Seeds",
+     "brand": "Voila",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1364",
+     "name": "Seeds - Chia",
+     "brand": "Delight Nuts",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1367",
+     "name": "Chia Seeds - Dark",
+     "brand": "Dhatu Organics & Naturals",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 63,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "chicken for curry - 1 kg.",
+   "parsed": "chicken",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "chicken",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1407",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 299,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1410",
+     "name": "Chicken - Breast, Boneless",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 247,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P1413",
+     "name": "Chicken - Whole, Skinless",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 224,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "Sabja seeds.",
+   "parsed": "sabja",
+   "quantity": null,
+   "unit": null,
+   "match": "sabja",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1387",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1388",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1389",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "tuppa - 1 litre.",
+   "parsed": "ghee",
+   "quantity": 1.0,
+   "unit": "l",
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P054",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 682,
+     "reason": "your usual brand; 1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P048",
+     "name": "Ghee/Tuppa",
+     "brand": "Amul",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 637,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P051",
+     "name": "Ghee/Tuppa",
+     "brand": "Grb",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 741,
+     "reason": "1 x 1 l = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.75,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 0.75,
+ "cost_inr": 0.0
+}

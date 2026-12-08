@@ -1,0 +1,25 @@
+{
+ "variant": "C",
+ "list_id": "V11",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "बेबी कॉर्न चाहिए 200 ग्राम और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा, बिस्किट एक पैकेट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन। और छाछ 5 पैकेट और मोमबत्ती और गाजर और चाट मसाला और। और क्या चाहिए? गुड़, हनी और मैच बॉक्स एक पैकेट और दूध 500 एम एल और अचार और। मटन 1 केजी और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी। ಮತ್ತೆ ಮತ್ತೇನು ಒಣ ದ್ರಾಕ್ಷಿ 250 ಗ್ರಾಮ್, ಅಕ್ಕಿ 10 ಕೆಜಿ, ಆಮೇಲೆ ಉಪ್ಪು 1 ಕೆಜಿ, ಪೀನಟ್ ಬಟರ್ ಬೇಡ, ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು.",
+ "lines": [],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 9.53,
+   "audio_seconds": 77.9,
+   "pages": "",
+   "cost_inr": 0.636,
+   "retries": 0,
+   "shared": "A+C"
+  }
+ ],
+ "error": "RuntimeError: Sarvam-105B did not return a readable list; replies: [{\"finish_reason\": \"length\", \"content\": \"{\\\"items\\\": [\\n  {\\\"written\\\": \\\"200 gram baby corn\\\", \\\"product_en\\\": \\\"baby corn\\\", \\\"kind\\\": null, \\\"quantity\\\": 200, \\\"unit\\\": \\\"g\\\", \\\"unsure\\\": false},\\n  {\\\"written\\\": \\\"एक बंच कड़ी पत्ता\\\", \\\"product_en\\\": \\\"curry leaves\\\", \\\"kind\\\": null, \\\"quantity\\\": 1, \\\"unit\\\": \\\"bunch\\\", \\\"unsure\\\": false},\\n  {\\\"written\\\": \\\"बेसन का आटा, बिस्किट एक पैकेट\\\", \\\"product_en\\\": \\\"besan flour\\\", \\\"kind\\\": null, \\\"quantity\\\": null, \\\"unit\\\": null, \\\"unsure\\\": true},\\n  {\\\"written\\\": \\\"ब्रेड सैंडविच के लिए ब्रोकली 250 grams\\\", \\\"product_en\\\": \\\"broccoli\\\", \\\"kind\\\": null, \\\"quantity\\\": 250, \\\"unit\\\": \\\"g\\\", \\\"unsure\\\": false},\\n  {\\\"written\\\": \\\"मक्खन\\\", \\\"product_en\\\": \\\"butter\\\", \\\"kind\\\": null, \\\"quantity\\\": null, \\\"unit\\\": null, \\\"unsure\\\": false},\\n  {\\\"written\\\": \\\"छाछ 5 पैकेट\\\", \\\"product_en\\\": \\\"buttermilk\\\", \\\"kind\\\": null, \\\"quantity\\\": 5, \\\"unit\\\": \\\"pack\\\", \\\"unsure\\\": false},\\n  {\\\"written\\\": \\\"मोमबत्ती\\\", \\\"product_en: \\\"\\t\\n  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t  \\t",
+ "seconds": 9.53,
+ "cost_inr": 0.636
+}

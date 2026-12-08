@@ -1,0 +1,480 @@
+{
+ "variant": "A",
+ "list_id": "V03",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು, ಬ್ಯಾಡಗಿ ಮೆಣಸು 1/4 ಕೆಜಿ, ರವೆ 1/2 ಕೆಜಿ, ಓಟ್ಸ್ 1 ಪ್ಯಾಕೆಟ್, ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ 1/2 ಕೆಜಿ. ಪೌಡರ್ಡ್ ಜಾಗರಿ 0.5 ಕೆಜಿ, ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್, ಟಮರಿಂಡ್, ಆಮೇಲೆ ಅರಿಶಿನ 50 ಗ್ರಾಮ್ಸ್. ಆಮೇಲೆ ಸಾಸಿವೆ 100 ಗ್ರಾಮ್ಸ್, ಕೊತ್ತಂಬರಿ 0.25 ಕೆಜಿ. ಗುರಿಬೇಳೆ 0.5 ಕೆಜಿ, ಉದ್ದು 1 ಕೆಜಿ, ಸೋಯಾ 0.5 ಕೆಜಿ, ಬನ್ಸಿ ರವೆ 0.5 ಕೆಜಿ. ಅವಲಕ್ಕಿ 1/4 ಕೆಜಿ, ರಾಗಿ ಹಿಟ್ಟು 1 ಕೆಜಿ. ಉಪ್ಪಿನಕಾಯಿ 1/4 ಕೆಜಿ, ಗ್ರೌಂಡ್ ನಟ್ 1/4 ಕೆಜಿ, ರೈಸ್ 5 ಕೆಜಿ. ಮ್ಯೂಸ್ಲಿ 1 ಪ್ಯಾಕೆಟ್, ಕ್ಯಾಶ್ಯೂ 0.25 ಕೆಜಿ.",
+ "lines": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬ್ಯಾಡಗಿ ಮೆಣಸು 1/4 ಕೆಜಿ",
+   "product": "ಬ್ಯಾಡಗಿ ಮೆಣಸು",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ರವೆ 1/2 ಕೆಜಿ",
+   "product": "ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಓಟ್ಸ್ 1 ಪ್ಯಾಕೆಟ್",
+   "product": "ಓಟ್ಸ್",
+   "quantity": 1.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ 1/2 ಕೆಜಿ",
+   "product": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಪೌಡರ್ಡ್ ಜಾಗರಿ 0.5 ಕೆಜಿ",
+   "product": "ಪೌಡರ್ಡ್ ಜಾಗರಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "product": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಟಮರಿಂಡ್",
+   "product": "ಟಮರಿಂಡ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಆಮೇಲೆ ಅರಿಶಿನ 50 ಗ್ರಾಮ್ಸ್",
+   "product": "ಆಮೇಲೆ ಅರಿಶಿನ",
+   "quantity": 50.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಆಮೇಲೆ ಸಾಸಿವೆ 100 ಗ್ರಾಮ್ಸ್",
+   "product": "ಆಮೇಲೆ ಸಾಸಿವೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ 0.25 ಕೆಜಿ",
+   "product": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಗುರಿಬೇಳೆ 0.5 ಕೆಜಿ",
+   "product": "ಗುರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಉದ್ದು 1 ಕೆಜಿ",
+   "product": "ಉದ್ದು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸೋಯಾ 0.5 ಕೆಜಿ",
+   "product": "ಸೋಯಾ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬನ್ಸಿ ರವೆ 0.5 ಕೆಜಿ",
+   "product": "ಬನ್ಸಿ ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಅವಲಕ್ಕಿ 1/4 ಕೆಜಿ",
+   "product": "ಅವಲಕ್ಕಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ರಾಗಿ ಹಿಟ್ಟು 1 ಕೆಜಿ",
+   "product": "ರಾಗಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಉಪ್ಪಿನಕಾಯಿ 1/4 ಕೆಜಿ",
+   "product": "ಉಪ್ಪಿನಕಾಯಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಗ್ರೌಂಡ್ ನಟ್ 1/4 ಕೆಜಿ",
+   "product": "ಗ್ರೌಂಡ್ ನಟ್",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ರೈಸ್ 5 ಕೆಜಿ",
+   "product": "ರೈಸ್",
+   "quantity": 5.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಮ್ಯೂಸ್ಲಿ 1 ಪ್ಯಾಕೆಟ್",
+   "product": "ಮ್ಯೂಸ್ಲಿ",
+   "quantity": 1.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "ಕ್ಯಾಶ್ಯೂ 0.25 ಕೆಜಿ",
+   "product": "ಕ್ಯಾಶ್ಯೂ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ಬ್ಯಾಡಗಿ ಮೆಣಸು 1/4 ಕೆಜಿ",
+   "parsed": "ಬ್ಯಾಡಗಿ ಮೆಣಸು",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ರವೆ 1/2 ಕೆಜಿ",
+   "parsed": "ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.28,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "ಓಟ್ಸ್ 1 ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಓಟ್ಸ್",
+   "quantity": 1.0,
+   "unit": "pack",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ 1/2 ಕೆಜಿ",
+   "parsed": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.23,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಪೌಡರ್ಡ್ ಜಾಗರಿ 0.5 ಕೆಜಿ",
+   "parsed": "ಪೌಡರ್ಡ್ ಜಾಗರಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "parsed": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಟಮರಿಂಡ್",
+   "parsed": "ಟಮರಿಂಡ್",
+   "quantity": null,
+   "unit": null,
+   "match": "dishwash bar",
+   "confidence": 0.16,
+   "runner_up": "ajwain",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ಆಮೇಲೆ ಅರಿಶಿನ 50 ಗ್ರಾಮ್ಸ್",
+   "parsed": "ಆಮೇಲೆ ಅರಿಶಿನ",
+   "quantity": 50.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಆಮೇಲೆ ಸಾಸಿವೆ 100 ಗ್ರಾಮ್ಸ್",
+   "parsed": "ಆಮೇಲೆ ಸಾಸಿವೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ 0.25 ಕೆಜಿ",
+   "parsed": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ಗುರಿಬೇಳೆ 0.5 ಕೆಜಿ",
+   "parsed": "ಗುರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "ಉದ್ದು 1 ಕೆಜಿ",
+   "parsed": "ಉದ್ದು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "ಸೋಯಾ 0.5 ಕೆಜಿ",
+   "parsed": "ಸೋಯಾ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "ಬನ್ಸಿ ರವೆ 0.5 ಕೆಜಿ",
+   "parsed": "ಬನ್ಸಿ ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "ಅವಲಕ್ಕಿ 1/4 ಕೆಜಿ",
+   "parsed": "ಅವಲಕ್ಕಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.24,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 16
+  },
+  {
+   "original": "ರಾಗಿ ಹಿಟ್ಟು 1 ಕೆಜಿ",
+   "parsed": "ರಾಗಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "ಉಪ್ಪಿನಕಾಯಿ 1/4 ಕೆಜಿ",
+   "parsed": "ಉಪ್ಪಿನಕಾಯಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "sooji / rava",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 18
+  },
+  {
+   "original": "ಗ್ರೌಂಡ್ ನಟ್ 1/4 ಕೆಜಿ",
+   "parsed": "ಗ್ರೌಂಡ್ ನಟ್",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "sooji / rava",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 19
+  },
+  {
+   "original": "ರೈಸ್ 5 ಕೆಜಿ",
+   "parsed": "ರೈಸ್",
+   "quantity": 5.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 20
+  },
+  {
+   "original": "ಮ್ಯೂಸ್ಲಿ 1 ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಮ್ಯೂಸ್ಲಿ",
+   "quantity": 1.0,
+   "unit": "pack",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 21
+  },
+  {
+   "original": "ಕ್ಯಾಶ್ಯೂ 0.25 ಕೆಜಿ",
+   "parsed": "ಕ್ಯಾಶ್ಯೂ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 22
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 7.56,
+   "audio_seconds": 91.0,
+   "pages": "",
+   "cost_inr": 0.743,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.004,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.73,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 9.29,
+ "cost_inr": 0.743
+}

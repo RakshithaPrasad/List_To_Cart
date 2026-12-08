@@ -1,0 +1,113 @@
+{
+ "text": "Date:\nNimbu - 5\nmenthe soppu - 100 gms\nbeetroot - 500 gms\n500 ml dishwark liquid\nziplock bags.\nBatteri u.\n200 gms of pumpkin seeds.\n100 gms of chia seeds.\nChicken for curry - leg.\nSabja Seeds.\ntuppa- 1 litre.",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a2504a-e45d-70fc-93fe-09c274a58890",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P11.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 720,
+      "image_height": 1280,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "Date:",
+        "layout_tag": "header",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 640,
+         "y1": 0,
+         "x2": 719,
+         "y2": 33
+        },
+        "bbox_norm": [
+         0.8888888888888888,
+         0,
+         0.9986111111111111,
+         0.02578125
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "Nimbu - 5\nmenthe soppu - 100 gms\nbeetroot - 500 gms\n500 ml dishwark liquid\nziplock bags.",
+        "layout_tag": "paragraph",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 71,
+         "y1": 100,
+         "x2": 511,
+         "y2": 380
+        },
+        "bbox_norm": [
+         0.09861111111111111,
+         0.078125,
+         0.7097222222222223,
+         0.296875
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "Batteri u.",
+        "layout_tag": "paragraph",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 61,
+         "y1": 367,
+         "x2": 268,
+         "y2": 423
+        },
+        "bbox_norm": [
+         0.08472222222222223,
+         0.28671875,
+         0.37222222222222223,
+         0.33046875
+        ]
+       },
+       {
+        "block_id": "p1-b4",
+        "text": "200 gms of pumpkin seeds.\n100 gms of chia seeds.\nChicken for curry - leg.\nSabja Seeds.\ntuppa- 1 litre.",
+        "layout_tag": "paragraph",
+        "reading_order": 4,
+        "coordinates": {
+         "x1": 56,
+         "y1": 429,
+         "x2": 663,
+         "y2": 892
+        },
+        "bbox_norm": [
+         0.07777777777777778,
+         0.33515625,
+         0.9208333333333333,
+         0.696875
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 3.33,
+ "retries": 0,
+ "cost_inr": 0.5
+}

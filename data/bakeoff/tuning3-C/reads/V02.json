@@ -1,0 +1,15 @@
+{
+ "text": "Egg one dozen, chicken 1 kg, olive oil 500 ml, peanut butter one box, noodles 500 grams, sover atta 2 kg, ghee 500 grams, 1 kg sakkare.",
+ "audio_seconds": 9.9,
+ "route": "rest",
+ "model": "saaras:v4",
+ "raw": {
+  "request_id": "20261207_a13836d2-c3b0-4817-896f-75ebb83a8364",
+  "transcript": "Egg one dozen, chicken 1 kg, olive oil 500 ml, peanut butter one box, noodles 500 grams, sover atta 2 kg, ghee 500 grams, 1 kg sakkare.",
+  "language_code": "en-IN",
+  "language_probability": 0.94
+ },
+ "seconds": 0.79,
+ "retries": 0,
+ "cost_inr": 0.081
+}

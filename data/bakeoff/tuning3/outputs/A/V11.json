@@ -1,0 +1,280 @@
+{
+ "variant": "A",
+ "list_id": "V11",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "बेबी कॉर्न चाहिए 200 ग्राम और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा, बिस्किट एक पैकेट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन। और छाछ 5 पैकेट और मोमबत्ती और गाजर और चाट मसाला और। और क्या चाहिए? गुड़, हनी और मैचबॉक्स एक पैकेट और दूध 500 एम एल और अचार और। मटन 1 केजी और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी। ಮತ್ತೆ ಮತ್ತೇನು ಒಣದ್ರಾಕ್ಷಿ 250 ಗ್ರಾಮ್, ಅಕ್ಕಿ 10 ಕೆಜಿ, ಆಮೇಲೆ ಉಪ್ಪು 1 ಕೆಜಿ, ಪೀನಟ್ ಬಟರ್ ಬೇಡ, ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು.",
+ "lines": [
+  {
+   "original": "बेबी कॉर्न चाहिए 200 ग्राम और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा",
+   "product": "बेबी कॉर्न चाहिए और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "बिस्किट एक पैकेट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन",
+   "product": "बिस्किट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "और छाछ 5 पैकेट और मोमबत्ती और गाजर और चाट मसाला और",
+   "product": "और छाछ और मोमबत्ती और गाजर और चाट मसाला और",
+   "quantity": 5.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "और क्या चाहिए",
+   "product": "और क्या चाहिए",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "गुड़",
+   "product": "गुड़",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "हनी और मैचबॉक्स एक पैकेट और दूध 500 एम एल और अचार और",
+   "product": "हनी और मैचबॉक्स और दूध 500 एम एल और अचार और",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "मटन 1 केजी और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी",
+   "product": "मटन और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಮತ್ತೆ ಮತ್ತೇನು ಒಣದ್ರಾಕ್ಷಿ 250 ಗ್ರಾಮ್",
+   "product": "ಮತ್ತೆ ಮತ್ತೇನು ಒಣದ್ರಾಕ್ಷಿ",
+   "quantity": 250.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಅಕ್ಕಿ 10 ಕೆಜಿ",
+   "product": "ಅಕ್ಕಿ",
+   "quantity": 10.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಆಮೇಲೆ ಉಪ್ಪು 1 ಕೆಜಿ",
+   "product": "ಆಮೇಲೆ ಉಪ್ಪು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಪೀನಟ್ ಬಟರ್ ಬೇಡ",
+   "product": "ಪೀನಟ್ ಬಟರ್ ಬೇಡ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು",
+   "product": "ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "बेबी कॉर्न चाहिए 200 ग्राम और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा",
+   "parsed": "बेबी कॉर्न चाहिए और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "garbage bags",
+   "confidence": 0.17,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "बिस्किट एक पैकेट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन",
+   "parsed": "बिस्किट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "garbage bags",
+   "confidence": 0.17,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "और छाछ 5 पैकेट और मोमबत्ती और गाजर और चाट मसाला और",
+   "parsed": "और छाछ और मोमबत्ती और गाजर और चाट मसाला और",
+   "quantity": 5.0,
+   "unit": "pack",
+   "match": "garbage bags",
+   "confidence": 0.19,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "और क्या चाहिए",
+   "parsed": "और क्या चाहिए",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "गुड़",
+   "parsed": "गुड़",
+   "quantity": null,
+   "unit": null,
+   "match": "dishwash bar",
+   "confidence": 0.19,
+   "runner_up": "ajwain",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "हनी और मैचबॉक्स एक पैकेट और दूध 500 एम एल और अचार और",
+   "parsed": "हनी और मैचबॉक्स और दूध 500 एम एल और अचार और",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "garbage bags",
+   "confidence": 0.2,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "मटन 1 केजी और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी",
+   "parsed": "मटन और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.15,
+   "runner_up": "mutton",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಮತ್ತೆ ಮತ್ತೇನು ಒಣದ್ರಾಕ್ಷಿ 250 ಗ್ರಾಮ್",
+   "parsed": "ಮತ್ತೆ ಮತ್ತೇನು ಒಣದ್ರಾಕ್ಷಿ",
+   "quantity": 250.0,
+   "unit": "g",
+   "match": "garbage bags",
+   "confidence": 0.22,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ಅಕ್ಕಿ 10 ಕೆಜಿ",
+   "parsed": "ಅಕ್ಕಿ",
+   "quantity": 10.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಆಮೇಲೆ ಉಪ್ಪು 1 ಕೆಜಿ",
+   "parsed": "ಆಮೇಲೆ ಉಪ್ಪು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಪೀನಟ್ ಬಟರ್ ಬೇಡ",
+   "parsed": "ಪೀನಟ್ ಬಟರ್ ಬೇಡ",
+   "quantity": null,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು",
+   "parsed": "ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು",
+   "quantity": null,
+   "unit": null,
+   "match": "noodles",
+   "confidence": 0.22,
+   "runner_up": "honey",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 12.57,
+   "audio_seconds": 77.9,
+   "pages": "",
+   "cost_inr": 0.636,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.003,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.92,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 13.49,
+ "cost_inr": 0.636
+}

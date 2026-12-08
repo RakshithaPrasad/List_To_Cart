@@ -1,0 +1,340 @@
+{
+ "variant": "A",
+ "list_id": "V09",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "1 किलो प्याज़, 1 किलो टमाटर, 1 किलो आलू, हरी मिर्च, अदरक, 250 ग्राम लहसुन, धनिया। धनिया पत्ता, कढ़ी पत्ता, आधा किलो नींबू, आधा किलो गाजर, आधा किलो बीन्स, शिमला मिर्च, दो नारियल, कसूरी मेथी और सब्जी मसाला।",
+ "lines": [
+  {
+   "original": "1 किलो प्याज़",
+   "product": "प्याज़",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 किलो टमाटर",
+   "product": "टमाटर",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 किलो आलू",
+   "product": "आलू",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "हरी मिर्च",
+   "product": "हरी मिर्च",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "अदरक",
+   "product": "अदरक",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "250 ग्राम लहसुन",
+   "product": "लहसुन",
+   "quantity": 250.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "धनिया",
+   "product": "धनिया",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "धनिया पत्ता",
+   "product": "धनिया पत्ता",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "कढ़ी पत्ता",
+   "product": "कढ़ी पत्ता",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "आधा किलो नींबू",
+   "product": "नींबू",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "आधा किलो गाजर",
+   "product": "गाजर",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "आधा किलो बीन्स",
+   "product": "बीन्स",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "शिमला मिर्च",
+   "product": "शिमला मिर्च",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "दो नारियल",
+   "product": "नारियल",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "कसूरी मेथी और सब्जी मसाला",
+   "product": "कसूरी मेथी और सब्जी मसाला",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 किलो प्याज़",
+   "parsed": "प्याज़",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "1 किलो टमाटर",
+   "parsed": "टमाटर",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "1 किलो आलू",
+   "parsed": "आलू",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.21,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "हरी मिर्च",
+   "parsed": "हरी मिर्च",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "अदरक",
+   "parsed": "अदरक",
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "250 ग्राम लहसुन",
+   "parsed": "लहसुन",
+   "quantity": 250.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "धनिया",
+   "parsed": "धनिया",
+   "quantity": null,
+   "unit": null,
+   "match": "dishwash bar",
+   "confidence": 0.17,
+   "runner_up": "ajwain",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "धनिया पत्ता",
+   "parsed": "धनिया पत्ता",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "कढ़ी पत्ता",
+   "parsed": "कढ़ी पत्ता",
+   "quantity": null,
+   "unit": null,
+   "match": "sooji / rava",
+   "confidence": 0.2,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "आधा किलो नींबू",
+   "parsed": "नींबू",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "आधा किलो गाजर",
+   "parsed": "गाजर",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "आधा किलो बीन्स",
+   "parsed": "बीन्स",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "शिमला मिर्च",
+   "parsed": "शिमला मिर्च",
+   "quantity": null,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "दो नारियल",
+   "parsed": "नारियल",
+   "quantity": 2,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "sooji / rava",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "कसूरी मेथी और सब्जी मसाला",
+   "parsed": "कसूरी मेथी और सब्जी मसाला",
+   "quantity": null,
+   "unit": null,
+   "match": "noodles",
+   "confidence": 0.2,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 8.7,
+   "audio_seconds": 30.9,
+   "pages": "",
+   "cost_inr": 0.252,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.75,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 9.45,
+ "cost_inr": 0.252
+}

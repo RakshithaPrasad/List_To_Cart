@@ -1,0 +1,340 @@
+{
+ "variant": "A",
+ "list_id": "V06",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "ಅಕ್ಕಿ 5 ಕೆಜಿ, ಗೋಧಿ ಹಿಟ್ಟು 2 ಕೆಜಿ, ಸಕ್ಕರೆ 1 ಕೆಜಿ, ಹಾಲು 2 ಲೀಟರ್, ಮೊಸರು 500 ಗ್ರಾಂ, ತೊಗರಿಬೇಳೆ 1 ಕೆಜಿ, ಈರುಳ್ಳಿ 3 ಕೆಜಿ, ಆಲೂಗಡ್ಡೆ 1.5 ಕೆಜಿ, ತೆಂಗಿನಕಾಯಿ 2, ಅಡುಗೆ ಎಣ್ಣೆ 1 ಲೀಟರ್, ಟೀ ಪುಡಿ 250 ಗ್ರಾಂ, ಮೊಟ್ಟೆ 1 ಡಜನ್, ಬಾಳೆಹಣ್ಣು 1 ಡಜನ್, ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು 2 ಕಟ್ಟು, ತುಪ್ಪ 500 ಮಿಲಿ.",
+ "lines": [
+  {
+   "original": "ಅಕ್ಕಿ 5 ಕೆಜಿ",
+   "product": "ಅಕ್ಕಿ",
+   "quantity": 5.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಗೋಧಿ ಹಿಟ್ಟು 2 ಕೆಜಿ",
+   "product": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸಕ್ಕರೆ 1 ಕೆಜಿ",
+   "product": "ಸಕ್ಕರೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಹಾಲು 2 ಲೀಟರ್",
+   "product": "ಹಾಲು",
+   "quantity": 2.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "ಮೊಸರು 500 ಗ್ರಾಂ",
+   "product": "ಮೊಸರು",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ 1 ಕೆಜಿ",
+   "product": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಈರುಳ್ಳಿ 3 ಕೆಜಿ",
+   "product": "ಈರುಳ್ಳಿ",
+   "quantity": 3.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಆಲೂಗಡ್ಡೆ 1.5 ಕೆಜಿ",
+   "product": "ಆಲೂಗಡ್ಡೆ",
+   "quantity": 1.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ತೆಂಗಿನಕಾಯಿ 2",
+   "product": "ತೆಂಗಿನಕಾಯಿ",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಅಡುಗೆ ಎಣ್ಣೆ 1 ಲೀಟರ್",
+   "product": "ಅಡುಗೆ ಎಣ್ಣೆ",
+   "quantity": 1.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "ಟೀ ಪುಡಿ 250 ಗ್ರಾಂ",
+   "product": "ಟೀ ಪುಡಿ",
+   "quantity": 250.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಮೊಟ್ಟೆ 1 ಡಜನ್",
+   "product": "ಮೊಟ್ಟೆ ಡಜನ್",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಬಾಳೆಹಣ್ಣು 1 ಡಜನ್",
+   "product": "ಬಾಳೆಹಣ್ಣು ಡಜನ್",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು 2 ಕಟ್ಟು",
+   "product": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "quantity": 2.0,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ತುಪ್ಪ 500 ಮಿಲಿ",
+   "product": "ತುಪ್ಪ ಮಿಲಿ",
+   "quantity": 500.0,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಅಕ್ಕಿ 5 ಕೆಜಿ",
+   "parsed": "ಅಕ್ಕಿ",
+   "quantity": 5.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ಗೋಧಿ ಹಿಟ್ಟು 2 ಕೆಜಿ",
+   "parsed": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ಸಕ್ಕರೆ 1 ಕೆಜಿ",
+   "parsed": "ಸಕ್ಕರೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "ಹಾಲು 2 ಲೀಟರ್",
+   "parsed": "ಹಾಲು",
+   "quantity": 2.0,
+   "unit": "l",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ಮೊಸರು 500 ಗ್ರಾಂ",
+   "parsed": "ಮೊಸರು",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ 1 ಕೆಜಿ",
+   "parsed": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಈರುಳ್ಳಿ 3 ಕೆಜಿ",
+   "parsed": "ಈರುಳ್ಳಿ",
+   "quantity": 3.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಆಲೂಗಡ್ಡೆ 1.5 ಕೆಜಿ",
+   "parsed": "ಆಲೂಗಡ್ಡೆ",
+   "quantity": 1.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ತೆಂಗಿನಕಾಯಿ 2",
+   "parsed": "ತೆಂಗಿನಕಾಯಿ",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಅಡುಗೆ ಎಣ್ಣೆ 1 ಲೀಟರ್",
+   "parsed": "ಅಡುಗೆ ಎಣ್ಣೆ",
+   "quantity": 1.0,
+   "unit": "l",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "dishwash bar",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಟೀ ಪುಡಿ 250 ಗ್ರಾಂ",
+   "parsed": "ಟೀ ಪುಡಿ",
+   "quantity": 250.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ಮೊಟ್ಟೆ 1 ಡಜನ್",
+   "parsed": "ಮೊಟ್ಟೆ ಡಜನ್",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "ಬಾಳೆಹಣ್ಣು 1 ಡಜನ್",
+   "parsed": "ಬಾಳೆಹಣ್ಣು ಡಜನ್",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು 2 ಕಟ್ಟು",
+   "parsed": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "quantity": 2.0,
+   "unit": "bunch",
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "ತುಪ್ಪ 500 ಮಿಲಿ",
+   "parsed": "ತುಪ್ಪ ಮಿಲಿ",
+   "quantity": 500.0,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 7.26,
+   "audio_seconds": 29.8,
+   "pages": "",
+   "cost_inr": 0.243,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.003,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.15,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.41,
+ "cost_inr": 0.243
+}

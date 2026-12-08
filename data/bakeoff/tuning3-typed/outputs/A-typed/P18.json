@@ -1,0 +1,472 @@
+{
+ "variant": "A-typed",
+ "list_id": "P18",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Akki hittu",
+  "Jola hittu",
+  "Besan",
+  "Godhi hittu",
+  "Rave",
+  "Akki - basmati",
+  "Rave - sanna rave",
+  "Akki hittu",
+  "Avalakki - paper"
+ ],
+ "lines": [
+  {
+   "original": "Akki hittu",
+   "product": "Akki hittu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Jola hittu",
+   "product": "Jola hittu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Besan",
+   "product": "Besan",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Godhi hittu",
+   "product": "Godhi hittu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Rave",
+   "product": "Rave",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Akki - basmati",
+   "product": "Akki basmati",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Rave - sanna rave",
+   "product": "Rave sanna rave",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Akki hittu",
+   "product": "Akki hittu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Avalakki - paper",
+   "product": "Avalakki paper",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Akki hittu",
+   "parsed": "Akki hittu",
+   "quantity": null,
+   "unit": null,
+   "match": "rice flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P160",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P161",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 41,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Jola hittu",
+   "parsed": "Jola hittu",
+   "quantity": null,
+   "unit": null,
+   "match": "jowar flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P174",
+     "name": "Organic - Jowar Flour/Jolada Hittu",
+     "brand": "Phalada Pure & Sure",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 113,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P175",
+     "name": "Organic - Jowar Flour/Jolada Hittu",
+     "brand": "Phalada Pure & Sure",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 28,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P176",
+     "name": "Organic - Jowar Flour/Jolada Hittu",
+     "brand": "Phalada Pure & Sure",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 57,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Besan",
+   "parsed": "Besan",
+   "quantity": null,
+   "unit": null,
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P205",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P206",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Godhi hittu",
+   "parsed": "Godhi hittu",
+   "quantity": null,
+   "unit": null,
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P147",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 276,
+     "reason": "you ordered this before (6x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Aashirvaad)"
+    },
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand (Aashirvaad)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Rave",
+   "parsed": "Rave",
+   "quantity": null,
+   "unit": null,
+   "match": "sooji / rava",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P219",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P220",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P221",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Akki - basmati",
+   "parsed": "Akki basmati",
+   "quantity": null,
+   "unit": null,
+   "match": "rice (sona masoori)",
+   "confidence": 0.88,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P124",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Safe Harvest)"
+    },
+    {
+     "item_id": "P125",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 114,
+     "reason": "your usual brand (Safe Harvest)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Rave - sanna rave",
+   "parsed": "Rave sanna rave",
+   "quantity": null,
+   "unit": null,
+   "match": "sooji / rava",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P219",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P220",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P221",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: sanna",
+   "line_no": 7
+  },
+  {
+   "original": "Akki hittu",
+   "parsed": "Akki hittu",
+   "quantity": null,
+   "unit": null,
+   "match": "rice flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P160",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P161",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 41,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Avalakki - paper",
+   "parsed": "Avalakki paper",
+   "quantity": null,
+   "unit": null,
+   "match": "poha",
+   "confidence": 0.91,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P234",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P235",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P236",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.69,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 0.69,
+ "cost_inr": 0.0
+}

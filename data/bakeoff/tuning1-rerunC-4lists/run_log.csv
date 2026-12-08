@@ -1,0 +1,13 @@
+run_id,variant,list_id,split,input_type,edge_case,stage,model,route,seconds,audio_seconds,pages,tokens_in,tokens_out,new_embeddings,cost_inr,shared,retries,ok,error
+tuning1-rerunC-4lists,C,V01,tuning,voice,no,read,saaras:v4,rest,1.46,18.7,,,,,0.153,A+C,0,yes,
+tuning1-rerunC-4lists,C,V01,tuning,voice,no,understand,sarvam-105b,,0.39,,,367,6,,0.0059,,0,yes,
+tuning1-rerunC-4lists,C,V01,tuning,voice,no,match+recommend,spelling + meaning (gemini-embedding-2),,0.27,,,,,0,0,,,yes,
+tuning1-rerunC-4lists,C,V05,tuning,voice,no,read,saaras:v4,batch,9.44,31.1,,,,,0.254,A+C,0,yes,
+tuning1-rerunC-4lists,C,V05,tuning,voice,no,understand,sarvam-105b,,1.66,,,390,792,,0.0534,,0,yes,
+tuning1-rerunC-4lists,C,V05,tuning,voice,no,match+recommend,spelling + meaning (gemini-embedding-2),,6.61,,,,,7,0,,,yes,
+tuning1-rerunC-4lists,C,P15,tuning,photo,yes,read,sarvam document ai,doc-ai job,3.7,,1,,,,0.5,A+C,0,yes,
+tuning1-rerunC-4lists,C,P15,tuning,photo,yes,understand,sarvam-105b,,22.83,,,1158,8718,,0.5404,,2,yes,
+tuning1-rerunC-4lists,C,P15,tuning,photo,yes,match+recommend,spelling + meaning (gemini-embedding-2),,4.35,,,,,9,0,,,yes,
+tuning1-rerunC-4lists,C,V11,tuning,voice,yes,read,saaras:v4,batch,9.21,77.9,,,,,0.636,A+C,0,yes,
+tuning1-rerunC-4lists,C,V11,tuning,voice,yes,understand,sarvam-105b,,0.71,,,492,122,,0.0147,,0,yes,
+tuning1-rerunC-4lists,C,V11,tuning,voice,yes,match+recommend,spelling + meaning (gemini-embedding-2),,3.12,,,,,1,0,,,yes,

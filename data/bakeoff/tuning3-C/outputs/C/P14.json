@@ -1,0 +1,25 @@
+{
+ "variant": "C",
+ "list_id": "P14",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "<table>\n  <tbody>\n    <tr>\n      <td>Tissue paper - 2 box</td>\n    </tr>\n    <tr>\n      <td>Aluminium foil.</td>\n    </tr>\n    <tr>\n      <td>Haalu Mosaru → 1 pack each.</td>\n    </tr>\n    <tr>\n      <td>Enne Olive oil.</td>\n    </tr>\n    <tr>\n      <td>Mint leaves / pudina</td>\n    </tr>\n    <tr>\n      <td>Yogurt - greek - 2</td>\n    </tr>\n    <tr>\n      <td>Sweet lassi - 200 ml</td>\n    </tr>\n    <tr>\n      <td>Besan ka atta - 1kg.</td>\n    </tr>\n  </tbody>\n</table>",
+ "lines": [],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.66,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  }
+ ],
+ "error": "RuntimeError: Sarvam-105B did not return a readable list; replies: [{\"finish_reason\": \"length\", \"content\": \"{\\\"items\\\": [\\n  {\\n    \\\"written\\\": \\\"Tissue paper - 2 box\\\",\\n    \\\"product_en\\\": \\\"tissue paper\\\",\\n    \\\"kind\\\": null,\\n    \\\"quantity\\\": 2,\\n    \\\"unit\\\": \\\"box\\\",\\n    \\\"unsure\\\": false\\n  },\\n  {\\n    \\\"td>Aluminium foil.<td/>,  // This line has an error in the user's message: it says <td<td>Aluminium foil.<td/>. Let's correct it to: <td<td>Aluminium foil.<td/>. Actually, the user message shows:  <tr>     <td<td>Aluminium foil.<td/>. Let's re-extract: The user message has:   <tr>     <td<td>Aluminium foil.<td/>. Wait, need to parse carefully. Actually the raw text: <td>Aluminium foil.<td/>? Let's look at the raw: The user message includes: <tr> <td>Aluminium foil.<td/>? The user message snippet:   <tr><td<td>Aluminium foil.<td/>? Let's re-read the user message exactly: 0x... The user message: <tr>   <tr>     <td>Aluminium foil.<</td >   < /tr> Actually, the raw: <tr> <td>Aluminium foil.</td> </tr> The text inside is \\\"    \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\n   \\",
+ "seconds": 3.66,
+ "cost_inr": 0.5
+}

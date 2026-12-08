@@ -1,0 +1,228 @@
+{
+ "variant": "C",
+ "list_id": "P06",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "അടി\nತೊಗರಿ ಬೇಳೆ\nPaneer\n2 x Ice Cream\nBroccoli",
+ "lines": [
+  {
+   "original": "അടി",
+   "product": null,
+   "quantity": null,
+   "unit": null,
+   "unsure": true,
+   "kind": null
+  },
+  {
+   "original": "ತೊಗರಿ ಬೇಳೆ",
+   "product": "toor dal",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Paneer",
+   "product": "paneer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "2 x Ice Cream",
+   "product": "ice cream",
+   "quantity": 2,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "അടി",
+   "parsed": null,
+   "quantity": null,
+   "unit": null,
+   "match": "coffee powder",
+   "confidence": 0.2,
+   "runner_up": "wheat atta",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ತೊಗರಿ ಬೇಳೆ",
+   "parsed": "toor dal",
+   "quantity": null,
+   "unit": null,
+   "match": "toor dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P249",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 160,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P250",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "your usual brand (Tata Sampann)"
+    },
+    {
+     "item_id": "P251",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "your usual brand (Tata Sampann)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Paneer",
+   "parsed": "paneer",
+   "quantity": null,
+   "unit": null,
+   "match": "paneer",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P016",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 92,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P017",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P018",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "2 x Ice Cream",
+   "parsed": "ice cream",
+   "quantity": 2,
+   "unit": "pack",
+   "match": "cream",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P068",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "200 ml",
+     "count": 2,
+     "price_inr": 130,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P069",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 646,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P070",
+     "name": "Cream",
+     "brand": "D'Lecta",
+     "pack_size": "200 ml",
+     "count": 2,
+     "price_inr": 142,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: ice",
+   "line_no": 4
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 4.84,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 69.39,
+   "tokens_in": 1611,
+   "tokens_out": 24576,
+   "cost_inr": 1.4987,
+   "retries": 2,
+   "usable": false,
+   "expected_items": 5
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.16,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "length",
+   "content": "{\"items\": [\n  {\n    \"written\": \"അടി\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": true\n  },\n  {\n    \"item\": \"ತೊಗರಿ ಬೇಳೆ\",\n    \"product_en\": \"dal\",\n    \"kind\": null,\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Paneer\",\n    \"product_"
+  },
+  {
+   "finish_reason": "length",
+   "content": "{\"items\": [\n  {\"written\": \"അടി\", \"product_en\": null, \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": true},\n  {\"written\": \"ತೊಗರಿ ಬೇಳೆ\", \"product_en\": \"toor dal\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"Paneer\", \"product_"
+  },
+  {
+   "finish_reason": "length",
+   "content": "{\n  \"items\": [\n    {\n      \"written\": \"അടി\",\n      \"product_en\": null,\n      \"kind\": null,\n      \"quantity\": null,\n      \"unit\": null,\n      \"unsure\": true\n    },\n    {\n      \"written\": \"ತೊಗರಿ ಬೇಳೆ\",\n      \"product_en\": \"toor dal\",\n      \"kind\": null,\n      \"quantity\": null,\n      \"quantity_unit_combined\": null,\n      \"unit\": null,\n      \"unsure\": false\n    },\n    {\n      \"written\": \"Paneer\",\n      \"product_en\": \"paneer\",\n      \"kind\": null,\n      \"quantity\": null,\n      \"unit\": null,\n      \"unsure\": false\n    },\n    {\n      \"written\": \"2 x Ice Cream\",\n      \"product_en\": \"ice cream\",\n      \"kind\": null,\n      \"unit\": \"pack\",\n      \"quantity\": 2,\n      \"unsure\": false\n    },\n    {\n      \"written"
+  }
+ ],
+ "seconds": 78.39,
+ "cost_inr": 1.999
+}

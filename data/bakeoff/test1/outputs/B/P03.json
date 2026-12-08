@@ -1,0 +1,534 @@
+{
+ "variant": "B",
+ "list_id": "P03",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": [
+  "Toned Milk",
+  "Tea leaves",
+  "Chapathi Atta",
+  "Anda",
+  "Dosa batter",
+  "Schejwan Chutny",
+  "Kothmir",
+  "Mirch",
+  "Banana",
+  "Dhosa batter",
+  "Paneer",
+  "Onion"
+ ],
+ "lines": [
+  {
+   "original": "Toned Milk",
+   "product": "milk",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "toned"
+  },
+  {
+   "original": "Tea leaves",
+   "product": "tea leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Chapathi Atta",
+   "product": "wheat flour",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "chapathi"
+  },
+  {
+   "original": "Anda",
+   "product": "eggs",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Dosa batter",
+   "product": "dosa batter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Schejwan Chutny",
+   "product": "schezwan chutney",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Kothmir",
+   "product": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Mirch",
+   "product": "chilli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Banana",
+   "product": "banana",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Dhosa batter",
+   "product": "dosa batter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Paneer",
+   "product": "paneer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Onion",
+   "product": "onion",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Toned Milk",
+   "parsed": "milk",
+   "quantity": null,
+   "unit": null,
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Tea leaves",
+   "parsed": "tea leaves",
+   "quantity": null,
+   "unit": null,
+   "match": "tea",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P393",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 220,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P394",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P395",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 440,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Chapathi Atta",
+   "parsed": "wheat flour",
+   "quantity": null,
+   "unit": null,
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P147",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 276,
+     "reason": "you ordered this before (6x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Aashirvaad)"
+    },
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand (Aashirvaad)"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "chapathi",
+   "why": "wheat flour isn't sold here; closest we have: wheat atta",
+   "line_no": 3
+  },
+  {
+   "original": "Anda",
+   "parsed": "eggs",
+   "quantity": null,
+   "unit": null,
+   "match": "eggs",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P074",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P075",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "your usual brand (Ayur Plus)"
+    },
+    {
+     "item_id": "P076",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "30 pc",
+     "count": 1,
+     "price_inr": 178,
+     "reason": "your usual brand (Ayur Plus)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Dosa batter",
+   "parsed": "dosa batter",
+   "quantity": null,
+   "unit": null,
+   "match": "curd",
+   "confidence": 0.38,
+   "runner_up": "buttermilk",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "Schejwan Chutny",
+   "parsed": "schezwan chutney",
+   "quantity": null,
+   "unit": null,
+   "match": "chilli sauce",
+   "confidence": 0.43,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "Kothmir",
+   "parsed": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x); no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "Mirch",
+   "parsed": "chilli",
+   "quantity": null,
+   "unit": null,
+   "match": "green chilli",
+   "confidence": 0.9,
+   "runner_up": "chilli powder",
+   "picks": [
+    {
+     "item_id": "P897",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 10,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P898",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P899",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be chilli powder",
+   "line_no": 8
+  },
+  {
+   "original": "Banana",
+   "parsed": "banana",
+   "quantity": null,
+   "unit": null,
+   "match": "banana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1024",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1025",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 111,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1026",
+     "name": "Banana - Poovan",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "Dhosa batter",
+   "parsed": "dosa batter",
+   "quantity": null,
+   "unit": null,
+   "match": "curd",
+   "confidence": 0.38,
+   "runner_up": "buttermilk",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "Paneer",
+   "parsed": "paneer",
+   "quantity": null,
+   "unit": null,
+   "match": "paneer",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P016",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 92,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P017",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P018",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "Onion",
+   "parsed": "onion",
+   "quantity": null,
+   "unit": null,
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P866",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 7.55,
+   "tokens_in": 1556,
+   "tokens_out": 1497,
+   "cost_inr": 1.193,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 2.84,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 10.39,
+ "cost_inr": 1.193
+}

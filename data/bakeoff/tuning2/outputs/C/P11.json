@@ -1,0 +1,572 @@
+{
+ "variant": "C",
+ "list_id": "P11",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "Date:\nNimbu - 5\nmenthe soppu - 100 gms\nbeetroot - 500 gms\n500 ml dishwark liquid\nziplock bags.\nBatteri u.\n200 gms of pumpkin seeds.\n100 gms of chia seeds.\nChicken for curry - leg.\nSabja Seeds.\ntuppa- 1 litre.",
+ "lines": [
+  {
+   "original": "Nimbu - 5",
+   "product": "lime",
+   "quantity": 5,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "menthe soppu - 100 gms",
+   "product": "fenugreek leaves",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "beetroot - 500 gms",
+   "product": "beetroot",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "500 ml dishwark liquid",
+   "product": "dishwashing liquid",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ziplock bags.",
+   "product": "ziplock bags",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Batteri u.",
+   "product": "batteries",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "200 gms of pumpkin seeds.",
+   "product": "pumpkin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "100 gms of chia seeds.",
+   "product": "chia seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Chicken for curry - leg.",
+   "product": "chicken",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Sabja Seeds.",
+   "product": "basil seeds",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "tuppa- 1 litre.",
+   "product": "ghee",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Nimbu - 5",
+   "parsed": "lime",
+   "quantity": 5,
+   "unit": "piece",
+   "match": "lemon",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P915",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P916",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P917",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "menthe soppu - 100 gms",
+   "parsed": "fenugreek leaves",
+   "quantity": 100,
+   "unit": "g",
+   "match": "methi",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P952",
+     "name": "Methi/Venthaya Keerai",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 200 g)",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 1 bunch (about 200 g) = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "beetroot - 500 gms",
+   "parsed": "beetroot",
+   "quantity": 500,
+   "unit": "g",
+   "match": "beetroot",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1018",
+     "name": "Beetroot",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1021",
+     "name": "Beetroot - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 52,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1019",
+     "name": "Beetroot",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "2 x 250 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "500 ml dishwark liquid",
+   "parsed": "dishwashing liquid",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "dishwash liquid",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1162",
+     "name": "Dishwash Liquid - Lime",
+     "brand": "Pril",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P1166",
+     "name": "Dishwash Liquid - Gel Lemon",
+     "brand": "Vim",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P1170",
+     "name": "Dishwash Liquid - Sweet Orange & Lemon",
+     "brand": "PureCult",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 129,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ziplock bags.",
+   "parsed": "ziplock bags",
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1220",
+     "name": "Zipper Storage - Gallon",
+     "brand": "Glad",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1221",
+     "name": "Greener - Sandwich Bag",
+     "brand": "Multix",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 180,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Batteri u.",
+   "parsed": "batteries",
+   "quantity": null,
+   "unit": null,
+   "match": "batteries",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1248",
+     "name": "Alkaline Battery AAA-1B6",
+     "brand": "Panasonic",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1249",
+     "name": "Ultra Alkaline Battery AA",
+     "brand": "Duracell",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 119,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1250",
+     "name": "Carbon Zinc Battery Red AA 1015",
+     "brand": "Eveready",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 133,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: batteri",
+   "line_no": 6
+  },
+  {
+   "original": "200 gms of pumpkin seeds.",
+   "parsed": "pumpkin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "match": "pumpkin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1342",
+     "name": "Roasted Pumpkin Seeds - Kaddoo Beej",
+     "brand": "Earthon",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P1345",
+     "name": "Raw Pumpkin Seeds",
+     "brand": "Abbies",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 178,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P1348",
+     "name": "Pumpkin Seeds - Roasted",
+     "brand": "Cornitos",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 182,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "100 gms of chia seeds.",
+   "parsed": "chia seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "chia seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1361",
+     "name": "Chia Seeds",
+     "brand": "Voila",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1364",
+     "name": "Seeds - Chia",
+     "brand": "Delight Nuts",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1367",
+     "name": "Chia Seeds - Dark",
+     "brand": "Dhatu Organics & Naturals",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 63,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Chicken for curry - leg.",
+   "parsed": "chicken",
+   "quantity": null,
+   "unit": null,
+   "match": "chicken",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1405",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1406",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1407",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 299,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "Sabja Seeds.",
+   "parsed": "basil seeds",
+   "quantity": null,
+   "unit": null,
+   "match": "sabja",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1387",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1388",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1389",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "tuppa- 1 litre.",
+   "parsed": "ghee",
+   "quantity": 1,
+   "unit": "l",
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P054",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 682,
+     "reason": "your usual brand; 1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P048",
+     "name": "Ghee/Tuppa",
+     "brand": "Amul",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 637,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P051",
+     "name": "Ghee/Tuppa",
+     "brand": "Grb",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 741,
+     "reason": "1 x 1 l = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.33,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 3.07,
+   "tokens_in": 1815,
+   "tokens_out": 982,
+   "cost_inr": 0.0861,
+   "retries": 2,
+   "usable": true,
+   "expected_items": 12
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.5,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{}"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Nimbu - 5\",\n    \"product_en\": \"lemon\",\n    \"kind\": null,\n    \"quantity\": 5,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"written\": \"menthe soppu - 100 gms\",\n    \"product_en\": \"fenugreek leaves\",\n    \"kind\": null,\n    \"quantity\": 100,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"beetroot - 500 gms\",\n    \"product_en\": \"beetroot\",\n    \"kind\": null,\n    \"kind\": null,\n    \"quantity\": 500,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"written\"\n  :\n    \"500 ml dishwark liquid\",\n    \"product_en\": \"dishwashing liquid\",\n    \"kind\": \"liquid\",\n    \"quantity\": 500,\n    \"unit\": \"ml\",\n    \"unsure\": false\n  },\n  {\n    \"key\": \"ziplock bags.\"\n  }\n]\n\n}"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Nimbu - 5\",\n    \"product_en\": \"lime\",\n    \"kind\": null,\n    \"quantity\": 5,\n    \"unit\": \"piece\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"menthe soppu - 100 gms\",\n        \"product_en\": \"fenugreek leaves\",\n        \"kind\": null,\n        \"quantity\": 100,\n        \"unit\": \"g\",\n        \"unsure\": false\n  },\n  {\n    \"written\" : \"beetroot - 500 gms\",\n        \"product_en\": \"beetroot\",\n        \"kind\": null,\n        \"quantity\": 500,\n        \"unit\": \"g\",\n        \"unsure\": false\n  },\n  {\n    \"written\": \"500 ml dishwark liquid\",\n        \"product_en\": \"dishwashing liquid\",\n        \"kind\": null,\n        \"kind\": null,\n        \"quantity\": 500,\n        \"unit\": \"ml\",\n        \"unsure\": false\n  },\n  {\n    \"written\": \"ziplock bags.\",\n        \"product_en\": \"ziplock bags\",\n        \"kind\": null,\n        \"quantity\": null,\n        \"unit\": null,\n        \"unsure\": false\n  },\n  {\n    \"written\": \"Batteri u.\",\n        \"product_en\": \"batteries\",\n        \"kind\": null,\n        \"quantity\": null,\n        \"unit\": null,\n        \"unsure\": false\n  },\n  {\n    \"written\": \"200 gms of pumpkin seeds.\",\n        \"product_en\": \"pumpkin seeds\",\n        \"kind\": null,\n        \"quantity\": 200,\n        \"unit\": \"g\",\n        \"unsure\": false\n  },\n  {\n    \"written\": \"100 gms of chia seeds.\",\n        \"product_en\": \"chia seeds\",\n        \"kind\": null,\n        \"quantity\": 100,\n        \"unit\": \"g\",\n        \"unsure\": null\n  },\n  {\n    \"written\": \"Chicken for curry - leg.\",\n        \"product_en\": \"chicken\",\n        \"kind\": null,\n        \"quantity\": null,\n        \"unit\": null,\n        \"unsure\": false\n  },\n  {\n    \"written\": \"Sabja Seeds.\",\n        \"product_en\": \"basil seeds\",\n        \"kind\": null,\n        \"quantity\": null,\n        \"unit\": null,\n        \"unsure\": null\n  },\n  {\n    \"written\": \"tuppa- 1 litre.\",\n        \"product_en\": \"ghee\",\n        \"kind\": null,\n        \"quantity\": 1,\n        \"unit\": \"l\",\n        \"unsure\": false\n  }\n]\n\n}"
+  }
+ ],
+ "seconds": 10.9,
+ "cost_inr": 0.586
+}

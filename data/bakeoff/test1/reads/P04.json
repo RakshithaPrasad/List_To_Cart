@@ -1,0 +1,59 @@
+{
+ "text": "1) Ek kilo maida\n2) Do kilo tamatar\n3) Dhai kilo pyaaz\n4) Paanch kilo chaaval\n5) 1 ltr sarson ka tail\n6) 2 ltr nariyal tail\n7) Aadha kilo chole\n8) Ragi hittu - 1 kg\n9) Laal mirch masala\n10) A-5 kilo namak\n11) 1 kilo bhujiya\n12) 0.5 kilo coffee powder",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a254f2-c451-7d80-ba5d-91b3a5efd7b5",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P04.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 899,
+      "image_height": 1599,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "1) Ek kilo maida\n2) Do kilo tamatar\n3) Dhai kilo pyaaz\n4) Paanch kilo chaaval\n5) 1 ltr sarson ka tail\n6) 2 ltr nariyal tail\n7) Aadha kilo chole\n8) Ragi hittu - 1 kg\n9) Laal mirch masala\n10) A-5 kilo namak\n11) 1 kilo bhujiya\n12) 0.5 kilo coffee powder",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 26,
+         "y1": 126,
+         "x2": 713,
+         "y2": 1027
+        },
+        "bbox_norm": [
+         0.028921023359288096,
+         0.07879924953095685,
+         0.7931034482758621,
+         0.6422764227642277
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 2.89,
+ "retries": 0,
+ "cost_inr": 0.5
+}

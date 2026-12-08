@@ -4,6 +4,11 @@ Variants (the PRD's Experiment plan has the diagram):
   A  Read: Sarvam OCR (photo) or Saaras v4 (voice) -> Understand: rules, no AI -> Match: spelling only
   B  Read + Understand: ONE Gemini 4 Hydrogen call on the photo or audio  -> Match: spelling + meaning
   C  Read: the same Sarvam output as A -> Understand: Sarvam-105B         -> Match: spelling + meaning
+  Typed list (input kind 3: typing a list in the app's search bar): A-typed, B-typed, C-typed get the list as typed
+     text (the labels' written lines, one per line) instead of the photo or voice note; no Read step.
+     A-typed: rules (split on line breaks, commas, semicolons). B-typed: Gemini. C-typed: Sarvam-105B. B-typed and
+     C-typed get the same instructions (the typed-text note + the labelling prompt), so they differ only in the model.
+     B minus B-typed = what Read costs B. Typed text built from labels is cleaner than what customers type.
   (C-local is planned: it needs the IndicOCR trial on the Mac first.)
 Recommend is the same code for every variant (match_recommend.process). A and C share one Sarvam read per
 list, so the difference between them is only Understand + Match.
@@ -16,6 +21,7 @@ catalog, past orders, prompts or thresholds changed since that run.
   /usr/bin/python3 -I scripts/bakeoff_run.py --split tuning --go                     # A, B, C on the tuning lists
   /usr/bin/python3 -I scripts/bakeoff_run.py --split tuning --variants B --lists P07,V08 --go
   /usr/bin/python3 -I scripts/bakeoff_run.py --split test --frozen-from <tuning run id> --go
+  /usr/bin/python3 -I scripts/bakeoff_run.py --split tuning --variants A-typed,B-typed,C-typed --go   # typed lists
   /usr/bin/python3 -I scripts/bakeoff_run.py --split tuning --self-test --go        # no API calls: labels as input
 
 Output in data/bakeoff/<run_id>/: meta.json, run_log.csv (one row per stage per list per variant),
@@ -27,7 +33,7 @@ import argparse, csv, datetime, hashlib, json, os, re, struct, subprocess, sys, 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import match_recommend as mr                                                    # noqa: E402
-from make_labelling_sheet import PROMPT, MODEL as GEMINI_MODEL, PHOTO, VOICE, gemini_key   # noqa: E402
+from make_labelling_sheet import PROMPT, TEXT_NOTE, MODEL as GEMINI_MODEL, PHOTO, VOICE, gemini_key   # noqa: E402
 
 OUT = os.path.join(ROOT, "data", "bakeoff")
 LABELS = os.path.join(ROOT, "data", "labels", "labels_checked.csv")
@@ -46,9 +52,14 @@ STT_MODEL = "saaras:v4"
 STT_REST_MAX_S = 29                    # the REST endpoint is for audio under 30 s; longer goes to the batch API
 
 C_PROMPT = ("The text below came from OCR of a handwritten list or from speech-to-text of a voice note, so it may "
-            "contain reading errors, and a voice note may have no punctuation between items.\n\n" + PROMPT)
+            "contain reading errors, and a voice note may have no punctuation between items.\n"
+            # Day 6 fix (#6): C dropped or split off quantities ("baby corn chahiye 200 gram" -> a line "200 gram")
+            "A quantity belongs to the item it is written or said next to, before or after it: \"200 gram baby corn\", "
+            "\"baby corn chahiye 200 gram\" and \"chicken for curry - 1 kg\" each carry their quantity. Never return a "
+            "quantity on its own as an item, and never leave out a quantity that is in the text.\n\n" + PROMPT)
 
-VARIANTS = ("A", "B", "C")
+VARIANTS = ("A", "B", "C", "A-typed", "B-typed", "C-typed")
+TYPED = ("A-typed", "B-typed", "C-typed")
 LOG_COLUMNS = ["run_id", "variant", "list_id", "split", "input_type", "edge_case", "stage", "model", "route",
                "seconds", "audio_seconds", "pages", "tokens_in", "tokens_out", "new_embeddings", "cost_inr",
                "shared", "retries", "ok", "error"]
@@ -200,15 +211,20 @@ def sarvam_read(entry):
 
 def items_to_lines(items):
     return [{"original": it.get("written"), "product": it.get("product_en"), "quantity": it.get("quantity"),
-             "unit": (it.get("unit") or "").lower() or None, "unsure": bool(it.get("unsure"))} for it in items]
+             "unit": (it.get("unit") or "").lower() or None, "unsure": bool(it.get("unsure")), "kind": it.get("kind")}
+            for it in items]
 
 
-def gemini_read_understand(entry):
-    """Variant B: the photo or audio and the labelling tool's prompt in one call (no cache: every run is fresh)."""
+def gemini_read_understand(entry, text=None):
+    """Variant B: the photo or audio and the labelling tool's prompt in one call (no cache: every run is fresh).
+    B-typed: text is the list as typed text instead of the file."""
     import base64
-    path = os.path.join(ROOT, entry["file"])
-    body = {"contents": [{"parts": [{"inline_data": {"mime_type": mime_of(path), "data": base64.b64encode(open(path, "rb").read()).decode()}},
-                                    {"text": PROMPT}]}],
+    if text is None:
+        path = os.path.join(ROOT, entry["file"])
+        first = {"inline_data": {"mime_type": mime_of(path), "data": base64.b64encode(open(path, "rb").read()).decode()}}
+    else:
+        first = {"text": TEXT_NOTE + text}
+    body = {"contents": [{"parts": [first, {"text": PROMPT}]}],
             "generationConfig": {"responseMimeType": "application/json", "thinkingConfig": {"thinkingLevel": "low"}}}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     tok_in = tok_out = 0
@@ -230,27 +246,82 @@ def gemini_read_understand(entry):
             "cost_inr": round(cost, 3), "retries": attempt, "model": GEMINI_MODEL}
 
 
-def sarvam_understand(text):
-    """Variant C: Sarvam-105B splits and parses the Sarvam text with the same instructions as B."""
-    body = {"model": SARVAM_LLM, "messages": [{"role": "user", "content": C_PROMPT + "\n\nThe text:\n" + text}],
-            "temperature": 0.2, "max_tokens": 4096, "response_format": {"type": "json_object"}}
+SEPARATORS = r"[,\n;]|\b(?:and|aur|mattu|matte|amele|aamele|phir)\b|और|ಮತ್ತು|ಮತ್ತೆ|ಆಮೇಲೆ"
+
+
+def expected_items(text):
+    """Rough number of items in a transcript: separators + 1 (commas, line breaks, "and"/"aur"/"mattu").
+    Sarvam OCR wraps photo text in HTML table tags: only lines with text count."""
+    lines = [l.strip() for l in re.sub(r"<[^>]+>", "\n", text or "").split("\n") if l.strip()]
+    return len(re.findall(SEPARATORS, "\n".join(lines), re.I)) + 1
+
+
+def usable(items, text):
+    """Day 6 fix (#2): 105B sometimes returned an empty or cut-short list (V01: 0 of 8, V05: 2 of 15) that
+    still parsed as JSON. A reply is usable if every item names something and the count isn't far below the text's."""
+    if not isinstance(items, list) or not items:
+        return False
+    if any(not isinstance(it, dict) or not (it.get("product_en") or it.get("written")) for it in items):
+        return False
+    return len(items) >= 0.5 * expected_items(text)
+
+
+def named(items):
+    return [it for it in (items if isinstance(items, list) else []) if isinstance(it, dict) and (it.get("product_en") or it.get("written"))]
+
+
+def salvage(content):
+    """The complete item objects at the start of a reply that was cut off or went wrong partway."""
+    pos, out, dec = content.find("[") + 1, [], json.JSONDecoder()
+    if pos == 0:
+        return out
+    while True:
+        while pos < len(content) and content[pos] in " \n\r\t,":
+            pos += 1
+        if pos >= len(content) or content[pos] != "{":
+            return out
+        try:
+            obj, pos = dec.raw_decode(content, pos)
+        except ValueError:
+            return out
+        out += obj["items"] if isinstance(obj.get("items"), list) else [obj]    # some replies nest a second "items" list
+
+
+def sarvam_understand(text, typed=False):
+    """Variant C: Sarvam-105B splits and parses the Sarvam text with the same instructions as B.
+    Up to 3 tries; a reply that isn't usable is asked again, and if none is, the reply with the most named items is
+    kept. From a cut-off or broken reply, the complete items before the break are kept (salvage); nameless items are dropped."""
+    content = (TEXT_NOTE + text + "\n\n" + PROMPT) if typed else (C_PROMPT + "\n\nThe text:\n" + text)   # typed: same words as B-typed
+    body = {"model": SARVAM_LLM, "messages": [{"role": "user", "content": content}],
+            "temperature": 0.2, "max_tokens": 8192, "response_format": {"type": "json_object"}}   # not 0: a retry must be able to differ
     h = {"api-subscription-key": env_key("SARVAM_API_KEY"), "Content-Type": "application/json"}
     tok_in = tok_out = 0
     t0 = time.time()
-    for attempt in range(3):          # test 6 saw 1 of 3 runs break down; a broken reply is asked again
+    best, best_whole, raws = None, True, []
+    for attempt in range(3):
         resp, _ = with_retries(lambda: http_json(f"{SARVAM}/v1/chat/completions", json.dumps(body).encode(), h, timeout=180))
         u = resp.get("usage", {})
         tok_in += u.get("prompt_tokens", 0)
         tok_out += u.get("completion_tokens", 0)
+        choice = (resp.get("choices") or [{}])[0]
+        raws.append({"finish_reason": choice.get("finish_reason"), "content": (choice.get("message") or {}).get("content")})
+        content = (choice.get("message") or {}).get("content") or ""
         try:
-            items = json.loads(resp["choices"][0]["message"]["content"])["items"]
-            break
+            items, whole = json.loads(content)["items"], True
         except (ValueError, KeyError, IndexError, TypeError):
-            if attempt == 2:
-                raise RuntimeError("Sarvam-105B did not return a readable list")
+            items, whole = salvage(content), False      # cut off or broken: keep the items that did come through
+        ok = whole and usable(items, text)
+        items = named(items)                            # an item with no name never becomes a line
+        if items and (best is None or len(items) > len(best)):
+            best, best_whole = items, whole
+        if ok:
+            break
+    if not best:
+        raise RuntimeError("Sarvam-105B did not return a readable list; replies: " + json.dumps(raws, ensure_ascii=False)[:1500])
     cost = (tok_in * SARVAM_LLM_INR_PER_M_IN + tok_out * SARVAM_LLM_INR_PER_M_OUT) / 1e6
-    return {"items": items, "seconds": round(time.time() - t0, 2), "tokens_in": tok_in, "tokens_out": tok_out,
-            "cost_inr": round(cost, 4), "retries": attempt, "model": SARVAM_LLM}
+    return {"items": best, "seconds": round(time.time() - t0, 2), "tokens_in": tok_in, "tokens_out": tok_out,
+            "cost_inr": round(cost, 4), "retries": attempt, "model": SARVAM_LLM, "raw": raws,
+            "usable": best_whole and usable(best, text), "salvaged": not best_whole, "expected_items": expected_items(text)}
 
 
 # Variant A: rules only. Photo text splits on line breaks; voice text splits on the punctuation speech-to-text
@@ -299,6 +370,8 @@ def rules_understand(text, input_type):
     t0 = time.time()
     if input_type == "photo":
         pieces = text.splitlines()
+    elif input_type == "typed":
+        pieces = re.split(r"[\n,;]+", text)
     else:
         pieces = re.split(r"(?<!\d)\.(?!\d)|[,;!?।\n]+", text)
     lines = []
@@ -357,6 +430,7 @@ def fingerprint():
     fp = {f: sha1_file(os.path.join(ROOT, f)) for f in files}
     fp["prompt_B"] = hashlib.sha1(PROMPT.encode()).hexdigest()
     fp["prompt_C"] = hashlib.sha1(C_PROMPT.encode()).hexdigest()
+    fp["prompt_typed"] = hashlib.sha1(TEXT_NOTE.encode()).hexdigest()
     fp["thresholds"] = [mr.CONFIDENT, mr.NOT_FOUND, mr.CLOSE]
     return fp
 
@@ -380,6 +454,11 @@ def label_lines(list_id):
     return out
 
 
+def typed_text(list_id):
+    """The list as a customer would type it: each labelled line as written, one per line."""
+    return "\n".join(l["original"] for l in label_lines(list_id))
+
+
 def estimate(lists, variants):
     """Rough ₹ before running: B from the labelling pre-fill's real token counts, Sarvam from list prices."""
     total, notes = {}, []
@@ -398,14 +477,18 @@ def estimate(lists, variants):
         else:
             s = audio_seconds(os.path.join(ROOT, e["file"])) or 60
             read += s / 60 * SARVAM_STT_INR_PER_MIN
-            if s > STT_REST_MAX_S:
-                notes.append(f"{e['list_id']} is {s:.0f} s: batch speech-to-text (not yet tried)")
+            if s > STT_REST_MAX_S and {"A", "C"} & set(variants):
+                notes.append(f"{e['list_id']} is {s:.0f} s: Sarvam batch speech-to-text")
     if "A" in variants or "C" in variants:
         total["Sarvam read (shared by A and C)"] = read
     if "C" in variants:
         total["Sarvam-105B (C)"] = 0.02 * len(lists)
     if "B" in variants:
         total["Gemini (B)"] = b_avg * len(lists)
+    if "B-typed" in variants:
+        total["Gemini (B-typed, at most)"] = b_avg * len(lists)       # text is fewer tokens than a photo or audio
+    if "C-typed" in variants:
+        total["Sarvam-105B (C-typed)"] = 0.02 * len(lists)
     return total, notes
 
 
@@ -495,11 +578,29 @@ def main():
                 if v == "SELFTEST":
                     out["lines"] = label_lines(e["list_id"])
                     meaning = False
-                elif v == "B":
-                    g = gemini_read_understand(e)
+                elif v == "A-typed":
+                    u = rules_understand(typed_text(e["list_id"]), "typed")
+                    out["lines"], out["transcript"] = u["lines"], typed_text(e["list_id"]).split("\n")
+                    st = {"stage": "understand (typed)", "model": "rules", "seconds": u["seconds"], "cost_inr": 0}
+                    out["stages"].append(st)
+                    logrow(v, e, **st)
+                    meaning = False
+                elif v == "C-typed":
+                    u = sarvam_understand(typed_text(e["list_id"]), typed=True)
+                    out["lines"], out["transcript"] = items_to_lines(u["items"]), typed_text(e["list_id"]).split("\n")
+                    out["understand_raw"] = u["raw"]
+                    st = {"stage": "understand (typed)", "model": u["model"], "seconds": u["seconds"], "tokens_in": u["tokens_in"],
+                          "tokens_out": u["tokens_out"], "cost_inr": u["cost_inr"], "retries": u["retries"],
+                          "usable": u["usable"], "expected_items": u["expected_items"]}
+                    out["stages"].append(st)
+                    logrow(v, e, **st)
+                    meaning = True
+                elif v in ("B", "B-typed"):
+                    typed = typed_text(e["list_id"]) if v == "B-typed" else None
+                    g = gemini_read_understand(e, typed)
                     out["lines"] = items_to_lines(g["items"])
                     out["transcript"] = [it.get("written") for it in g["items"]]
-                    st = {"stage": "read+understand", "model": g["model"], "seconds": g["seconds"], "tokens_in": g["tokens_in"],
+                    st = {"stage": "understand (typed)" if typed else "read+understand", "model": g["model"], "seconds": g["seconds"], "tokens_in": g["tokens_in"],
                           "tokens_out": g["tokens_out"], "cost_inr": g["cost_inr"], "retries": g["retries"]}
                     out["stages"].append(st)
                     logrow(v, e, **st)
@@ -521,8 +622,10 @@ def main():
                     else:
                         u = sarvam_understand(shared["text"])
                         out["lines"] = items_to_lines(u["items"])
+                        out["understand_raw"] = u["raw"]
                         st = {"stage": "understand", "model": u["model"], "seconds": u["seconds"], "tokens_in": u["tokens_in"],
-                              "tokens_out": u["tokens_out"], "cost_inr": u["cost_inr"], "retries": u["retries"]}
+                              "tokens_out": u["tokens_out"], "cost_inr": u["cost_inr"], "retries": u["retries"],
+                              "usable": u["usable"], "expected_items": u["expected_items"]}
                         meaning = True
                     out["stages"].append(st)
                     logrow(v, e, **st)
@@ -532,7 +635,7 @@ def main():
                 out["stages"].append(st)
                 logrow(v, e, **st)
             except Exception as ex:
-                out["error"] = f"{type(ex).__name__}: {str(ex)[:300]}"
+                out["error"] = f"{type(ex).__name__}: {str(ex)[:2000]}"
                 logrow(v, e, "failed", ok="no", error=out["error"])
             out["seconds"] = round(sum(float(s.get("seconds") or 0) for s in out["stages"]), 2)
             out["cost_inr"] = round(sum(float(s.get("cost_inr") or 0) for s in out["stages"]), 3)

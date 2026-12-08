@@ -1,0 +1,458 @@
+{
+ "variant": "B-typed",
+ "list_id": "P14",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Tissue paper - 2 box",
+  "Aluminium foil.",
+  "Haalu -> 1 pack each.",
+  "Mosaru -> 1 pack each.",
+  "Olive oil.",
+  "Mint leaves. / pudina",
+  "Yogurt - greek - 2",
+  "Sweet lassi - 200 ml",
+  "Besan ka atta - 1 kg."
+ ],
+ "lines": [
+  {
+   "original": "Tissue paper - 2 box",
+   "product": "tissue paper",
+   "quantity": 2,
+   "unit": "box",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Aluminium foil.",
+   "product": "aluminium foil",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Haalu -> 1 pack each.",
+   "product": "milk",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Mosaru -> 1 pack each.",
+   "product": "curd",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Olive oil.",
+   "product": "olive oil",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Mint leaves. / pudina",
+   "product": "mint leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Yogurt - greek - 2",
+   "product": "yogurt",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false,
+   "kind": "greek"
+  },
+  {
+   "original": "Sweet lassi - 200 ml",
+   "product": "lassi",
+   "quantity": 200,
+   "unit": "ml",
+   "unsure": false,
+   "kind": "sweet"
+  },
+  {
+   "original": "Besan ka atta - 1 kg.",
+   "product": "gram flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Tissue paper - 2 box",
+   "parsed": "tissue paper",
+   "quantity": 2,
+   "unit": "box",
+   "match": "tissues",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1245",
+     "name": "Lotioned Perfumed Pocket Hanky Tissue",
+     "brand": "Selpak",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 242,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1246",
+     "name": "Facial Tissue - 2 Ply, Soft Pack",
+     "brand": "Paseo",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 204,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1247",
+     "name": "So Soft 2 Ply Face Tissue Box",
+     "brand": "Origami",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 246,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Aluminium foil.",
+   "parsed": "aluminium foil",
+   "quantity": null,
+   "unit": null,
+   "match": "aluminium foil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1217",
+     "name": "Aluminium Foil - 18 Microns",
+     "brand": "BB Home",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 145,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1218",
+     "name": "Freshwrapp - Standard Aluminium Foil",
+     "brand": "Hindalco",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 142,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Haalu -> 1 pack each.",
+   "parsed": "milk",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x)"
+    },
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Mosaru -> 1 pack each.",
+   "parsed": "curd",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "you ordered this before (2x)"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Olive oil.",
+   "parsed": "olive oil",
+   "quantity": null,
+   "unit": null,
+   "match": "olive oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P369",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 1098,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P370",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "250 ml",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P371",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 549,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Mint leaves. / pudina",
+   "parsed": "mint leaves",
+   "quantity": null,
+   "unit": null,
+   "match": "mint",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P941",
+     "name": "Mint Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 9,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P942",
+     "name": "Mint - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Yogurt - greek - 2",
+   "parsed": "yogurt",
+   "quantity": 2,
+   "unit": null,
+   "match": "curd",
+   "confidence": 0.61,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 2,
+     "price_inr": 54,
+     "reason": "you ordered this before (2x)"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 28,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 68,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "greek",
+   "why": "yogurt isn't sold here; closest we have: curd",
+   "line_no": 7
+  },
+  {
+   "original": "Sweet lassi - 200 ml",
+   "parsed": "lassi",
+   "quantity": 200,
+   "unit": "ml",
+   "match": "lassi",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P064",
+     "name": "Lassi",
+     "brand": "Amul",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "1 x 200 ml = 200 ml"
+    },
+    {
+     "item_id": "P066",
+     "name": "Lassi",
+     "brand": "Paper Boat",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "1 x 200 ml = 200 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Besan ka atta - 1 kg.",
+   "parsed": "gram flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P209",
+     "name": "Gram Flour - Besan/Kadale Hittu",
+     "brand": "Elite",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 124,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P214",
+     "name": "Besan/Kadale Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 123,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 4.84,
+   "tokens_in": 574,
+   "tokens_out": 1206,
+   "cost_inr": 0.872,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 1.25,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 6.09,
+ "cost_inr": 0.872
+}

@@ -1,0 +1,527 @@
+{
+ "variant": "C-typed",
+ "list_id": "V10",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "5 ಕೆಜಿ ಅರಿ",
+  "2 ಕೆಜಿ ಬೆಲ್ಲ",
+  "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+  "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+  "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+  "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+  "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+  "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+  "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+  "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+  "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ"
+ ],
+ "lines": [
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "product": "...",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "product": "...",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "product": "...",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "product": "...",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "product": "...",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "product": "...",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "product": "...",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "product": "...",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "product": "...",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "quarter"
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product": "...",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product": "...",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": true,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "parsed": "...",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 0.55,
+   "runner_up": "broccoli",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "parsed": "...",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "jaggery",
+   "confidence": 0.65,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P324",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P329",
+     "name": "Organic Jaggery/Bella Powder",
+     "brand": "Praakritik",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 215,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P334",
+     "name": "Jaggery Bucket",
+     "brand": "bb Royal",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 169,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 2
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "parsed": "...",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 0.64,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P311",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 85,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P315",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 81,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P319",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 85,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 3
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "parsed": "...",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.77,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P219",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P224",
+     "name": "Roasted Rava",
+     "brand": "Double Horse",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 52,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P229",
+     "name": "Roasted Sooji/Rava",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 63,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 4
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "parsed": "...",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "toor dal",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P251",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "your usual brand; 1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P256",
+     "name": "Natives Toor Dal//Togari Bele",
+     "brand": "Himalayan Natives",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P261",
+     "name": "Tur Dal - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 5
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "parsed": "...",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "moong dal",
+   "confidence": 0.72,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P266",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 81,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P271",
+     "name": "Natives Moong Dal/Hesaru Bele, Skinless Split",
+     "brand": "Himalayan Natives",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P265",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 82,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 6
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "parsed": "...",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "tea",
+   "confidence": 0.5,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "parsed": "...",
+   "quantity": 100,
+   "unit": "g",
+   "match": "cumin seeds",
+   "confidence": 0.74,
+   "runner_up": "jeera powder",
+   "picks": [
+    {
+     "item_id": "P634",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P638",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P642",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be jeera powder",
+   "line_no": 8
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "parsed": "...",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "coffee powder",
+   "confidence": 0.93,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P403",
+     "name": "Coffee - Powder, Extra Strong",
+     "brand": "Cothas Coffee",
+     "pack_size": "100 g",
+     "count": 3,
+     "price_inr": 252,
+     "reason": "your usual brand (Cothas Coffee)"
+    },
+    {
+     "item_id": "P407",
+     "name": "Coffee - 100% Pure Filter, Without Chicory",
+     "brand": "Delight Foods",
+     "pack_size": "100 g",
+     "count": 3,
+     "price_inr": 312,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P411",
+     "name": "Freshly Roasted & Ground Filter Coffee Powder",
+     "brand": "Blv Fine Blend",
+     "pack_size": "100 g",
+     "count": 3,
+     "price_inr": 330,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "status": "not_available",
+   "kind": "quarter",
+   "why": "... isn't sold here; closest we have: coffee powder",
+   "line_no": 9
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "...",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "coriander leaves",
+   "confidence": 0.67,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 5,
+     "price_inr": 55,
+     "reason": "you ordered this before (4x); 5 x 1 bunch (about 100 g) = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 10
+  },
+  {
+   "original": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "...",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "black pepper",
+   "confidence": 0.5,
+   "runner_up": "pepper powder",
+   "picks": [
+    {
+     "item_id": "P787",
+     "name": "Organic Black Pepper/Kali Mirch/Kari Menasu",
+     "brand": "Earthon",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 335,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P791",
+     "name": "Spices - Whole Black Pepper/Kari Menasu, Jumbo",
+     "brand": "Malabar Coast",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 215,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P795",
+     "name": "Black Pepper/Kari Menasu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 210,
+     "reason": "5 x 50 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be pepper powder",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "sarvam-105b",
+   "seconds": 2.48,
+   "tokens_in": 509,
+   "tokens_out": 521,
+   "cost_inr": 0.0389,
+   "retries": 0,
+   "usable": true,
+   "expected_items": 11
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 2.06,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\"written\": \"5 ಕೆಜಿ ಅರಿ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"2 ಕೆಜಿ ಬೆಲ್ಲ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 2, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"2 ಕೆಜಿ ಸಕ್ಕರೆ\", \"product_en\": \"...\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 2, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"1 ಕೆಜಿ ಬಾಂಬೆ ರವ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"ಅರ್ಧ ತೊಗರಿಬೇಳೆ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"ಅರ್ಧ ಹೆಸರುಬೇಳೆ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 1, \"unit\": \"pack\", \"unsure\": false},\n  {\"written\": \"100 ಗ್ರಾಂ ಜೀರಿಗೆ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 100, \"unit\": \"g\", \"unsure\": false},\n  {\"written\": \"ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ\", \"product_en\": \"...\", \"kind\": \"quarter\", \"quantity\": 0.25, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ\", \"product_en\": \"...\", \"kind\": null, \"quantity\": 0.25, \"unit\": \"kg\", \"unsure\": \"true\"}\n]}"
+  }
+ ],
+ "seconds": 4.54,
+ "cost_inr": 0.039
+}

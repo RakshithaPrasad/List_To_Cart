@@ -1,0 +1,112 @@
+{
+ "variant": "C",
+ "list_id": "V11",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "बेबी कॉर्न चाहिए 200 ग्राम और कड़ी पत्ता चाहिए एक बंच और बेसन का आटा, बिस्किट एक पैकेट और ब्रेड सैंडविच के लिए ब्रोकली 250 ग्राम्स और मक्खन। और छाछ 5 पैकेट और मोमबत्ती और गाजर और चाट मसाला और। और क्या चाहिए? गुड़, हनी और मैचबॉक्स एक पैकेट और दूध 500 एम एल और अचार और। मटन 1 केजी और पपाया 1 पीस और पीनट बटर और पाइनएप्पल और पिस्ता हाफ किलो और आवले की 1 केजी। ಮತ್ತೆ ಮತ್ತೇನು ಒಣ ದ್ರಾಕ್ಷಿ 250 ಗ್ರಾಮ್, ಅಕ್ಕಿ 10 ಕೆಜಿ, ಆಮೇಲೆ ಉಪ್ಪು 1 ಕೆಜಿ, ಪೀನಟ್ ಬಟರ್ ಬೇಡ, ನಾ ಅದನ್ನು ಕ್ಯಾನ್ಸಲ್ ಮಾಡಬೇಕು.",
+ "lines": [
+  {
+   "original": "ಬೆबी corn chahiye 200 gram",
+   "product": "baby corn",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": null,
+   "product": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಬೆबी corn chahiye 200 gram",
+   "parsed": "baby corn",
+   "quantity": 200,
+   "unit": "g",
+   "match": "baby corn",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P980",
+     "name": "Baby Corn - Peeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P982",
+     "name": "Baby Corn - Unpeeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "curry leaves",
+   "parsed": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "match": "curry leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P940",
+     "name": "Curry Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 50 g)",
+     "count": 1,
+     "price_inr": 6,
+     "reason": "1 x 1 bunch (about 50 g) = 1 bunch"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 9.21,
+   "audio_seconds": 77.9,
+   "pages": "",
+   "cost_inr": 0.636,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 0.71,
+   "tokens_in": 492,
+   "tokens_out": 122,
+   "cost_inr": 0.0147,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 3.12,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 13.04,
+ "cost_inr": 0.651
+}

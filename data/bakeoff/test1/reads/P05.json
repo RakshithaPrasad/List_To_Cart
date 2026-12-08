@@ -1,0 +1,95 @@
+{
+ "text": "2 Sunday\nNOVEMBER\nRice brand oil - 1 kg.\nTurmeric - 100g.\nJaggery - 1 kg.\nOnion - 1 kg.\nGarlic - 1/4 kg.\nAtta - 1 kg.\nSabudana - 1/2 kg\nPeas - 1/4 kg.\nRoasted channa - 1/2 kg.\nBadam - 1/4 kg.\nFlax seeds - 100 gr.\nRagi - 1 kg.\nGinger powder - 50 gr.\nJeera - 1/4 kg.\nGreen gram - 1/2 kg.\nPepper - 100gr\nLotus seeds - 100 gr.\n7",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a254f3-cbb0-7abf-8f6d-2208ffe7bf7a",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P05.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 899,
+      "image_height": 1599,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "2 Sunday\nNOVEMBER",
+        "layout_tag": "header",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 3.09,
+         "y1": 1.55,
+         "x2": 688.05,
+         "y2": 192.11
+        },
+        "bbox_norm": [
+         0.0034371523915461624,
+         0.0009693558474046279,
+         0.7653503893214683,
+         0.12014383989993747
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "Rice brand oil - 1 kg.\nTurmeric - 100g.\nJaggery - 1 kg.\nOnion - 1 kg.\nGarlic - 1/4 kg.\nAtta - 1 kg.\nSabudana - 1/2 kg\nPeas - 1/4 kg.\nRoasted channa - 1/2 kg.\nBadam - 1/4 kg.\nFlax seeds - 100 gr.\nRagi - 1 kg.\nGinger powder - 50 gr.\nJeera - 1/4 kg.\nGreen gram - 1/2 kg.\nPepper - 100gr\nLotus seeds - 100 gr.",
+        "layout_tag": "paragraph",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 215,
+         "y1": 165,
+         "x2": 713,
+         "y2": 1172
+        },
+        "bbox_norm": [
+         0.23915461624026696,
+         0.10318949343339587,
+         0.7931034482758621,
+         0.7329580988117573
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "7",
+        "layout_tag": "page-number",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 764,
+         "y1": 1027,
+         "x2": 785,
+         "y2": 1056
+        },
+        "bbox_norm": [
+         0.8498331479421579,
+         0.6422764227642277,
+         0.8731924360400445,
+         0.6604127579737336
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 8.99,
+ "retries": 0,
+ "cost_inr": 0.5
+}

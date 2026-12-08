@@ -1,0 +1,397 @@
+{
+ "variant": "A-typed",
+ "list_id": "P21",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Onions",
+  "Oats",
+  "Chicken",
+  "Lemon Juice",
+  "Vinegar",
+  "Tomato Puree",
+  "Dessert",
+  "Atta"
+ ],
+ "lines": [
+  {
+   "original": "Onions",
+   "product": "Onions",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Oats",
+   "product": "Oats",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Chicken",
+   "product": "Chicken",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Lemon Juice",
+   "product": "Lemon Juice",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Vinegar",
+   "product": "Vinegar",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Tomato Puree",
+   "product": "Tomato Puree",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Dessert",
+   "product": "Dessert",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Atta",
+   "product": "Atta",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Onions",
+   "parsed": "Onions",
+   "quantity": null,
+   "unit": null,
+   "match": "onion",
+   "confidence": 0.65,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P866",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "check",
+   "why": "word not recognised: onions",
+   "line_no": 1
+  },
+  {
+   "original": "Oats",
+   "parsed": "Oats",
+   "quantity": null,
+   "unit": null,
+   "match": "oats",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P586",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 189,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P587",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P588",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Chicken",
+   "parsed": "Chicken",
+   "quantity": null,
+   "unit": null,
+   "match": "chicken",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1405",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1406",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1407",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 299,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Lemon Juice",
+   "parsed": "Lemon Juice",
+   "quantity": null,
+   "unit": null,
+   "match": "lemon",
+   "confidence": 0.67,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P915",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P916",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P917",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: juice",
+   "line_no": 4
+  },
+  {
+   "original": "Vinegar",
+   "parsed": "Vinegar",
+   "quantity": null,
+   "unit": null,
+   "match": "vinegar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P510",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 58,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P511",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 23,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P512",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 117,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Tomato Puree",
+   "parsed": "Tomato Puree",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato",
+   "confidence": 0.68,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P877",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P878",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: puree",
+   "line_no": 6
+  },
+  {
+   "original": "Dessert",
+   "parsed": "Dessert",
+   "quantity": null,
+   "unit": null,
+   "match": "beetroot",
+   "confidence": 0.39,
+   "runner_up": "ladies finger",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "Atta",
+   "parsed": "Atta",
+   "quantity": null,
+   "unit": null,
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P147",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 276,
+     "reason": "you ordered this before (6x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Aashirvaad)"
+    },
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand (Aashirvaad)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.0,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.81,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 0.81,
+ "cost_inr": 0.0
+}

@@ -1,0 +1,239 @@
+{
+ "text": "1 kg\nDate: / /\nAlki hiffu.\nJola hiffer\nBesan.\nGodhi hitta\nRavi\nAkki - basmati\nRave - sanna rave\nAkki hittu.\nAvalakki-paper",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a2504e-3e28-7280-8027-c1b363131b2b",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P18.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 4000,
+      "image_height": 2252,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "1 kg",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 572,
+         "y1": 311,
+         "x2": 901,
+         "y2": 574
+        },
+        "bbox_norm": [
+         0.143,
+         0.1380994671403197,
+         0.22525,
+         0.25488454706927177
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "Date: / /",
+        "layout_tag": "paragraph",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 2598,
+         "y1": 0,
+         "x2": 3242,
+         "y2": 92
+        },
+        "bbox_norm": [
+         0.6495,
+         0,
+         0.8105,
+         0.04085257548845471
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "Alki hiffu.",
+        "layout_tag": "paragraph",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 1262,
+         "y1": 265,
+         "x2": 2090,
+         "y2": 438
+        },
+        "bbox_norm": [
+         0.3155,
+         0.11767317939609236,
+         0.5225,
+         0.19449378330373002
+        ]
+       },
+       {
+        "block_id": "p1-b4",
+        "text": "Jola hiffer",
+        "layout_tag": "paragraph",
+        "reading_order": 4,
+        "coordinates": {
+         "x1": 1229,
+         "y1": 441,
+         "x2": 2124,
+         "y2": 641
+        },
+        "bbox_norm": [
+         0.30725,
+         0.1958259325044405,
+         0.531,
+         0.28463587921847244
+        ]
+       },
+       {
+        "block_id": "p1-b5",
+        "text": "Besan.",
+        "layout_tag": "paragraph",
+        "reading_order": 5,
+        "coordinates": {
+         "x1": 1271,
+         "y1": 672,
+         "x2": 1857,
+         "y2": 859
+        },
+        "bbox_norm": [
+         0.31775,
+         0.2984014209591474,
+         0.46425,
+         0.3814387211367673
+        ]
+       },
+       {
+        "block_id": "p1-b6",
+        "text": "Godhi hitta",
+        "layout_tag": "paragraph",
+        "reading_order": 6,
+        "coordinates": {
+         "x1": 1270,
+         "y1": 882,
+         "x2": 2110,
+         "y2": 1123
+        },
+        "bbox_norm": [
+         0.3175,
+         0.391651865008881,
+         0.5275,
+         0.49866785079928955
+        ]
+       },
+       {
+        "block_id": "p1-b7",
+        "text": "Ravi",
+        "layout_tag": "paragraph",
+        "reading_order": 7,
+        "coordinates": {
+         "x1": 1277,
+         "y1": 1180,
+         "x2": 1641,
+         "y2": 1347
+        },
+        "bbox_norm": [
+         0.31925,
+         0.5239786856127886,
+         0.41025,
+         0.5981349911190054
+        ]
+       },
+       {
+        "block_id": "p1-b8",
+        "text": "Akki - basmati",
+        "layout_tag": "paragraph",
+        "reading_order": 8,
+        "coordinates": {
+         "x1": 1316,
+         "y1": 1357,
+         "x2": 2442,
+         "y2": 1555
+        },
+        "bbox_norm": [
+         0.329,
+         0.6025754884547069,
+         0.6105,
+         0.6904973357015985
+        ]
+       },
+       {
+        "block_id": "p1-b9",
+        "text": "Rave - sanna rave",
+        "layout_tag": "paragraph",
+        "reading_order": 9,
+        "coordinates": {
+         "x1": 1277,
+         "y1": 1564,
+         "x2": 2554,
+         "y2": 1753
+        },
+        "bbox_norm": [
+         0.31925,
+         0.69449378330373,
+         0.6385,
+         0.7784191829484902
+        ]
+       },
+       {
+        "block_id": "p1-b10",
+        "text": "Akki hittu.",
+        "layout_tag": "paragraph",
+        "reading_order": 10,
+        "coordinates": {
+         "x1": 1279,
+         "y1": 1763,
+         "x2": 2194,
+         "y2": 1974
+        },
+        "bbox_norm": [
+         0.31975,
+         0.7828596802841918,
+         0.5485,
+         0.8765541740674956
+        ]
+       },
+       {
+        "block_id": "p1-b11",
+        "text": "Avalakki-paper",
+        "layout_tag": "paragraph",
+        "reading_order": 11,
+        "coordinates": {
+         "x1": 1283,
+         "y1": 1987,
+         "x2": 2498,
+         "y2": 2224
+        },
+        "bbox_norm": [
+         0.32075,
+         0.8823268206039077,
+         0.6245,
+         0.9875666074600356
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 3.77,
+ "retries": 0,
+ "cost_inr": 0.5
+}

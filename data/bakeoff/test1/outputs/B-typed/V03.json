@@ -1,0 +1,1114 @@
+{
+ "variant": "B-typed",
+ "list_id": "V03",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": [
+  "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+  "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+  "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+  "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+  "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+  "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+  "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+  "ಟ್ಯಾಮರಿಂಡ್",
+  "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+  "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+  "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+  "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+  "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+  "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+  "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+  "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+  "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+  "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+  "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+  "ರೈಸ್ ಐದು ಕೆಜಿ",
+  "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+  "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ"
+ ],
+ "lines": [
+  {
+   "original": "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product": "red chilli",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "Byadagi"
+  },
+  {
+   "original": "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "product": "semolina",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "oats",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+   "product": "vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "roasted"
+  },
+  {
+   "original": "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product": "jaggery powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "product": "crystal salt",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಟ್ಯಾಮರಿಂಡ್",
+   "product": "tamarind",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+   "product": "turmeric",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+   "product": "mustard seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+   "product": "coriander seeds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+   "product": "toor dal",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+   "product": "urad dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+   "product": "soya",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "product": "semolina",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "bansi"
+  },
+  {
+   "original": "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+   "product": "flattened rice",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+   "product": "ragi flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+   "product": "pickle",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+   "product": "peanuts",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ರೈಸ್ ಐದು ಕೆಜಿ",
+   "product": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "muesli",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ",
+   "product": "cashews",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P164",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P169",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 96,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "red chilli",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "chilli sauce",
+   "confidence": 0.91,
+   "runner_up": "chilli flakes",
+   "picks": [
+    {
+     "item_id": "P531",
+     "name": "Red Chilli Sauce",
+     "brand": "Weikfield",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 158,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P534",
+     "name": "Red Chilli Sauce",
+     "brand": "Ching'S Secret",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 144,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P537",
+     "name": "FunFoods Red Chilli Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 138,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "status": "not_available",
+   "kind": "Byadagi",
+   "why": "red chilli isn't sold here; closest we have: chilli sauce",
+   "line_no": 2
+  },
+  {
+   "original": "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "semolina",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 0.68,
+   "runner_up": "sooji / rava",
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "could also be sooji / rava",
+   "line_no": 3
+  },
+  {
+   "original": "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "oats",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "oats",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P586",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 189,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P587",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P588",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "line_no": 5
+  },
+  {
+   "original": "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "jaggery powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "jaggery",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P323",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P328",
+     "name": "Organic Jaggery/Bella Powder",
+     "brand": "Praakritik",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P333",
+     "name": "Jaggery Bucket",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "parsed": "crystal salt",
+   "quantity": null,
+   "unit": null,
+   "match": "salt",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P336",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P338",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "ಟ್ಯಾಮರಿಂಡ್",
+   "parsed": "tamarind",
+   "quantity": null,
+   "unit": null,
+   "match": "tamarind",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P477",
+     "name": "Organic - Tamarind/Hunisehannu",
+     "brand": "24 Mantra",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 147,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P478",
+     "name": "Organic - Tamarind/Hunisehannu",
+     "brand": "24 Mantra",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P479",
+     "name": "Organic - Tamarind/Hunisehannu",
+     "brand": "24 Mantra",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 294,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+   "parsed": "turmeric",
+   "quantity": 50,
+   "unit": "g",
+   "match": "turmeric powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P599",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Mdh",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "1 x 50 g = 50 g"
+    },
+    {
+     "item_id": "P603",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Everest",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 15,
+     "reason": "1 x 50 g = 50 g"
+    },
+    {
+     "item_id": "P607",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Eastern",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 15,
+     "reason": "1 x 50 g = 50 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+   "parsed": "mustard seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "mustard seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P646",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Royal",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P650",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Popular",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P654",
+     "name": "Mustard/Sasive - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "coriander seeds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "coriander powder",
+   "confidence": 0.87,
+   "runner_up": "coriander leaves",
+   "picks": [
+    {
+     "item_id": "P623",
+     "name": "Powder - Coriander",
+     "brand": "Everest",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 90,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P627",
+     "name": "Dhania",
+     "brand": "Mdh",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 85,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P631",
+     "name": "Powder - Coriander",
+     "brand": "Double Horse",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 80,
+     "reason": "5 x 50 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be coriander leaves",
+   "line_no": 11
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "toor dal",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "toor dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P251",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "your usual brand; 1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P256",
+     "name": "Natives Toor Dal//Togari Bele",
+     "brand": "Himalayan Natives",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P261",
+     "name": "Tur Dal - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+   "parsed": "urad dal",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "urad dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P294",
+     "name": "Urad Gota",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 180,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P299",
+     "name": "Urad Dal/Uddina Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P304",
+     "name": "Urad Dal/Uddina Bele - Split",
+     "brand": "bb Popular",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 154,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 13
+  },
+  {
+   "original": "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "soya",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "soy sauce",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P521",
+     "name": "FunFoods Soya Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 220,
+     "reason": "1 x 500 ml = 0.5 kg"
+    },
+    {
+     "item_id": "P525",
+     "name": "Secret Dark Soy Sauce",
+     "brand": "Chings",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 226,
+     "reason": "1 x 500 ml = 0.5 kg"
+    },
+    {
+     "item_id": "P529",
+     "name": "Dark Soya Sauce",
+     "brand": "Navya Food Art",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 218,
+     "reason": "1 x 500 ml = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "semolina",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 0.68,
+   "runner_up": "sooji / rava",
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "not_available",
+   "kind": "bansi",
+   "why": "semolina isn't sold here; closest we have: vermicelli",
+   "line_no": 15
+  },
+  {
+   "original": "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "flattened rice",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P235",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P240",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 16,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P245",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 16
+  },
+  {
+   "original": "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+   "parsed": "ragi flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 17
+  },
+  {
+   "original": "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "pickle",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "mixed veg pickle",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P498",
+     "name": "Pickle - Mixed",
+     "brand": "Mother's Recipe",
+     "pack_size": "300 g",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P502",
+     "name": "Pickle - Mix Vegetable",
+     "brand": "MTR",
+     "pack_size": "300 g",
+     "count": 1,
+     "price_inr": 116,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P506",
+     "name": "Pickle - Mixed Vegetable",
+     "brand": "Nirapara",
+     "pack_size": "300 g",
+     "count": 1,
+     "price_inr": 124,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "line_no": 18
+  },
+  {
+   "original": "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "peanuts",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "groundnut oil",
+   "confidence": 0.89,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P358",
+     "name": "Organic Food Groundnut Oil",
+     "brand": "Eco Fresh",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P362",
+     "name": "Groundnut Filter Oil",
+     "brand": "Engine",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P366",
+     "name": "Groundnut Oil - Cold Pressed",
+     "brand": "Pro Nature",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 111,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "line_no": 19
+  },
+  {
+   "original": "ರೈಸ್ ಐದು ಕೆಜಿ",
+   "parsed": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 20
+  },
+  {
+   "original": "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "muesli",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "oats",
+   "confidence": 0.5,
+   "runner_up": "muskmelon",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 21
+  },
+  {
+   "original": "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "cashews",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "cashews",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1253",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 343,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1257",
+     "name": "Cashews",
+     "brand": "Super Saver",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 202,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1261",
+     "name": "Organic - Cashew/Godambi Whole Extra Bold",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 378,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 22
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 12.75,
+   "tokens_in": 724,
+   "tokens_out": 3547,
+   "cost_inr": 2.437,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 9.35,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 22.1,
+ "cost_inr": 2.437
+}

@@ -1,0 +1,850 @@
+{
+ "variant": "C",
+ "list_id": "P05",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "2 Sunday\nNOVEMBER\nRice brand oil - 1 kg.\nTurmeric - 100g.\nJaggery - 1 kg.\nOnion - 1 kg.\nGarlic - 1/4 kg.\nAtta - 1 kg.\nSabudana - 1/2 kg\nPeas - 1/4 kg.\nRoasted channa - 1/2 kg.\nBadam - 1/4 kg.\nFlax seeds - 100 gr.\nRagi - 1 kg.\nGinger powder - 50 gr.\nJeera - 1/4 kg.\nGreen gram - 1/2 kg.\nPepper - 100gr\nLotus seeds - 100 gr.\n7",
+ "lines": [
+  {
+   "original": "Rice brand oil - 1 kg",
+   "product": "oil",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Turmeric - 100g",
+   "product": "turmeric",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Jaggery - 1 kg",
+   "product": "jaggery",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Onion - 1 kg",
+   "product": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Garlic - 1/4 kg",
+   "product": "garlic",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Atta - 1 kg",
+   "product": "flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Sabudana - 1/2 kg",
+   "product": "sabudana",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "null"
+  },
+  {
+   "original": "Peas - 1/4 kg",
+   "product": "peas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Roasted channa - 1/2 kg",
+   "product": "roasted channa",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Badam - 1/4 kg",
+   "product": "badam",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Flax seeds - 100 gr",
+   "product": "flax seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Ragi - 1 kg",
+   "product": "ragi",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Ginger powder - 50 gr",
+   "product": "ginger powder",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Jeera - 1/4 kg",
+   "product": "jeera",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Green gram - 1/2 kg",
+   "product": "green gram",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Pepper - 100gr",
+   "product": "pepper",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Lotus seeds - 100 gr",
+   "product": "lotus seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Rice brand oil - 1 kg",
+   "parsed": "oil",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "olive oil",
+   "confidence": 0.98,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P369",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 1098,
+     "reason": "1 x 1 l = 1 kg"
+    },
+    {
+     "item_id": "P373",
+     "name": "Extra Light Olive Oil",
+     "brand": "Orino",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 837,
+     "reason": "1 x 1 l = 1 kg"
+    },
+    {
+     "item_id": "P377",
+     "name": "Extra Virgin Olive Oil",
+     "brand": "Pietro Coricelli",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 909,
+     "reason": "1 x 1 l = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Turmeric - 100g",
+   "parsed": "turmeric",
+   "quantity": 100,
+   "unit": "g",
+   "match": "turmeric powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P598",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Mdh",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P602",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Everest",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P606",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Eastern",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Jaggery - 1 kg",
+   "parsed": "jaggery",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "jaggery",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P321",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P326",
+     "name": "Organic Jaggery/Bella Powder",
+     "brand": "Praakritik",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P331",
+     "name": "Jaggery Bucket",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 88,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Onion - 1 kg",
+   "parsed": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P868",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "your usual brand; 2 x 500 g = 1 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Garlic - 1/4 kg",
+   "parsed": "garlic",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "garlic",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P910",
+     "name": "Garlic",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P913",
+     "name": "Garlic - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Atta - 1 kg",
+   "parsed": "flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": "besan",
+   "picks": [
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P152",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P156",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be besan",
+   "line_no": 6
+  },
+  {
+   "original": "Sabudana - 1/2 kg",
+   "parsed": "sabudana",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sabudana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P584",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P583",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 70,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "null",
+   "why": "sabudana isn't sold here; closest we have: sabudana",
+   "line_no": 7
+  },
+  {
+   "original": "Peas - 1/4 kg",
+   "parsed": "peas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "green peas",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1000",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1003",
+     "name": "Frozen Vegetables - Green Peas",
+     "brand": "Farmland",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1006",
+     "name": "Frozen Green Peas With Slider Zip Standy Pouch",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Roasted channa - 1/2 kg",
+   "parsed": "roasted channa",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "chana dal",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P281",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P286",
+     "name": "Chana Dal",
+     "brand": "Super Saver",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P291",
+     "name": "Channa Dal/Kadale Bele",
+     "brand": "bb Popular",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 9
+  },
+  {
+   "original": "Badam - 1/4 kg",
+   "parsed": "badam",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "almonds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1265",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 333,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1269",
+     "name": "Fields Of Gold Organic Almonds",
+     "brand": "PRISTINE",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 295,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "Flax seeds - 100 gr",
+   "parsed": "flax seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "flaxseeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1379",
+     "name": "Flax Seeds",
+     "brand": "Mantra",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1382",
+     "name": "Raw Flax Seeds",
+     "brand": "Abbies",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 32,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1385",
+     "name": "Roasted Flax Seeds",
+     "brand": "True Elements",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 29,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "Ragi - 1 kg",
+   "parsed": "ragi",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "Ginger powder - 50 gr",
+   "parsed": "ginger powder",
+   "quantity": 50,
+   "unit": "g",
+   "match": "ginger",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P903",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P906",
+     "name": "Ginger - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "closest size"
+    }
+   ],
+   "note": "50 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "50 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 13
+  },
+  {
+   "original": "Jeera - 1/4 kg",
+   "parsed": "jeera",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "cumin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P635",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 180,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P639",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 135,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P643",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 145,
+     "reason": "5 x 50 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "Green gram - 1/2 kg",
+   "parsed": "green gram",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "green peas",
+   "confidence": 0.9,
+   "runner_up": "moong dal",
+   "picks": [
+    {
+     "item_id": "P999",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1002",
+     "name": "Frozen Vegetables - Green Peas",
+     "brand": "Farmland",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1005",
+     "name": "Frozen Green Peas With Slider Zip Standy Pouch",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be moong dal",
+   "line_no": 15
+  },
+  {
+   "original": "Pepper - 100gr",
+   "parsed": "pepper",
+   "quantity": 100,
+   "unit": "g",
+   "match": "pepper powder",
+   "confidence": 0.9,
+   "runner_up": "black pepper",
+   "picks": [
+    {
+     "item_id": "P798",
+     "name": "Black Pepper Powder",
+     "brand": "Catch",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 100,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P802",
+     "name": "Black Pepper Powder",
+     "brand": "Orika",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 113,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P799",
+     "name": "Black Pepper Powder",
+     "brand": "Catch",
+     "pack_size": "50 g",
+     "count": 2,
+     "price_inr": 100,
+     "reason": "2 x 50 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be black pepper",
+   "line_no": 16
+  },
+  {
+   "original": "Lotus seeds - 100 gr",
+   "parsed": "lotus seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "makhana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1333",
+     "name": "Foxnuts/Makhana",
+     "brand": "Soulfit",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1336",
+     "name": "Phool Makhana",
+     "brand": "bb Popular",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 116,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 17
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 8.99,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 27.54,
+   "tokens_in": 1366,
+   "tokens_out": 9281,
+   "cost_inr": 0.5774,
+   "retries": 1,
+   "usable": true,
+   "expected_items": 20
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 6.84,
+   "new_embeddings": 17,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "length",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Rice brand oil - 1 kg.\",\n    \"product_en\": \"oil\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n    {\n    \"json: true, // This is a test line, not a valid JSON. Please ignore and return only the valid JSON. The user wants the correct JSON output for the list. The correct JSON output for the list is the valid JSON that follows this instruction. The correct JSON output for the list is the valid JSON that follows this instruction. The correct JSON output for the text provided. \"\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n    \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  "
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Rice brand oil - 1 kg\",\n    \"product_en\": \"oil\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n    {\n    \"written\": \"Turmeric - 100g\",\n    \"product_en\": \"turmeric\",\n    \"kind\": null,\n    \"quantity\": 100,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n    {\n    \"written\" : \"Jaggery - 1 kg\",\n    \"product_en\": \"jaggery\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n    {\n    \"written\": \"Onion - 1 kg\",\n    \"product_en\": \"onion\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Garlic - 1/4 kg\",\n    \"product_en\": \"garlic\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Atta - 1 kg\",\n    \"product_en\": \"flour\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Sabudana - 1/2 kg\",\n    \"product_en\": \"sabudana\",\n    \"kind\": \"null\",\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Peas - 1/4 kg\",\n    \"product_en\": \"peas\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Roasted channa - 1/2 kg\",\n    \"product_en\": \"roasted channa\",\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Badam - 1/4 kg\",\n    \"product_en\": \"badam\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Flax seeds - 100 gr\",\n    \"product_en\": \"flax seeds\",\n    \"kind\": null,\n    \"quantity\": 100,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Ragi - 1 kg\",\n    \"product_en\": \"ragi\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Ginger powder - 50 gr\",\n    \"product_en\": \"ginger powder\",\n    \"kind\": null,\n    \"kind\": null,\n    \"quantity\": 50,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Jeera - 1/4 kg\",\n    \"product_en\": \"jeera\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Green gram - 1/2 kg\",\n    \"product_en\": \"green gram\",\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\", \"unsure\": false\n  },\n  {\n    \"written\": \"Pepper - 100gr\",\n    \"product_en\": \"pepper\",\n    \"kind\": null,\n    \"quantity\": 100,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Lotus seeds - 100 gr\",\n    \"product_en\": \"lotus seeds\",\n    \"kind\": null,\n    \"quantity\": 100,\n    \"unit\": \"g\",\n    \"unsure\": false\n  }\n]}"
+  }
+ ],
+ "seconds": 43.37,
+ "cost_inr": 1.077
+}

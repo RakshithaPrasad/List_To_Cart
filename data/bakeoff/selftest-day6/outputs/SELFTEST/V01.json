@@ -1,0 +1,389 @@
+{
+ "variant": "SELFTEST",
+ "list_id": "V01",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": null,
+ "lines": [
+  {
+   "original": "1 kg akki hittu",
+   "product": "rice flour",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "eradu kg godhi hittu",
+   "product": "wheat atta",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "one pack coriander leaves",
+   "product": "coriander leaves",
+   "quantity": 1.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "500 grams poha",
+   "product": "poha",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "dahi",
+   "product": "curd",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "milk",
+   "product": "milk",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "honey",
+   "product": "honey",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "peanut butter one box",
+   "product": "peanut butter",
+   "quantity": 1.0,
+   "unit": "box",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 kg akki hittu",
+   "parsed": "rice flour",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P164",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P169",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 96,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "eradu kg godhi hittu",
+   "parsed": "wheat atta",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P153",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P157",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "one pack coriander leaves",
+   "parsed": "coriander leaves",
+   "quantity": 1.0,
+   "unit": "pack",
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "500 grams poha",
+   "parsed": "poha",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P236",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P241",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 32,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P246",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "dahi",
+   "parsed": "curd",
+   "quantity": null,
+   "unit": null,
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "you ordered this before (2x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "milk",
+   "parsed": "milk",
+   "quantity": null,
+   "unit": null,
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "honey",
+   "parsed": "honey",
+   "quantity": null,
+   "unit": null,
+   "match": "honey",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P414",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 342,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P415",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P416",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 684,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "peanut butter one box",
+   "parsed": "peanut butter",
+   "quantity": 1.0,
+   "unit": "box",
+   "match": "peanut butter",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P423",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 218,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P424",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "350 g",
+     "count": 1,
+     "price_inr": 152,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P425",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 435,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  }
+ ],
+ "stages": [
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.64,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 0.64,
+ "cost_inr": 0.0
+}

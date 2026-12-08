@@ -1,0 +1,282 @@
+{
+ "variant": "A-typed",
+ "list_id": "V12",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+  "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+  "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+  "ಸೋಪ್",
+  "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+  "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+  "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+  "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್"
+ ],
+ "lines": [
+  {
+   "original": "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "ಗೋಡಂಬಿ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "ಕಡಲೆ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "ಬಾದಾಮಿ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+   "product": "ಖರ್ಜೂರ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "ಬೇ ಲೀವ್ಸ್",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "ಸೋಪ್",
+   "product": "ಸೋಪ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "product": "ಅಕ್ಕಿ",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+   "product": "ಆಪಲ್",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "original": "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+   "product": "ಅವಕಾಡೋ",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "original": "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "ಬೇಬಿ ಕಾರ್ನ್",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಗೋಡಂಬಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "ಗೋಡಂಬಿ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ಕಡಲೆ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "ಕಡಲೆ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ಬಾದಾಮಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "ಬಾದಾಮಿ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "ಡ್ರೈ ದ್ರಾಕ್ಷಿ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ಖರ್ಜೂರ ಒಂದೊಂದು ಕೆಜಿ",
+   "parsed": "ಖರ್ಜೂರ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "green peas",
+   "confidence": 0.21,
+   "runner_up": "sooji / rava",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "garbage bags",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಬೇ ಲೀವ್ಸ್",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಸೋಪ್",
+   "parsed": "ಸೋಪ್",
+   "quantity": null,
+   "unit": null,
+   "match": "dishwash bar",
+   "confidence": 0.19,
+   "runner_up": "ajwain",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "parsed": "ಅಕ್ಕಿ",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಆಪಲ್ ಒಂದೊಂದು ಪೀಸ್",
+   "parsed": "ಆಪಲ್",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಅವಕಾಡೋ ಒಂದೊಂದು ಪೀಸ್",
+   "parsed": "ಅವಕಾಡೋ",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ಬೇಬಿ ಕಾರ್ನ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಬೇಬಿ ಕಾರ್ನ್",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.02,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 1.02,
+ "cost_inr": 0.0
+}

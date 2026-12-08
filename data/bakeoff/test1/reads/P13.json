@@ -1,0 +1,59 @@
+{
+ "text": "Thoda dhaniya\nBada - coconut.\nInstant noodles - 500 gms.\nOil - coconut - 1 litre.\nJiu tuppa - 250 gms.\nओसन Atta - 500gms.\n1 pack paper avalakki",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a254f8-a008-74ad-82ff-48744e403f5f",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P13.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 2160,
+      "image_height": 3840,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "Thoda dhaniya\nBada - coconut.\nInstant noodles - 500 gms.\nOil - coconut - 1 litre.\nJiu tuppa - 250 gms.\nओसन Atta - 500gms.\n1 pack paper avalakki",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 5,
+         "y1": 89,
+         "x2": 1975,
+         "y2": 3708
+        },
+        "bbox_norm": [
+         0.0023148148148148147,
+         0.023177083333333334,
+         0.9143518518518519,
+         0.965625
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 2.75,
+ "retries": 0,
+ "cost_inr": 0.5
+}

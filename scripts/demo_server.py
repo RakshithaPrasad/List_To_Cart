@@ -14,12 +14,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import match_recommend as mr
-from make_labelling_sheet import PROMPT, MODEL, gemini_key
+from make_labelling_sheet import PROMPT, MODEL, TEXT_NOTE, gemini_key
 
 WEB = os.path.join(ROOT, "demo")
 PORT = int(os.environ.get("PORT", 8765))
 USD_PER_M_IN, USD_PER_M_OUT, INR_PER_USD = 1.50, 7.50, 88     # Gemini 4 Hydrogen list price; thinking billed as output
-TEXT_NOTE = "This time the list is typed text pasted from a phone notes app, not a photo or voice note.\n\nThe list:\n"
 
 
 def read_list(kind, data=None, mime=None, text=None):
@@ -52,7 +51,7 @@ def build_cart(payload):
     t0 = time.time()
     items, read_s, usage = read_list(payload["kind"], payload.get("data"), payload.get("mime"), payload.get("text"))
     lines = [{"original": it.get("written"), "product": it.get("product_en"), "quantity": it.get("quantity"),
-              "unit": (it.get("unit") or "").lower() or None, "unsure": it.get("unsure")} for it in items]
+              "unit": (it.get("unit") or "").lower() or None, "unsure": it.get("unsure"), "kind": it.get("kind")} for it in items]
     t1 = time.time()
     rows = mr.process(lines, household=payload.get("household", "H1"), meaning=True) if lines else []
     match_s = round(time.time() - t1, 1)

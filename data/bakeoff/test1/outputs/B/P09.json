@@ -1,0 +1,585 @@
+{
+ "variant": "B",
+ "list_id": "P09",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Bread",
+  "Tomato",
+  "Eggs",
+  "Vegetables",
+  "Tofu",
+  "Chicken",
+  "Potato",
+  "Butter",
+  "Cheese",
+  "Salt",
+  "Fruits"
+ ],
+ "lines": [
+  {
+   "original": "Bread",
+   "product": "bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Tomato",
+   "product": "tomato",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Eggs",
+   "product": "eggs",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Vegetables",
+   "product": "vegetables",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Tofu",
+   "product": "tofu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Chicken",
+   "product": "chicken",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Potato",
+   "product": "potato",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Butter",
+   "product": "butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Cheese",
+   "product": "cheese",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Salt",
+   "product": "salt",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Fruits",
+   "product": "fruits",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Bread",
+   "parsed": "bread",
+   "quantity": null,
+   "unit": null,
+   "match": "bread",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P441",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P442",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P443",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "800 g",
+     "count": 1,
+     "price_inr": 107,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Tomato",
+   "parsed": "tomato",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P877",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P878",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Eggs",
+   "parsed": "eggs",
+   "quantity": null,
+   "unit": null,
+   "match": "eggs",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P074",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P075",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "your usual brand (Ayur Plus)"
+    },
+    {
+     "item_id": "P076",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "30 pc",
+     "count": 1,
+     "price_inr": 178,
+     "reason": "your usual brand (Ayur Plus)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Vegetables",
+   "parsed": "vegetables",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato",
+   "confidence": 0.86,
+   "runner_up": "green peas",
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P877",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P878",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be green peas",
+   "line_no": 4
+  },
+  {
+   "original": "Tofu",
+   "parsed": "tofu",
+   "quantity": null,
+   "unit": null,
+   "match": "tofu",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P028",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P029",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 300,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P030",
+     "name": "Organic Vegetable Tofu - Soy Paneer",
+     "brand": "Murginns",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 164,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Chicken",
+   "parsed": "chicken",
+   "quantity": null,
+   "unit": null,
+   "match": "chicken",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1405",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1406",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1407",
+     "name": "Chicken - Curry Cut, Skinless",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 299,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Potato",
+   "parsed": "potato",
+   "quantity": null,
+   "unit": null,
+   "match": "potato",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P885",
+     "name": "Potato",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P886",
+     "name": "Potato",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 23,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P887",
+     "name": "Potato",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 89,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "Butter",
+   "parsed": "butter",
+   "quantity": null,
+   "unit": null,
+   "match": "butter",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P034",
+     "name": "Butter Chiplets (Cubes)",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P035",
+     "name": "Butter - Salted",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 244,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P036",
+     "name": "Organic Unsalted Butter",
+     "brand": "Happy Milk",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 97,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Cheese",
+   "parsed": "cheese",
+   "quantity": null,
+   "unit": null,
+   "match": "cheese slices",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P037",
+     "name": "Processed Slices",
+     "brand": "Amul",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 161,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P038",
+     "name": "Processed Slices",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P039",
+     "name": "Processed Slices",
+     "brand": "Amul",
+     "pack_size": "750 g",
+     "count": 1,
+     "price_inr": 604,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "Salt",
+   "parsed": "salt",
+   "quantity": null,
+   "unit": null,
+   "match": "salt",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P336",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P338",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "Fruits",
+   "parsed": "fruits",
+   "quantity": null,
+   "unit": null,
+   "match": "kiwi",
+   "confidence": 0.71,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1115",
+     "name": "Kiwi - Green",
+     "brand": "Fresho",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 85,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1116",
+     "name": "Kiwi - Green",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1117",
+     "name": "Kiwi - Sun Gold",
+     "brand": "Fresho",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: fruits",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 5.68,
+   "tokens_in": 1541,
+   "tokens_out": 977,
+   "cost_inr": 0.848,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 5.02,
+   "new_embeddings": 2,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 10.7,
+ "cost_inr": 0.848
+}

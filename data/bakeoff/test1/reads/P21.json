@@ -1,0 +1,185 @@
+{
+ "text": "Onions\nOats\nchichhen\nLemon Sail\nVinegar\nTomato Puree\nDessert\nAtta",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a25501-0c18-7b6f-b8a9-f701a60a4919",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P21.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 850,
+      "image_height": 1598,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "Onions",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 4,
+         "y1": 112,
+         "x2": 280,
+         "y2": 245
+        },
+        "bbox_norm": [
+         0.004705882352941176,
+         0.07008760951188986,
+         0.32941176470588235,
+         0.15331664580725907
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "Oats",
+        "layout_tag": "paragraph",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 0,
+         "y1": 276,
+         "x2": 191,
+         "y2": 422
+        },
+        "bbox_norm": [
+         0,
+         0.17271589486858574,
+         0.22470588235294117,
+         0.2640801001251564
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "chichhen",
+        "layout_tag": "paragraph",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 0,
+         "y1": 417,
+         "x2": 437,
+         "y2": 582
+        },
+        "bbox_norm": [
+         0,
+         0.2609511889862328,
+         0.5141176470588236,
+         0.3642052565707134
+        ]
+       },
+       {
+        "block_id": "p1-b4",
+        "text": "Lemon Sail",
+        "layout_tag": "paragraph",
+        "reading_order": 4,
+        "coordinates": {
+         "x1": 0,
+         "y1": 600,
+         "x2": 562,
+         "y2": 757
+        },
+        "bbox_norm": [
+         0,
+         0.37546933667083854,
+         0.6611764705882353,
+         0.4737171464330413
+        ]
+       },
+       {
+        "block_id": "p1-b5",
+        "text": "Vinegar",
+        "layout_tag": "paragraph",
+        "reading_order": 5,
+        "coordinates": {
+         "x1": 0,
+         "y1": 822,
+         "x2": 380,
+         "y2": 988
+        },
+        "bbox_norm": [
+         0,
+         0.5143929912390488,
+         0.4470588235294118,
+         0.6182728410513142
+        ]
+       },
+       {
+        "block_id": "p1-b6",
+        "text": "Tomato Puree",
+        "layout_tag": "paragraph",
+        "reading_order": 6,
+        "coordinates": {
+         "x1": 0,
+         "y1": 1014,
+         "x2": 557,
+         "y2": 1141
+        },
+        "bbox_norm": [
+         0,
+         0.6345431789737171,
+         0.6552941176470588,
+         0.714017521902378
+        ]
+       },
+       {
+        "block_id": "p1-b7",
+        "text": "Dessert",
+        "layout_tag": "paragraph",
+        "reading_order": 7,
+        "coordinates": {
+         "x1": 6,
+         "y1": 1202,
+         "x2": 345,
+         "y2": 1323
+        },
+        "bbox_norm": [
+         0.007058823529411765,
+         0.7521902377972466,
+         0.40588235294117647,
+         0.827909887359199
+        ]
+       },
+       {
+        "block_id": "p1-b8",
+        "text": "Atta",
+        "layout_tag": "paragraph",
+        "reading_order": 8,
+        "coordinates": {
+         "x1": 0,
+         "y1": 1373,
+         "x2": 304,
+         "y2": 1490
+        },
+        "bbox_norm": [
+         0,
+         0.8591989987484355,
+         0.35764705882352943,
+         0.932415519399249
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 2.66,
+ "retries": 0,
+ "cost_inr": 0.5
+}

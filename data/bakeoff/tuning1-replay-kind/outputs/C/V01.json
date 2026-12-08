@@ -1,0 +1,111 @@
+{
+ "variant": "C",
+ "list_id": "V01",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು, 2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು, 1 ಪ್ಯಾಕ್ ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್, 500 ಗ್ರಾಮ್ಸ್ ಪೋಹಾ, ದಹಿ, ಮಿಲ್ಕ್, ಹನಿ, ಪೀನಟ್ ಬಟರ್ 1 ಬಾಕ್ಸ್.",
+ "lines": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": null,
+   "product": null,
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P209",
+     "name": "Gram Flour - Besan/Kadale Hittu",
+     "brand": "Elite",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 124,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P214",
+     "name": "Besan/Kadale Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 123,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": null,
+   "parsed": null,
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "rest",
+   "seconds": 0.63,
+   "audio_seconds": 18.7,
+   "pages": "",
+   "cost_inr": 0.153,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 0.69,
+   "tokens_in": 367,
+   "tokens_out": 87,
+   "cost_inr": 0.0107,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 0.35,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 1.67,
+ "cost_inr": 0.164
+}

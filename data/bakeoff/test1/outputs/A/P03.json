@@ -1,0 +1,576 @@
+{
+ "variant": "A",
+ "list_id": "P03",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "① Tomid Milk\n② Tea leaves\n③ Chapathi Atta\n④ Anda\n⑤ Dosa batter\n⑥ Schejwan chutney\n⑦ Kothmir\n⑧ Mirch\n⑨ Banana\n⑩ Dhosa batter\n⑪ Paneer\n⑫ Onion",
+ "lines": [
+  {
+   "original": "① Tomid Milk",
+   "product": "① Tomid Milk",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "② Tea leaves",
+   "product": "② Tea leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "③ Chapathi Atta",
+   "product": "③ Chapathi Atta",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "④ Anda",
+   "product": "④ Anda",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑤ Dosa batter",
+   "product": "⑤ Dosa batter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑥ Schejwan chutney",
+   "product": "⑥ Schejwan chutney",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑦ Kothmir",
+   "product": "⑦ Kothmir",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑧ Mirch",
+   "product": "⑧ Mirch",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑨ Banana",
+   "product": "⑨ Banana",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑩ Dhosa batter",
+   "product": "⑩ Dhosa batter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑪ Paneer",
+   "product": "⑪ Paneer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "⑫ Onion",
+   "product": "⑫ Onion",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "① Tomid Milk",
+   "parsed": "① Tomid Milk",
+   "quantity": null,
+   "unit": null,
+   "match": "milk",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: tomid",
+   "line_no": 1
+  },
+  {
+   "original": "② Tea leaves",
+   "parsed": "② Tea leaves",
+   "quantity": null,
+   "unit": null,
+   "match": "tea",
+   "confidence": 0.88,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P393",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 220,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P394",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P395",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 440,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "③ Chapathi Atta",
+   "parsed": "③ Chapathi Atta",
+   "quantity": null,
+   "unit": null,
+   "match": "wheat atta",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P147",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 276,
+     "reason": "you ordered this before (6x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Aashirvaad)"
+    },
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand (Aashirvaad)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: chapathi",
+   "line_no": 3
+  },
+  {
+   "original": "④ Anda",
+   "parsed": "④ Anda",
+   "quantity": null,
+   "unit": null,
+   "match": "eggs",
+   "confidence": 0.92,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P074",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P075",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "your usual brand (Ayur Plus)"
+    },
+    {
+     "item_id": "P076",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "30 pc",
+     "count": 1,
+     "price_inr": 178,
+     "reason": "your usual brand (Ayur Plus)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "⑤ Dosa batter",
+   "parsed": "⑤ Dosa batter",
+   "quantity": null,
+   "unit": null,
+   "match": "batteries",
+   "confidence": 0.5,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1248",
+     "name": "Alkaline Battery AAA-1B6",
+     "brand": "Panasonic",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1249",
+     "name": "Ultra Alkaline Battery AA",
+     "brand": "Duracell",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 119,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1250",
+     "name": "Carbon Zinc Battery Red AA 1015",
+     "brand": "Eveready",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 133,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: dosa, batter",
+   "line_no": 5
+  },
+  {
+   "original": "⑥ Schejwan chutney",
+   "parsed": "⑥ Schejwan chutney",
+   "quantity": null,
+   "unit": null,
+   "match": "chicken",
+   "confidence": 0.32,
+   "runner_up": "kitchen towel",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "⑦ Kothmir",
+   "parsed": "⑦ Kothmir",
+   "quantity": null,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 0.45,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x); no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: kothmir",
+   "line_no": 7
+  },
+  {
+   "original": "⑧ Mirch",
+   "parsed": "⑧ Mirch",
+   "quantity": null,
+   "unit": null,
+   "match": "green chilli",
+   "confidence": 0.73,
+   "runner_up": "chilli powder",
+   "picks": [
+    {
+     "item_id": "P897",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 10,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P898",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P899",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be chilli powder",
+   "line_no": 8
+  },
+  {
+   "original": "⑨ Banana",
+   "parsed": "⑨ Banana",
+   "quantity": null,
+   "unit": null,
+   "match": "banana",
+   "confidence": 0.93,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1024",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1025",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 111,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1026",
+     "name": "Banana - Poovan",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "⑩ Dhosa batter",
+   "parsed": "⑩ Dhosa batter",
+   "quantity": null,
+   "unit": null,
+   "match": "batteries",
+   "confidence": 0.47,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1248",
+     "name": "Alkaline Battery AAA-1B6",
+     "brand": "Panasonic",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1249",
+     "name": "Ultra Alkaline Battery AA",
+     "brand": "Duracell",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 119,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1250",
+     "name": "Carbon Zinc Battery Red AA 1015",
+     "brand": "Eveready",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 133,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: dhosa, batter",
+   "line_no": 10
+  },
+  {
+   "original": "⑪ Paneer",
+   "parsed": "⑪ Paneer",
+   "quantity": null,
+   "unit": null,
+   "match": "paneer",
+   "confidence": 0.93,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P016",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 92,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P017",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P018",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "⑫ Onion",
+   "parsed": "⑫ Onion",
+   "quantity": null,
+   "unit": null,
+   "match": "onion",
+   "confidence": 0.92,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P866",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 6.12,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.007,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 2.49,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.62,
+ "cost_inr": 0.5
+}

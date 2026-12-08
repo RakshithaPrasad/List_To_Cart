@@ -1,0 +1,450 @@
+{
+ "variant": "A",
+ "list_id": "P12",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "olive oli - 1 litre\npenne pasta - 1 pack.\ngarlic & butter\npeeled corn\nragi hittu - 1kg\n200 gms - ginger\nnutmeg - 50 gms.\nchilli sauce , vinegar\nmasala oats - ½ kg.\nಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು\nThis image contains no readable text.",
+ "lines": [
+  {
+   "original": "olive oli - 1 litre",
+   "product": "olive oli",
+   "quantity": 1.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "penne pasta - 1 pack.",
+   "product": "penne pasta",
+   "quantity": 1.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "garlic & butter",
+   "product": "garlic & butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "peeled corn",
+   "product": "peeled corn",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ragi hittu - 1kg",
+   "product": "ragi hittu",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "200 gms - ginger",
+   "product": "ginger",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "nutmeg - 50 gms.",
+   "product": "nutmeg",
+   "quantity": 50.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "chilli sauce , vinegar",
+   "product": "chilli sauce , vinegar",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "masala oats - ½ kg.",
+   "product": "masala oats",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು",
+   "product": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "This image contains no readable text.",
+   "product": "This image contains no readable text",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "olive oli - 1 litre",
+   "parsed": "olive oli",
+   "quantity": 1.0,
+   "unit": "l",
+   "match": "olive oil",
+   "confidence": 0.63,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P369",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 1098,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P373",
+     "name": "Extra Light Olive Oil",
+     "brand": "Orino",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 837,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P377",
+     "name": "Extra Virgin Olive Oil",
+     "brand": "Pietro Coricelli",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 909,
+     "reason": "1 x 1 l = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: oli",
+   "line_no": 1
+  },
+  {
+   "original": "penne pasta - 1 pack.",
+   "parsed": "penne pasta",
+   "quantity": 1.0,
+   "unit": "pack",
+   "match": "bay leaves",
+   "confidence": 0.43,
+   "runner_up": "wheat atta",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "garlic & butter",
+   "parsed": "garlic & butter",
+   "quantity": null,
+   "unit": null,
+   "match": "garlic",
+   "confidence": 0.89,
+   "runner_up": "butter",
+   "picks": [
+    {
+     "item_id": "P909",
+     "name": "Garlic",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P910",
+     "name": "Garlic",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P911",
+     "name": "Garlic",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be butter",
+   "line_no": 3
+  },
+  {
+   "original": "peeled corn",
+   "parsed": "peeled corn",
+   "quantity": null,
+   "unit": null,
+   "match": "sweet corn",
+   "confidence": 0.89,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P977",
+     "name": "Sweet Corn",
+     "brand": "Fresho",
+     "pack_size": "2 pc",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P978",
+     "name": "Sweet Corn",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P979",
+     "name": "Sweet Corn",
+     "brand": "Fresho",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 84,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ragi hittu - 1kg",
+   "parsed": "ragi hittu",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "200 gms - ginger",
+   "parsed": "ginger",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "ginger",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P903",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 36,
+     "reason": "2 x 100 g = 200 g"
+    },
+    {
+     "item_id": "P906",
+     "name": "Ginger - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 44,
+     "reason": "2 x 100 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "nutmeg - 50 gms.",
+   "parsed": "nutmeg",
+   "quantity": 50.0,
+   "unit": "g",
+   "match": "butter",
+   "confidence": 0.36,
+   "runner_up": "walnuts",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "chilli sauce , vinegar",
+   "parsed": "chilli sauce , vinegar",
+   "quantity": null,
+   "unit": null,
+   "match": "chilli sauce",
+   "confidence": 0.91,
+   "runner_up": "vinegar",
+   "picks": [
+    {
+     "item_id": "P531",
+     "name": "Red Chilli Sauce",
+     "brand": "Weikfield",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 79,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P532",
+     "name": "Red Chilli Sauce",
+     "brand": "Weikfield",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 198,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P533",
+     "name": "Red Chilli Sauce",
+     "brand": "Weikfield",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 395,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be vinegar",
+   "line_no": 8
+  },
+  {
+   "original": "masala oats - ½ kg.",
+   "parsed": "masala oats",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "oats",
+   "confidence": 0.89,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P588",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P592",
+     "name": "Oats",
+     "brand": "Quaker",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 103,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P587",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 94,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು",
+   "parsed": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು",
+   "quantity": null,
+   "unit": null,
+   "match": "noodles",
+   "confidence": 0.2,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "This image contains no readable text.",
+   "parsed": "This image contains no readable text",
+   "quantity": null,
+   "unit": null,
+   "match": "methi seeds",
+   "confidence": 0.31,
+   "runner_up": "pistachios",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 6.85,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.24,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.09,
+ "cost_inr": 0.5
+}

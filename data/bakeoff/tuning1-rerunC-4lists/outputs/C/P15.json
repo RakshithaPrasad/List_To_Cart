@@ -1,0 +1,442 @@
+{
+ "variant": "C",
+ "list_id": "P15",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "Date: / /\nButter 200gms tofu 1 pack milk 1 litre, curd-500ml.\nbeans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.\nonion crulli - 500gms 1kg godambi kishmish - 250gms.",
+ "lines": [
+  {
+   "original": "Butter 200gms",
+   "product": "butter",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": null,
+   "product": "tofu",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "milk 1 litre",
+   "product": "milk",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "curd-500ml",
+   "product": "curd",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "original": "beans & carrot 1/4 kg each",
+   "product": "beans and carrot",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "banana- 4 pcs",
+   "product": "banana",
+   "quantity": 4,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "original": "lemon - 250gms",
+   "product": "lemon",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "onion crulli - 500gms",
+   "product": "onion spring onion",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "1kg godambi kishmish - 250gms",
+   "product": "godambi kishmish",
+   "quantity": 1000,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Butter 200gms",
+   "parsed": "butter",
+   "quantity": 200,
+   "unit": "g",
+   "match": "butter",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P034",
+     "name": "Butter Chiplets (Cubes)",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 128,
+     "reason": "2 x 100 g = 200 g"
+    },
+    {
+     "item_id": "P036",
+     "name": "Organic Unsalted Butter",
+     "brand": "Happy Milk",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 194,
+     "reason": "2 x 100 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "tofu",
+   "parsed": "tofu",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "tofu",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P028",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P029",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 300,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P030",
+     "name": "Organic Vegetable Tofu - Soy Paneer",
+     "brand": "Murginns",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 164,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "milk 1 litre",
+   "parsed": "milk",
+   "quantity": 1,
+   "unit": "l",
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand; 1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 50,
+     "reason": "2 x 500 ml = 1 l"
+    },
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 52,
+     "reason": "you ordered this before (1x); 2 x 500 ml = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "curd-500ml",
+   "parsed": "curd",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand; 1 x 500 g = 500 ml"
+    },
+    {
+     "item_id": "P010",
+     "name": "Probiotic Curd",
+     "brand": "Milky Mist",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "1 x 500 g = 500 ml"
+    },
+    {
+     "item_id": "P014",
+     "name": "Curd",
+     "brand": "MilkLane",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "beans & carrot 1/4 kg each",
+   "parsed": "beans and carrot",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "carrot",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P922",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P925",
+     "name": "Carrot - Orange",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P928",
+     "name": "Carrot - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 19,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "banana- 4 pcs",
+   "parsed": "banana",
+   "quantity": 4,
+   "unit": "piece",
+   "match": "banana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1024",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1026",
+     "name": "Banana - Poovan",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1028",
+     "name": "Banana - Robusta",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "closest size"
+    }
+   ],
+   "note": "4 piece isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "4 piece isn't sold here; recommending the closest pack sizes",
+   "line_no": 6
+  },
+  {
+   "original": "lemon - 250gms",
+   "parsed": "lemon",
+   "quantity": 250,
+   "unit": "g",
+   "match": "lemon",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P915",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P918",
+     "name": "Lemon - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 51,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "onion crulli - 500gms",
+   "parsed": "onion spring onion",
+   "quantity": 500,
+   "unit": "g",
+   "match": "spring onion",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P949",
+     "name": "Spring Onion",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 200 g)",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "2 x 1 bunch (about 200 g) = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: crulli",
+   "line_no": 8
+  },
+  {
+   "original": "1kg godambi kishmish - 250gms",
+   "parsed": "godambi kishmish",
+   "quantity": 1000,
+   "unit": "g",
+   "match": "cashews",
+   "confidence": 0.92,
+   "runner_up": "raisins",
+   "picks": [
+    {
+     "item_id": "P1256",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1373,
+     "reason": "1 x 1 kg = 1000 g"
+    },
+    {
+     "item_id": "P1260",
+     "name": "Cashews",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 810,
+     "reason": "1 x 1 kg = 1000 g"
+    },
+    {
+     "item_id": "P1264",
+     "name": "Organic - Cashew/Godambi Whole Extra Bold",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 1512,
+     "reason": "1 x 1 kg = 1000 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be raisins",
+   "line_no": 9
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.7,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 22.83,
+   "tokens_in": 1158,
+   "tokens_out": 8718,
+   "cost_inr": 0.5404,
+   "retries": 2
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.35,
+   "new_embeddings": 9,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 30.88,
+ "cost_inr": 1.04
+}

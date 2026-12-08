@@ -1,0 +1,570 @@
+{
+ "variant": "B-typed",
+ "list_id": "V10",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "5 ಕೆಜಿ ಅರಿ",
+  "2 ಕೆಜಿ ಬೆಲ್ಲ",
+  "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+  "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+  "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+  "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+  "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+  "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+  "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+  "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+  "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ"
+ ],
+ "lines": [
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "product": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": true,
+   "kind": null
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "product": "jaggery",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "product": "sugar",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "product": "rava",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "Bombay"
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "product": "toor dal",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "product": "moong dal",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "product": "tea powder",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "product": "cumin seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "product": "coffee powder",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product": "coriander",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product": "red chilli",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "Ghati"
+  }
+ ],
+ "rows": [
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "parsed": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 0.7,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "unsure reading",
+   "line_no": 1
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "parsed": "jaggery",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "jaggery",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P324",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P329",
+     "name": "Organic Jaggery/Bella Powder",
+     "brand": "Praakritik",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 215,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P334",
+     "name": "Jaggery Bucket",
+     "brand": "bb Royal",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 169,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "parsed": "sugar",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P311",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 85,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P315",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 81,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P319",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 85,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "parsed": "rava",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P219",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P224",
+     "name": "Roasted Rava",
+     "brand": "Double Horse",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 52,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P229",
+     "name": "Roasted Sooji/Rava",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 63,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "parsed": "toor dal",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "toor dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P249",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "you ordered this before (3x)"
+    },
+    {
+     "item_id": "P250",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "your usual brand (Tata Sampann)"
+    },
+    {
+     "item_id": "P251",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "your usual brand (Tata Sampann)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "parsed": "moong dal",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "moong dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P264",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P265",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P266",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "parsed": "tea powder",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "tea",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P393",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 220,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P394",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P395",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 440,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "parsed": "cumin seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "cumin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P634",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P638",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P642",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "parsed": "coffee powder",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "coffee powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P403",
+     "name": "Coffee - Powder, Extra Strong",
+     "brand": "Cothas Coffee",
+     "pack_size": "100 g",
+     "count": 3,
+     "price_inr": 252,
+     "reason": "your usual brand (Cothas Coffee)"
+    },
+    {
+     "item_id": "P407",
+     "name": "Coffee - 100% Pure Filter, Without Chicory",
+     "brand": "Delight Foods",
+     "pack_size": "100 g",
+     "count": 3,
+     "price_inr": 312,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P411",
+     "name": "Freshly Roasted & Ground Filter Coffee Powder",
+     "brand": "Blv Fine Blend",
+     "pack_size": "100 g",
+     "count": 3,
+     "price_inr": 330,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "line_no": 9
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "coriander",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": "coriander powder",
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 5,
+     "price_inr": 55,
+     "reason": "you ordered this before (4x); 5 x 1 bunch (about 100 g) = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be coriander powder",
+   "line_no": 10
+  },
+  {
+   "original": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "red chilli",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "chilli sauce",
+   "confidence": 0.91,
+   "runner_up": "chilli flakes",
+   "picks": [
+    {
+     "item_id": "P531",
+     "name": "Red Chilli Sauce",
+     "brand": "Weikfield",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 158,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P534",
+     "name": "Red Chilli Sauce",
+     "brand": "Ching'S Secret",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 144,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P537",
+     "name": "FunFoods Red Chilli Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 138,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.25 kg isn't sold here; recommending the closest pack sizes",
+   "status": "not_available",
+   "kind": "Ghati",
+   "why": "red chilli isn't sold here; closest we have: chilli sauce",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 6.85,
+   "tokens_in": 612,
+   "tokens_out": 1718,
+   "cost_inr": 1.215,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 2.13,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.98,
+ "cost_inr": 1.215
+}

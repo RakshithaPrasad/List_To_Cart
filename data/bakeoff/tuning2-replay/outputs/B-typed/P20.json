@@ -1,0 +1,587 @@
+{
+ "variant": "B-typed",
+ "list_id": "P20",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Godhi hittu - 5 kg.",
+  "Akki hithi - 2 kg",
+  "Bread - 1 pack",
+  "Cream cheese",
+  "500gm - Paneer",
+  "Oil - 500ml .",
+  "Ghee - organic - 1 kg.",
+  "ಮೊಸರು - arda litre",
+  "kaal kg kadle",
+  "aada kilo besan",
+  "chawal basmati 1kg."
+ ],
+ "lines": [
+  {
+   "original": "Godhi hittu - 5 kg.",
+   "product": "wheat flour",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Akki hithi - 2 kg",
+   "product": "rice flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Bread - 1 pack",
+   "product": "bread",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Cream cheese",
+   "product": "cream cheese",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "500gm - Paneer",
+   "product": "paneer",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Oil - 500ml .",
+   "product": "oil",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Ghee - organic - 1 kg.",
+   "product": "ghee",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "organic"
+  },
+  {
+   "original": "ಮೊಸರು - arda litre",
+   "product": "curd",
+   "quantity": 0.5,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "kaal kg kadle",
+   "product": "chickpeas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "aada kilo besan",
+   "product": "gram flour",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "chawal basmati 1kg.",
+   "product": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "basmati"
+  }
+ ],
+ "rows": [
+  {
+   "original": "Godhi hittu - 5 kg.",
+   "parsed": "wheat flour",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P147",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 276,
+     "reason": "you ordered this before (6x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P151",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 260,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P155",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 251,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "Akki hithi - 2 kg",
+   "parsed": "rice flour",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P162",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 158,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P167",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 134,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P172",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 184,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Bread - 1 pack",
+   "parsed": "bread",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "bread",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P441",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P442",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P443",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "800 g",
+     "count": 1,
+     "price_inr": 107,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Cream cheese",
+   "parsed": "cream cheese",
+   "quantity": null,
+   "unit": null,
+   "match": "cream",
+   "confidence": 0.89,
+   "runner_up": "cheese slices",
+   "picks": [
+    {
+     "item_id": "P068",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P069",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 323,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P070",
+     "name": "Cream",
+     "brand": "D'Lecta",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be cheese slices",
+   "line_no": 4
+  },
+  {
+   "original": "500gm - Paneer",
+   "parsed": "paneer",
+   "quantity": 500,
+   "unit": "g",
+   "match": "paneer",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P018",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P022",
+     "name": "Malai Paneer",
+     "brand": "Amul",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 200,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P026",
+     "name": "Paneer - Premium Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 214,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Oil - 500ml .",
+   "parsed": "oil",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "olive oil",
+   "confidence": 0.98,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P371",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 549,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P375",
+     "name": "Extra Light Olive Oil",
+     "brand": "Orino",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 418,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P379",
+     "name": "Extra Virgin Olive Oil",
+     "brand": "Pietro Coricelli",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 454,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Ghee - organic - 1 kg.",
+   "parsed": "ghee",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P054",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 682,
+     "reason": "your usual brand; 1 x 1 l = 1 kg"
+    },
+    {
+     "item_id": "P048",
+     "name": "Ghee/Tuppa",
+     "brand": "Amul",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 637,
+     "reason": "1 x 1 l = 1 kg"
+    },
+    {
+     "item_id": "P051",
+     "name": "Ghee/Tuppa",
+     "brand": "Grb",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 741,
+     "reason": "1 x 1 l = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "organic",
+   "why": "ghee isn't sold here; closest we have: ghee",
+   "line_no": 7
+  },
+  {
+   "original": "ಮೊಸರು - arda litre",
+   "parsed": "curd",
+   "quantity": 0.5,
+   "unit": "l",
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand; 1 x 500 g = 0.5 l"
+    },
+    {
+     "item_id": "P010",
+     "name": "Probiotic Curd",
+     "brand": "Milky Mist",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "1 x 500 g = 0.5 l"
+    },
+    {
+     "item_id": "P014",
+     "name": "Curd",
+     "brand": "MilkLane",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 0.5 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "kaal kg kadle",
+   "parsed": "chickpeas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "chana dal",
+   "confidence": 0.78,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P280",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P285",
+     "name": "Chana Dal",
+     "brand": "Super Saver",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P290",
+     "name": "Channa Dal/Kadale Bele",
+     "brand": "bb Popular",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 23,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "weak match",
+   "line_no": 9
+  },
+  {
+   "original": "aada kilo besan",
+   "parsed": "gram flour",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P206",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P211",
+     "name": "Gram Flour - Besan/Kadale Hittu",
+     "brand": "Elite",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P216",
+     "name": "Besan/Kadale Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "chawal basmati 1kg.",
+   "parsed": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "basmati rice",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P135",
+     "name": "Basmati Rice/Basmati Akki - Biryani",
+     "brand": "Daawat",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 114,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P139",
+     "name": "Basmati Rice/Basmati Akki - Super",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 121,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P143",
+     "name": "Biryani Basmati Rice/Basmati Akki - Extra Long",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 153,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 6.99,
+   "tokens_in": 590,
+   "tokens_out": 1517,
+   "cost_inr": 1.079,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 1.6,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.59,
+ "cost_inr": 1.079
+}

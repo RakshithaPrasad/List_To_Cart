@@ -1,0 +1,77 @@
+{
+ "text": "Date: / /\nButter 200gms tofu 1 pack milk 1 litre, curd-500ml.\nbeans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.\nonion crulli - 500gms 1kg godambi kishmish - 250gms.",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a24ffb-66c2-7b79-91ec-39f074bfb543",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P15.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 4000,
+      "image_height": 1287,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "Date: / /",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 2610,
+         "y1": 5,
+         "x2": 4000,
+         "y2": 241
+        },
+        "bbox_norm": [
+         0.6525,
+         0.003885003885003885,
+         1,
+         0.18725718725718726
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "Butter 200gms tofu 1 pack milk 1 litre, curd-500ml.\nbeans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.\nonion crulli - 500gms 1kg godambi kishmish - 250gms.",
+        "layout_tag": "paragraph",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 62,
+         "y1": 413,
+         "x2": 4000,
+         "y2": 1268
+        },
+        "bbox_norm": [
+         0.0155,
+         0.3209013209013209,
+         1,
+         0.9852369852369852
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 3.7,
+ "retries": 0,
+ "cost_inr": 0.5
+}

@@ -1,0 +1,441 @@
+{
+ "variant": "B",
+ "list_id": "P17",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Orange - 200 grams.",
+  "Banana 4 piece",
+  "Garam masala 250 gms",
+  "Coriander leaves 1 pack.",
+  "Paneer 200 gms x 2",
+  "Tofu 100 gms",
+  "Rice 2kg x 5",
+  "Basmati rice 1kg",
+  "Jaada poha 2kg"
+ ],
+ "lines": [
+  {
+   "original": "Orange - 200 grams.",
+   "product": "orange",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Banana 4 piece",
+   "product": "banana",
+   "quantity": 4,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Garam masala 250 gms",
+   "product": "garam masala",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Coriander leaves 1 pack.",
+   "product": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Paneer 200 gms x 2",
+   "product": "paneer",
+   "quantity": 400,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Tofu 100 gms",
+   "product": "tofu",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Rice 2kg x 5",
+   "product": "rice",
+   "quantity": 10,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Basmati rice 1kg",
+   "product": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "basmati"
+  },
+  {
+   "original": "Jaada poha 2kg",
+   "product": "poha",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Orange - 200 grams.",
+   "parsed": "orange",
+   "quantity": 200,
+   "unit": "g",
+   "match": "orange",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1058",
+     "name": "Orange - Imported",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "closest size"
+    }
+   ],
+   "note": "200 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "200 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 1
+  },
+  {
+   "original": "Banana 4 piece",
+   "parsed": "banana",
+   "quantity": 4,
+   "unit": "piece",
+   "match": "banana",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1024",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1026",
+     "name": "Banana - Poovan",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1028",
+     "name": "Banana - Robusta",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "closest size"
+    }
+   ],
+   "note": "4 piece isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "word not recognised: piece",
+   "line_no": 2
+  },
+  {
+   "original": "Garam masala 250 gms",
+   "parsed": "garam masala",
+   "quantity": 250,
+   "unit": "g",
+   "match": "garam masala",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P659",
+     "name": "Garam Masala",
+     "brand": "Everest",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 225,
+     "reason": "5 x 50 g = 250 g"
+    },
+    {
+     "item_id": "P663",
+     "name": "Garam Masala",
+     "brand": "Annapoorna",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 200,
+     "reason": "5 x 50 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Coriander leaves 1 pack.",
+   "parsed": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Paneer 200 gms x 2",
+   "parsed": "paneer",
+   "quantity": 400,
+   "unit": "g",
+   "match": "paneer",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P016",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 184,
+     "reason": "2 x 200 g = 400 g"
+    },
+    {
+     "item_id": "P020",
+     "name": "Malai Paneer",
+     "brand": "Amul",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 160,
+     "reason": "2 x 200 g = 400 g"
+    },
+    {
+     "item_id": "P024",
+     "name": "Paneer - Premium Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 172,
+     "reason": "2 x 200 g = 400 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Tofu 100 gms",
+   "parsed": "tofu",
+   "quantity": 100,
+   "unit": "g",
+   "match": "tofu",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P028",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P030",
+     "name": "Organic Vegetable Tofu - Soy Paneer",
+     "brand": "Murginns",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 164,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P032",
+     "name": "Mori-Naga-Silken-Tofu-Firm",
+     "brand": "Tofu",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 99,
+     "reason": "closest size"
+    }
+   ],
+   "note": "100 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "100 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 6
+  },
+  {
+   "original": "Rice 2kg x 5",
+   "parsed": "rice",
+   "quantity": 10,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P126",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "10 kg",
+     "count": 1,
+     "price_inr": 547,
+     "reason": "your usual brand; 1 x 10 kg = 10 kg"
+    },
+    {
+     "item_id": "P130",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "10 kg",
+     "count": 1,
+     "price_inr": 708,
+     "reason": "1 x 10 kg = 10 kg"
+    },
+    {
+     "item_id": "P134",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "10 kg",
+     "count": 1,
+     "price_inr": 631,
+     "reason": "1 x 10 kg = 10 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "Basmati rice 1kg",
+   "parsed": "rice",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "basmati rice",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P135",
+     "name": "Basmati Rice/Basmati Akki - Biryani",
+     "brand": "Daawat",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 114,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P139",
+     "name": "Basmati Rice/Basmati Akki - Super",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 121,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P143",
+     "name": "Biryani Basmati Rice/Basmati Akki - Extra Long",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 153,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Jaada poha 2kg",
+   "parsed": "poha",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P237",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 188,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P242",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P247",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 6.21,
+   "tokens_in": 1583,
+   "tokens_out": 1369,
+   "cost_inr": 1.112,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 5.9,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 12.11,
+ "cost_inr": 1.112
+}

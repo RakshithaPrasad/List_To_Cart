@@ -1,0 +1,676 @@
+{
+ "variant": "C",
+ "list_id": "V09",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "1 किलो प्याज़, 1 किलो टमाटर, 1 किलो आलू, हरी मिर्च, अदरक, 250 ग्राम लहसुन, धनिया। धनिया पत्ता, कढ़ी पत्ता, आधा किलो नींबू, आधा किलो गाजर, आधा किलो बीन्स, शिमला मिर्च, दो नारियल, कसूरी मेथी और सब्जी मसाला।",
+ "lines": [
+  {
+   "original": "1 किलो प्याज़",
+   "product": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 किलो टमाटर",
+   "product": "tomato",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 किलो आलू",
+   "product": null,
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "हरी मिर्च",
+   "product": "green chili",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "अदरक",
+   "product": "ginger",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "250 ग्राम लहसुन",
+   "product": "garlic",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "धनिया",
+   "product": "coriander",
+   "quantity": null,
+   "unit": null,
+   "unsure": true
+  },
+  {
+   "original": "धनिया पत्ता",
+   "product": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "कढ़ी पत्ता",
+   "product": "curry leaves",
+   "quantity": null,
+   "unit": "null",
+   "unsure": false
+  },
+  {
+   "original": "आधा किलो नींबू",
+   "product": "lemon",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "आधा किलो गाजर",
+   "product": "carrot",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "आधा किलो बीन्स",
+   "product": "beans",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "शिमला मिर्च",
+   "product": "bell pepper",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "दो नारियल",
+   "product": "coconut",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false
+  },
+  {
+   "original": "कसूरी मेथी",
+   "product": "kasuri methi",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "और सब्जी मसाला",
+   "product": "vegetable masala",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 किलो प्याज़",
+   "parsed": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P868",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "your usual brand; 2 x 500 g = 1 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "1 किलो टमाटर",
+   "parsed": "tomato",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tomato",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P879",
+     "name": "Tomato - Hybrid",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 38,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P882",
+     "name": "Tomato - Local, Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "1 किलो आलू",
+   "parsed": null,
+   "quantity": 1,
+   "unit": "kg",
+   "match": "potato",
+   "confidence": 0.52,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "हरी मिर्च",
+   "parsed": "green chili",
+   "quantity": null,
+   "unit": null,
+   "match": "green chilli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P897",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 10,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P898",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P899",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "अदरक",
+   "parsed": "ginger",
+   "quantity": null,
+   "unit": null,
+   "match": "ginger",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P903",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P904",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P905",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 91,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "250 ग्राम लहसुन",
+   "parsed": "garlic",
+   "quantity": 250,
+   "unit": "g",
+   "match": "garlic",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P910",
+     "name": "Garlic",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P913",
+     "name": "Garlic - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "धनिया",
+   "parsed": "coriander",
+   "quantity": null,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 0.7,
+   "runner_up": "coriander powder",
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x); no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be coriander powder",
+   "line_no": 7
+  },
+  {
+   "original": "धनिया पत्ता",
+   "parsed": "coriander leaves",
+   "quantity": null,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x); no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "कढ़ी पत्ता",
+   "parsed": "curry leaves",
+   "quantity": null,
+   "unit": "null",
+   "match": "curry leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P940",
+     "name": "Curry Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 50 g)",
+     "count": 1,
+     "price_inr": 6,
+     "reason": "popular choice; no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "आधा किलो नींबू",
+   "parsed": "lemon",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "lemon",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P916",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P919",
+     "name": "Lemon - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 102,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P915",
+     "name": "Lemon",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 68,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "आधा किलो गाजर",
+   "parsed": "carrot",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "carrot",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P921",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P924",
+     "name": "Carrot - Orange",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P927",
+     "name": "Carrot - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 37,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "आधा किलो बीन्स",
+   "parsed": "beans",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "beans",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P930",
+     "name": "Beans - Broad",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P933",
+     "name": "Beans - Cowpea",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P936",
+     "name": "Beans - Haricot",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "शिमला मिर्च",
+   "parsed": "bell pepper",
+   "quantity": null,
+   "unit": null,
+   "match": "yellow bell pepper",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P973",
+     "name": "Capsicum - Yellow",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P974",
+     "name": "Capsicum - Yellow",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 118,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P975",
+     "name": "Capsicum - Yellow, Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 91,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 13
+  },
+  {
+   "original": "दो नारियल",
+   "parsed": "coconut",
+   "quantity": 2,
+   "unit": "piece",
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P381",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P382",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "250 ml",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P383",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 449,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "कसूरी मेथी",
+   "parsed": "kasuri methi",
+   "quantity": null,
+   "unit": null,
+   "match": "methi",
+   "confidence": 0.89,
+   "runner_up": "methi seeds",
+   "picks": [
+    {
+     "item_id": "P952",
+     "name": "Methi/Venthaya Keerai",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 200 g)",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "popular choice; no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be methi seeds",
+   "line_no": 15
+  },
+  {
+   "original": "और सब्जी मसाला",
+   "parsed": "vegetable masala",
+   "quantity": null,
+   "unit": null,
+   "match": "garam masala",
+   "confidence": 0.5,
+   "runner_up": "mixed veg pickle",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 16
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 7.45,
+   "audio_seconds": 30.9,
+   "pages": "",
+   "cost_inr": 0.252,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 24.87,
+   "tokens_in": 752,
+   "tokens_out": 4697,
+   "cost_inr": 0.2931,
+   "retries": 1
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.43,
+   "new_embeddings": 11,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 36.75,
+ "cost_inr": 0.545
+}

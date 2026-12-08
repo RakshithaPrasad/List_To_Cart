@@ -1,0 +1,345 @@
+{
+ "variant": "A-typed",
+ "list_id": "V06",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": [
+  "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+  "ಗೋಧಿ ಹಿಟ್ಟು ಎರಡು ಕೆಜಿ",
+  "ಸಕ್ಕರೆ ಒಂದು ಕೆಜಿ",
+  "ಹಾಲು ಎರಡು ಲೀಟರ್",
+  "ಮೊಸರು ಐನೂರು ಗ್ರಾಂ",
+  "ತೊಗರಿಬೇಳೆ ಒಂದು ಕೆಜಿ",
+  "ಈರುಳ್ಳಿ ಮೂರು ಕೆಜಿ",
+  "ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ ಕೆಜಿ",
+  "ತೆಂಗಿನಕಾಯಿ ಎರಡು",
+  "ಅಡುಗೆ ಎಣ್ಣೆ ಒಂದು ಲೀಟರ್",
+  "ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು ಗ್ರಾಂ",
+  "ಮೊಟ್ಟೆ ಒಂದು ಡಜನ್",
+  "ಬಾಳೆಹಣ್ಣು ಒಂದು ಡಜನ್",
+  "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎರಡು ಕಟ್ಟು",
+  "ತುಪ್ಪ ಐನೂರು ಮಿಲಿ"
+ ],
+ "lines": [
+  {
+   "original": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "product": "ಅಕ್ಕಿ",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಗೋಧಿ ಹಿಟ್ಟು ಎರಡು ಕೆಜಿ",
+   "product": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸಕ್ಕರೆ ಒಂದು ಕೆಜಿ",
+   "product": "ಸಕ್ಕರೆ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಹಾಲು ಎರಡು ಲೀಟರ್",
+   "product": "ಹಾಲು",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "ಮೊಸರು ಐನೂರು ಗ್ರಾಂ",
+   "product": "ಮೊಸರು ಐನೂರು",
+   "quantity": null,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ ಒಂದು ಕೆಜಿ",
+   "product": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಈರುಳ್ಳಿ ಮೂರು ಕೆಜಿ",
+   "product": "ಈರುಳ್ಳಿ",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ ಕೆಜಿ",
+   "product": "ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ",
+   "quantity": null,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ತೆಂಗಿನಕಾಯಿ ಎರಡು",
+   "product": "ತೆಂಗಿನಕಾಯಿ",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಅಡುಗೆ ಎಣ್ಣೆ ಒಂದು ಲೀಟರ್",
+   "product": "ಅಡುಗೆ ಎಣ್ಣೆ",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು ಗ್ರಾಂ",
+   "product": "ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು",
+   "quantity": null,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಮೊಟ್ಟೆ ಒಂದು ಡಜನ್",
+   "product": "ಮೊಟ್ಟೆ ಡಜನ್",
+   "quantity": 1,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಬಾಳೆಹಣ್ಣು ಒಂದು ಡಜನ್",
+   "product": "ಬಾಳೆಹಣ್ಣು ಡಜನ್",
+   "quantity": 1,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎರಡು ಕಟ್ಟು",
+   "product": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ತುಪ್ಪ ಐನೂರು ಮಿಲಿ",
+   "product": "ತುಪ್ಪ ಐನೂರು ಮಿಲಿ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಅಕ್ಕಿ ಐದು ಕೆಜಿ",
+   "parsed": "ಅಕ್ಕಿ",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ಗೋಧಿ ಹಿಟ್ಟು ಎರಡು ಕೆಜಿ",
+   "parsed": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ಸಕ್ಕರೆ ಒಂದು ಕೆಜಿ",
+   "parsed": "ಸಕ್ಕರೆ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "ಹಾಲು ಎರಡು ಲೀಟರ್",
+   "parsed": "ಹಾಲು",
+   "quantity": 2,
+   "unit": "l",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ಮೊಸರು ಐನೂರು ಗ್ರಾಂ",
+   "parsed": "ಮೊಸರು ಐನೂರು",
+   "quantity": null,
+   "unit": "g",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ ಒಂದು ಕೆಜಿ",
+   "parsed": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಈರುಳ್ಳಿ ಮೂರು ಕೆಜಿ",
+   "parsed": "ಈರುಳ್ಳಿ",
+   "quantity": 3,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "sooji / rava",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ ಕೆಜಿ",
+   "parsed": "ಆಲೂಗಡ್ಡೆ ಒಂದೂವರೆ",
+   "quantity": null,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ತೆಂಗಿನಕಾಯಿ ಎರಡು",
+   "parsed": "ತೆಂಗಿನಕಾಯಿ",
+   "quantity": 2,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಅಡುಗೆ ಎಣ್ಣೆ ಒಂದು ಲೀಟರ್",
+   "parsed": "ಅಡುಗೆ ಎಣ್ಣೆ",
+   "quantity": 1,
+   "unit": "l",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು ಗ್ರಾಂ",
+   "parsed": "ಟೀ ಪುಡಿ ಇನ್ನೂರೈವತ್ತು",
+   "quantity": null,
+   "unit": "g",
+   "match": "noodles",
+   "confidence": 0.22,
+   "runner_up": "honey",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ಮೊಟ್ಟೆ ಒಂದು ಡಜನ್",
+   "parsed": "ಮೊಟ್ಟೆ ಡಜನ್",
+   "quantity": 1,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "ಬಾಳೆಹಣ್ಣು ಒಂದು ಡಜನ್",
+   "parsed": "ಬಾಳೆಹಣ್ಣು ಡಜನ್",
+   "quantity": 1,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎರಡು ಕಟ್ಟು",
+   "parsed": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "quantity": 2,
+   "unit": "bunch",
+   "match": "noodles",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "ತುಪ್ಪ ಐನೂರು ಮಿಲಿ",
+   "parsed": "ತುಪ್ಪ ಐನೂರು ಮಿಲಿ",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.49,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 1.49,
+ "cost_inr": 0.0
+}

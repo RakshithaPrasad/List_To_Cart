@@ -1,0 +1,25 @@
+{
+ "variant": "C",
+ "list_id": "P03",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "① Tomid Milk\n② Tea leaves\n③ Chapathi Atta\n④ Anda\n⑤ Dosa batter\n⑥ Schejwan chutney\n⑦ Kothmir\n⑧ Mirch\n⑨ Banana\n⑩ Dhosa batter\n⑪ Paneer\n⑫ Onion",
+ "lines": [],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 6.12,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  }
+ ],
+ "error": "RuntimeError: Sarvam-105B did not return a readable list; replies: [{\"finish_reason\": \"stop\", \"content\": \"{}\"}, {\"finish_reason\": \"stop\", \"content\": \"{}\"}, {\"finish_reason\": \"stop\", \"content\": \"{}\"}]",
+ "seconds": 6.12,
+ "cost_inr": 0.5
+}

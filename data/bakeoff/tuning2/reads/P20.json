@@ -1,0 +1,59 @@
+{
+ "text": "Godhi hithu - 5 kg.\nAkki hithi - 2 kg\nBread - 1 pack\nCream cheese\n500gm- Paneer\nOil - 500ml .\nGhee - organic - 1 kg.\nಮೊಸರು - arda litre\nkaal kg kadle\naada kilo besar\nchawal basmati 1kg.",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a2504f-10ad-7c48-97ea-884b711fa713",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P20.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 2252,
+      "image_height": 4000,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "Godhi hithu - 5 kg.\nAkki hithi - 2 kg\nBread - 1 pack\nCream cheese\n500gm- Paneer\nOil - 500ml .\nGhee - organic - 1 kg.\nಮೊಸರು - arda litre\nkaal kg kadle\naada kilo besar\nchawal basmati 1kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 35,
+         "y1": 108,
+         "x2": 1883,
+         "y2": 2852
+        },
+        "bbox_norm": [
+         0.015541740674955595,
+         0.027,
+         0.8361456483126111,
+         0.713
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 3.59,
+ "retries": 0,
+ "cost_inr": 0.5
+}

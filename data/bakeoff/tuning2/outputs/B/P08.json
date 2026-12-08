@@ -1,0 +1,599 @@
+{
+ "variant": "B",
+ "list_id": "P08",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": [
+  "Sourdough bread",
+  "A2 Milk - 1 litre",
+  "Greek yogurt - 2",
+  "Avocado - 2",
+  "Cheri tomato - 1 box",
+  "Mirch -",
+  "Pasta",
+  "Mozzarella (fresh)",
+  "Brocolli",
+  "Oats",
+  "Pudina",
+  "Lal Gajar"
+ ],
+ "lines": [
+  {
+   "original": "Sourdough bread",
+   "product": "bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "sourdough"
+  },
+  {
+   "original": "A2 Milk - 1 litre",
+   "product": "milk",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": "A2"
+  },
+  {
+   "original": "Greek yogurt - 2",
+   "product": "yogurt",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false,
+   "kind": "Greek"
+  },
+  {
+   "original": "Avocado - 2",
+   "product": "avocado",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Cheri tomato - 1 box",
+   "product": "tomato",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false,
+   "kind": "cherry"
+  },
+  {
+   "original": "Mirch -",
+   "product": "chilli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Pasta",
+   "product": "pasta",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Mozzarella (fresh)",
+   "product": "mozzarella",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "fresh"
+  },
+  {
+   "original": "Brocolli",
+   "product": "broccoli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Oats",
+   "product": "oats",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Pudina",
+   "product": "mint",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Lal Gajar",
+   "product": "carrot",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "red"
+  }
+ ],
+ "rows": [
+  {
+   "original": "Sourdough bread",
+   "parsed": "bread",
+   "quantity": null,
+   "unit": null,
+   "match": "bread",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P441",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P442",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P443",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "800 g",
+     "count": 1,
+     "price_inr": 107,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "sourdough",
+   "why": "bread isn't sold here; closest we have: bread",
+   "line_no": 1
+  },
+  {
+   "original": "A2 Milk - 1 litre",
+   "parsed": "milk",
+   "quantity": 1,
+   "unit": "l",
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand; 1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 50,
+     "reason": "2 x 500 ml = 1 l"
+    },
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 52,
+     "reason": "you ordered this before (1x); 2 x 500 ml = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "A2",
+   "why": "milk isn't sold here; closest we have: milk",
+   "line_no": 2
+  },
+  {
+   "original": "Greek yogurt - 2",
+   "parsed": "yogurt",
+   "quantity": 2,
+   "unit": null,
+   "match": "curd",
+   "confidence": 0.61,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 2,
+     "price_inr": 54,
+     "reason": "you ordered this before (2x)"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 28,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 68,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "Greek",
+   "why": "yogurt isn't sold here; closest we have: curd",
+   "line_no": 3
+  },
+  {
+   "original": "Avocado - 2",
+   "parsed": "avocado",
+   "quantity": 2,
+   "unit": null,
+   "match": "avocado",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1122",
+     "name": "Avocado",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 204,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1123",
+     "name": "Avocado",
+     "brand": "Fresho",
+     "pack_size": "2 pc",
+     "count": 2,
+     "price_inr": 408,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1124",
+     "name": "Avocado - Imported, Medium",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 2,
+     "price_inr": 274,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Cheri tomato - 1 box",
+   "parsed": "tomato",
+   "quantity": 1,
+   "unit": "box",
+   "match": "tomato",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P876",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "you ordered this before (3x)"
+    },
+    {
+     "item_id": "P877",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "your usual brand (Fresho)"
+    },
+    {
+     "item_id": "P878",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand (Fresho)"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "cherry",
+   "why": "tomato isn't sold here; closest we have: tomato",
+   "line_no": 5
+  },
+  {
+   "original": "Mirch -",
+   "parsed": "chilli",
+   "quantity": null,
+   "unit": null,
+   "match": "green chilli",
+   "confidence": 0.9,
+   "runner_up": "chilli powder",
+   "picks": [
+    {
+     "item_id": "P897",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 10,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P898",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P899",
+     "name": "Chilli - Green Long, Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be chilli powder",
+   "line_no": 6
+  },
+  {
+   "original": "Pasta",
+   "parsed": "pasta",
+   "quantity": null,
+   "unit": null,
+   "match": "noodles",
+   "confidence": 0.76,
+   "runner_up": "pistachios",
+   "picks": [
+    {
+     "item_id": "P432",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "280 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P433",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "70 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P434",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "560 g",
+     "count": 1,
+     "price_inr": 136,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be pistachios",
+   "line_no": 7
+  },
+  {
+   "original": "Mozzarella (fresh)",
+   "parsed": "mozzarella",
+   "quantity": null,
+   "unit": null,
+   "match": "cream",
+   "confidence": 0.38,
+   "runner_up": "cheese slices",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "Brocolli",
+   "parsed": "broccoli",
+   "quantity": null,
+   "unit": null,
+   "match": "broccoli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P956",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 125,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "Oats",
+   "parsed": "oats",
+   "quantity": null,
+   "unit": null,
+   "match": "oats",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P586",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 189,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P587",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P588",
+     "name": "Oats",
+     "brand": "Kelloggs",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "Pudina",
+   "parsed": "mint",
+   "quantity": null,
+   "unit": null,
+   "match": "mint",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P941",
+     "name": "Mint Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 9,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P942",
+     "name": "Mint - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "Lal Gajar",
+   "parsed": "carrot",
+   "quantity": null,
+   "unit": null,
+   "match": "carrot",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P921",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P922",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P923",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "red",
+   "why": "carrot isn't sold here; closest we have: carrot",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 6.54,
+   "tokens_in": 1585,
+   "tokens_out": 1182,
+   "cost_inr": 0.989,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.3,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 10.84,
+ "cost_inr": 0.989
+}

@@ -1,0 +1,358 @@
+{
+ "variant": "A",
+ "list_id": "P01",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "ondu kg akki\nhalf kg sugar\njola\npeanut butter\nclarified butter\nkottambari soppu\nJeerige - 200 gms",
+ "lines": [
+  {
+   "original": "ondu kg akki",
+   "product": "akki",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "half kg sugar",
+   "product": "sugar",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "jola",
+   "product": "jola",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "peanut butter",
+   "product": "peanut butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "clarified butter",
+   "product": "clarified butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "kottambari soppu",
+   "product": "kottambari soppu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Jeerige - 200 gms",
+   "product": "Jeerige",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ondu kg akki",
+   "parsed": "akki",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P124",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P128",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 77,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P132",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "half kg sugar",
+   "parsed": "sugar",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P310",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "your usual brand; 1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P314",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P318",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "jola",
+   "parsed": "jola",
+   "quantity": null,
+   "unit": null,
+   "match": "jowar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1414",
+     "name": "Organic Jowar/Sorghum Millet",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 109,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1415",
+     "name": "Organic Jowar/Sorghum Millet",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1416",
+     "name": "Organic Jowar/Sorghum Millet",
+     "brand": "bb Royal",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 209,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "peanut butter",
+   "parsed": "peanut butter",
+   "quantity": null,
+   "unit": null,
+   "match": "peanut butter",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P423",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 218,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P424",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "350 g",
+     "count": 1,
+     "price_inr": 152,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P425",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 435,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "clarified butter",
+   "parsed": "clarified butter",
+   "quantity": null,
+   "unit": null,
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P052",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 341,
+     "reason": "you ordered this before (4x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P053",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 136,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P054",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 682,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "kottambari soppu",
+   "parsed": "kottambari soppu",
+   "quantity": null,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x); no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Jeerige - 200 gms",
+   "parsed": "Jeerige",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "cumin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P636",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 143,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P640",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P644",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 118,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 4.63,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.5,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 5.13,
+ "cost_inr": 0.5
+}

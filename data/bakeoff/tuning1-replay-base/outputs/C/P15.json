@@ -1,0 +1,25 @@
+{
+ "variant": "C",
+ "list_id": "P15",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "Date: / /\nButter 200gms tofu 1 pack milk 1 litre, curd-500ml.\nbeans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.\nonion crulli - 500gms 1kg godambi kishmish - 250gms.",
+ "lines": [],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.85,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  }
+ ],
+ "error": "RuntimeError: Sarvam-105B did not return a readable list",
+ "seconds": 2.85,
+ "cost_inr": 0.5
+}

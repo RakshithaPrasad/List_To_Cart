@@ -1,0 +1,139 @@
+{
+ "variant": "C",
+ "list_id": "P08",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "① Sourdough bread\n② A2 Milk - 1 litre\n③ Greek yogurt - 2\n④ Avocado - 2\n⑤ Cheri tomato - 1 box\n⑥ Mirch -\n⑦ Pasta\n⑧ Mozzarella (fresh)\n⑨ Brocolli\n⑩ oats\n⑪ Pudina\n⑫ Lal Gajer",
+ "lines": [
+  {
+   "original": "Sourdough bread",
+   "product": "bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "sourdough"
+  },
+  {
+   "original": "A2 Milk - 1 litre",
+   "product": "milk",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": "A2"
+  },
+  {
+   "original": "Greek yogurt - 2",
+   "product": "curd",
+   "quantity": 2,
+   "unit": "pack",
+   "unsure": false,
+   "kind": "Greek"
+  },
+  {
+   "original": "Avocado - 2",
+   "product": "avocado",
+   "quantity": 2,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Cheri tomato - 1 box",
+   "product": "tomato",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false,
+   "kind": "cherry"
+  },
+  {
+   "original": "Mirch",
+   "product": "chilli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Pasta",
+   "product": null,
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Mozzarella (fresh)",
+   "product": "mozzarella",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "fresh"
+  },
+  {
+   "original": "Brocolli",
+   "product": "broccoli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "oats",
+   "product": "oats",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Pudina",
+   "product": "mint",
+   "quantity": "1",
+   "unit": "bunch",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Lal Gajer",
+   "product": "carrot",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "red"
+  }
+ ],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.48,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 1.61,
+   "tokens_in": 585,
+   "tokens_out": 513,
+   "cost_inr": 0.0396,
+   "retries": 0,
+   "usable": true,
+   "expected_items": 12
+  }
+ ],
+ "error": "TypeError: unsupported operand type(s) for /: 'str' and 'float'",
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\"written\": \"Sourdough bread\", \"product_en\": \"bread\", \"kind\": \"sourdough\", \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"A2 Milk - 1 litre\", \"product_en\": \"milk\", \"kind\": \"A2\", \"quantity\": 1, \"unit\": \"l\", \"unsure\": false},\n  {\"written\": \"Greek yogurt - 2\", \"product_en\": \"curd\", \"kind\": \"Greek\", \"quantity\": 2, \"unit\": \"pack\", \"unsure\": false},\n  {\"written\": \"Avocado - 2\", \"product_en\": \"avocado\", \"kind\": null, \"quantity\": 2, \"unit\": \"piece\", \"unsure\": false},\n  {\"written\": \"Cheri tomato - 1 box\", \"product_en\": \"tomato\", \"kind\": \"cherry\", \"quantity\": 1, \"unit\": \"box\", \"unsure\": false},\n  {\"written\": \"Mirch\", \"product_en\": \"chilli\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"Pasta\", \"product_item\": \"pasta\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": null},\n  {\"written\": \"Mozzarella (fresh)\", \"product_en\": \"mozzarella\", \"kind\": \"fresh\", \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"Brocolli\", \"product_en\": \"broccoli\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"oats\", \"product_en\": \"oats\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"Pudina\", \"product_en\": \"mint\", \"kind\": null, \"quantity\": \"1\", \"unit\": \"bunch\", \"unsure\": false},\n  {\"written\": \"Lal Gajer\", \"product_en\": \"carrot\", \"kind\": \"red\", \"quantity\": null, \"unit\": null, \"unsure\": false}\n]}"
+  }
+ ],
+ "seconds": 5.09,
+ "cost_inr": 0.54
+}

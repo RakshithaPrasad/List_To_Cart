@@ -1,0 +1,198 @@
+{
+ "variant": "A",
+ "list_id": "P15",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "Date: / /\nButter 200gms tofu 1 pack milk 1 litre, curd-500ml.\nbeans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.\nonion crulli - 500gms 1kg godambi kishmish - 250gms.",
+ "lines": [
+  {
+   "original": "Date: / /",
+   "product": "Date / /",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Butter 200gms tofu 1 pack milk 1 litre, curd-500ml.",
+   "product": "Butter tofu 1 pack milk 1 litre, curd-500 ml",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "beans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.",
+   "product": "beans & carrot each banana 4 pcs, lemon 250 gms",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "onion crulli - 500gms 1kg godambi kishmish - 250gms.",
+   "product": "onion crulli 1 kg godambi kishmish 250 gms",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Date: / /",
+   "parsed": "Date / /",
+   "quantity": null,
+   "unit": null,
+   "match": "dates",
+   "confidence": 0.44,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "Butter 200gms tofu 1 pack milk 1 litre, curd-500ml.",
+   "parsed": "Butter tofu 1 pack milk 1 litre, curd-500 ml",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "butter",
+   "confidence": 0.88,
+   "runner_up": "tofu",
+   "picks": [
+    {
+     "item_id": "P034",
+     "name": "Butter Chiplets (Cubes)",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 128,
+     "reason": "2 x 100 g = 200 g"
+    },
+    {
+     "item_id": "P036",
+     "name": "Organic Unsalted Butter",
+     "brand": "Happy Milk",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 194,
+     "reason": "2 x 100 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be tofu",
+   "line_no": 2
+  },
+  {
+   "original": "beans & carrot 1/4 kg each banana- 4 pcs, lemon - 250gms.",
+   "parsed": "beans & carrot each banana 4 pcs, lemon 250 gms",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "carrot",
+   "confidence": 0.65,
+   "runner_up": "banana",
+   "picks": [
+    {
+     "item_id": "P922",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P925",
+     "name": "Carrot - Orange",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P928",
+     "name": "Carrot - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 19,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be banana",
+   "line_no": 3
+  },
+  {
+   "original": "onion crulli - 500gms 1kg godambi kishmish - 250gms.",
+   "parsed": "onion crulli 1 kg godambi kishmish 250 gms",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "raisins",
+   "confidence": 0.66,
+   "runner_up": "cashews",
+   "picks": [
+    {
+     "item_id": "P1279",
+     "name": "Organic - Raisins/Ona Drakshi",
+     "brand": "Turn Organic",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 305,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1283",
+     "name": "Organic Raisins",
+     "brand": "MeraKisan",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 302,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1287",
+     "name": "Raisins/Ona Drakshi - Indian",
+     "brand": "bb Popular",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 242,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be cashews",
+   "line_no": 4
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.85,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.41,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 3.26,
+ "cost_inr": 0.5
+}

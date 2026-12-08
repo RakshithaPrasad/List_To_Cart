@@ -1,0 +1,368 @@
+{
+ "variant": "A",
+ "list_id": "P02",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "అక్క బరువు - 2 kg.\n3 pack - dahi\nGroundnut oil - five litre\nTuppa - 2 litre\nపనీర్ - 200 gms\nTofu.\nCoffee powder - 500 gms\n1 kg - poha",
+ "lines": [
+  {
+   "original": "అక్క బరువు - 2 kg.",
+   "product": "అక్క బరువు",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "3 pack - dahi",
+   "product": "dahi",
+   "quantity": 3.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "Groundnut oil - five litre",
+   "product": "Groundnut oil",
+   "quantity": 5,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "Tuppa - 2 litre",
+   "product": "Tuppa",
+   "quantity": 2.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "పనీర్ - 200 gms",
+   "product": "పనీర్",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "Tofu.",
+   "product": "Tofu",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Coffee powder - 500 gms",
+   "product": "Coffee powder",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "1 kg - poha",
+   "product": "poha",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "అక్క బరువు - 2 kg.",
+   "parsed": "అక్క బరువు",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "3 pack - dahi",
+   "parsed": "dahi",
+   "quantity": 3.0,
+   "unit": "pack",
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "you ordered this before (2x)"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 42,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 3,
+     "price_inr": 102,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Groundnut oil - five litre",
+   "parsed": "Groundnut oil",
+   "quantity": 5,
+   "unit": "l",
+   "match": "groundnut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P360",
+     "name": "Organic Food Groundnut Oil",
+     "brand": "Eco Fresh",
+     "pack_size": "5 l",
+     "count": 1,
+     "price_inr": 1571,
+     "reason": "1 x 5 l = 5 l"
+    },
+    {
+     "item_id": "P364",
+     "name": "Groundnut Filter Oil",
+     "brand": "Engine",
+     "pack_size": "5 l",
+     "count": 1,
+     "price_inr": 865,
+     "reason": "1 x 5 l = 5 l"
+    },
+    {
+     "item_id": "P368",
+     "name": "Groundnut Oil - Cold Pressed",
+     "brand": "Pro Nature",
+     "pack_size": "5 l",
+     "count": 1,
+     "price_inr": 1021,
+     "reason": "1 x 5 l = 5 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Tuppa - 2 litre",
+   "parsed": "Tuppa",
+   "quantity": 2.0,
+   "unit": "l",
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P054",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 1364,
+     "reason": "your usual brand; 2 x 1 l = 2 l"
+    },
+    {
+     "item_id": "P048",
+     "name": "Ghee/Tuppa",
+     "brand": "Amul",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 1274,
+     "reason": "2 x 1 l = 2 l"
+    },
+    {
+     "item_id": "P051",
+     "name": "Ghee/Tuppa",
+     "brand": "Grb",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 1482,
+     "reason": "2 x 1 l = 2 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "పనీర్ - 200 gms",
+   "parsed": "పనీర్",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "dishwash bar",
+   "confidence": 0.17,
+   "runner_up": "ajwain",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "Tofu.",
+   "parsed": "Tofu",
+   "quantity": null,
+   "unit": null,
+   "match": "tofu",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P028",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P029",
+     "name": "Organic Masala Tofu - Soy Paneer",
+     "brand": "MOOZ",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 300,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P030",
+     "name": "Organic Vegetable Tofu - Soy Paneer",
+     "brand": "Murginns",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 164,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Coffee powder - 500 gms",
+   "parsed": "Coffee powder",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "coffee powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P404",
+     "name": "Coffee - Powder, Extra Strong",
+     "brand": "Cothas Coffee",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 418,
+     "reason": "your usual brand; 1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P408",
+     "name": "Coffee - 100% Pure Filter, Without Chicory",
+     "brand": "Delight Foods",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 522,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P412",
+     "name": "Freshly Roasted & Ground Filter Coffee Powder",
+     "brand": "Blv Fine Blend",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 549,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "1 kg - poha",
+   "parsed": "poha",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P234",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P239",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P244",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 73,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.26,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.49,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 3.75,
+ "cost_inr": 0.5
+}

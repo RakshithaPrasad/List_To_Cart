@@ -1,0 +1,466 @@
+{
+ "variant": "A",
+ "list_id": "P16",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "Badaami } 250 gms each\nkajn\npista.\nAnjeer\n\nEggs - 1 dozen .\n100 gm - menasina pudi.\njurige - 100 gms.\nSambar powder 100 gms.\napple - 500 gms.* 2",
+ "lines": [
+  {
+   "original": "Badaami } 250 gms each",
+   "product": "Badaami } each",
+   "quantity": 250.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "kajn",
+   "product": "kajn",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "pista.",
+   "product": "pista",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Anjeer",
+   "product": "Anjeer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Eggs - 1 dozen .",
+   "product": "Eggs",
+   "quantity": 1.0,
+   "unit": "dozen",
+   "unsure": false
+  },
+  {
+   "original": "100 gm - menasina pudi.",
+   "product": "menasina pudi",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "jurige - 100 gms.",
+   "product": "jurige",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "Sambar powder 100 gms.",
+   "product": "Sambar powder",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "apple - 500 gms.* 2",
+   "product": "apple gms.* 2",
+   "quantity": 500.0,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Badaami } 250 gms each",
+   "parsed": "Badaami } each",
+   "quantity": 250.0,
+   "unit": "g",
+   "match": "almonds",
+   "confidence": 0.45,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1265",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 333,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P1269",
+     "name": "Fields Of Gold Organic Almonds",
+     "brand": "PRISTINE",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 295,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: badaami, each",
+   "line_no": 1
+  },
+  {
+   "original": "kajn",
+   "parsed": "kajn",
+   "quantity": null,
+   "unit": null,
+   "match": "cashews",
+   "confidence": 0.53,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1253",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 343,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1254",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 137,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1255",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 687,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: kajn",
+   "line_no": 2
+  },
+  {
+   "original": "pista.",
+   "parsed": "pista",
+   "quantity": null,
+   "unit": null,
+   "match": "pistachios",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1301",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 309,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1302",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 124,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1303",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 618,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Anjeer",
+   "parsed": "Anjeer",
+   "quantity": null,
+   "unit": null,
+   "match": "figs",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1325",
+     "name": "Organic - Anjeer/Figs/Atti Hannu",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 407,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1326",
+     "name": "Organic - Anjeer/Figs/Atti Hannu",
+     "brand": "bb Royal",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 163,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1327",
+     "name": "Organic - Anjeer/Figs/Atti Hannu",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 815,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Eggs - 1 dozen .",
+   "parsed": "Eggs",
+   "quantity": 1.0,
+   "unit": "dozen",
+   "match": "eggs",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P075",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "your usual brand; 1 x 12 pc = 1 dozen"
+    },
+    {
+     "item_id": "P078",
+     "name": "Eggs - White",
+     "brand": "CP EVERYDAY",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 97,
+     "reason": "1 x 12 pc = 1 dozen"
+    },
+    {
+     "item_id": "P081",
+     "name": "Eggs - Regular",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 88,
+     "reason": "1 x 12 pc = 1 dozen"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "100 gm - menasina pudi.",
+   "parsed": "menasina pudi",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "chilli powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P610",
+     "name": "Powder - Deggi Mirch",
+     "brand": "Mdh",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P614",
+     "name": "Chilli Powder/Menasina Pudi",
+     "brand": "Ravi",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P618",
+     "name": "Chilli Powder/Menasina Pudi",
+     "brand": "ella Spices",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "jurige - 100 gms.",
+   "parsed": "jurige",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "cumin seeds",
+   "confidence": 0.55,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P634",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P638",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P642",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: jurige",
+   "line_no": 7
+  },
+  {
+   "original": "Sambar powder 100 gms.",
+   "parsed": "Sambar powder",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "sambar powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P670",
+     "name": "Spicy Sambar Powder",
+     "brand": "Eastern",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 57,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P674",
+     "name": "Masala - Spicy Sambar Powder",
+     "brand": "MTR",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P678",
+     "name": "Powder - Sambar",
+     "brand": "Sakthi",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "apple - 500 gms.* 2",
+   "parsed": "apple gms.* 2",
+   "quantity": 500.0,
+   "unit": null,
+   "match": "apple",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1030",
+     "name": "Apple - Shimla",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 500,
+     "price_inr": 103500,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1031",
+     "name": "Apple - Shimla",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 500,
+     "price_inr": 51500,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1032",
+     "name": "Apple - Shimla",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 500,
+     "price_inr": 198500,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.69,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.67,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 3.36,
+ "cost_inr": 0.5
+}

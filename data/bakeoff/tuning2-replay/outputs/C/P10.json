@@ -1,0 +1,25 @@
+{
+ "variant": "C",
+ "list_id": "P10",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "2 bracli\nchana 5 pack.\nsalted benne - 200 gms.\ndhania marala - 2 packets\npaneer, tofu - 200 gms each\ndoodh - 500 ml.\ncheese\nsoy sauce - 500 ml.\ntumeric\nsompu - 50 gm",
+ "lines": [],
+ "rows": [],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.32,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  }
+ ],
+ "error": "RuntimeError: Sarvam-105B did not return a readable list",
+ "seconds": 3.32,
+ "cost_inr": 0.5
+}

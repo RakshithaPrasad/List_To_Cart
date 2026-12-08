@@ -1,0 +1,643 @@
+{
+ "variant": "A",
+ "list_id": "P19",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "<table>\n  <tbody>\n    <tr>\n      <td>For noodle - Noodle</td>\n    </tr>\n    <tr>\n      <td>Soy sauce 200g</td>\n    </tr>\n    <tr>\n      <td>Red sauce 200g - chilli</td>\n    </tr>\n    <tr>\n      <td>Vinegar 500ml</td>\n    </tr>\n    <tr>\n      <td>Tomato sauce - 500g</td>\n    </tr>\n    <tr>\n      <td>General -- Oats 1kg.<br/>Sabudana. ½ kg<br/>Vermicelli - 500 gm.<br/>Watermelon - big.<br/>Pomegranate - 4 pieces.</td>\n    </tr>\n  </tbody>\n</table>",
+ "lines": [
+  {
+   "original": "<table>",
+   "product": "<table>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tbody>",
+   "product": "<tbody>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>For noodle - Noodle</td>",
+   "product": "<td>For noodle Noodle</td>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Soy sauce 200g</td>",
+   "product": "<td>Soy sauce g</td>",
+   "quantity": 200.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Red sauce 200g - chilli</td>",
+   "product": "<td>Red sauce chilli</td>",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Vinegar 500ml</td>",
+   "product": "<td>Vinegar ml</td>",
+   "quantity": 500.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>Tomato sauce - 500g</td>",
+   "product": "<td>Tomato sauce g</td>",
+   "quantity": 500.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<tr>",
+   "product": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "<td>General -- Oats 1kg.<br/>Sabudana. ½ kg<br/>Vermicelli - 500 gm.<br/>Watermelon - big.<br/>Pomegranate - 4 pieces.</td>",
+   "product": "<td>General Oats kg.<br/>Sabudana. ½ kg<br/>Vermicelli 500 gm.<br/>Watermelon big.<br/>Pomegranate 4 pieces.</td>",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tr>",
+   "product": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</tbody>",
+   "product": "</tbody>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "</table>",
+   "product": "</table>",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "<table>",
+   "parsed": "<table>",
+   "quantity": null,
+   "unit": null,
+   "match": "salt",
+   "confidence": 0.88,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P336",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P338",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "<tbody>",
+   "parsed": "<tbody>",
+   "quantity": null,
+   "unit": null,
+   "match": "watermelon",
+   "confidence": 0.36,
+   "runner_up": "toor dal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "<td>For noodle - Noodle</td>",
+   "parsed": "<td>For noodle Noodle</td>",
+   "quantity": null,
+   "unit": null,
+   "match": "floor cleaner",
+   "confidence": 0.31,
+   "runner_up": "besan",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "<td>Soy sauce 200g</td>",
+   "parsed": "<td>Soy sauce g</td>",
+   "quantity": 200.0,
+   "unit": null,
+   "match": "soy sauce",
+   "confidence": 0.91,
+   "runner_up": "tomato sauce",
+   "picks": [
+    {
+     "item_id": "P519",
+     "name": "FunFoods Soya Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "200 ml",
+     "count": 200,
+     "price_inr": 17600,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P520",
+     "name": "FunFoods Soya Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "100 ml",
+     "count": 200,
+     "price_inr": 8800,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P521",
+     "name": "FunFoods Soya Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "500 ml",
+     "count": 200,
+     "price_inr": 44000,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be tomato sauce",
+   "line_no": 7
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "<td>Red sauce 200g - chilli</td>",
+   "parsed": "<td>Red sauce chilli</td>",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "tomato sauce",
+   "confidence": 0.87,
+   "runner_up": "ketchup",
+   "picks": [
+    {
+     "item_id": "P541",
+     "name": "Twist Sweet & Spicy Sauce",
+     "brand": "Kissan",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P544",
+     "name": "Hot & Sweet Tomato Chilli Sauce",
+     "brand": "MAGGI",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 39,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be ketchup",
+   "line_no": 10
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "<td>Vinegar 500ml</td>",
+   "parsed": "<td>Vinegar ml</td>",
+   "quantity": 500.0,
+   "unit": null,
+   "match": "vinegar",
+   "confidence": 0.9,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P510",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "500 ml",
+     "count": 500,
+     "price_inr": 29000,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P511",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "200 ml",
+     "count": 500,
+     "price_inr": 11500,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P512",
+     "name": "Vinegar - White",
+     "brand": "Neo foods",
+     "pack_size": "1 l",
+     "count": 500,
+     "price_inr": 58500,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 13
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "<td>Tomato sauce - 500g</td>",
+   "parsed": "<td>Tomato sauce g</td>",
+   "quantity": 500.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.91,
+   "runner_up": "tomato",
+   "picks": [
+    {
+     "item_id": "P540",
+     "name": "Twist Sweet & Spicy Sauce",
+     "brand": "Kissan",
+     "pack_size": "500 g",
+     "count": 500,
+     "price_inr": 58000,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P541",
+     "name": "Twist Sweet & Spicy Sauce",
+     "brand": "Kissan",
+     "pack_size": "200 g",
+     "count": 500,
+     "price_inr": 23000,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P542",
+     "name": "Twist Sweet & Spicy Sauce",
+     "brand": "Kissan",
+     "pack_size": "1 kg",
+     "count": 500,
+     "price_inr": 116000,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be tomato",
+   "line_no": 16
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "<tr>",
+   "parsed": "<tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.54,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 18
+  },
+  {
+   "original": "<td>General -- Oats 1kg.<br/>Sabudana. ½ kg<br/>Vermicelli - 500 gm.<br/>Watermelon - big.<br/>Pomegranate - 4 pieces.</td>",
+   "parsed": "<td>General Oats kg.<br/>Sabudana. ½ kg<br/>Vermicelli 500 gm.<br/>Watermelon big.<br/>Pomegranate 4 pieces.</td>",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "pomegranate",
+   "confidence": 0.65,
+   "runner_up": "watermelon",
+   "picks": [
+    {
+     "item_id": "P1039",
+     "name": "Pomegranate",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 223,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1040",
+     "name": "Pomegranate",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1041",
+     "name": "Pomegranate",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 428,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be watermelon",
+   "line_no": 19
+  },
+  {
+   "original": "</tr>",
+   "parsed": "</tr>",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.47,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 20
+  },
+  {
+   "original": "</tbody>",
+   "parsed": "</tbody>",
+   "quantity": null,
+   "unit": null,
+   "match": "watermelon",
+   "confidence": 0.44,
+   "runner_up": "toor dal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 21
+  },
+  {
+   "original": "</table>",
+   "parsed": "</table>",
+   "quantity": null,
+   "unit": null,
+   "match": "orange",
+   "confidence": 0.58,
+   "runner_up": "toor dal",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 22
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.73,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.003,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.94,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 4.67,
+ "cost_inr": 0.5
+}

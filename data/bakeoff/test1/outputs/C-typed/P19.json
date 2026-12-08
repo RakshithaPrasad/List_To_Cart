@@ -1,0 +1,101 @@
+{
+ "variant": "C-typed",
+ "list_id": "P19",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Noodles",
+  "Soy sauce 200 g",
+  "Red sauce 200 g - chilli",
+  "Vinegar 500 ml.",
+  "Tomato sauce - 500 g.",
+  "Oats . 1 kg .",
+  "Sabudana . 1/2 kg.",
+  "Vermicelli - 500 gm.",
+  "Watermelon - 1 big.",
+  "Pomegranate - 4 pieces."
+ ],
+ "lines": [
+  {
+   "original": "...",
+   "product": "...",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "...",
+   "product": "...",
+   "quantity": null,
+   "unit": "null",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "...",
+   "parsed": "...",
+   "quantity": null,
+   "unit": null,
+   "match": "broccoli",
+   "confidence": 0.59,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "...",
+   "parsed": "...",
+   "quantity": null,
+   "unit": "null",
+   "match": "broccoli",
+   "confidence": 0.59,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "sarvam-105b",
+   "seconds": 2.25,
+   "tokens_in": 1515,
+   "tokens_out": 492,
+   "cost_inr": 0.0522,
+   "retries": 2,
+   "usable": false,
+   "expected_items": 10
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 3.73,
+   "new_embeddings": 1,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\"written\": \"...\", \"product_en\": \"...\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"...\", \"product_en\": \"...\", \"kind\": null, \"quantity\": null, \"unit\": \"null\", \"unsure\": false}\n]}"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Noodles\",\n    \"product_en\": \"noodles\",\n    \"kind\": null,\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"parsed_field\": \"Soy sauce 200 g\",\n    \"parsed_field\": \"Red sauce 200 g - chilli\",\n    \"parsed_field\": \"Vinegar 500 ml.\",\n    \"parsed_field\": \"Tomato sauce - 500 g.\",\n    \"parsed_field\": \"Oats . 1 kg .\",\n    \"parsed_field\": \"Sabudana . 1/2 kg.\",\n    \"parsed_field\": \"Vermicelli - 500 gm.\",\n    \"parsed_field\": \"Watermelon - 1 big.\",\n    \"parsed_field\": \"Pomegranate - 4 pieces.\"\n  }\n]}"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Noodles\",\n    \"product_en\": \"noodle\",\n    \"kind\": null,\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": false\n  },\n    {\n    \"written\": \"Soy sauce 200 g\",\n    \"product_en\": \"soy sauce\",\n    \"kind\": null,\n    \"quantity\": 200,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"entry\": {\n      \"written\": \"Red sauce 200 g - chilli\",\n    \"product_en\": \"red sauce\",\n    \"kind\": \"chilli\",\n    \"quantity\": 200,\n    \"unit\": \"g\",\n    \"unsure\": false\n  }\n}\n\n] }"
+  }
+ ],
+ "seconds": 5.98,
+ "cost_inr": 0.052
+}

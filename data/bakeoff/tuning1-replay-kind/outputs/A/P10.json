@@ -1,0 +1,488 @@
+{
+ "variant": "A",
+ "list_id": "P10",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": "2 bracli\nchana 5 pack.\nsalted benne - 200 gms.\ndhania marala - 2 packets\npaneer, tofu - 200 gms each\ndoodh - 500 ml.\ncheese\nsoy sauce - 500 ml.\ntumeric\nsompu - 50 gm",
+ "lines": [
+  {
+   "original": "2 bracli",
+   "product": "bracli",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "chana 5 pack.",
+   "product": "chana",
+   "quantity": 5.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "salted benne - 200 gms.",
+   "product": "salted benne",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "dhania marala - 2 packets",
+   "product": "dhania marala",
+   "quantity": 2.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "paneer, tofu - 200 gms each",
+   "product": "paneer, tofu each",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "doodh - 500 ml.",
+   "product": "doodh",
+   "quantity": 500.0,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "original": "cheese",
+   "product": "cheese",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "soy sauce - 500 ml.",
+   "product": "soy sauce",
+   "quantity": 500.0,
+   "unit": "ml",
+   "unsure": false
+  },
+  {
+   "original": "tumeric",
+   "product": "tumeric",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "sompu - 50 gm",
+   "product": "sompu",
+   "quantity": 50.0,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "2 bracli",
+   "parsed": "bracli",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "broccoli",
+   "confidence": 0.51,
+   "runner_up": "mustard seeds",
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 124,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P956",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 250,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be mustard seeds",
+   "line_no": 1
+  },
+  {
+   "original": "chana 5 pack.",
+   "parsed": "chana",
+   "quantity": 5.0,
+   "unit": "pack",
+   "match": "chana dal",
+   "confidence": 0.91,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P279",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 5,
+     "price_inr": 590,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P280",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 5,
+     "price_inr": 150,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P281",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 5,
+     "price_inr": 295,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "salted benne - 200 gms.",
+   "parsed": "salted benne",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "butter",
+   "confidence": 0.89,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P034",
+     "name": "Butter Chiplets (Cubes)",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 128,
+     "reason": "2 x 100 g = 200 g"
+    },
+    {
+     "item_id": "P036",
+     "name": "Organic Unsalted Butter",
+     "brand": "Happy Milk",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 194,
+     "reason": "2 x 100 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "dhania marala - 2 packets",
+   "parsed": "dhania marala",
+   "quantity": 2.0,
+   "unit": "pack",
+   "match": "coriander powder",
+   "confidence": 0.67,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P622",
+     "name": "Powder - Coriander",
+     "brand": "Everest",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 72,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P623",
+     "name": "Powder - Coriander",
+     "brand": "Everest",
+     "pack_size": "50 g",
+     "count": 2,
+     "price_inr": 36,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P624",
+     "name": "Powder - Coriander",
+     "brand": "Everest",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 144,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: marala, packets",
+   "line_no": 4
+  },
+  {
+   "original": "paneer, tofu - 200 gms each",
+   "parsed": "paneer, tofu each",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "paneer",
+   "confidence": 0.67,
+   "runner_up": "tofu",
+   "picks": [
+    {
+     "item_id": "P016",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 92,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P020",
+     "name": "Malai Paneer",
+     "brand": "Amul",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P024",
+     "name": "Paneer - Premium Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 86,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be tofu",
+   "line_no": 5
+  },
+  {
+   "original": "doodh - 500 ml.",
+   "parsed": "doodh",
+   "quantity": 500.0,
+   "unit": "ml",
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x); 1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "cheese",
+   "parsed": "cheese",
+   "quantity": null,
+   "unit": null,
+   "match": "cheese slices",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P037",
+     "name": "Processed Slices",
+     "brand": "Amul",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 161,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P038",
+     "name": "Processed Slices",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P039",
+     "name": "Processed Slices",
+     "brand": "Amul",
+     "pack_size": "750 g",
+     "count": 1,
+     "price_inr": 604,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "soy sauce - 500 ml.",
+   "parsed": "soy sauce",
+   "quantity": 500.0,
+   "unit": "ml",
+   "match": "soy sauce",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P521",
+     "name": "FunFoods Soya Sauce",
+     "brand": "Dr. Oetker",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 220,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P525",
+     "name": "Secret Dark Soy Sauce",
+     "brand": "Chings",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 226,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P529",
+     "name": "Dark Soya Sauce",
+     "brand": "Navya Food Art",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 218,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "tumeric",
+   "parsed": "tumeric",
+   "quantity": null,
+   "unit": null,
+   "match": "sabja",
+   "confidence": 0.47,
+   "runner_up": "turmeric powder",
+   "picks": [
+    {
+     "item_id": "P1387",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1388",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1389",
+     "name": "Fields of Gold - Basil Seeds",
+     "brand": "PRISTINE",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be turmeric powder",
+   "line_no": 9
+  },
+  {
+   "original": "sompu - 50 gm",
+   "parsed": "sompu",
+   "quantity": 50.0,
+   "unit": "g",
+   "match": "fennel seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P731",
+     "name": "Organic Fennel/Sauf",
+     "brand": "Earthon",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "1 x 50 g = 50 g"
+    },
+    {
+     "item_id": "P735",
+     "name": "Organic - Fennel",
+     "brand": "24 Mantra",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "1 x 50 g = 50 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 2.76,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.53,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 3.29,
+ "cost_inr": 0.5
+}

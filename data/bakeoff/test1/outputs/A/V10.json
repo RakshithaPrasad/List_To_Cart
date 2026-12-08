@@ -1,0 +1,527 @@
+{
+ "variant": "A",
+ "list_id": "V10",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "ನೆಕ್ಸ್ಟ್ ವೀಕ್ ಜಾದವಪುರ ಬೋಡಾವಿಲ್ದಾಗ್. 5 ಕೆಜಿ ಅರಿ, 2 ಕೆಜಿ ಬೆಲ್ಲ, 2 ಕೆಜಿ ಸಕ್ಕರೆ, 1 ಕೆಜಿ ಬಾಂಬೆ ರವಾ. ಅರ್ಧ ತೊಗರಿಬೇಳೆ, ಅರ್ಧ ಹೆಸರುಬೇಳೆ, ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ, 100 ಗ್ರಾಂ ಜೀರಿಗೆ, ಕಾಫಿ ಪೌಡರ್. Packet. Quarter kg. With...\nKothambari ardha.\nArdha what?\nArdha kg.\nWith ghate menasu kaal kg.\nOkay thanks.",
+ "lines": [
+  {
+   "original": "ನೆಕ್ಸ್ಟ್ ವೀಕ್ ಜಾದವಪುರ ಬೋಡಾವಿಲ್ದಾಗ್",
+   "product": "ನೆಕ್ಸ್ಟ್ ವೀಕ್ ಜಾದವಪುರ ಬೋಡಾವಿಲ್ದಾಗ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "product": "ಅರಿ",
+   "quantity": 5.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "product": "ಬೆಲ್ಲ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "product": "ಸಕ್ಕರೆ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವಾ",
+   "product": "ಬಾಂಬೆ ರವಾ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "product": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "product": "ಹೆಸರುಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "product": "ಟೀ ಪುಡಿ",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "product": "ಜೀರಿಗೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್",
+   "product": "ಕಾಫಿ ಪೌಡರ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Packet",
+   "product": "Packet",
+   "quantity": null,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "Quarter kg",
+   "product": "Quarter kg",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "With",
+   "product": "With",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Kothambari ardha",
+   "product": "Kothambari",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Ardha what",
+   "product": "what",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Ardha kg",
+   "product": "Ardha kg",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "With ghate menasu kaal kg",
+   "product": "With ghate menasu",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Okay thanks",
+   "product": "Okay thanks",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ನೆಕ್ಸ್ಟ್ ವೀಕ್ ಜಾದವಪುರ ಬೋಡಾವಿಲ್ದಾಗ್",
+   "parsed": "ನೆಕ್ಸ್ಟ್ ವೀಕ್ ಜಾದವಪುರ ಬೋಡಾವಿಲ್ದಾಗ್",
+   "quantity": null,
+   "unit": null,
+   "match": "garbage bags",
+   "confidence": 0.21,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "parsed": "ಅರಿ",
+   "quantity": 5.0,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.21,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "parsed": "ಬೆಲ್ಲ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "parsed": "ಸಕ್ಕರೆ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವಾ",
+   "parsed": "ಬಾಂಬೆ ರವಾ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "parsed": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "parsed": "ಹೆಸರುಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "parsed": "ಟೀ ಪುಡಿ",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "parsed": "ಜೀರಿಗೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್",
+   "parsed": "ಕಾಫಿ ಪೌಡರ್",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "Packet",
+   "parsed": "Packet",
+   "quantity": null,
+   "unit": "pack",
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "Quarter kg",
+   "parsed": "Quarter kg",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "butter",
+   "confidence": 0.44,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "With",
+   "parsed": "With",
+   "quantity": null,
+   "unit": null,
+   "match": "green peas",
+   "confidence": 0.86,
+   "runner_up": "honey",
+   "picks": [
+    {
+     "item_id": "P999",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1000",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1001",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 136,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be honey",
+   "line_no": 13
+  },
+  {
+   "original": "Kothambari ardha",
+   "parsed": "Kothambari",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 0.59,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "you ordered this before (4x)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: kothambari, ardha",
+   "line_no": 14
+  },
+  {
+   "original": "Ardha what",
+   "parsed": "what",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "radish",
+   "confidence": 0.45,
+   "runner_up": "toor dal",
+   "picks": [
+    {
+     "item_id": "P1012",
+     "name": "Radish - White",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1013",
+     "name": "Radish - White",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1014",
+     "name": "Radish - White",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 0,
+     "price_inr": 0,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be toor dal",
+   "line_no": 15
+  },
+  {
+   "original": "Ardha kg",
+   "parsed": "Ardha kg",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "eggs",
+   "confidence": 0.47,
+   "runner_up": "dry apricots",
+   "picks": [
+    {
+     "item_id": "P074",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "you ordered this before (3x)"
+    },
+    {
+     "item_id": "P075",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "your usual brand (Ayur Plus)"
+    },
+    {
+     "item_id": "P076",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "30 pc",
+     "count": 1,
+     "price_inr": 178,
+     "reason": "your usual brand (Ayur Plus)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be dry apricots",
+   "line_no": 16
+  },
+  {
+   "original": "With ghate menasu kaal kg",
+   "parsed": "With ghate menasu",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "black pepper",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P787",
+     "name": "Organic Black Pepper/Kali Mirch/Kari Menasu",
+     "brand": "Earthon",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 335,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P791",
+     "name": "Spices - Whole Black Pepper/Kari Menasu, Jumbo",
+     "brand": "Malabar Coast",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 215,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P795",
+     "name": "Black Pepper/Kari Menasu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 210,
+     "reason": "5 x 50 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: ghate, kaal",
+   "line_no": 17
+  },
+  {
+   "original": "Okay thanks",
+   "parsed": "Okay thanks",
+   "quantity": null,
+   "unit": null,
+   "match": "raisins",
+   "confidence": 0.39,
+   "runner_up": "cockroach chalk",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 18
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 8.09,
+   "audio_seconds": 45.2,
+   "pages": "",
+   "cost_inr": 0.369,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.56,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 9.65,
+ "cost_inr": 0.369
+}

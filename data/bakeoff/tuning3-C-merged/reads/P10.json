@@ -1,0 +1,59 @@
+{
+ "text": "2 bracli\nchana 5 pack.\nsalted benne - 200 gms.\ndhania marala - 2 packets\npaneer, tofu - 200 gms each\ndoodh - 500 ml.\ncheese\nsoy sauce - 500 ml.\ntumeric\nsompu - 50 gm",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a2507d-9100-759d-8e62-75b6f5952319",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P10.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 720,
+      "image_height": 1280,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "2 bracli\nchana 5 pack.\nsalted benne - 200 gms.\ndhania marala - 2 packets\npaneer, tofu - 200 gms each\ndoodh - 500 ml.\ncheese\nsoy sauce - 500 ml.\ntumeric\nsompu - 50 gm",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 0,
+         "y1": 0,
+         "x2": 720,
+         "y2": 1275
+        },
+        "bbox_norm": [
+         0,
+         0,
+         1,
+         0.99609375
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 3.34,
+ "retries": 0,
+ "cost_inr": 0.5
+}

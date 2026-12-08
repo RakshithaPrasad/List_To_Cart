@@ -1,0 +1,358 @@
+{
+ "variant": "B-typed",
+ "list_id": "P13",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Thoda dhaniya",
+  "Bada - coconut.",
+  "Instant noodles - 500 gms.",
+  "Oil - coconut - 1 litre.",
+  "Jenu tuppa - 250 gms.",
+  "बेसन Atta - 500 gms.",
+  "1 pack paper avalakki"
+ ],
+ "lines": [
+  {
+   "original": "Thoda dhaniya",
+   "product": "coriander",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Bada - coconut.",
+   "product": "coconut",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Instant noodles - 500 gms.",
+   "product": "noodles",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": "instant"
+  },
+  {
+   "original": "Oil - coconut - 1 litre.",
+   "product": "coconut oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Jenu tuppa - 250 gms.",
+   "product": "honey",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "बेसन Atta - 500 gms.",
+   "product": "gram flour",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "1 pack paper avalakki",
+   "product": "flattened rice",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Thoda dhaniya",
+   "parsed": "coriander",
+   "quantity": null,
+   "unit": null,
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": "coriander powder",
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x); no quantity on the list"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be coriander powder",
+   "line_no": 1
+  },
+  {
+   "original": "Bada - coconut.",
+   "parsed": "coconut",
+   "quantity": null,
+   "unit": null,
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P381",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P382",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "250 ml",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P383",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 449,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Instant noodles - 500 gms.",
+   "parsed": "noodles",
+   "quantity": 500,
+   "unit": "g",
+   "match": "noodles",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P432",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "280 g",
+     "count": 2,
+     "price_inr": 136,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P433",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "70 g",
+     "count": 8,
+     "price_inr": 136,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P434",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "560 g",
+     "count": 1,
+     "price_inr": 136,
+     "reason": "closest size"
+    }
+   ],
+   "note": "500 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "500 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 3
+  },
+  {
+   "original": "Oil - coconut - 1 litre.",
+   "parsed": "coconut oil",
+   "quantity": 1,
+   "unit": "l",
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P383",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 449,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P387",
+     "name": "Coconut Oil",
+     "brand": "Pavizham",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 279,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P391",
+     "name": "Cold Pressed Oil - Coconut",
+     "brand": "Chekko",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 324,
+     "reason": "1 x 1 l = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Jenu tuppa - 250 gms.",
+   "parsed": "honey",
+   "quantity": 250,
+   "unit": "g",
+   "match": "honey",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P415",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P418",
+     "name": "100% Pure Honey - Worlds No.1 Honey Brand With No Sugar Adulteration",
+     "brand": "Dabur",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 148,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "बेसन Atta - 500 gms.",
+   "parsed": "gram flour",
+   "quantity": 500,
+   "unit": "g",
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P206",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P211",
+     "name": "Gram Flour - Besan/Kadale Hittu",
+     "brand": "Elite",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P216",
+     "name": "Besan/Kadale Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "1 pack paper avalakki",
+   "parsed": "flattened rice",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P234",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P235",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 24,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P236",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 4.94,
+   "tokens_in": 566,
+   "tokens_out": 913,
+   "cost_inr": 0.677,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 1.49,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 6.43,
+ "cost_inr": 0.677
+}

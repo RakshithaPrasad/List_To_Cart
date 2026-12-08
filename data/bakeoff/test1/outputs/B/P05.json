@@ -1,0 +1,815 @@
+{
+ "variant": "B",
+ "list_id": "P05",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": [
+  "Rice brand oil - 1 l.",
+  "Turmeric - 100g",
+  "Jaggery - 1 kg.",
+  "Onion - 1 kg.",
+  "Garlic - 1/4 kg.",
+  "Atta - 1 kg.",
+  "Sabudana - 1/2 kg",
+  "Peas - 1/4 kg.",
+  "Roasted channa - 1/2 kg.",
+  "Badam - 1/4 kg.",
+  "Flax seeds - 100 gr.",
+  "Ragi - 1 kg.",
+  "Ginger powder - 50 gr",
+  "Jeera - 1/4 kg.",
+  "Green gram - 1/2 kg.",
+  "Peppar - 100gr",
+  "Lotus seeds - 100 gr."
+ ],
+ "lines": [
+  {
+   "original": "Rice brand oil - 1 l.",
+   "product": "rice bran oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Turmeric - 100g",
+   "product": "turmeric",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Jaggery - 1 kg.",
+   "product": "jaggery",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Onion - 1 kg.",
+   "product": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Garlic - 1/4 kg.",
+   "product": "garlic",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Atta - 1 kg.",
+   "product": "wheat flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Sabudana - 1/2 kg",
+   "product": "sago",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Peas - 1/4 kg.",
+   "product": "peas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Roasted channa - 1/2 kg.",
+   "product": "chickpeas",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "roasted"
+  },
+  {
+   "original": "Badam - 1/4 kg.",
+   "product": "almonds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Flax seeds - 100 gr.",
+   "product": "flax seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Ragi - 1 kg.",
+   "product": "finger millet",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Ginger powder - 50 gr",
+   "product": "ginger powder",
+   "quantity": 50,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Jeera - 1/4 kg.",
+   "product": "cumin",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Green gram - 1/2 kg.",
+   "product": "green gram",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Peppar - 100gr",
+   "product": "pepper",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Lotus seeds - 100 gr.",
+   "product": "lotus seeds",
+   "quantity": 100,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Rice brand oil - 1 l.",
+   "parsed": "rice bran oil",
+   "quantity": 1,
+   "unit": "l",
+   "match": "sunflower oil",
+   "confidence": 0.5,
+   "runner_up": "rice (sona masoori)",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "Turmeric - 100g",
+   "parsed": "turmeric",
+   "quantity": 100,
+   "unit": "g",
+   "match": "turmeric powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P598",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Mdh",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P602",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Everest",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P606",
+     "name": "Turmeric Powder/Arisina Pudi",
+     "brand": "Eastern",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Jaggery - 1 kg.",
+   "parsed": "jaggery",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "jaggery",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P321",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P326",
+     "name": "Organic Jaggery/Bella Powder",
+     "brand": "Praakritik",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P331",
+     "name": "Jaggery Bucket",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 88,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Onion - 1 kg.",
+   "parsed": "onion",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "you ordered this before (1x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P868",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 34,
+     "reason": "your usual brand; 2 x 500 g = 1 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "Garlic - 1/4 kg.",
+   "parsed": "garlic",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "garlic",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P910",
+     "name": "Garlic",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P913",
+     "name": "Garlic - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "Atta - 1 kg.",
+   "parsed": "wheat flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand; 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P152",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P156",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Sabudana - 1/2 kg",
+   "parsed": "sago",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sabudana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P584",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P583",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 2,
+     "price_inr": 70,
+     "reason": "2 x 250 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "Peas - 1/4 kg.",
+   "parsed": "peas",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "green peas",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1000",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1003",
+     "name": "Frozen Vegetables - Green Peas",
+     "brand": "Farmland",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1006",
+     "name": "Frozen Green Peas With Slider Zip Standy Pouch",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 30,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Roasted channa - 1/2 kg.",
+   "parsed": "chickpeas",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "chana dal",
+   "confidence": 0.78,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P281",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P286",
+     "name": "Chana Dal",
+     "brand": "Super Saver",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P291",
+     "name": "Channa Dal/Kadale Bele",
+     "brand": "bb Popular",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "roasted",
+   "why": "chickpeas isn't sold here; closest we have: chana dal",
+   "line_no": 9
+  },
+  {
+   "original": "Badam - 1/4 kg.",
+   "parsed": "almonds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "almonds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1265",
+     "name": "Organic - Almond",
+     "brand": "Turn Organic",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 333,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1269",
+     "name": "Fields Of Gold Organic Almonds",
+     "brand": "PRISTINE",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 295,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "Flax seeds - 100 gr.",
+   "parsed": "flax seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "flaxseeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1379",
+     "name": "Flax Seeds",
+     "brand": "Mantra",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1382",
+     "name": "Raw Flax Seeds",
+     "brand": "Abbies",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 32,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1385",
+     "name": "Roasted Flax Seeds",
+     "brand": "True Elements",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 29,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "Ragi - 1 kg.",
+   "parsed": "finger millet",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "Ginger powder - 50 gr",
+   "parsed": "ginger powder",
+   "quantity": 50,
+   "unit": "g",
+   "match": "ginger",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P903",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P906",
+     "name": "Ginger - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "closest size"
+    }
+   ],
+   "note": "50 g isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "50 g isn't sold here; recommending the closest pack sizes",
+   "line_no": 13
+  },
+  {
+   "original": "Jeera - 1/4 kg.",
+   "parsed": "cumin",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "cumin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P635",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 180,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P639",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 135,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P643",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 145,
+     "reason": "5 x 50 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "Green gram - 1/2 kg.",
+   "parsed": "green gram",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "green peas",
+   "confidence": 0.9,
+   "runner_up": "moong dal",
+   "picks": [
+    {
+     "item_id": "P999",
+     "name": "Green Peas - Fresh",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1002",
+     "name": "Frozen Vegetables - Green Peas",
+     "brand": "Farmland",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1005",
+     "name": "Frozen Green Peas With Slider Zip Standy Pouch",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be moong dal",
+   "line_no": 15
+  },
+  {
+   "original": "Peppar - 100gr",
+   "parsed": "pepper",
+   "quantity": 100,
+   "unit": "g",
+   "match": "pepper powder",
+   "confidence": 0.68,
+   "runner_up": "black pepper",
+   "picks": [
+    {
+     "item_id": "P798",
+     "name": "Black Pepper Powder",
+     "brand": "Catch",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 100,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P802",
+     "name": "Black Pepper Powder",
+     "brand": "Orika",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 113,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P799",
+     "name": "Black Pepper Powder",
+     "brand": "Catch",
+     "pack_size": "50 g",
+     "count": 2,
+     "price_inr": 100,
+     "reason": "2 x 50 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be black pepper",
+   "line_no": 16
+  },
+  {
+   "original": "Lotus seeds - 100 gr.",
+   "parsed": "lotus seeds",
+   "quantity": 100,
+   "unit": "g",
+   "match": "makhana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1333",
+     "name": "Foxnuts/Makhana",
+     "brand": "Soulfit",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 100 g = 100 g"
+    },
+    {
+     "item_id": "P1336",
+     "name": "Phool Makhana",
+     "brand": "bb Popular",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 116,
+     "reason": "1 x 100 g = 100 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 17
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 8.62,
+   "tokens_in": 1583,
+   "tokens_out": 2286,
+   "cost_inr": 1.718,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 9.93,
+   "new_embeddings": 8,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 18.55,
+ "cost_inr": 1.718
+}

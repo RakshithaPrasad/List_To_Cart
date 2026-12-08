@@ -1,0 +1,1453 @@
+{
+ "variant": "C",
+ "list_id": "P07",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": "Deepa oil- 3 l.\nfortune - 3 l.\nCoconut oil - 1/2l.\nಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\nಗೋದಿ ಹಲ್ಲು - 3 kg\nDATE : 20/11/26.\nSugal -3kg.\nGanesha shavige - 1/2 kg\nBambino - 1/2 kg\nಉಬ್ಬು ರವೆ - 1kg\nRagi கிஞ்சு - 1kg\nPaper ಅವಲ್ಯ - 1/2 kg.\nದಪ್ಪ ಅಕ್ಕಿ - 2kg.\nದಪ್ಪ ಅವಲಗಿ-1kg\nLivesta pounds - 1/2kg.\nಉದ್ದ ಅಕ್ಕಿ - 10 kg.\nಬೇರಿಗೆ ಅಗ್ಗ-2kg.\nತೂಗಲೀ ಬೆಲೆ- 1/2kg.\nಉದ್ದಿನ ಬೆಲೆ - 1kg.\nಕಲ್ಲು ಉಪ್ಪು - 1\nBarhavita - 500g.\nGayathri powder - 1/2 kg\nRed label - 1/4 kg.\nಸಾಸಿವೆ - 200 g\nಜೀರಿಗೆ - 200g\nSabadana - 1 kg.\nMaggie - pack of 8\nDark fantasy - 2 pack.\nCashew - 1/4 kg\nSurf Top lead- 2 l.\nComfort - 1 l.\nVim bar - 2 big\nLux - 5.\nಹೆಸರು ಬೀಳಿ - 1/4 kg.\nBansi lac - 1/4 kg\nGarlic ginger-parte - 200g",
+ "lines": [
+  {
+   "original": null,
+   "product": "oil",
+   "quantity": 3,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "oil",
+   "quantity": 3,
+   "unit": "l",
+   "unsure": false,
+   "kind": "fortune"
+  },
+  {
+   "original": null,
+   "product": "coconut oil",
+   "quantity": 0.5,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "sugar",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "sugal"
+  },
+  {
+   "original": null,
+   "product": "vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "ganesha"
+  },
+  {
+   "original": null,
+   "product": "vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": true,
+   "kind": "bambino"
+  },
+  {
+   "original": null,
+   "product": "rava",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "ragi",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "kinnu"
+  },
+  {
+   "original": null,
+   "product": "aval",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "rice",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "aval",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "pounds",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "livesta"
+  },
+  {
+   "original": null,
+   "product": "urad dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "rock salt",
+   "quantity": 1,
+   "unit": "null",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "salt",
+   "quantity": 0.5,
+   "unit": "g",
+   "unsure": false,
+   "kind": "barhavita"
+  },
+  {
+   "original": null,
+   "product": "spice mix",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "gayathri"
+  },
+  {
+   "original": null,
+   "product": "tea",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "red label"
+  },
+  {
+   "original": null,
+   "product": "mustard seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "cumin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "sugar",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "sabadana"
+  },
+  {
+   "original": null,
+   "product": "chocolate",
+   "quantity": 2,
+   "unit": "pack",
+   "unsure": false,
+   "kind": "dark fantasy"
+  },
+  {
+   "original": null,
+   "product": "cashew",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "detergent",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false,
+   "kind": "surf top"
+  },
+  {
+   "original": null,
+   "product": "detergent",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": "comfort"
+  },
+  {
+   "original": null,
+   "product": "dish soap",
+   "quantity": 2,
+   "unit": "null",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "soap",
+   "quantity": 5,
+   "unit": "null",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "fenugreek seeds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "hesaru bele"
+  },
+  {
+   "original": null,
+   "product": "lac",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false,
+   "kind": "bansi"
+  },
+  {
+   "original": null,
+   "product": "ginger-garlic paste",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": "parte"
+  }
+ ],
+ "rows": [
+  {
+   "original": "oil",
+   "parsed": "oil",
+   "quantity": 3,
+   "unit": "l",
+   "match": "olive oil",
+   "confidence": 0.98,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P369",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 3294,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P373",
+     "name": "Extra Light Olive Oil",
+     "brand": "Orino",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 2511,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P377",
+     "name": "Extra Virgin Olive Oil",
+     "brand": "Pietro Coricelli",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 2727,
+     "reason": "3 x 1 l = 3 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "oil",
+   "parsed": "oil",
+   "quantity": 3,
+   "unit": "l",
+   "match": "olive oil",
+   "confidence": 0.98,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P369",
+     "name": "100% Pure Olive Oil",
+     "brand": "Olitalia",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 3294,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P373",
+     "name": "Extra Light Olive Oil",
+     "brand": "Orino",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 2511,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P377",
+     "name": "Extra Virgin Olive Oil",
+     "brand": "Pietro Coricelli",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 2727,
+     "reason": "3 x 1 l = 3 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "coconut oil",
+   "parsed": "coconut oil",
+   "quantity": 0.5,
+   "unit": "l",
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P381",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "1 x 500 ml = 0.5 l"
+    },
+    {
+     "item_id": "P385",
+     "name": "Coconut Oil",
+     "brand": "Pavizham",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "1 x 500 ml = 0.5 l"
+    },
+    {
+     "item_id": "P389",
+     "name": "Cold Pressed Oil - Coconut",
+     "brand": "Chekko",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 162,
+     "reason": "1 x 500 ml = 0.5 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "flour",
+   "parsed": "flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P209",
+     "name": "Gram Flour - Besan/Kadale Hittu",
+     "brand": "Elite",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 124,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P214",
+     "name": "Besan/Kadale Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 123,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "sugar",
+   "parsed": "sugar",
+   "quantity": 3,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P309",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 132,
+     "reason": "you ordered this before (5x); 3 x 1 kg = 3 kg"
+    },
+    {
+     "item_id": "P313",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 126,
+     "reason": "3 x 1 kg = 3 kg"
+    },
+    {
+     "item_id": "P317",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 132,
+     "reason": "3 x 1 kg = 3 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "sugal",
+   "why": "sugar isn't sold here; closest we have: sugar",
+   "line_no": 5
+  },
+  {
+   "original": "vermicelli",
+   "parsed": "vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 0.7,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "unsure reading",
+   "line_no": 6
+  },
+  {
+   "original": "vermicelli",
+   "parsed": "vermicelli",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "not_available",
+   "kind": "ganesha",
+   "why": "vermicelli isn't sold here; closest we have: vermicelli",
+   "line_no": 7
+  },
+  {
+   "original": "rava",
+   "parsed": "rava",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P219",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P224",
+     "name": "Roasted Rava",
+     "brand": "Double Horse",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 52,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P229",
+     "name": "Roasted Sooji/Rava",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 63,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "ragi",
+   "parsed": "ragi",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "kinnu",
+   "why": "ragi isn't sold here; closest we have: ragi flour",
+   "line_no": 9
+  },
+  {
+   "original": "aval",
+   "parsed": "aval",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P236",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P241",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 32,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P246",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "rice",
+   "parsed": "rice",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P125",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 114,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P129",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 148,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P133",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 132,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "aval",
+   "parsed": "aval",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P234",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P239",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P244",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 73,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "pounds",
+   "parsed": "pounds",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "prawns",
+   "confidence": 0.47,
+   "runner_up": "garlic",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "urad dal",
+   "parsed": "urad dal",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "urad dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P294",
+     "name": "Urad Gota",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 180,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P299",
+     "name": "Urad Dal/Uddina Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P304",
+     "name": "Urad Dal/Uddina Bele - Split",
+     "brand": "bb Popular",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 154,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "rock salt",
+   "parsed": "rock salt",
+   "quantity": 1,
+   "unit": "null",
+   "match": "salt",
+   "confidence": 0.99,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P336",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P338",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 15
+  },
+  {
+   "original": "salt",
+   "parsed": "salt",
+   "quantity": 0.5,
+   "unit": "g",
+   "match": "salt",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P340",
+     "name": "Table Salt/Uppu",
+     "brand": "Keya",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 12,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P343",
+     "name": "Sprinklers - Iodised Table Salt/Uppu",
+     "brand": "Catch",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 g isn't sold here; recommending the closest pack sizes",
+   "status": "not_available",
+   "kind": "barhavita",
+   "why": "salt isn't sold here; closest we have: salt",
+   "line_no": 16
+  },
+  {
+   "original": "spice mix",
+   "parsed": "spice mix",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "mixed veg pickle",
+   "confidence": 0.5,
+   "runner_up": "sambar powder",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "tea",
+   "parsed": "tea",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tea",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P394",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P397",
+     "name": "Tea - Gold Dust",
+     "brand": "Tata Tea Chakra",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P400",
+     "name": "Tea",
+     "brand": "Red Label",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 120,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 18
+  },
+  {
+   "original": "mustard seeds",
+   "parsed": "mustard seeds",
+   "quantity": 200,
+   "unit": "g",
+   "match": "mustard seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P648",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Royal",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P652",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Popular",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 50,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P656",
+     "name": "Mustard/Sasive - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 19
+  },
+  {
+   "original": "cumin seeds",
+   "parsed": "cumin seeds",
+   "quantity": 200,
+   "unit": "g",
+   "match": "cumin seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P636",
+     "name": "Cumin - Whole",
+     "brand": "Orika",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 143,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P640",
+     "name": "Jeera/Jeerige - Whole",
+     "brand": "Catch",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P644",
+     "name": "Cumin/Jeera/Jeerige - Whole",
+     "brand": "bb Popular",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 118,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 20
+  },
+  {
+   "original": "sugar",
+   "parsed": "sugar",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P309",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "you ordered this before (5x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P313",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P317",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "sabadana",
+   "why": "sugar isn't sold here; closest we have: sugar",
+   "line_no": 21
+  },
+  {
+   "original": "chocolate",
+   "parsed": "chocolate",
+   "quantity": 2,
+   "unit": "pack",
+   "match": "biscuits",
+   "confidence": 0.9,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1135",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 120,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1136",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "75 g",
+     "count": 2,
+     "price_inr": 44,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1137",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 298,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 22
+  },
+  {
+   "original": "cashew",
+   "parsed": "cashew",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "cashews",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1253",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 343,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1257",
+     "name": "Cashews",
+     "brand": "Super Saver",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 202,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1261",
+     "name": "Organic - Cashew/Godambi Whole Extra Bold",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 378,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 23
+  },
+  {
+   "original": "detergent",
+   "parsed": "detergent",
+   "quantity": 2,
+   "unit": "l",
+   "match": "detergent powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1184",
+     "name": "Easy Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 247,
+     "reason": "your usual brand; 1 x 2 kg = 2 l"
+    },
+    {
+     "item_id": "P1176",
+     "name": "Anti-Germ Matic Detergent Washing Powder",
+     "brand": "Ariel",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "1 x 2 kg = 2 l"
+    },
+    {
+     "item_id": "P1180",
+     "name": "Ultra Anti-Germ Detergent Washing Powder",
+     "brand": "Tide",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 265,
+     "reason": "1 x 2 kg = 2 l"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "surf top",
+   "why": "detergent isn't sold here; closest we have: detergent powder",
+   "line_no": 24
+  },
+  {
+   "original": "detergent",
+   "parsed": "detergent",
+   "quantity": 1,
+   "unit": "l",
+   "match": "detergent powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1182",
+     "name": "Easy Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 128,
+     "reason": "you ordered this before (1x); 1 x 1 kg = 1 l"
+    },
+    {
+     "item_id": "P1174",
+     "name": "Anti-Germ Matic Detergent Washing Powder",
+     "brand": "Ariel",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 120,
+     "reason": "1 x 1 kg = 1 l"
+    },
+    {
+     "item_id": "P1178",
+     "name": "Ultra Anti-Germ Detergent Washing Powder",
+     "brand": "Tide",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 138,
+     "reason": "1 x 1 kg = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 25
+  },
+  {
+   "original": "dish soap",
+   "parsed": "dish soap",
+   "quantity": 2,
+   "unit": "null",
+   "match": "dishwash liquid",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1162",
+     "name": "Dishwash Liquid - Lime",
+     "brand": "Pril",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1163",
+     "name": "Dishwash Liquid - Lime",
+     "brand": "Pril",
+     "pack_size": "250 ml",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1164",
+     "name": "Dishwash Liquid - Lime",
+     "brand": "Pril",
+     "pack_size": "750 ml",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 26
+  },
+  {
+   "original": "soap",
+   "parsed": "soap",
+   "quantity": 5,
+   "unit": "null",
+   "match": "bath soap",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1144",
+     "name": "Soap",
+     "brand": "Mysore Sandal",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 39,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1145",
+     "name": "Soap",
+     "brand": "Mysore Sandal",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 157,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1146",
+     "name": "PureGlo Glycerine Soap",
+     "brand": "Santoor",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 50,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 27
+  },
+  {
+   "original": "fenugreek seeds",
+   "parsed": "fenugreek seeds",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "methi seeds",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P707",
+     "name": "Methi/Menthya Dana - Whole",
+     "brand": "Catch",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 30,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P711",
+     "name": "Fenugreek",
+     "brand": "Organic Tattva",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 30,
+     "reason": "5 x 50 g = 0.25 kg"
+    },
+    {
+     "item_id": "P715",
+     "name": "Organic Fenugreek",
+     "brand": "Pro Nature",
+     "pack_size": "50 g",
+     "count": 5,
+     "price_inr": 55,
+     "reason": "5 x 50 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "hesaru bele",
+   "why": "fenugreek seeds isn't sold here; closest we have: methi seeds",
+   "line_no": 28
+  },
+  {
+   "original": "lac",
+   "parsed": "lac",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "lauki",
+   "confidence": 0.47,
+   "runner_up": "cardamom",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 29
+  },
+  {
+   "original": "ginger-garlic paste",
+   "parsed": "ginger-garlic paste",
+   "quantity": 200,
+   "unit": "g",
+   "match": "ginger",
+   "confidence": 0.98,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P903",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 36,
+     "reason": "2 x 100 g = 200 g"
+    },
+    {
+     "item_id": "P906",
+     "name": "Ginger - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 44,
+     "reason": "2 x 100 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "parte",
+   "why": "ginger-garlic paste isn't sold here; closest we have: ginger",
+   "line_no": 30
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "sarvam document ai",
+   "route": "doc-ai job",
+   "seconds": 3.63,
+   "audio_seconds": "",
+   "pages": 1,
+   "cost_inr": 0.5,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 28.13,
+   "tokens_in": 2583,
+   "tokens_out": 11886,
+   "cost_inr": 0.7519,
+   "retries": 2,
+   "usable": true,
+   "expected_items": 36
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 5.55,
+   "new_embeddings": 8,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [{\"item\": \"Deepa oil- 3 l.\", \"product_en\": \"oil\", \"kind\": null, \"quantity\": 3, \"unit\": \"l\", \"unsure\": false}, {\"item\": \"fortune - 3 l.\", \"product_en\": \"oil\", \"kind\": \"fortune\", \"quantity\": 3, \"unit\": \"l\", \"unsure\": false}, {\"item\": \"Coconut oil - 1/2l.\", \"product_en\": \"coconut oil\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"l\", \"unsure\": false}, {\"item\": \"ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\", \"product_en\": \"flour\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"ಗೋದಿ ಹಲ್ಲು - 3 kg\", \"product_en_en\": \"wheat\", \"kind\": null, \"quantity\": 3, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Sugal -3kg.\", \"product_en\": \"sugar\", \"kind\": \"sugal\", \"quantity\": 3, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Ganesha shavige - 1/2 kg\", \"product_en\": \"vermicelli\", \"kind\": \"ganesha\", \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Bambino - 1/2 kg\", \"product_en\": \"vermicelli\", \"kind\": \"bambino\", \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": \"bambino\"}, {\"item\": \"ಉಬ್ಬು ರವೆ - 1kg\", \"product_en\": \"rava\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Ragi ಕಿஞ்சு - 1kg\", \"product_en\": \"ragi\", \"kind\": \"kinnu\", \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Paper ಅವಲ್ಯ - 1/2 kg.\", \"product_en\": \"aval\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"ದಪ್ಪ ಅಕ್ಕಿ - 2kg.\", \"product_en\": \"rice\", \"kind\": null, \"quantity\": 2, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"ದಪ್ಪ ಅವಲಗಿ-1kg\", \"product_en\": \"aval\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Livesta pounds - 1/2kg.\", \"product_en\": \"pounds\", \"kind\": \"livesta\", \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"ಉದ್ದಿನ ಬೆಲೆ - 1kg.\", \"product_en\": \"urad dal\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"ಕಲ್ಲು ಉಪ್ಪು - 1\", \"product_en\": \"rock salt\", \"kind\": null, \"quantity\": 1, \"unit\": \"null\", \"unsure\": false}, {\"item\": \"Barhavita - 500g.\", \"product_en\": \"salt\", \"kind\": \"barhavita\", \"quantity\": 0.5, \"unit\": \"g\", \"unsure\": false}, {\"item\": \"Gayathri powder - 1/2 kg\", \"product_en\": \"spice mix\", \"kind\": \"gayathri\", \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Red label - 1/4 kg.\", \"product_en\": \"tea\", \"kind\": \"red label\", \"quantity\": 0.25, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"ಸಾಸಿವೆ - 200 g\", \"product_en\": \"mustard seeds\", \"kind\": null, \"quantity\": 200, \"unit\": \"g\", \"unsure\": false}, {\"item\": \"ಜೀರಿಗೆ - 200g\", \"product_en\": \"cumin seeds\", \"kind\": null, \"quantity\": 200, \"unit\": \"g\", \"unsure\": false}, {\"item\": \"Sabadana - 1 kg.\", \"product_en\": \"sugar\", \"kind\": \"sabadana\", \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Maggie - pack of 8\", \"product_n\": \"instant noodles\", \"kind\": null, \"quantity\": 1, \"unit\": \"pack\", \"unsure\": false}, {\"item\": \"Dark fantasy - 2 pack.\", \"product_en\": \"chocolate\", \"kind\": \"dark fantasy\", \"quantity\": 2, \"unit\": \"pack\", \"unsure\": false}, {\"item\": \"Cashew - 1/4 kg\", \"product_en\": \"cashew\", \"kind\": null, \"quantity\": 0.25, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Surf Top lead- 2 l.\", \"product_en\": \"detergent\", \"kind\": \"surf top\", \"quantity\": 2, \"unit\": \"l\", \"unsure\": false}, {\"item\": \"Comfort - 1 l.\", \"product_en\": \"detergent\", \"kind\": \"comfort\", \"quantity\": 1, \"unit\": \"l\", \"unsure\": false}, {\"item\": \"Vim bar - 2 big\", \"product_en\": \"dish soap\", \"kind\": null, \"quantity\": 2, \"unit\": \"null\", \"unsure\": false}, {\"item\": \"Lux - 5.\", \"product_en\": \"soap\", \"kind\": null, \"quantity\": 5, \"unit\": \"null\", \"unsure\": false}, {\"item\": \"ಹೆಸರು ಬೀಳಿ - 1/4 kg.\", \"product_en\": \"fenugreek seeds\", \"kind\": \"hesaru bele\", \"quantity\": 0.25, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Bansi lac - 1/4 kg\", \"product_en\": \"lac\", \"kind\": \"bansi\", \"quantity\": 0.25, \"unit\": \"kg\", \"unsure\": false}, {\"item\": \"Garlic ginger-parte - 200g\", \"product_en\": \"ginger-garlic paste\", \"kind\": \"parte\", \"quantity\": 200, \"unit\": \"g\", \"unsure\": false}]}"
+  },
+  {
+   "finish_reason": "length",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Deepa oil- 3 l.\",\n    \"product_en\": \"oil\",\n    \"kind\": null,\n    \"quantity\": 3,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Fortune oil - 3 l\",\n    \"product_en\": \"oil\",\n    \"kind\": \"Fortune\",\n    \"quantity\": 3,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n    {\n    \"written\": \"Coconut oil - 1/2l.\",\n    \"product_en\": \"oil\",\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\",\n    \"product_en\": \"flour\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"ಗೋದಿ ಹಲ್ಲು - 3 kg\",\n    \"product_en\": \"flour\",\n    \"kind\": null,\n    \"quantity\": 3,\n    \"unit\": \"kg\",\n    \"unsure\": null\n  },\n  {\n    \"parsed_item\": \"Sugal -3kg\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": 3,\n    \"unit\": \"kg\",\n    \"unsure\": true\n  },\n  {\n    \"parsed_item\": \"Ganesha shavige - 1/2 kg\",\n    \"product_en\": \"vermicelli\",\n    \"kind\": \"Ganesha\",\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Bambino - 1/2 kg\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": true\n  },\n  {\n    \"parsed_item\": \"ಉಬ್ಬು ರವೆ - 1kg\",\n    \"product_en\": \"rava\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Ragi ಕಿಂಚು - 1kg\",\n    \"product_en\": \"ragi\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Deepa oil- 3 l.\",\n    \"product_en\": \"oil\",\n    \"kind\": null,\n    \"quantity\": 3,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Fortune oil- 3 l.\",\n    \"product_en\": \"oil\",\n    \"kind\": null,\n    \"quantity\": 3,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Coconut oil - 1/2l.\",\n    \"product_en\": \"coconut oil\",\n    \"kind\": \"plain\",\n    \"quantity\": 0.5,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"ಅಕ್ಕಿ ಹಿಟ್ಟು - 1kg\",\n    \"product_en\": \"rice flour\",\n    \"kind\": null,\n    \"product_en_alt\": \"flour\",\n    \"kind_alt\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"ಗೋದಿ ಹಲ್ಲು - 3 kg\",\n    \"product_en\": \"wheat flour\",\n    \"kind\": null,\n    \"quantity\": 3,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"DATE : 20/11/26.\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": true\n  },\n  {\n    \"parsed_item\": \"Sugal -3kg.\",\n    \"product_en\": \"jaggery\",\n    \"kind\": null,\n    \"quantity\": 3,\n  \"unit\": \"kg\",\n  \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Ganesha shavige - 1/2 kg\",\n    \"product_en\": \"semolina noodles\",\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n  \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Bambino - 1/2 kg\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": true\n  },\n  {\n    \"parsed_item\": \"ಉಬ್ಬು ರವೆ - 1kg\",\n    \"product_en\": \"semolina\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Ragi ಕಿಂಜು - 1kg\",\n    \"product_en\": \"finger millet\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"Paper ಅವಲ್ಯ - 1/2 kg.\",\n    \"product_en\": \"flattened rice\",\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"ದಪ್ಪ ಅಕ್ಕಿ - 2kg.\",\n    \"product_en\": \"thick rice\",\n    \"kind\": null,\n    \"quantity\": 2,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_item\": \"ದಪ್ಪ ಅವಲಗಿ-1kg\",\n    \"product_en\": \"poha\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Livesta pounds - 1/2kg.\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": true\n  },\n  {\n    \"parsed_text\": \"ಉದ್ದಿನ ಬೆಲೆ - 1kg.\",\n    \"product_en\": \"urad dal\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"ಕಲ್ಲು ಉಪ್ಪು - 1\",\n    \"product_en\": \"rock salt\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Barhavita - 500g.\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": 500,\n    \"unit\": \"g\",\n    \"unsure\": true\n  },\n  {\n    \"parsed_text\": \"Gayathri powder - 1/2 kg\",\n    \"product_en\": \"spice mix\",\n    \"kind\": \"garam masala\",\n    \"quantity\": 0.5,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Red label - 1/4 kg\",\n    \"product_en\": \"jaggery\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"ಸಾಸಿವೆ - 200 g\",\n    \"product_en\": \"mustard seeds\",\n    \"kind\": null,\n    \"quantity\": 200,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"ಜೀರಿಗೆ - 200g\",\n    \"product_en\": \"cumin seeds\",\n    \"kind\": null,\n    \"quantity\": 200,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Sabadana - 1 kg.\",\n    \"product_en\": \"semolina\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Maggie - pack of 8\",\n    \"product_en\": \"instant noodles\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"pack\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Dark fantasy - 2 pack.\",\n    \"product_en\": \"biscuits\",\n    \"kind\": null,\n    \"quantity\": 2,\n    \"unit\": \"pack\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Cashew - 1/4 kg\",\n    \"product_en\": \"cashew nuts\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Surf Top lead- 2 l.\",\n    \"product_en\": \"detergent\",\n    \"kind\": null,\n    \"product_en_alt\": \"liquid detergent\",\n    \"kind_alt\": \"liquid\",\n    \"quantity\": 2,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Comfort - 1 l.\",\n    \"product_en\": \"fabric conditioner\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Vim bar - 2 big\",\n    \"product_en\": \"dish soap\",\n    \"kind\": null,\n    \"quantity\": 2,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Lux - 5.\",\n    \"product_en\": \"soap\",\n    \"kind\": null,\n    \"quantity\": 5,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"ಹೆಸರು ಬೀಳಿ - 1/4 kg\",\n    \"product_en\": \"chana dal\",\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"parsed_text\": \"Bansi lac - 1/4 kg\",\n    \"product_en\": null,\n    \"kind\": null,\n    \"quantity\": 0.25,\n    \"unit\": \"kg\",\n    \"unsure\": true\n  },\n  {\n    \"parsed_text\": \"Garlic ginger-parte - 200g\",\n    \"product_en\": \"ginger-garlic paste\",\n    \"kind\": null,\n    \"quantity\": 200,\n    \"unit\": \"g\",\n    \"unsure\": false\n  }\n]}"
+  }
+ ],
+ "seconds": 37.31,
+ "cost_inr": 1.252
+}

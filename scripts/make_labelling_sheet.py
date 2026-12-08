@@ -37,10 +37,16 @@ Return one entry per grocery item, in the order written or said. Split by meanin
 For each item:
 - written: the item exactly as written or said, in the original script and spelling (include its quantity words)
 - product_en: the common English grocery name (e.g. akki = rice, hittu or atta = flour, dahi = curd, tuppa = ghee)
+- kind: the word that makes it a specific variety a store's plain product may not cover (e.g. "brown" for brown bread,
+  "A2" for A2 milk, "cherry" for cherry tomatoes, "low-fat" for low-fat curd, "organic", "liquid" for liquid
+  detergent, "whole" for a whole grain or fruit rather than its flour or oil), or null for a plain item. Size, grade
+  and how it is cut or ground are not a kind (thick or thin, fine or coarse, rock salt, curry cut: null)
 - quantity: a number, or null if none was given (do not guess; "ondu" = 1, "eradu" = 2, "half" = 0.5)
 - unit: one of kg, g, l, ml, pack, dozen, box, piece, bunch, or null ("kattu", "gaddi", "katta" = bunch)
 - unsure: true if you cannot read or hear it clearly, or are guessing
 Ignore names, phone numbers and addresses. Return JSON only: {"items": [ ... ]}"""
+# Put before the list when it is typed text (the demo's paste box; the bake-off's B-typed variant)
+TEXT_NOTE = "This time the list is typed text pasted from a phone notes app, not a photo or voice note.\n\nThe list:\n"
 
 
 def gemini_key():

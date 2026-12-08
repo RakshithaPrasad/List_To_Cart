@@ -1,0 +1,375 @@
+{
+ "variant": "B",
+ "list_id": "P06",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": [
+  "ಅಕ್ಕಿ",
+  "ತೊಗರಿ ಬೇಳೆ",
+  "Moong dal",
+  "Paneer",
+  "ತುಪ್ಪ",
+  "2 x Ice Cream",
+  "Broccoli"
+ ],
+ "lines": [
+  {
+   "original": "ಅಕ್ಕಿ",
+   "product": "rice",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ತೊಗರಿ ಬೇಳೆ",
+   "product": "toor dal",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Moong dal",
+   "product": "moong dal",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Paneer",
+   "product": "paneer",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ತುಪ್ಪ",
+   "product": "ghee",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "2 x Ice Cream",
+   "product": "ice cream",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Broccoli",
+   "product": "broccoli",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಅಕ್ಕಿ",
+   "parsed": "rice",
+   "quantity": null,
+   "unit": null,
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P124",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Safe Harvest)"
+    },
+    {
+     "item_id": "P125",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 114,
+     "reason": "your usual brand (Safe Harvest)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "ತೊಗರಿ ಬೇಳೆ",
+   "parsed": "toor dal",
+   "quantity": null,
+   "unit": null,
+   "match": "toor dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P249",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 160,
+     "reason": "you ordered this before (3x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P250",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "your usual brand (Tata Sampann)"
+    },
+    {
+     "item_id": "P251",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 80,
+     "reason": "your usual brand (Tata Sampann)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "Moong dal",
+   "parsed": "moong dal",
+   "quantity": null,
+   "unit": null,
+   "match": "moong dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P264",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 162,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P265",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 41,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P266",
+     "name": "Moong Dal/Hesaru Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 81,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "Paneer",
+   "parsed": "paneer",
+   "quantity": null,
+   "unit": null,
+   "match": "paneer",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P016",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 92,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P017",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P018",
+     "name": "Paneer",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "ತುಪ್ಪ",
+   "parsed": "ghee",
+   "quantity": null,
+   "unit": null,
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P052",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 341,
+     "reason": "you ordered this before (4x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P053",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 136,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P054",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 682,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "2 x Ice Cream",
+   "parsed": "ice cream",
+   "quantity": 2,
+   "unit": null,
+   "match": "cream",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P068",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "200 ml",
+     "count": 2,
+     "price_inr": 130,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P069",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 646,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P070",
+     "name": "Cream",
+     "brand": "D'Lecta",
+     "pack_size": "200 ml",
+     "count": 2,
+     "price_inr": 142,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: ice",
+   "line_no": 6
+  },
+  {
+   "original": "Broccoli",
+   "parsed": "broccoli",
+   "quantity": null,
+   "unit": null,
+   "match": "broccoli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P956",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 125,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read+understand",
+   "model": "gemini-4-hydrogen",
+   "seconds": 4.84,
+   "tokens_in": 1563,
+   "tokens_out": 521,
+   "cost_inr": 0.55,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 1.44,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 6.28,
+ "cost_inr": 0.55
+}

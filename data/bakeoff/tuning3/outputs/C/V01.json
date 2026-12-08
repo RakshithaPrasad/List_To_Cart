@@ -1,0 +1,428 @@
+{
+ "variant": "C",
+ "list_id": "V01",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು, 2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು, 1 ಪ್ಯಾಕ್ ಕೊರಿಯಂಡರ್ ಲೀವ್ಸ್, 500 ಗ್ರಾಮ್ಸ್ ಪೋಹಾ, ದಹಿ, ಮಿಲ್ಕ್, ಹನಿ, ಪೀನಟ್ ಬಟರ್ 1 ಬಾಕ್ಸ್.",
+ "lines": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": true,
+   "kind": null
+  },
+  {
+   "original": "2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+   "product": "wheat flour",
+   "quantity": null,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "1 pack cohomology leaves",
+   "product": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "500 grams pohe",
+   "product": "flattened rice",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": true,
+   "kind": null
+  },
+  {
+   "original": "dahi",
+   "product": "curd",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "milk",
+   "product": "milk",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "honey",
+   "product": "honey",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "peanut butter 1 box",
+   "product": "peanut butter",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "rice flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 0.7,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P164",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P169",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 96,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "unsure reading",
+   "line_no": 1
+  },
+  {
+   "original": "2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+   "parsed": "wheat flour",
+   "quantity": null,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P147",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 276,
+     "reason": "you ordered this before (6x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P148",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "your usual brand (Aashirvaad)"
+    },
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand (Aashirvaad)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "1 pack cohomology leaves",
+   "parsed": "coriander leaves",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "coriander leaves",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 1,
+     "price_inr": 11,
+     "reason": "you ordered this before (4x)"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: cohomology",
+   "line_no": 3
+  },
+  {
+   "original": "500 grams pohe",
+   "parsed": "flattened rice",
+   "quantity": 500,
+   "unit": "g",
+   "match": "poha",
+   "confidence": 0.7,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P236",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 49,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P241",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 32,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P246",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "unsure reading",
+   "line_no": 4
+  },
+  {
+   "original": "dahi",
+   "parsed": "curd",
+   "quantity": null,
+   "unit": null,
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P004",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "you ordered this before (2x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P005",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 14,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand (Nandini)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "milk",
+   "parsed": "milk",
+   "quantity": null,
+   "unit": null,
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "your usual brand (Nandini)"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "honey",
+   "parsed": "honey",
+   "quantity": null,
+   "unit": null,
+   "match": "honey",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P414",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 342,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P415",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P416",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 684,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "peanut butter 1 box",
+   "parsed": "peanut butter",
+   "quantity": 1,
+   "unit": "box",
+   "match": "peanut butter",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P423",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 218,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P424",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "350 g",
+     "count": 1,
+     "price_inr": 152,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P425",
+     "name": "Peanut Butter - Natural (No Hydrogenated Oils)",
+     "brand": "Future Organics",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 435,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "rest",
+   "seconds": 0.97,
+   "audio_seconds": 18.7,
+   "pages": "",
+   "cost_inr": 0.153,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 1.06,
+   "tokens_in": 574,
+   "tokens_out": 470,
+   "cost_inr": 0.0368,
+   "retries": 0,
+   "usable": true,
+   "expected_items": 8
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.6,
+   "new_embeddings": 3,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\n  \"items\": [\n    {\n      \"written\": \"1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು\",\n      \"product_en\": \"rice flour\",\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"kg\",\n      \"unsure\": true\n    },\n    {\n      \"written\": \"2 ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು\",\n      \"product_en\": \"wheat flour\",\n      \"kind\": null,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"written\"\n\n  : \"1 pack cohomology leaves\",\n      \"product_en\": \"coriander leaves\",\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"pack\",\n      \"unsure\": false\n    },\n    {\n      \"written\": \"500 grams pohe\",\n      \"product_en\": \"flattened rice\",\n      \"kind\": null,\n      \"quantity\": 500,\n      \"unit\": \"g\",\n      \"unsure\": true\n    },\n    {\n      \"written\": \"dahi\",\n      \"product_en\": \"curd\",\n      \"kind\": null,\n      \"quantity\": null,\n      \"unit\": null,\n      \"unsure\": false\n    },\n    {\n      \"written\": \"milk\",\n      \"product_en\": \"milk\",\n      \"kind\": null,\n      \"quantity\": null,\n      \"unit\": null,\n      \"unsure\": false\n    },\n    {\n      \"written\": \"honey\",\n      \"product_en\": \"honey\",\n      \"kind\": null,\n      \"quantity\": null,\n      \"unit\": null,\n      \"unsure\": false\n    },\n    {\n      \"written\": \"peanut butter 1 box\",\n      \"product_en\": \"peanut butter\",\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"box\",\n      \"unsure\": false\n    }\n  ]\n}"
+  }
+ ],
+ "seconds": 6.63,
+ "cost_inr": 0.19
+}

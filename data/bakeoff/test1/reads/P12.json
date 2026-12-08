@@ -1,0 +1,95 @@
+{
+ "text": "olive oli - 1 litre\npenne pasta - 1 pack.\ngarlic & butter\npeeled corn\nragi hittu - 1kg\n200 gms - ginger\nnutmeg - 50 gms.\nchilli sauce , vinegar\nmasala oats - ½ kg.\nಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು\nThis image contains no readable text.",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a254f7-7199-77c8-8a0c-d1fda2f65e28",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P12.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 720,
+      "image_height": 1280,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "olive oli - 1 litre\npenne pasta - 1 pack.\ngarlic & butter\npeeled corn\nragi hittu - 1kg\n200 gms - ginger\nnutmeg - 50 gms.\nchilli sauce , vinegar\nmasala oats - ½ kg.",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 59,
+         "y1": 151,
+         "x2": 624,
+         "y2": 805
+        },
+        "bbox_norm": [
+         0.08194444444444444,
+         0.11796875,
+         0.8666666666666667,
+         0.62890625
+        ]
+       },
+       {
+        "block_id": "p1-b2",
+        "text": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು",
+        "layout_tag": "footer",
+        "reading_order": 2,
+        "coordinates": {
+         "x1": 36,
+         "y1": 875,
+         "x2": 135,
+         "y2": 900
+        },
+        "bbox_norm": [
+         0.05,
+         0.68359375,
+         0.1875,
+         0.703125
+        ]
+       },
+       {
+        "block_id": "p1-b3",
+        "text": "This image contains no readable text.",
+        "layout_tag": "footer",
+        "reading_order": 3,
+        "coordinates": {
+         "x1": 672,
+         "y1": 1002,
+         "x2": 720,
+         "y2": 1054
+        },
+        "bbox_norm": [
+         0.9333333333333333,
+         0.7828125,
+         1,
+         0.8234375
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 6.85,
+ "retries": 0,
+ "cost_inr": 0.5
+}

@@ -1,0 +1,59 @@
+{
+ "text": "① Tomid Milk\n② Tea leaves\n③ Chapathi Atta\n④ Anda\n⑤ Dosa batter\n⑥ Schejwan chutney\n⑦ Kothmir\n⑧ Mirch\n⑨ Banana\n⑩ Dhosa batter\n⑪ Paneer\n⑫ Onion",
+ "pages": 1,
+ "route": "doc-ai job",
+ "model": "sarvam document ai",
+ "raw": {
+  "job_id": "01a254f1-c8fa-7d4c-a7e1-c5c6c429b32b",
+  "type": "digitise",
+  "status": "completed",
+  "usage": {
+   "pages_total": 1,
+   "pages_processed": 1,
+   "pages_succeeded": 1,
+   "pages_failed": 0,
+   "pages_discarded": 0
+  },
+  "documents": [
+   {
+    "filename": "P03.jpeg",
+    "page_count": 1,
+    "status": "completed",
+    "language": "indic",
+    "partial": false,
+    "warnings": [],
+    "pages": [
+     {
+      "page_num": 1,
+      "status": "completed",
+      "image_width": 2652,
+      "image_height": 3417,
+      "blocks": [
+       {
+        "block_id": "p1-b1",
+        "text": "① Tomid Milk\n② Tea leaves\n③ Chapathi Atta\n④ Anda\n⑤ Dosa batter\n⑥ Schejwan chutney\n⑦ Kothmir\n⑧ Mirch\n⑨ Banana\n⑩ Dhosa batter\n⑪ Paneer\n⑫ Onion",
+        "layout_tag": "paragraph",
+        "reading_order": 1,
+        "coordinates": {
+         "x1": 332,
+         "y1": 248,
+         "x2": 1986,
+         "y2": 2728
+        },
+        "bbox_norm": [
+         0.12518853695324283,
+         0.07257828504536143,
+         0.748868778280543,
+         0.7983611354989757
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "seconds": 6.12,
+ "retries": 0,
+ "cost_inr": 0.5
+}

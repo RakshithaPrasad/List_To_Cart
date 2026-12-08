@@ -1,0 +1,506 @@
+{
+ "variant": "C-typed",
+ "list_id": "P22",
+ "input_type": "photo",
+ "edge_case": "yes",
+ "transcript": [
+  "Lime dishwash liquid - 500ml.",
+  "Washing powder - Surf excel.",
+  "Dettol",
+  "Comfort conditioner - fabric",
+  "Scrubber",
+  "Harpic - 3l.",
+  "kiwi - 1 box",
+  "charmuri",
+  "makhana",
+  "mosquito coil - 1 piece."
+ ],
+ "lines": [
+  {
+   "original": "Lime dishwash liquid - 500ml.",
+   "product": "dishwash liquid",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false,
+   "kind": "lime"
+  },
+  {
+   "original": null,
+   "product": "washing powder",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "surf excel"
+  },
+  {
+   "original": null,
+   "product": "dettol",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "fabric conditioner",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "scrubber",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "toilet cleaner",
+   "quantity": 3,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "kiwi",
+   "quantity": 1,
+   "unit": "box",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "popcorn",
+   "quantity": null,
+   "unit": null,
+   "unsure": true,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "fox nuts",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": null,
+   "product": "mosquito coil",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Lime dishwash liquid - 500ml.",
+   "parsed": "dishwash liquid",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "dishwash liquid",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1162",
+     "name": "Dishwash Liquid - Lime",
+     "brand": "Pril",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P1166",
+     "name": "Dishwash Liquid - Gel Lemon",
+     "brand": "Vim",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P1170",
+     "name": "Dishwash Liquid - Sweet Orange & Lemon",
+     "brand": "PureCult",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 129,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "washing powder",
+   "parsed": "washing powder",
+   "quantity": null,
+   "unit": null,
+   "match": "detergent powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1182",
+     "name": "Easy Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 128,
+     "reason": "you ordered this before (1x); no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1183",
+     "name": "Easy Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "your usual brand (Surf Excel)"
+    },
+    {
+     "item_id": "P1184",
+     "name": "Easy Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 247,
+     "reason": "your usual brand (Surf Excel)"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "dettol",
+   "parsed": "dettol",
+   "quantity": null,
+   "unit": null,
+   "match": "toilet cleaner",
+   "confidence": 0.5,
+   "runner_up": "fabric conditioner",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "fabric conditioner",
+   "parsed": "fabric conditioner",
+   "quantity": null,
+   "unit": null,
+   "match": "fabric conditioner",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1222",
+     "name": "Perfume Deluxe - Glamour Fabric Conditioner",
+     "brand": "Comfort",
+     "pack_size": "860 ml",
+     "count": 1,
+     "price_inr": 203,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1223",
+     "name": "Perfume Deluxe - Glamour Fabric Conditioner",
+     "brand": "Comfort",
+     "pack_size": "430 ml",
+     "count": 1,
+     "price_inr": 102,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1224",
+     "name": "Perfume Deluxe - Glamour Fabric Conditioner",
+     "brand": "Comfort",
+     "pack_size": "2 l",
+     "count": 1,
+     "price_inr": 454,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "scrubber",
+   "parsed": "scrubber",
+   "quantity": null,
+   "unit": null,
+   "match": "scrub pad",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1210",
+     "name": "Scrub Sponge - Large",
+     "brand": "Scotch brite",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "popular choice; no quantity on the list"
+    },
+    {
+     "item_id": "P1211",
+     "name": "Safal Steel Scrubber",
+     "brand": "Exo",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "another brand"
+    },
+    {
+     "item_id": "P1212",
+     "name": "Scrub Pad - Medium",
+     "brand": "Scrubit",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "toilet cleaner",
+   "parsed": "toilet cleaner",
+   "quantity": 3,
+   "unit": "l",
+   "match": "toilet cleaner",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1196",
+     "name": "Power Plus Disinfectant Toilet Cleaner",
+     "brand": "Harpic",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 567,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P1198",
+     "name": "Toilet Cleaner Expert - Original",
+     "brand": "Domex",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 579,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P1200",
+     "name": "Toilet Cleaner",
+     "brand": "Hi-clean",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 561,
+     "reason": "3 x 1 l = 3 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "kiwi",
+   "parsed": "kiwi",
+   "quantity": 1,
+   "unit": "box",
+   "match": "kiwi",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1115",
+     "name": "Kiwi - Green",
+     "brand": "Fresho",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 85,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1116",
+     "name": "Kiwi - Green",
+     "brand": "Fresho",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1117",
+     "name": "Kiwi - Sun Gold",
+     "brand": "Fresho",
+     "pack_size": "3 pc",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "popcorn",
+   "parsed": "popcorn",
+   "quantity": null,
+   "unit": null,
+   "match": "sweet corn",
+   "confidence": 0.55,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P977",
+     "name": "Sweet Corn",
+     "brand": "Fresho",
+     "pack_size": "2 pc",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P978",
+     "name": "Sweet Corn",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P979",
+     "name": "Sweet Corn",
+     "brand": "Fresho",
+     "pack_size": "4 pc",
+     "count": 1,
+     "price_inr": 84,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "unsure reading",
+   "line_no": 8
+  },
+  {
+   "original": "fox nuts",
+   "parsed": "fox nuts",
+   "quantity": null,
+   "unit": null,
+   "match": "makhana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1333",
+     "name": "Foxnuts/Makhana",
+     "brand": "Soulfit",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 122,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1334",
+     "name": "Foxnuts/Makhana",
+     "brand": "Soulfit",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 244,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1335",
+     "name": "Foxnuts/Makhana",
+     "brand": "Soulfit",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 610,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "mosquito coil",
+   "parsed": "mosquito coil",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "mosquito coil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1237",
+     "name": "Mosquito Repellent Coil",
+     "brand": "Good knight",
+     "pack_size": "10 pc",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1238",
+     "name": "Mosquito Coil - Jumbo",
+     "brand": "Mortein",
+     "pack_size": "10 pc",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "closest size"
+    }
+   ],
+   "note": "1 piece isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "1 piece isn't sold here; recommending the closest pack sizes",
+   "line_no": 10
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "sarvam-105b",
+   "seconds": 1.63,
+   "tokens_in": 483,
+   "tokens_out": 580,
+   "cost_inr": 0.042,
+   "retries": 0,
+   "usable": true,
+   "expected_items": 10
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 4.3,
+   "new_embeddings": 3,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\n    \"written\": \"Lime dishwash liquid - 500ml.\",\n    \"product_en\": \"dishwash liquid\",\n    \"kind\": \"lime\",\n    \"quantity\": 500,\n    \"unit\": \"ml\",\n    \"unsure\": false\n  },\n  {\n    \"parsed\": \"Washing powder - Surf excel.\",\n    \"product_en\": \"washing powder\",\n    \"kind\": \"surf excel\",\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"form\": \"Dettol\",\n    \"product_en\": \"dettol\",\n    \"kind\": null,\n    \"quantity\": null,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"form\": \"Comfort conditioner - fabric\",\n    \"product_en\": \"fabric conditioner\",\n    \"kind\": null,\n    \"unit\": null,\n    \"quantity\": null,\n    \"unsure\": false\n  },\n  {\n    \"form\": \"Scrubber\",\n    \"product_en\": \"scrubber\",\n    \"kind\": null,\n    \"unit\": null,\n    \"quantity\": null,\n    \"unsure\": null\n  },\n  {\n    \"form\": \"Harpic - 3l.\",\n    \"product_en\": \"toilet cleaner\",\n    \"kind\": null,\n    \"unit\": null,\n    \"quantity\": 3,\n    \"unit\": \"l\"\n  },\n  {\n    \"form\": \"kiwi - 1 box\",\n    \"product_en\": \"kiwi\",\n    \"kind\": null,\n    \"unit\": null,\n    \"quantity\": 1,\n    \"unit\": \"box\"\n  },\n  {\n    \"form\": \"charmuri\",\n    \"product_en\": \"popcorn\",\n    \"kind\": null,\n    \"unit\": null,\n  \n  \"unsure\": true\n  },\n  {\n    \"form\": \"makhana\",\n    \"product_en\": \"fox nuts\",\n    \"kind\": null,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"form\" : \"mosquito coil - 1 piece.\",\n    \"product_en\": \"mosquito coil\",\n    \"kind\": null,\n    \"unit\": null,\n    \"quantity\": 1,\n    \"unit\": \"piece\"\n  }\n]}"
+  }
+ ],
+ "seconds": 5.93,
+ "cost_inr": 0.042
+}

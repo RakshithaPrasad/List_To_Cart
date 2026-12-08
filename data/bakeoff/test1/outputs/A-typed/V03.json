@@ -1,0 +1,492 @@
+{
+ "variant": "A-typed",
+ "list_id": "V03",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": [
+  "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+  "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+  "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+  "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+  "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+  "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+  "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+  "ಟ್ಯಾಮರಿಂಡ್",
+  "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+  "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+  "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+  "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+  "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+  "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+  "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+  "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+  "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+  "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+  "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+  "ರೈಸ್ ಐದು ಕೆಜಿ",
+  "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+  "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ"
+ ],
+ "lines": [
+  {
+   "original": "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಬ್ಯಾಡಗಿ ಮೆಣಸು",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "ಓಟ್ಸ್",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ಪೌಡರ್ಡ್ ಜಾಗರಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "product": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಟ್ಯಾಮರಿಂಡ್",
+   "product": "ಟ್ಯಾಮರಿಂಡ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+   "product": "ಅರಿಶಿನ",
+   "quantity": 50.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+   "product": "ಸಾಸಿವೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+   "product": "ಉದ್ದು",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ಸೋಯಾ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ಬನ್ಸಿ ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಅವಲಕ್ಕಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+   "product": "ರಾಗಿ ಹಿಟ್ಟು",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಉಪ್ಪಿನಕಾಯಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಗ್ರೌಂಡ್ ನಟ್",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ರೈಸ್ ಐದು ಕೆಜಿ",
+   "product": "ರೈಸ್",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "product": "ಮ್ಯೂಸ್ಲಿ",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಕ್ಯಾಶ್ಯೂ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಒಂದು ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ಬ್ಯಾಡಗಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಬ್ಯಾಡಗಿ ಮೆಣಸು",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "ಓಟ್ಸ್ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಓಟ್ಸ್",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "green peas",
+   "confidence": 0.21,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ವರ್ಮಿಸೆಲ್ಲಿ ರೋಸ್ಟೆಡ್",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.22,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಪೌಡರ್ಡ್ ಜಾಗರಿ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ಪೌಡರ್ಡ್ ಜಾಗರಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "parsed": "ಕ್ರಿಸ್ಟಲ್ ಸಾಲ್ಟ್",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಟ್ಯಾಮರಿಂಡ್",
+   "parsed": "ಟ್ಯಾಮರಿಂಡ್",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ಅರಿಶಿನ 50 ಗ್ರಾಂ",
+   "parsed": "ಅರಿಶಿನ",
+   "quantity": 50.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಸಾಸಿವೆ 100 ಗ್ರಾಂ",
+   "parsed": "ಸಾಸಿವೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ತೊಗರಿಬೇಳೆ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "ಉದ್ದು ಒಂದು ಕೆಜಿ",
+   "parsed": "ಉದ್ದು",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "ಸೋಯಾ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ಸೋಯಾ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "ಬನ್ಸಿ ರವೆ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ಬನ್ಸಿ ರವೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.2,
+   "runner_up": "sooji / rava",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "ಅವಲಕ್ಕಿ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಅವಲಕ್ಕಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.21,
+   "runner_up": "dishwash bar",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 16
+  },
+  {
+   "original": "ರಾಗಿ ಹಿಟ್ಟು ಒಂದು ಕೆಜಿ",
+   "parsed": "ರಾಗಿ ಹಿಟ್ಟು",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "ಉಪ್ಪಿನಕಾಯಿ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಉಪ್ಪಿನಕಾಯಿ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 18
+  },
+  {
+   "original": "ಗ್ರೌಂಡ್ ನಟ್ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಗ್ರೌಂಡ್ ನಟ್",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 19
+  },
+  {
+   "original": "ರೈಸ್ ಐದು ಕೆಜಿ",
+   "parsed": "ರೈಸ್",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 20
+  },
+  {
+   "original": "ಮ್ಯೂಸ್ಲಿ ಒಂದು ಪ್ಯಾಕೆಟ್",
+   "parsed": "ಮ್ಯೂಸ್ಲಿ",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 21
+  },
+  {
+   "original": "ಕ್ಯಾಶ್ಯೂ ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಕ್ಯಾಶ್ಯೂ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 22
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 2.78,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 2.78,
+ "cost_inr": 0.0
+}

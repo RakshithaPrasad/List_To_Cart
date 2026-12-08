@@ -1,0 +1,261 @@
+{
+ "variant": "A-typed",
+ "list_id": "V10",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "5 ಕೆಜಿ ಅರಿ",
+  "2 ಕೆಜಿ ಬೆಲ್ಲ",
+  "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+  "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+  "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+  "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+  "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+  "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+  "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+  "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+  "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ"
+ ],
+ "lines": [
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "product": "ಅರಿ",
+   "quantity": 5.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "product": "ಬೆಲ್ಲ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "product": "ಸಕ್ಕರೆ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "product": "ಬಾಂಬೆ ರವ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "product": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "product": "ಹೆಸರುಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "product": "ಟೀ ಪುಡಿ",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "product": "ಜೀರಿಗೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "product": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್",
+   "quantity": null,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "product": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "product": "ಘಾಟಿ ಮೆಣಸು",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "5 ಕೆಜಿ ಅರಿ",
+   "parsed": "ಅರಿ",
+   "quantity": 5.0,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.21,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "2 ಕೆಜಿ ಬೆಲ್ಲ",
+   "parsed": "ಬೆಲ್ಲ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "2 ಕೆಜಿ ಸಕ್ಕರೆ",
+   "parsed": "ಸಕ್ಕರೆ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "1 ಕೆಜಿ ಬಾಂಬೆ ರವ",
+   "parsed": "ಬಾಂಬೆ ರವ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ಅರ್ಧ ತೊಗರಿಬೇಳೆ",
+   "parsed": "ತೊಗರಿಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಅರ್ಧ ಹೆಸರುಬೇಳೆ",
+   "parsed": "ಹೆಸರುಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಒಂದು ಪ್ಯಾಕೆಟ್ ಟೀ ಪುಡಿ",
+   "parsed": "ಟೀ ಪುಡಿ",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "100 ಗ್ರಾಂ ಜೀರಿಗೆ",
+   "parsed": "ಜೀರಿಗೆ",
+   "quantity": 100.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್ ಕೆಜಿ",
+   "parsed": "ಕಾಫಿ ಪೌಡರ್ ಕ್ವಾರ್ಟರ್",
+   "quantity": null,
+   "unit": "kg",
+   "match": "noodles",
+   "confidence": 0.22,
+   "runner_up": "honey",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಕೊತ್ತಂಬರಿ ಅರ್ಧ ಕೆಜಿ",
+   "parsed": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಘಾಟಿ ಮೆಣಸು ಕಾಲ್ ಕೆಜಿ",
+   "parsed": "ಘಾಟಿ ಮೆಣಸು",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.04,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 1.04,
+ "cost_inr": 0.0
+}

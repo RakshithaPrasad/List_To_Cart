@@ -1,0 +1,610 @@
+{
+ "variant": "C-typed",
+ "list_id": "P04",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": [
+  "Ek kilo maida",
+  "Do kilo tamatar",
+  "Dhai kilo pyaaz",
+  "Paanch kilo chaaval",
+  "1 ltr sarson ka tail",
+  "2 ltr nariyal tail",
+  "Aadha kilo chole",
+  "Ragi hittu - 1 kg",
+  "Laal mirch masala",
+  "0.5 kilo namak",
+  "1 kilo bhujiya",
+  "0.5 kilo coffee powder"
+ ],
+ "lines": [
+  {
+   "original": "Ek kilo maida",
+   "product": "all-purpose flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Do kilo tamatar",
+   "product": "tomato",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Dhai kilo pyaaz",
+   "product": "onion",
+   "quantity": 2.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Paanch kilo chaaval",
+   "product": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "1 ltr sarson ka tail",
+   "product": "mustard oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "2 ltr nariyal tail",
+   "product": "coconut oil",
+   "quantity": null,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Aadha kilo chole",
+   "product": "chickpea",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Ragi hittu - 1 kg",
+   "product": "finger millet flour",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Laal mirch masala",
+   "product": null,
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "0.5 kilo namak",
+   "product": "salt",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "1 kilo bhujiya",
+   "product": "savory snack",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "0.5 kilo coffee powder",
+   "product": "coffee",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Ek kilo maida",
+   "parsed": "all-purpose flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 0.65,
+   "runner_up": "besan",
+   "picks": [
+    {
+     "item_id": "P159",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 82,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P164",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P169",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 96,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be besan",
+   "line_no": 1
+  },
+  {
+   "original": "Do kilo tamatar",
+   "parsed": "tomato",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "tomato",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P878",
+     "name": "Tomato - Local",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 94,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P881",
+     "name": "Tomato - Hybrid",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 73,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P884",
+     "name": "Tomato - Local, Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 103,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: kilo",
+   "line_no": 2
+  },
+  {
+   "original": "Dhai kilo pyaaz",
+   "parsed": "onion",
+   "quantity": 2.5,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 5,
+     "price_inr": 85,
+     "reason": "your usual brand; 5 x 500 g = 2.5 kg"
+    },
+    {
+     "item_id": "P869",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 5,
+     "price_inr": 120,
+     "reason": "your usual brand; 5 x 500 g = 2.5 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "check",
+   "why": "word not recognised: dhai, kilo, pyaaz",
+   "line_no": 3
+  },
+  {
+   "original": "Paanch kilo chaaval",
+   "parsed": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: paanch, kilo, chaaval",
+   "line_no": 4
+  },
+  {
+   "original": "1 ltr sarson ka tail",
+   "parsed": "mustard oil",
+   "quantity": 1,
+   "unit": "l",
+   "match": "mustard seeds",
+   "confidence": 0.74,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P649",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 174,
+     "reason": "2 x 500 g = 1 l"
+    },
+    {
+     "item_id": "P653",
+     "name": "Mustard/Sasive/Rai - Big",
+     "brand": "bb Popular",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 248,
+     "reason": "2 x 500 g = 1 l"
+    },
+    {
+     "item_id": "P657",
+     "name": "Mustard/Sasive - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 176,
+     "reason": "2 x 500 g = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: tail",
+   "line_no": 5
+  },
+  {
+   "original": "2 ltr nariyal tail",
+   "parsed": "coconut oil",
+   "quantity": null,
+   "unit": "l",
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P381",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P382",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "250 ml",
+     "count": 1,
+     "price_inr": 112,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P383",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 449,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Aadha kilo chole",
+   "parsed": "chickpea",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "chana dal",
+   "confidence": 0.55,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P281",
+     "name": "Unpolished Chana Dal",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 59,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P286",
+     "name": "Chana Dal",
+     "brand": "Super Saver",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 61,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P291",
+     "name": "Channa Dal/Kadale Bele",
+     "brand": "bb Popular",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 46,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: aadha, kilo, chole",
+   "line_no": 7
+  },
+  {
+   "original": "Ragi hittu - 1 kg",
+   "parsed": "finger millet flour",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P189",
+     "name": "Ragi - Huri Hittu",
+     "brand": "Indira's",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 90,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P194",
+     "name": "Sprouted Ragi Flour/Ragi Hittu",
+     "brand": "Manna",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 75,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P199",
+     "name": "Ragi Flour/Ragi Hittu",
+     "brand": "Organic Tattva",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 69,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "Laal mirch masala",
+   "parsed": null,
+   "quantity": null,
+   "unit": null,
+   "match": "chilli powder",
+   "confidence": 0.86,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P610",
+     "name": "Powder - Deggi Mirch",
+     "brand": "Mdh",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P611",
+     "name": "Powder - Deggi Mirch",
+     "brand": "Mdh",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P612",
+     "name": "Powder - Deggi Mirch",
+     "brand": "Mdh",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "0.5 kilo namak",
+   "parsed": "salt",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "salt",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P337",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P340",
+     "name": "Table Salt/Uppu",
+     "brand": "Keya",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 12,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P343",
+     "name": "Sprinklers - Iodised Table Salt/Uppu",
+     "brand": "Catch",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "1 kilo bhujiya",
+   "parsed": "savory snack",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 0.35,
+   "runner_up": "murmura",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "0.5 kilo coffee powder",
+   "parsed": "coffee",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "coffee powder",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P404",
+     "name": "Coffee - Powder, Extra Strong",
+     "brand": "Cothas Coffee",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 418,
+     "reason": "your usual brand; 1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P408",
+     "name": "Coffee - 100% Pure Filter, Without Chicory",
+     "brand": "Delight Foods",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 522,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P412",
+     "name": "Freshly Roasted & Ground Filter Coffee Powder",
+     "brand": "Blv Fine Blend",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 549,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "sarvam-105b",
+   "seconds": 1.98,
+   "tokens_in": 498,
+   "tokens_out": 541,
+   "cost_inr": 0.0399,
+   "retries": 0,
+   "usable": true,
+   "expected_items": 12
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 6.73,
+   "new_embeddings": 2,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\"written\": \"Ek kilo maida\", \"product_en\": \"all-purpose flour\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"Do kilo tamatar\", \"product_en\": \"tomato\", \"kind\": null, \"quantity\": 2, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"Dhai kilo pyaaz\", \"product_en\": \"onion\", \"kind\": null, \"quantity\": 2.5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"Paanch kilo chaaval\", \"product_en\": \"rice\", \"kind\": null, \"quantity\": 5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"1 ltr sarson ka tail\", \"product_en\": \"mustard oil\", \"kind\": null, \"quantity\": 1, \"unit\": \"l\", \"unsure\": false},\n  {\"written\": \"2 ltr nariyal tail\", \"product_en\": \"coconut oil\", \"kind\": null, \"unit\": \"l\", \"unsure\": false},\n  {\"written\": \"Aadha kilo chole\", \"product_en\": \"chickpea\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"Ragi hittu - 1 kg\", \"product_en\": \"finger millet flour\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"Laal mirch masala\", \"product\": \"chili powder\", \"kind\": null, \"quantity\": null, \"unit\": null, \"unsure\": false},\n  {\"written\": \"0.5 kilo namak\", \"product_en\": \"salt\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"1 kilo bhujiya\", \"product_en\": \"savory snack\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"0.5 kilo coffee powder\", \"product_en\": \"coffee\", \"kind\": null, \"quantity\": 0.5, \"unit\": \"kg\", \"unsure\": false}\n]}"
+  }
+ ],
+ "seconds": 8.71,
+ "cost_inr": 0.04
+}

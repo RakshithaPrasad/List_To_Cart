@@ -1,0 +1,180 @@
+{
+ "variant": "A",
+ "list_id": "V12",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "ಡ್ರೈ ಫ್ರೂಟ್ಸು ಅದರಲ್ಲಿ ಗೋಡಂಬಿ, ಕಡಲೆ, ಬಾದಾಮಿ ಮತ್ತು ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಮತ್ತು ಖರ್ಜೂರ ಎಲ್ಲ 1-1 ಕೆಜಿ ಮತ್ತು ಕೊತ್ತಂಬ್ರಿ ಸೊಪ್ಪು ಮತ್ತು. ಬೇ ಲೀವ್ಸ್ 2 ಒಂದೊಂದು ಪ್ಯಾಕೆಟು, ಆಮೇಲೆ ಸೋಪು, ಆಮೇಲೆ ಅಕ್ಕಿ 5 ಕೆಜಿ ಮತ್ತು ಆ್ಯಪಲ್ ಮತ್ತು ಅವಕಾಡೊ ಒಂದೊಂದು ಪೀಸು, ಬೇಬಿಕಾರ್ನ್ 1 ಪ್ಯಾಕೆಟು.",
+ "lines": [
+  {
+   "original": "ಡ್ರೈ ಫ್ರೂಟ್ಸು ಅದರಲ್ಲಿ ಗೋಡಂಬಿ",
+   "product": "ಡ್ರೈ ಫ್ರೂಟ್ಸು ಅದರಲ್ಲಿ ಗೋಡಂಬಿ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಕಡಲೆ",
+   "product": "ಕಡಲೆ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಬಾದಾಮಿ ಮತ್ತು ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಮತ್ತು ಖರ್ಜೂರ ಎಲ್ಲ 1-1 ಕೆಜಿ ಮತ್ತು ಕೊತ್ತಂಬ್ರಿ ಸೊಪ್ಪು ಮತ್ತು",
+   "product": "ಬಾದಾಮಿ ಮತ್ತು ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಮತ್ತು ಖರ್ಜೂರ ಎಲ್ಲ 1-1 ಮತ್ತು ಕೊತ್ತಂಬ್ರಿ ಸೊಪ್ಪು ಮತ್ತು",
+   "quantity": null,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬೇ ಲೀವ್ಸ್ 2 ಒಂದೊಂದು ಪ್ಯಾಕೆಟು",
+   "product": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟು",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಆಮೇಲೆ ಸೋಪು",
+   "product": "ಆಮೇಲೆ ಸೋಪು",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಆಮೇಲೆ ಅಕ್ಕಿ 5 ಕೆಜಿ ಮತ್ತು ಆ್ಯಪಲ್ ಮತ್ತು ಅವಕಾಡೊ ಒಂದೊಂದು ಪೀಸು",
+   "product": "ಆಮೇಲೆ ಅಕ್ಕಿ ಮತ್ತು ಆ್ಯಪಲ್ ಮತ್ತು ಅವಕಾಡೊ ಒಂದೊಂದು ಪೀಸು",
+   "quantity": 5.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಬೇಬಿಕಾರ್ನ್ 1 ಪ್ಯಾಕೆಟು",
+   "product": "ಬೇಬಿಕಾರ್ನ್ ಪ್ಯಾಕೆಟು",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "ಡ್ರೈ ಫ್ರೂಟ್ಸು ಅದರಲ್ಲಿ ಗೋಡಂಬಿ",
+   "parsed": "ಡ್ರೈ ಫ್ರೂಟ್ಸು ಅದರಲ್ಲಿ ಗೋಡಂಬಿ",
+   "quantity": null,
+   "unit": null,
+   "match": "garbage bags",
+   "confidence": 0.23,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ಕಡಲೆ",
+   "parsed": "ಕಡಲೆ",
+   "quantity": null,
+   "unit": null,
+   "match": "ziplock bags",
+   "confidence": 0.0,
+   "runner_up": "yellow bell pepper",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "ಬಾದಾಮಿ ಮತ್ತು ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಮತ್ತು ಖರ್ಜೂರ ಎಲ್ಲ 1-1 ಕೆಜಿ ಮತ್ತು ಕೊತ್ತಂಬ್ರಿ ಸೊಪ್ಪು ಮತ್ತು",
+   "parsed": "ಬಾದಾಮಿ ಮತ್ತು ಡ್ರೈ ದ್ರಾಕ್ಷಿ ಮತ್ತು ಖರ್ಜೂರ ಎಲ್ಲ 1-1 ಮತ್ತು ಕೊತ್ತಂಬ್ರಿ ಸೊಪ್ಪು ಮತ್ತು",
+   "quantity": null,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.15,
+   "runner_up": "mutton",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "ಬೇ ಲೀವ್ಸ್ 2 ಒಂದೊಂದು ಪ್ಯಾಕೆಟು",
+   "parsed": "ಬೇ ಲೀವ್ಸ್ ಒಂದೊಂದು ಪ್ಯಾಕೆಟು",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "garbage bags",
+   "confidence": 0.24,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ಆಮೇಲೆ ಸೋಪು",
+   "parsed": "ಆಮೇಲೆ ಸೋಪು",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "ಆಮೇಲೆ ಅಕ್ಕಿ 5 ಕೆಜಿ ಮತ್ತು ಆ್ಯಪಲ್ ಮತ್ತು ಅವಕಾಡೊ ಒಂದೊಂದು ಪೀಸು",
+   "parsed": "ಆಮೇಲೆ ಅಕ್ಕಿ ಮತ್ತು ಆ್ಯಪಲ್ ಮತ್ತು ಅವಕಾಡೊ ಒಂದೊಂದು ಪೀಸು",
+   "quantity": 5.0,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.19,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "ಬೇಬಿಕಾರ್ನ್ 1 ಪ್ಯಾಕೆಟು",
+   "parsed": "ಬೇಬಿಕಾರ್ನ್ ಪ್ಯಾಕೆಟು",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "noodles",
+   "confidence": 0.21,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 7.78,
+   "audio_seconds": 34.3,
+   "pages": "",
+   "cost_inr": 0.28,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.72,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.5,
+ "cost_inr": 0.28
+}

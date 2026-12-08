@@ -1,0 +1,340 @@
+{
+ "variant": "A",
+ "list_id": "V04",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "1 ਕਿਲੋ ਚਾਵਲ, ਅੱਧਾ ਕਿਲੋ ਗੁੜ, 1 ਕਿਲੋ ਪਿਆਜ਼, 1 ਕਿਲੋ ਟਮਾਟਰ, ਅੱਧਾ ਕਿਲੋ ਮੈਦਾ ਔਰ ਤੇ 250 ਗ੍ਰਾਮ ਜੀਰਾ। फिर आधा किलो बादाम और और क्या होती है? प्याज, प्याज 2 किलो। फिर ये 2 लीटर नारियल तेल, 1 लीटर सरसों का तेल, 1 केजी रागी। और लाल मिर्च का मसाला और आधा किलो भुजिया और 50 ग्राम पनीर। एक लीटर का डोसा बैटर और पांच केले, शेज़वान चटनी और चाय पत्ती आधा किलो और पांच सौ ग्राम नहीं, एक किलो कॉफी।",
+ "lines": [
+  {
+   "original": "1 ਕਿਲੋ ਚਾਵਲ",
+   "product": "ਕਿਲੋ ਚਾਵਲ",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ਅੱਧਾ ਕਿਲੋ ਗੁੜ",
+   "product": "ਅੱਧਾ ਕਿਲੋ ਗੁੜ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "1 ਕਿਲੋ ਪਿਆਜ਼",
+   "product": "ਕਿਲੋ ਪਿਆਜ਼",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "1 ਕਿਲੋ ਟਮਾਟਰ",
+   "product": "ਕਿਲੋ ਟਮਾਟਰ",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ਅੱਧਾ ਕਿਲੋ ਮੈਦਾ ਔਰ ਤੇ 250 ਗ੍ਰਾਮ ਜੀਰਾ",
+   "product": "ਅੱਧਾ ਕਿਲੋ ਮੈਦਾ ਔਰ ਤੇ ਗ੍ਰਾਮ ਜੀਰਾ",
+   "quantity": 250.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "फिर आधा किलो बादाम और और क्या होती है",
+   "product": "फिर बादाम और और क्या होती है",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "प्याज",
+   "product": "प्याज",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "प्याज 2 किलो",
+   "product": "प्याज",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "फिर ये 2 लीटर नारियल तेल",
+   "product": "फिर ये नारियल तेल",
+   "quantity": 2.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "1 लीटर सरसों का तेल",
+   "product": "सरसों का तेल",
+   "quantity": 1.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "1 केजी रागी",
+   "product": "रागी",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "और लाल मिर्च का मसाला और आधा किलो भुजिया और 50 ग्राम पनीर",
+   "product": "और लाल मिर्च का मसाला और भुजिया और 50 ग्राम पनीर",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "एक लीटर का डोसा बैटर और पांच केले",
+   "product": "का डोसा बैटर और पांच केले",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "शेज़वान चटनी और चाय पत्ती आधा किलो और पांच सौ ग्राम नहीं",
+   "product": "शेज़वान चटनी और चाय पत्ती और पांच सौ ग्राम नहीं",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "एक किलो कॉफी",
+   "product": "कॉफी",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 ਕਿਲੋ ਚਾਵਲ",
+   "parsed": "ਕਿਲੋ ਚਾਵਲ",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 1
+  },
+  {
+   "original": "ਅੱਧਾ ਕਿਲੋ ਗੁੜ",
+   "parsed": "ਅੱਧਾ ਕਿਲੋ ਗੁੜ",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "1 ਕਿਲੋ ਪਿਆਜ਼",
+   "parsed": "ਕਿਲੋ ਪਿਆਜ਼",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 3
+  },
+  {
+   "original": "1 ਕਿਲੋ ਟਮਾਟਰ",
+   "parsed": "ਕਿਲੋ ਟਮਾਟਰ",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ਅੱਧਾ ਕਿਲੋ ਮੈਦਾ ਔਰ ਤੇ 250 ਗ੍ਰਾਮ ਜੀਰਾ",
+   "parsed": "ਅੱਧਾ ਕਿਲੋ ਮੈਦਾ ਔਰ ਤੇ ਗ੍ਰਾਮ ਜੀਰਾ",
+   "quantity": 250.0,
+   "unit": null,
+   "match": "garbage bags",
+   "confidence": 0.22,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "फिर आधा किलो बादाम और और क्या होती है",
+   "parsed": "फिर बादाम और और क्या होती है",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.23,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "प्याज",
+   "parsed": "प्याज",
+   "quantity": null,
+   "unit": null,
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "प्याज 2 किलो",
+   "parsed": "प्याज",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "फिर ये 2 लीटर नारियल तेल",
+   "parsed": "फिर ये नारियल तेल",
+   "quantity": 2.0,
+   "unit": "l",
+   "match": "noodles",
+   "confidence": 0.22,
+   "runner_up": "green peas",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "1 लीटर सरसों का तेल",
+   "parsed": "सरसों का तेल",
+   "quantity": 1.0,
+   "unit": "l",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "dishwash bar",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "1 केजी रागी",
+   "parsed": "रागी",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "और लाल मिर्च का मसाला और आधा किलो भुजिया और 50 ग्राम पनीर",
+   "parsed": "और लाल मिर्च का मसाला और भुजिया और 50 ग्राम पनीर",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.19,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "एक लीटर का डोसा बैटर और पांच केले",
+   "parsed": "का डोसा बैटर और पांच केले",
+   "quantity": 1,
+   "unit": "l",
+   "match": "noodles",
+   "confidence": 0.22,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "शेज़वान चटनी और चाय पत्ती आधा किलो और पांच सौ ग्राम नहीं",
+   "parsed": "शेज़वान चटनी और चाय पत्ती और पांच सौ ग्राम नहीं",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "garbage bags",
+   "confidence": 0.19,
+   "runner_up": "noodles",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "एक किलो कॉफी",
+   "parsed": "कॉफी",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 7.31,
+   "audio_seconds": 62.4,
+   "pages": "",
+   "cost_inr": 0.51,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.003,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.25,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 8.56,
+ "cost_inr": 0.51
+}

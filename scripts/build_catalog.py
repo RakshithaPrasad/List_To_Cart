@@ -47,7 +47,7 @@ T = [
     ("basmati rice", "staples", ["Basmati Rice"], r"basmati", r"broken|tukda|\+|brown", ["1 kg", "5 kg"], 130, ["India Gate", "Daawat"], "basmati chawal, basmati akki"),
     ("wheat atta", "staples", ["Atta Whole Wheat"], r"atta|wheat", r"gluten|low gi|\+|multigrain", ["5 kg", "10 kg", "1 kg"], 50, ["Aashirvaad", "Pillsbury"], "atta, gehun atta, godhi hittu, godihittu, wheat flour"),
     ("rice flour", "staples", ["Rice & Other Flours", "Organic Flours"], r"rice flour|akki hittu", r"red|\+", ["500 g", "1 kg"], 80, [], "chawal ka atta, akki hittu, rice powder"),
-    ("jowar flour", "staples", ["Rice & Other Flours", "Organic Flours", "Organic Millet & Flours"], r"jowar", r"\+|mix", ["1 kg", "500 g"], 90, [], "jowar atta, jola hittu, jola, sorghum flour"),
+    ("jowar flour", "staples", ["Rice & Other Flours", "Organic Flours", "Organic Millet & Flours"], r"jowar", r"\+|mix", ["1 kg", "500 g"], 90, [], "jowar atta, jola hittu, jolada hittu, sorghum flour"),
     ("ragi flour", "staples", ["Rice & Other Flours", "Organic Flours", "Organic Millet & Flours"], r"ragi", r"\+|mix|malt", ["1 kg", "500 g"], 80, [], "ragi hittu, nachni atta, finger millet flour"),
     ("besan", "staples", ["Sooji, Maida & Besan"], r"besan|gram flour", r"\+", ["500 g", "1 kg"], 110, [], "besan, kadale hittu, gram flour"),
     ("sooji / rava", "staples", ["Sooji, Maida & Besan"], r"sooji|suji|rava|semolina", r"\+|vermicelli", ["500 g", "1 kg"], 60, [], "suji, rava, rave, bombay rava"),
@@ -207,6 +207,13 @@ T = [
     ("dry apricots", "dry fruits & seeds", ["Other Dry Fruits", "Organic Dry Fruits", "Roasted Seeds & Nuts", "Dry Fruits & Berries", "Mukhwas", "Herbs & Seasoning"], r"apricot|jardalu", r"\+|mint|masala|tandoori|tomato|cheese|pudina|herb|peri|salt|cream|choco|noodle|pepper|caramel|chatpata|bbq|b\.b\.q|honey|paprika|mix|flavou|jam|oil|meal|butter|drink|holy", ["200 g"], 1000, [], "khubani, jardalu, apricots"),
 ]
 
+# Added after the bake-off began (Day 6): built after chicken, so every earlier item ID and stock flag stays put.
+LATE = [
+    # whole jowar (user: "jola" on a list means the grain, not the flour; filed under vegetables at the user's request)
+    ("jowar", "vegetables", ["Organic Millet & Flours", "Cereals & Millets"], r"jowar|sorghum", r"flour|atta|daliya|flake|rava|\+|mix",
+     ["1 kg"], 70, [], "jola, jolada kaalu, whole jowar, jowar grain, sorghum"),
+]
+
 # Pack sizes each product is sold in (the first is the usual size). The dataset has no pack sizes, so these
 # are simulated, as stores sell them. Types not listed keep one size per product, cycled from T.
 SIZES = {}
@@ -216,6 +223,7 @@ for _types, _sizes in [
     ("rice flour|jowar flour|ragi flour|besan|sooji / rava|poha|toor dal|moong dal|chana dal|urad dal|masoor dal|jaggery",
      ["1 kg", "250 g", "500 g", "2 kg", "5 kg"]),
     ("sugar", ["1 kg", "500 g", "2 kg", "5 kg"]),
+    ("jowar", ["1 kg", "500 g", "2 kg"]),
     ("salt", ["1 kg", "500 g", "2 kg"]),
     ("rajma|oats|sabudana", ["1 kg", "250 g", "500 g", "2 kg"]),
     ("murmura", ["250 g", "500 g", "1 kg"]),
@@ -337,42 +345,49 @@ VEG = ("vegetables", "green leafy vegetables", "fruits")  # several varieties of
 BY_NAME = {"seer fish", "rohu", "mackerel", "prawns", "basa", "mutton", "mutton keema", "mutton liver"}  # also Fresho only
 
 
+def add_type(out, rows, i, entry):
+    ptype, cat, bbtypes, inc, exc, sizes, per_unit, prefer, aka = entry
+    picked = [(n, b, "manual") for t, n, b in MANUAL if t == ptype]
+    cands = [r for r in rows if r["type"] in bbtypes and re.search(inc, r["product"], re.I)
+             and not re.search(exc, r["product"], re.I)
+             and not re.search(r"\beach\b", r["product"], re.I)]  # skip combo packs
+    rank = lambda r: (not any(p.lower() in r["brand"].lower() for p in prefer),
+                      -float(r["rating"] or 0), len(r["product"]))
+    seen = {b.lower() for _, b, _ in picked} if cat not in VEG and ptype not in BY_NAME else set()
+    for r in sorted(cands, key=rank):
+        key = r["brand"].strip().lower() if cat not in VEG and ptype not in BY_NAME else r["product"].lower()
+        if len(picked) >= 3 or key in seen:
+            continue
+        seen.add(key)
+        picked.append((r["product"].strip(), r["brand"].strip(), f"bigbasket:{r['index']}"))
+    for j, (name, brand, src) in enumerate(picked):
+        stock = "no" if (i % 6 == 5 and j == 2) else "yes"
+        if ptype in SIZES:      # every product in every listed pack size, usual size first
+            name = strip_size(name)
+            pu = BRAND_PRICE.get((brand, ptype), per_unit)
+            for size in SIZES[ptype]:
+                priced = f"{BUNCH_G[ptype] * int(size.split()[0])} g" if size.endswith("bunch") else size
+                out.append([ptype, name, brand, size, price(name, brand, priced, pu), cat, aka, stock, src])
+            continue
+        m = SIZE_RE.search(name)
+        size = f"{m.group(1)} {UNIT[m.group(2).lower()][0]}" if m else sizes[j % len(sizes)]
+        out.append([ptype, name, brand, size, price(name, brand, size, per_unit), cat, aka, stock, src])
+    if len(picked) < 3:
+        print(f"  only {len(picked)} for {ptype}")
+
+
 def main():
     rows = list(csv.DictReader(open(SRC, encoding="utf-8")))
     out = []
-    for i, (ptype, cat, bbtypes, inc, exc, sizes, per_unit, prefer, aka) in enumerate(T):
-        picked = [(n, b, "manual") for t, n, b in MANUAL if t == ptype]
-        cands = [r for r in rows if r["type"] in bbtypes and re.search(inc, r["product"], re.I)
-                 and not re.search(exc, r["product"], re.I)
-                 and not re.search(r"\beach\b", r["product"], re.I)]  # skip combo packs
-        rank = lambda r: (not any(p.lower() in r["brand"].lower() for p in prefer),
-                          -float(r["rating"] or 0), len(r["product"]))
-        seen = {b.lower() for _, b, _ in picked} if cat not in VEG and ptype not in BY_NAME else set()
-        for r in sorted(cands, key=rank):
-            key = r["brand"].strip().lower() if cat not in VEG and ptype not in BY_NAME else r["product"].lower()
-            if len(picked) >= 3 or key in seen:
-                continue
-            seen.add(key)
-            picked.append((r["product"].strip(), r["brand"].strip(), f"bigbasket:{r['index']}"))
-        for j, (name, brand, src) in enumerate(picked):
-            stock = "no" if (i % 6 == 5 and j == 2) else "yes"
-            if ptype in SIZES:      # every product in every listed pack size, usual size first
-                name = strip_size(name)
-                pu = BRAND_PRICE.get((brand, ptype), per_unit)
-                for size in SIZES[ptype]:
-                    priced = f"{BUNCH_G[ptype] * int(size.split()[0])} g" if size.endswith("bunch") else size
-                    out.append([ptype, name, brand, size, price(name, brand, priced, pu), cat, aka, stock, src])
-                continue
-            m = SIZE_RE.search(name)
-            size = f"{m.group(1)} {UNIT[m.group(2).lower()][0]}" if m else sizes[j % len(sizes)]
-            out.append([ptype, name, brand, size, price(name, brand, size, per_unit), cat, aka, stock, src])
-        if len(picked) < 3:
-            print(f"  only {len(picked)} for {ptype}")
+    for i, entry in enumerate(T):
+        add_type(out, rows, i, entry)
     # chicken comes only from MANUAL
     cat, sizes, per_unit, aka = EXTRA["chicken"]
     for _, name, brand in (m for m in MANUAL if m[0] == "chicken"):
         for size in SIZES["chicken"]:
             out.append(["chicken", name, brand, size, price(name, brand, size, per_unit), cat, aka, "yes", "manual"])
+    for k, entry in enumerate(LATE):
+        add_type(out, rows, len(T) + k, entry)
 
     for r in out:   # pack weight in g or ml (bunch = its usual weight; pieces have none)
         n, u = r[3].split()
@@ -384,6 +399,8 @@ def main():
         for k, r in enumerate(out, 1):
             w.writerow([f"P{k:03d}"] + r)
     print(f"{len(out)} items, {len({r[0] for r in out})} product types -> data/catalog.csv")
+    brands = sorted({r["brand"].strip() for r in rows if r["brand"].strip()} | {r[2] for r in out}, key=str.lower)
+    (ROOT / "data/brands.txt").write_text("\n".join(brands) + "\n", encoding="utf-8")   # Match: a brand is not a kind
     return out
 
 

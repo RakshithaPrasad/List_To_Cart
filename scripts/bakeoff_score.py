@@ -4,7 +4,8 @@ Rules (agreed with the user, Day 5; also in CLAUDE.md):
 - Only labels with check_status = checked are scored.
 - Product line: right when the app's product type AND quantity match the label (line accuracy). Brand is not scored.
 - Top-3 hit (product lines only): one of the 3 picks is of the labelled type and its packs add up to the labelled
-  quantity (no quantity on the label: any pick of that type).
+  quantity (no quantity on the label: any pick of that type). If the store can't make that quantity for that type
+  (no in-stock pack size adds up, e.g. 500 g noodles from 70/280/560 g packs), the type alone is enough (user, Day 6).
 - Not-in-catalog line: right only if the app says "Not available" (option a: the nearest product may be suggested).
 - Category line (notes start "category:", e.g. Vegetables, Oil, Fortune): right only if it lands in Check these,
   nothing pre-selected.
@@ -86,6 +87,19 @@ def pick_adds_up(pick, label_q, label_u):
     return False
 
 
+def qty_in_store(ptype, label_q, label_u):
+    """Can the store make this exact quantity for this type? Same test as Recommend: n packs of one in-stock size."""
+    if not label_q.strip() or mr.wanted(float(label_q), label_u or None) is None:
+        return True                          # no quantity, or a pack count ("2 packet"): any size will do
+    want = mr.wanted(float(label_q), label_u or None)
+    for it in mr.CATALOG:
+        if it["product_type"] == ptype and it["in_stock"] == "yes":
+            n = max(1, math.ceil(want[0] / mr.pack(it["pack_size"])[0] - 1e-9))
+            if pick_adds_up({"item_id": it["item_id"], "count": n}, label_q, label_u):
+                return True
+    return False
+
+
 def brand_words():
     words = {r["brand"].lower().strip() for r in mr.CATALOG if len(r["brand"].strip()) > 2} | EXTRA_BRANDS
     types = {r["product_type"].lower() for r in mr.CATALOG}       # a brand called "Tofu" is not a brand on a list
@@ -150,7 +164,7 @@ def indic(text):
 
 def stage_hint(variant, l, r, tags):
     if "missing_line" in tags:
-        return "read or understand (line not found)"
+        return "understand (line not found)" if variant.endswith("-typed") else "read or understand (line not found)"
     if "wrong_quantity" in tags and "wrong_product" not in tags:
         return "understand (quantity)"
     if {"lookalike_picked", "category_forced"} & set(tags):
@@ -160,7 +174,7 @@ def stage_hint(variant, l, r, tags):
         parsed = mr.norm(r.get("parsed") or r.get("original") or "")
         if parsed and any(mr.similarity(parsed, t) >= 0.85 for t in terms):
             return "match"
-        return "read+understand" if variant == "B" else "read or understand"
+        return {"B": "read+understand"}.get(variant, "understand (typed list: no read step)" if variant.endswith("-typed") else "read or understand")
     return ""
 
 
@@ -210,7 +224,7 @@ def main():
             for i, l in enumerate(labels[lid]):
                 r = rows[pairs[i]] if i in pairs else None
                 kind = label_kind(l)
-                tags, top3 = [], None
+                tags, top3, qty_sold = [], None, None
                 if r is None:
                     right = False
                     tags.append("missing_line")
@@ -232,8 +246,9 @@ def main():
                         tags.append("wrong_product")
                     if not qty_ok:
                         tags.append("wrong_quantity")
+                    qty_sold = qty_in_store(l["product_type"], l["quantity"], l["unit"])
                     top3 = any(ITEM.get(pk["item_id"], {}).get("product_type") == l["product_type"] and
-                               pick_adds_up(pk, l["quantity"], l["unit"]) for pk in r.get("picks", [])[:3])
+                               (not qty_sold or pick_adds_up(pk, l["quantity"], l["unit"])) for pk in r.get("picks", [])[:3])
                 confident_wrong = (not right) and r is not None and r["status"] == "ready"
                 brand = named_brand(l["written_text"], brands)
                 brand_shown = None
@@ -249,6 +264,7 @@ def main():
                     "app_type": (r or {}).get("match", ""), "app_qty": "" if r is None else f"{r.get('quantity') if r.get('quantity') is not None else ''} {r.get('unit') or ''}".strip(),
                     "app_status": (r or {}).get("status", "missing"), "app_confidence": (r or {}).get("confidence", ""),
                     "right": "yes" if right else "no", "top3_hit": "" if top3 is None else ("yes" if top3 else "no"),
+                    "qty_in_store": "" if qty_sold is None else ("yes" if qty_sold else "no"),
                     "confidently_wrong": "yes" if confident_wrong else "no", "tags": ";".join(tags),
                     "stage_hint": "" if right else stage_hint(v, l, r or {}, tags),
                     "named_brand": brand or "", "brand_shown": "" if brand_shown is None else ("yes" if brand_shown else "no")})
@@ -259,7 +275,7 @@ def main():
                     "kind": "extra", "written_text": "", "label_type": "", "label_qty": "", "label_notes": "",
                     "app_text": r.get("original", ""), "app_parsed": r.get("parsed", ""), "app_type": r.get("match", ""),
                     "app_qty": f"{r.get('quantity') if r.get('quantity') is not None else ''} {r.get('unit') or ''}".strip(),
-                    "app_status": r["status"], "app_confidence": r.get("confidence", ""), "right": "no", "top3_hit": "",
+                    "app_status": r["status"], "app_confidence": r.get("confidence", ""), "right": "no", "top3_hit": "", "qty_in_store": "",
                     "confidently_wrong": "yes" if r["status"] == "ready" else "no", "tags": "extra_line",
                     "stage_hint": "understand (extra or cancelled item, or a bad split)", "named_brand": "", "brand_shown": ""})
 

@@ -1,0 +1,1299 @@
+{
+ "variant": "A-typed",
+ "list_id": "P07",
+ "input_type": "photo",
+ "edge_case": "no",
+ "transcript": [
+  "Deepa oil - 3 l.",
+  "Fortune - 3 l.",
+  "Coconut oil - 1/2 l.",
+  "ಗೋಧಿ ಹಿಟ್ಟು - 3 kg",
+  "ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg",
+  "Sugar - 3 kg.",
+  "Ganesha shavige - 1/2 kg",
+  "Bambino - 1/2 kg",
+  "Ragi ಹಿಟ್ಟು - 1 kg",
+  "ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg",
+  "ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.",
+  "ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg",
+  "Paper ಅವಲಕ್ಕಿ - 1/2 kg.",
+  "Livesta powder - 1/2 kg.",
+  "ಊಟದ ಅಕ್ಕಿ - 10 kg.",
+  "ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.",
+  "ಉದ್ದಿನ ಬೇಳೆ - 1 kg.",
+  "ತೊಗರಿ ಬೇಳೆ - 1/2 kg.",
+  "ಕಲ್ಲು ಉಪ್ಪು - 1",
+  "Barnavita - 500 g.",
+  "Gayathri powder - 1/2 kg.",
+  "Red label - 1/4 kg.",
+  "ಸಾಸಿವೆ - 200 g.",
+  "ಜೀರಿಗೆ - 200 g.",
+  "Sabudana - 1 kg.",
+  "Maggi - pack of 8.",
+  "Dark fantasy - 2 pack.",
+  "Cashew - 1/4 kg.",
+  "Surf Top load - 2 l.",
+  "Comfort - 1 l.",
+  "Vim bar - 2 big",
+  "Lux - 5.",
+  "ಹೆಸರು ಬೇಳೆ - 1/4 kg.",
+  "Bansi rave - 1/4 kg.",
+  "Garlic ginger paste - 200 g."
+ ],
+ "lines": [
+  {
+   "original": "Deepa oil - 3 l.",
+   "product": "Deepa oil",
+   "quantity": 3.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "Fortune - 3 l.",
+   "product": "Fortune",
+   "quantity": 3.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "Coconut oil - 1/2 l.",
+   "product": "Coconut oil",
+   "quantity": 0.5,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "ಗೋಧಿ ಹಿಟ್ಟು - 3 kg",
+   "product": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 3.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg",
+   "product": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Sugar - 3 kg.",
+   "product": "Sugar",
+   "quantity": 3.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Ganesha shavige - 1/2 kg",
+   "product": "Ganesha shavige",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Bambino - 1/2 kg",
+   "product": "Bambino",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Ragi ಹಿಟ್ಟು - 1 kg",
+   "product": "Ragi ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg",
+   "product": "ಉಪ್ಪಿಟ್ಟು ರವೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.",
+   "product": "ದಪ್ಪ ಅಕ್ಕಿ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg",
+   "product": "ದಪ್ಪ ಅವಲಕ್ಕಿ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Paper ಅವಲಕ್ಕಿ - 1/2 kg.",
+   "product": "Paper ಅವಲಕ್ಕಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Livesta powder - 1/2 kg.",
+   "product": "Livesta powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಊಟದ ಅಕ್ಕಿ - 10 kg.",
+   "product": "ಊಟದ ಅಕ್ಕಿ",
+   "quantity": 10.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.",
+   "product": "ಜೀರಿಗೆ ಅಕ್ಕಿ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಉದ್ದಿನ ಬೇಳೆ - 1 kg.",
+   "product": "ಉದ್ದಿನ ಬೇಳೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ತೊಗರಿ ಬೇಳೆ - 1/2 kg.",
+   "product": "ತೊಗರಿ ಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಕಲ್ಲು ಉಪ್ಪು - 1",
+   "product": "ಕಲ್ಲು ಉಪ್ಪು",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Barnavita - 500 g.",
+   "product": "Barnavita",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "Gayathri powder - 1/2 kg.",
+   "product": "Gayathri powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Red label - 1/4 kg.",
+   "product": "Red label",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸಾಸಿವೆ - 200 g.",
+   "product": "ಸಾಸಿವೆ",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಜೀರಿಗೆ - 200 g.",
+   "product": "ಜೀರಿಗೆ",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "Sabudana - 1 kg.",
+   "product": "Sabudana",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Maggi - pack of 8.",
+   "product": "Maggi of",
+   "quantity": 8.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "Dark fantasy - 2 pack.",
+   "product": "Dark fantasy",
+   "quantity": 2.0,
+   "unit": "pack",
+   "unsure": false
+  },
+  {
+   "original": "Cashew - 1/4 kg.",
+   "product": "Cashew",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Surf Top load - 2 l.",
+   "product": "Surf Top load",
+   "quantity": 2.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "Comfort - 1 l.",
+   "product": "Comfort",
+   "quantity": 1.0,
+   "unit": "l",
+   "unsure": false
+  },
+  {
+   "original": "Vim bar - 2 big",
+   "product": "Vim bar big",
+   "quantity": 2.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "Lux - 5.",
+   "product": "Lux",
+   "quantity": 5.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಹೆಸರು ಬೇಳೆ - 1/4 kg.",
+   "product": "ಹೆಸರು ಬೇಳೆ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Bansi rave - 1/4 kg.",
+   "product": "Bansi rave",
+   "quantity": 0.25,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "Garlic ginger paste - 200 g.",
+   "product": "Garlic ginger paste",
+   "quantity": 200.0,
+   "unit": "g",
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "Deepa oil - 3 l.",
+   "parsed": "Deepa oil",
+   "quantity": 3.0,
+   "unit": "l",
+   "match": "groundnut oil",
+   "confidence": 0.45,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P357",
+     "name": "Organic Food Groundnut Oil",
+     "brand": "Eco Fresh",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 1026,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P361",
+     "name": "Groundnut Filter Oil",
+     "brand": "Engine",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 564,
+     "reason": "3 x 1 l = 3 l"
+    },
+    {
+     "item_id": "P365",
+     "name": "Groundnut Oil - Cold Pressed",
+     "brand": "Pro Nature",
+     "pack_size": "1 l",
+     "count": 3,
+     "price_inr": 666,
+     "reason": "3 x 1 l = 3 l"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: deepa",
+   "line_no": 1
+  },
+  {
+   "original": "Fortune - 3 l.",
+   "parsed": "Fortune",
+   "quantity": 3.0,
+   "unit": "l",
+   "match": "orange",
+   "confidence": 0.44,
+   "runner_up": "fabric conditioner",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 2
+  },
+  {
+   "original": "Coconut oil - 1/2 l.",
+   "parsed": "Coconut oil",
+   "quantity": 0.5,
+   "unit": "l",
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P381",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 225,
+     "reason": "1 x 500 ml = 0.5 l"
+    },
+    {
+     "item_id": "P385",
+     "name": "Coconut Oil",
+     "brand": "Pavizham",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "1 x 500 ml = 0.5 l"
+    },
+    {
+     "item_id": "P389",
+     "name": "Cold Pressed Oil - Coconut",
+     "brand": "Chekko",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 162,
+     "reason": "1 x 500 ml = 0.5 l"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "ಗೋಧಿ ಹಿಟ್ಟು - 3 kg",
+   "parsed": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "quantity": 3.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.24,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 4
+  },
+  {
+   "original": "ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg",
+   "parsed": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 5
+  },
+  {
+   "original": "Sugar - 3 kg.",
+   "parsed": "Sugar",
+   "quantity": 3.0,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P309",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 132,
+     "reason": "you ordered this before (5x); 3 x 1 kg = 3 kg"
+    },
+    {
+     "item_id": "P313",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 126,
+     "reason": "3 x 1 kg = 3 kg"
+    },
+    {
+     "item_id": "P317",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 132,
+     "reason": "3 x 1 kg = 3 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "Ganesha shavige - 1/2 kg",
+   "parsed": "Ganesha shavige",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 0.67,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "word not recognised: ganesha",
+   "line_no": 7
+  },
+  {
+   "original": "Bambino - 1/2 kg",
+   "parsed": "Bambino",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "vermicelli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P559",
+     "name": "Vermicelli - Roasted",
+     "brand": "MTR",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 84,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P562",
+     "name": "Vermicelli",
+     "brand": "Anil",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 78,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P565",
+     "name": "Vermicelli",
+     "brand": "Bambino",
+     "pack_size": "200 g",
+     "count": 3,
+     "price_inr": 81,
+     "reason": "closest size"
+    }
+   ],
+   "note": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "0.5 kg isn't sold here; recommending the closest pack sizes",
+   "line_no": 8
+  },
+  {
+   "original": "Ragi ಹಿಟ್ಟು - 1 kg",
+   "parsed": "Ragi ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "ragi flour",
+   "confidence": 0.47,
+   "runner_up": "orange",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg",
+   "parsed": "ಉಪ್ಪಿಟ್ಟು ರವೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.",
+   "parsed": "ದಪ್ಪ ಅಕ್ಕಿ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg",
+   "parsed": "ದಪ್ಪ ಅವಲಕ್ಕಿ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.2,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "Paper ಅವಲಕ್ಕಿ - 1/2 kg.",
+   "parsed": "Paper ಅವಲಕ್ಕಿ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "kitchen towel",
+   "confidence": 0.5,
+   "runner_up": null,
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "Livesta powder - 1/2 kg.",
+   "parsed": "Livesta powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "rice flour",
+   "confidence": 0.51,
+   "runner_up": "jeera powder",
+   "picks": [
+    {
+     "item_id": "P161",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Manna",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 41,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P166",
+     "name": "Rice Flour/Akki Hittu - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P171",
+     "name": "Rice Flour/Akki Hittu",
+     "brand": "Super Saver",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 48,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be jeera powder",
+   "line_no": 14
+  },
+  {
+   "original": "ಊಟದ ಅಕ್ಕಿ - 10 kg.",
+   "parsed": "ಊಟದ ಅಕ್ಕಿ",
+   "quantity": 10.0,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.19,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.",
+   "parsed": "ಜೀರಿಗೆ ಅಕ್ಕಿ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 16
+  },
+  {
+   "original": "ಉದ್ದಿನ ಬೇಳೆ - 1 kg.",
+   "parsed": "ಉದ್ದಿನ ಬೇಳೆ",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 17
+  },
+  {
+   "original": "ತೊಗರಿ ಬೇಳೆ - 1/2 kg.",
+   "parsed": "ತೊಗರಿ ಬೇಳೆ",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 18
+  },
+  {
+   "original": "ಕಲ್ಲು ಉಪ್ಪು - 1",
+   "parsed": "ಕಲ್ಲು ಉಪ್ಪು",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 19
+  },
+  {
+   "original": "Barnavita - 500 g.",
+   "parsed": "Barnavita",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "health drink",
+   "confidence": 0.55,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1126",
+     "name": "Health Drink - Original",
+     "brand": "Horlicks",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 191,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1129",
+     "name": "Chocolate Health Drink - Bournvita",
+     "brand": "Bournvita",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 223,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P1132",
+     "name": "Nutrition Drink - Health, Energy & Sports",
+     "brand": "Boost",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 227,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: barnavita",
+   "line_no": 20
+  },
+  {
+   "original": "Gayathri powder - 1/2 kg.",
+   "parsed": "Gayathri powder",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "sambar powder",
+   "confidence": 0.51,
+   "runner_up": "amchur powder",
+   "picks": [
+    {
+     "item_id": "P673",
+     "name": "Spicy Sambar Powder",
+     "brand": "Eastern",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 285,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P677",
+     "name": "Masala - Spicy Sambar Powder",
+     "brand": "MTR",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 336,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P681",
+     "name": "Powder - Sambar",
+     "brand": "Sakthi",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 309,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be amchur powder",
+   "line_no": 21
+  },
+  {
+   "original": "Red label - 1/4 kg.",
+   "parsed": "Red label",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tea",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P394",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P397",
+     "name": "Tea - Gold Dust",
+     "brand": "Tata Tea Chakra",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P400",
+     "name": "Tea",
+     "brand": "Red Label",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 120,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 22
+  },
+  {
+   "original": "ಸಾಸಿವೆ - 200 g.",
+   "parsed": "ಸಾಸಿವೆ",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 23
+  },
+  {
+   "original": "ಜೀರಿಗೆ - 200 g.",
+   "parsed": "ಜೀರಿಗೆ",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "sooji / rava",
+   "confidence": 0.22,
+   "runner_up": "tea",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 24
+  },
+  {
+   "original": "Sabudana - 1 kg.",
+   "parsed": "Sabudana",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "sabudana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P582",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 140,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P584",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 140,
+     "reason": "2 x 500 g = 1 kg"
+    },
+    {
+     "item_id": "P583",
+     "name": "Sabudana - White, Medium",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 4,
+     "price_inr": 140,
+     "reason": "4 x 250 g = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 25
+  },
+  {
+   "original": "Maggi - pack of 8.",
+   "parsed": "Maggi of",
+   "quantity": 8.0,
+   "unit": "pack",
+   "match": "noodles",
+   "confidence": 0.91,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P432",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "280 g",
+     "count": 8,
+     "price_inr": 544,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P433",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "70 g",
+     "count": 8,
+     "price_inr": 136,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P434",
+     "name": "Instant Noodles - 2 Minute Special Masala",
+     "brand": "MAGGI",
+     "pack_size": "560 g",
+     "count": 8,
+     "price_inr": 1088,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 26
+  },
+  {
+   "original": "Dark fantasy - 2 pack.",
+   "parsed": "Dark fantasy",
+   "quantity": 2.0,
+   "unit": "pack",
+   "match": "biscuits",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1135",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "200 g",
+     "count": 2,
+     "price_inr": 120,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1136",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "75 g",
+     "count": 2,
+     "price_inr": 44,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1137",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 298,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 27
+  },
+  {
+   "original": "Cashew - 1/4 kg.",
+   "parsed": "Cashew",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "cashews",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1253",
+     "name": "Organic Cashew/Godambis",
+     "brand": "Organic Tattva",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 343,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1257",
+     "name": "Cashews",
+     "brand": "Super Saver",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 202,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P1261",
+     "name": "Organic - Cashew/Godambi Whole Extra Bold",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 378,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: cashew",
+   "line_no": 28
+  },
+  {
+   "original": "Surf Top load - 2 l.",
+   "parsed": "Surf Top load",
+   "quantity": 2.0,
+   "unit": "l",
+   "match": "detergent powder",
+   "confidence": 0.66,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1184",
+     "name": "Easy Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 247,
+     "reason": "your usual brand; 1 x 2 kg = 2 l"
+    },
+    {
+     "item_id": "P1176",
+     "name": "Anti-Germ Matic Detergent Washing Powder",
+     "brand": "Ariel",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 230,
+     "reason": "1 x 2 kg = 2 l"
+    },
+    {
+     "item_id": "P1180",
+     "name": "Ultra Anti-Germ Detergent Washing Powder",
+     "brand": "Tide",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 265,
+     "reason": "1 x 2 kg = 2 l"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: top, load",
+   "line_no": 29
+  },
+  {
+   "original": "Comfort - 1 l.",
+   "parsed": "Comfort",
+   "quantity": 1.0,
+   "unit": "l",
+   "match": "fabric conditioner",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1223",
+     "name": "Perfume Deluxe - Glamour Fabric Conditioner",
+     "brand": "Comfort",
+     "pack_size": "430 ml",
+     "count": 3,
+     "price_inr": 306,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1226",
+     "name": "2X French Perfume Fabric Conditioner Refill Pack",
+     "brand": "Softouch",
+     "pack_size": "430 ml",
+     "count": 3,
+     "price_inr": 318,
+     "reason": "closest size"
+    },
+    {
+     "item_id": "P1229",
+     "name": "After-Wash Fabric Conditioner - Cool Blossom",
+     "brand": "Mugi Fresh",
+     "pack_size": "430 ml",
+     "count": 3,
+     "price_inr": 342,
+     "reason": "closest size"
+    }
+   ],
+   "note": "1 l isn't sold here; recommending the closest pack sizes",
+   "status": "check",
+   "why": "1 l isn't sold here; recommending the closest pack sizes",
+   "line_no": 30
+  },
+  {
+   "original": "Vim bar - 2 big",
+   "parsed": "Vim bar big",
+   "quantity": 2.0,
+   "unit": null,
+   "match": "dishwash bar",
+   "confidence": 0.91,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1158",
+     "name": "Dishwash Bar",
+     "brand": "Vim",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 110,
+     "reason": "you ordered this before (3x)"
+    },
+    {
+     "item_id": "P1159",
+     "name": "Dishwash Bar",
+     "brand": "Vim",
+     "pack_size": "300 g",
+     "count": 2,
+     "price_inr": 66,
+     "reason": "your usual brand (Vim)"
+    },
+    {
+     "item_id": "P1156",
+     "name": "Dishwash Bar - Lime",
+     "brand": "Pril",
+     "pack_size": "500 g",
+     "count": 2,
+     "price_inr": 122,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 31
+  },
+  {
+   "original": "Lux - 5.",
+   "parsed": "Lux",
+   "quantity": 5.0,
+   "unit": null,
+   "match": "bath soap",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1144",
+     "name": "Soap",
+     "brand": "Mysore Sandal",
+     "pack_size": "1 pc",
+     "count": 5,
+     "price_inr": 195,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1145",
+     "name": "Soap",
+     "brand": "Mysore Sandal",
+     "pack_size": "4 pc",
+     "count": 5,
+     "price_inr": 785,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1146",
+     "name": "PureGlo Glycerine Soap",
+     "brand": "Santoor",
+     "pack_size": "1 pc",
+     "count": 5,
+     "price_inr": 250,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 32
+  },
+  {
+   "original": "ಹೆಸರು ಬೇಳೆ - 1/4 kg.",
+   "parsed": "ಹೆಸರು ಬೇಳೆ",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 33
+  },
+  {
+   "original": "Bansi rave - 1/4 kg.",
+   "parsed": "Bansi rave",
+   "quantity": 0.25,
+   "unit": "kg",
+   "match": "sooji / rava",
+   "confidence": 0.67,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P220",
+     "name": "Idli Rava",
+     "brand": "India Gate",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P225",
+     "name": "Roasted Rava",
+     "brand": "Double Horse",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 13,
+     "reason": "1 x 250 g = 0.25 kg"
+    },
+    {
+     "item_id": "P230",
+     "name": "Roasted Sooji/Rava",
+     "brand": "bb Royal",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 16,
+     "reason": "1 x 250 g = 0.25 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: bansi",
+   "line_no": 34
+  },
+  {
+   "original": "Garlic ginger paste - 200 g.",
+   "parsed": "Garlic ginger paste",
+   "quantity": 200.0,
+   "unit": "g",
+   "match": "ginger",
+   "confidence": 0.66,
+   "runner_up": "garlic",
+   "picks": [
+    {
+     "item_id": "P903",
+     "name": "Ginger",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 36,
+     "reason": "2 x 100 g = 200 g"
+    },
+    {
+     "item_id": "P906",
+     "name": "Ginger - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "100 g",
+     "count": 2,
+     "price_inr": 44,
+     "reason": "2 x 100 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be garlic",
+   "line_no": 35
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "rules",
+   "seconds": 0.001,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 1.97,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 1.97,
+ "cost_inr": 0.0
+}

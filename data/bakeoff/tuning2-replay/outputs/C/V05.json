@@ -1,0 +1,781 @@
+{
+ "variant": "C",
+ "list_id": "V05",
+ "input_type": "voice",
+ "edge_case": "no",
+ "transcript": "Rice 5 kg, wheat flour 2 kg, sugar 1 kg, milk 2 liters, curd 500 gram, tur dal 1 kg, onion 3 kg, potato 1.5 kg, coconut 2, cooking oil 1 liter. Tea powder two hundred fifty grams, eggs one dozen, bananas one dozen, coriander leaves two bunches, ghee five hundred ml.",
+ "lines": [
+  {
+   "original": "Rice 5 kg",
+   "product": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "wheat flour 2 kg",
+   "product": "flour",
+   "quantity": 2,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "sugar 1 kg",
+   "product": null,
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "milk 2 liters",
+   "product": "milk",
+   "quantity": 2,
+   "unit": "l",
+   "unsure": false,
+   "kind": "liquid"
+  },
+  {
+   "original": "curd 500 gram",
+   "product": "curd",
+   "quantity": 500,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "tur dal 1 kg",
+   "product": "tur dal",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "onion 3 kg",
+   "product": "onion",
+   "quantity": 3,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "potato 1.5 kg",
+   "product": "potato",
+   "quantity": 1.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "coconut 2",
+   "product": "coconut",
+   "quantity": 2,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "cooking oil 1 liter",
+   "product": "cooking oil",
+   "quantity": 1,
+   "unit": "l",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "Tea powder two hundred fifty grams",
+   "product": "tea powder",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "eggs one dozen",
+   "product": "eggs",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "bananas one dozen",
+   "product": "bananas",
+   "quantity": 1,
+   "unit": "dozen",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "coriander leaves two bunches",
+   "product": "coriander leaves",
+   "quantity": 2,
+   "unit": "bunch",
+   "unsure": false,
+   "kind": "fresh"
+  },
+  {
+   "original": "ghee five hundred ml",
+   "product": "ghee",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "Rice 5 kg",
+   "parsed": "rice",
+   "quantity": 5,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "wheat flour 2 kg",
+   "parsed": "flour",
+   "quantity": 2,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": "besan",
+   "picks": [
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P153",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P157",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be besan",
+   "line_no": 2
+  },
+  {
+   "original": "sugar 1 kg",
+   "parsed": null,
+   "quantity": 1,
+   "unit": "kg",
+   "match": "sugar",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P309",
+     "name": "Country Sugar/Sakkare",
+     "brand": "Ammi Samayal",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "you ordered this before (5x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P313",
+     "name": "Sunehra Mineral Sugar/Sakkare",
+     "brand": "Trust",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 42,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P317",
+     "name": "Sugar/Sakkare - Castor",
+     "brand": "Eagle",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 44,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "milk 2 liters",
+   "parsed": "milk",
+   "quantity": 2,
+   "unit": "l",
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P002",
+     "name": "Shubham Standardised Milk",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 110,
+     "reason": "your usual brand; 2 x 1 l = 2 l"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 4,
+     "price_inr": 100,
+     "reason": "4 x 500 ml = 2 l"
+    },
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 4,
+     "price_inr": 104,
+     "reason": "you ordered this before (1x); 4 x 500 ml = 2 l"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "liquid",
+   "why": "milk isn't sold here; closest we have: milk",
+   "line_no": 4
+  },
+  {
+   "original": "curd 500 gram",
+   "parsed": "curd",
+   "quantity": 500,
+   "unit": "g",
+   "match": "curd",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P006",
+     "name": "Curd - Pouch",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "your usual brand; 1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P010",
+     "name": "Probiotic Curd",
+     "brand": "Milky Mist",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 47,
+     "reason": "1 x 500 g = 500 g"
+    },
+    {
+     "item_id": "P014",
+     "name": "Curd",
+     "brand": "MilkLane",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 35,
+     "reason": "1 x 500 g = 500 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "tur dal 1 kg",
+   "parsed": "tur dal",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "toor dal",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P249",
+     "name": "Toor Dal/Togari Bele",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 160,
+     "reason": "you ordered this before (3x); 1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P254",
+     "name": "Natives Toor Dal//Togari Bele",
+     "brand": "Himalayan Natives",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 195,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P259",
+     "name": "Tur Dal - Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 181,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "onion 3 kg",
+   "parsed": "onion",
+   "quantity": 3,
+   "unit": "kg",
+   "match": "onion",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P864",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 102,
+     "reason": "you ordered this before (1x); 3 x 1 kg = 3 kg"
+    },
+    {
+     "item_id": "P868",
+     "name": "Onion - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 3,
+     "price_inr": 147,
+     "reason": "your usual brand; 3 x 1 kg = 3 kg"
+    },
+    {
+     "item_id": "P865",
+     "name": "Onion",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 6,
+     "price_inr": 102,
+     "reason": "your usual brand; 6 x 500 g = 3 kg"
+    }
+   ],
+   "note": "usual item is out of stock",
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "potato 1.5 kg",
+   "parsed": "potato",
+   "quantity": 1.5,
+   "unit": "kg",
+   "match": "potato",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P886",
+     "name": "Potato",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 3,
+     "price_inr": 69,
+     "reason": "3 x 500 g = 1.5 kg"
+    },
+    {
+     "item_id": "P890",
+     "name": "Ooty Potato - Medium",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 3,
+     "price_inr": 60,
+     "reason": "3 x 500 g = 1.5 kg"
+    },
+    {
+     "item_id": "P894",
+     "name": "Potato - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 3,
+     "price_inr": 87,
+     "reason": "3 x 500 g = 1.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 8
+  },
+  {
+   "original": "coconut 2",
+   "parsed": "coconut",
+   "quantity": 2,
+   "unit": null,
+   "match": "coconut oil",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P381",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "500 ml",
+     "count": 2,
+     "price_inr": 450,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P382",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "250 ml",
+     "count": 2,
+     "price_inr": 224,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P383",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "1 l",
+     "count": 2,
+     "price_inr": 898,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "cooking oil 1 liter",
+   "parsed": "cooking oil",
+   "quantity": 1,
+   "unit": "l",
+   "match": "coconut oil",
+   "confidence": 0.82,
+   "runner_up": "sunflower oil",
+   "picks": [
+    {
+     "item_id": "P383",
+     "name": "Organic Coconut Oil/Narial Tel",
+     "brand": "Earthon",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 449,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P387",
+     "name": "Coconut Oil",
+     "brand": "Pavizham",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 279,
+     "reason": "1 x 1 l = 1 l"
+    },
+    {
+     "item_id": "P391",
+     "name": "Cold Pressed Oil - Coconut",
+     "brand": "Chekko",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 324,
+     "reason": "1 x 1 l = 1 l"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "could also be sunflower oil",
+   "line_no": 10
+  },
+  {
+   "original": "Tea powder two hundred fifty grams",
+   "parsed": "tea powder",
+   "quantity": 250,
+   "unit": "g",
+   "match": "tea",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P394",
+     "name": "Tea",
+     "brand": "Tata Tea Premium",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P397",
+     "name": "Tea - Gold Dust",
+     "brand": "Tata Tea Chakra",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 150,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P400",
+     "name": "Tea",
+     "brand": "Red Label",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 120,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: hundred, fifty",
+   "line_no": 11
+  },
+  {
+   "original": "eggs one dozen",
+   "parsed": "eggs",
+   "quantity": 1,
+   "unit": "dozen",
+   "match": "eggs",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P075",
+     "name": "Eggs",
+     "brand": "Ayur Plus",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "your usual brand; 1 x 12 pc = 1 dozen"
+    },
+    {
+     "item_id": "P078",
+     "name": "Eggs - White",
+     "brand": "CP EVERYDAY",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 97,
+     "reason": "1 x 12 pc = 1 dozen"
+    },
+    {
+     "item_id": "P081",
+     "name": "Eggs - Regular",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 88,
+     "reason": "1 x 12 pc = 1 dozen"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "bananas one dozen",
+   "parsed": "bananas",
+   "quantity": 1,
+   "unit": "dozen",
+   "match": "banana",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1025",
+     "name": "Banana - Red",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 111,
+     "reason": "1 x 12 pc = 1 dozen"
+    },
+    {
+     "item_id": "P1027",
+     "name": "Banana - Poovan",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 110,
+     "reason": "1 x 12 pc = 1 dozen"
+    },
+    {
+     "item_id": "P1029",
+     "name": "Banana - Robusta",
+     "brand": "Fresho",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 87,
+     "reason": "1 x 12 pc = 1 dozen"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 13
+  },
+  {
+   "original": "coriander leaves two bunches",
+   "parsed": "coriander leaves",
+   "quantity": 2,
+   "unit": "bunch",
+   "match": "coriander leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P939",
+     "name": "Coriander Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 100 g)",
+     "count": 2,
+     "price_inr": 22,
+     "reason": "you ordered this before (4x); 2 x 1 bunch (about 100 g) = 2 bunch"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "ghee five hundred ml",
+   "parsed": "ghee",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "ghee",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P052",
+     "name": "Pure Ghee/Tuppa",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 341,
+     "reason": "you ordered this before (4x); 1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P046",
+     "name": "Ghee/Tuppa",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 318,
+     "reason": "1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P049",
+     "name": "Ghee/Tuppa",
+     "brand": "Grb",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 370,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 15
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 8.45,
+   "audio_seconds": 31.1,
+   "pages": "",
+   "cost_inr": 0.254,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "sarvam-105b",
+   "seconds": 16.73,
+   "tokens_in": 1791,
+   "tokens_out": 9785,
+   "cost_inr": 0.614,
+   "retries": 2,
+   "usable": true,
+   "expected_items": 14
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 1.76,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "understand_raw": [
+  {
+   "finish_reason": "length",
+   "content": "{\n  \"items\": [\n    {\n      \"written\": \"Rice 5 kg\",\n      \"product_en\": \"rice\",\n      \"kind\": null,\n      \"quantity\": 5,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"wheat flour 2 kg\",\n      \"product_en\": \"wheat flour\",\n      \"kind\": null,\n      \"quantity\": 2,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"written\": \"sugar 1 kg\",\n      \"product_en\": \"sugar\",\n      \"kind\": null,\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"written\": \"milk 2 liters\",\n      \"product_en\": \"milk\",\n      \"kind\": null,\n      \"quantity\": 2,\n      \"unit\": \"l\",\n      \"unsure\": false\n    },\n    {\n      \"written\": \"curd 500 gram\",\n      \"product_en\": \"curd\",\n      \"kind\": null,\n      \"quantity\": 500,\n      \"unit\": \"g\",\n      \"unsure\": false\n    },\n    {\n      \"written\": \"tur dal 1 kg\",\n      \"product_en\": \"tur dal\",\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"written\": \"onion 3 kg\",\n      \"product_en\": \"onion\",\n      \"kind\": null,\n      \"quantity\": 3,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"written"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\n  \"items\": [\n    {\n      \"written\": \"Rice 5 kg\",\n      \"product_en\": \"rice\",\n      \"kind\": null,\n      \"quantity\": 5,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    },\n    {\n      \"items\": [\n        {\n          \"written\": \"wheat flour 2 kg\",\n          \"product_en\": \"wheat flour\",\n          \"kind\": null,\n          \"quantity\": 2,\n      \"unit\": \"kg\",\n      \"unsure\": false\n      }\n    ],\n    \"items\": [\n      {\n        \"written\": \"sugar 1 kg\",\n      \"product_en\": \"sugar\",\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"kg\",\n      \"unsure\": false\n    }\n  ]\n}\n\n,\n  {\n    \"written\": \"milk 2 liters\",\n    \"product_en\": \"milk\",\n    \"kind\": null,\n    \"quantity\": 2,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"curd 500 gram\",\n    \"product_invalid\": \"curd\",\n    \"kind\": null,\n    \"quantity\": 500,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"tur dal 1 kg\",\n    \"product_en\": \"tur dal\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\"\n  : \"onion 3 kg\",\n    \"product_en\": \"onion\",\n    \"kind\": null,\n    \"unit\": \"kg\",\n    \"quantity\": 3,\n    \"unsure\": false\n  },\n  {\n    \"written\": \"potato 1.5 kg\",\n    \"product_en\": \"potato\",\n    \"kind\": \"null\",\n    \"quantity\": 1.5,\n    \"unit\": \"kg\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"coconut 2\",\n    \"product_en\": \"coconut\",\n    \"kind\": null,\n    \"quantity\": 2,\n    \"unit\": null,\n    \"unsure\": false\n  },\n  {\n    \"written\": \"cooking oil 1 liter\",\n    \"product_en\": \"cooking oil\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"l\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"Tea powder two hundred fifty grams\",\n    \"product_en\": \"tea powder\",\n    \"kind\": null,\n    \"quantity\": 250,\n    \"unit\": \"g\",\n    \"unsure\": false\n  },\n  {\n      \"written\": \"eggs one dozen\",\n      \"product_en\": \"eggs\",\n      \"kind\": null,\n      \"quantity\": 1,\n      \"unit\": \"dozen\",\n      \"unsure\": false\n    },\n  {\n    \"written\": \"bananas one dozen\",\n    \"product_en\": \"bananas\",\n    \"kind\": null,\n    \"quantity\": 1,\n    \"unit\": \"dozen\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"coriander leaves two bunches\",\n    \"product_en\": \"coriander leaves\",\n    \"kind\": null,\n    \"quantity\": 2,\n    \"unit\": \"bunch\",\n    \"unsure\": false\n  },\n  {\n    \"written\": \"ghee five hundred ml\",\n    \"product_en\": \"ghee\",\n    \"kind\": null,\n    \"quantity\": 500,\n    \"unit\": \"ml\",\n    \"unsure\": false\n  }\n]\n}"
+  },
+  {
+   "finish_reason": "stop",
+   "content": "{\"items\": [\n  {\"written\": \"Rice 5 kg\", \"product_en\": \"rice\", \"kind\": null, \"quantity\": 5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"wheat flour 2 kg\", \"product_en\": \"flour\", \"kind\": null, \"unit\": \"kg\", \"quantity\": 2, \"unsure\": false},\n  {\"written\": \"sugar 1 kg\", \"product_entry\": \"sugar\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"milk 2 liters\", \"product_en\": \"milk\", \"kind\": \"liquid\", \"quantity\": 2, \"unit\": \"l\", \"unsure\": false},\n  {\"written\": \"curd 500 gram\", \"product_en\": \"curd\", \"kind\": null, \"quantity\": 500, \"unit\": \"g\", \"unsure\": false},\n  {\"written\": \"tur dal 1 kg\", \"product_en\": \"tur dal\", \"kind\": null, \"quantity\": 1, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"onion 3 kg\", \"product_en\": \"onion\", \"kind\": null, \"quantity\": 3, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"potato 1.5 kg\", \"product_en\": \"potato\", \"kind\": null, \"quantity\": 1.5, \"unit\": \"kg\", \"unsure\": false},\n  {\"written\": \"coconut 2\", \"product_en\": \"coconut\", \"kind\": null, \"quantity\": 2, \"unit\": null, \"unsure\": false},\n  {\"written\": \"cooking oil 1 liter\", \"product_en\": \"cooking oil\", \"kind\": null, \"quantity\": 1, \"unit\": \"l\", \"unsure\": false},\n  {\"written\": \"Tea powder two hundred fifty grams\", \"product_en\": \"tea powder\", \"kind\": null, \"quantity\": 250, \"unit\": \"g\", \"unsure\": false},\n  {\"written\": \"eggs one dozen\", \"product_en\": \"eggs\", \"kind\": null, \"quantity\": 1, \"unit\": \"dozen\", \"unsure\": false},\n  {\"written\": \"bananas one dozen\", \"product_en\": \"bananas\", \"kind\": null, \"quantity\": 1, \"unit\": \"dozen\", \"unsure\": false},\n  {\"written\": \"coriander leaves two bunches\", \"product_en\": \"coriander leaves\", \"kind\": \"fresh\", \"quantity\": 2, \"unit\": \"bunch\", \"unsure\": false},\n  {\"written\": \"ghee five hundred ml\", \"product_en\": \"ghee\", \"kind\": null, \"quantity\": 500, \"unit\": \"ml\", \"unsure\": false}\n]}"
+  }
+ ],
+ "seconds": 26.94,
+ "cost_inr": 0.868
+}

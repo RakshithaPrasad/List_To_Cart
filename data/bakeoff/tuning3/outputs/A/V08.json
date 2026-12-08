@@ -1,0 +1,492 @@
+{
+ "variant": "A",
+ "list_id": "V08",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": "1 candle, 1 ice cream, 1 broccoli, 5 kg rice, 2 kg atta. 1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು, 2 ಕೆಜಿ ರಾಗಿ, ಸ್ಪಿನಾಚ್, 2 ಕಂತೆ ಕೊತ್ತಂಬರಿ. ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ, ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್, ಆಮೇಲೆ ಏನ್ ಬೇಕು? ಉಪ್ಪು 500 ಗ್ರಾಮ್. ಸಕ್ಕರೆ, ಸಕ್ಕರೆ ಬೇಡ, ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ.",
+ "lines": [
+  {
+   "original": "1 candle",
+   "product": "candle",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "1 ice cream",
+   "product": "ice cream",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "1 broccoli",
+   "product": "broccoli",
+   "quantity": 1.0,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "5 kg rice",
+   "product": "rice",
+   "quantity": 5.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 kg atta",
+   "product": "atta",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "product": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "2 ಕೆಜಿ ರಾಗಿ",
+   "product": "ರಾಗಿ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "unsure": false
+  },
+  {
+   "original": "ಸ್ಪಿನಾಚ್",
+   "product": "ಸ್ಪಿನಾಚ್",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "2 ಕಂತೆ ಕೊತ್ತಂಬರಿ",
+   "product": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 2.0,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ",
+   "product": "ಕರಿಮೆರೆ ಸೊಪ್ಪು",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false
+  },
+  {
+   "original": "ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್",
+   "product": "ಗ್ರೀನ್ ಚಿಲೀಸ್",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಆಮೇಲೆ ಏನ್ ಬೇಕು",
+   "product": "ಆಮೇಲೆ ಏನ್ ಬೇಕು",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಉಪ್ಪು 500 ಗ್ರಾಮ್",
+   "product": "ಉಪ್ಪು",
+   "quantity": 500.0,
+   "unit": "g",
+   "unsure": false
+  },
+  {
+   "original": "ಸಕ್ಕರೆ",
+   "product": "ಸಕ್ಕರೆ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಸಕ್ಕರೆ ಬೇಡ",
+   "product": "ಸಕ್ಕರೆ ಬೇಡ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  },
+  {
+   "original": "ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ",
+   "product": "ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ",
+   "quantity": null,
+   "unit": null,
+   "unsure": false
+  }
+ ],
+ "rows": [
+  {
+   "original": "1 candle",
+   "parsed": "candle",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "candles",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1150",
+     "name": "Candles - White",
+     "brand": "Raju Candles",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1151",
+     "name": "Candles - White",
+     "brand": "Raju Candles",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 109,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1152",
+     "name": "Tea Light Candle - White",
+     "brand": "B Vishal",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "1 ice cream",
+   "parsed": "ice cream",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "cream",
+   "confidence": 0.68,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P068",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 65,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P069",
+     "name": "Cream - Fresh",
+     "brand": "Milky Mist",
+     "pack_size": "1 l",
+     "count": 1,
+     "price_inr": 323,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P070",
+     "name": "Cream",
+     "brand": "D'Lecta",
+     "pack_size": "200 ml",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: ice",
+   "line_no": 2
+  },
+  {
+   "original": "1 broccoli",
+   "parsed": "broccoli",
+   "quantity": 1.0,
+   "unit": null,
+   "match": "broccoli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P956",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 125,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "5 kg rice",
+   "parsed": "rice",
+   "quantity": 5.0,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P123",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 274,
+     "reason": "you ordered this before (5x); 1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P127",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 354,
+     "reason": "1 x 5 kg = 5 kg"
+    },
+    {
+     "item_id": "P131",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "5 kg",
+     "count": 1,
+     "price_inr": 316,
+     "reason": "1 x 5 kg = 5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "2 kg atta",
+   "parsed": "atta",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "wheat atta",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P149",
+     "name": "Select Atta/Godihittu",
+     "brand": "Aashirvaad",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "your usual brand; 1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P153",
+     "name": "Atta/Godihittu - Chakki Fresh",
+     "brand": "Pillsbury",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 108,
+     "reason": "1 x 2 kg = 2 kg"
+    },
+    {
+     "item_id": "P157",
+     "name": "Chakki Fresh Atta/Godihittu",
+     "brand": "Fortune",
+     "pack_size": "2 kg",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "1 x 2 kg = 2 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 5
+  },
+  {
+   "original": "1 ಕೆಜಿ ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "parsed": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "quantity": 1.0,
+   "unit": "kg",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 6
+  },
+  {
+   "original": "2 ಕೆಜಿ ರಾಗಿ",
+   "parsed": "ರಾಗಿ",
+   "quantity": 2.0,
+   "unit": "kg",
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 7
+  },
+  {
+   "original": "ಸ್ಪಿನಾಚ್",
+   "parsed": "ಸ್ಪಿನಾಚ್",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.24,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 8
+  },
+  {
+   "original": "2 ಕಂತೆ ಕೊತ್ತಂಬರಿ",
+   "parsed": "ಕೊತ್ತಂಬರಿ",
+   "quantity": 2.0,
+   "unit": "bunch",
+   "match": "tomato sauce",
+   "confidence": 0.23,
+   "runner_up": "tissues",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 9
+  },
+  {
+   "original": "ಕರಿಮೆರೆ ಸೊಪ್ಪು ಒಂದು ಕಂತೆ",
+   "parsed": "ಕರಿಮೆರೆ ಸೊಪ್ಪು",
+   "quantity": 1,
+   "unit": "bunch",
+   "match": "noodles",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 10
+  },
+  {
+   "original": "ಗ್ರೀನ್ ಚಿಲೀಸ್ 500 ಗ್ರಾಮ್ಸ್",
+   "parsed": "ಗ್ರೀನ್ ಚಿಲೀಸ್",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "noodles",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 11
+  },
+  {
+   "original": "ಆಮೇಲೆ ಏನ್ ಬೇಕು",
+   "parsed": "ಆಮೇಲೆ ಏನ್ ಬೇಕು",
+   "quantity": null,
+   "unit": null,
+   "match": "tissues",
+   "confidence": 0.22,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 12
+  },
+  {
+   "original": "ಉಪ್ಪು 500 ಗ್ರಾಮ್",
+   "parsed": "ಉಪ್ಪು",
+   "quantity": 500.0,
+   "unit": "g",
+   "match": "tissues",
+   "confidence": 0.23,
+   "runner_up": "tomato sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 13
+  },
+  {
+   "original": "ಸಕ್ಕರೆ",
+   "parsed": "ಸಕ್ಕರೆ",
+   "quantity": null,
+   "unit": null,
+   "match": "dishwash bar",
+   "confidence": 0.16,
+   "runner_up": "ajwain",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 14
+  },
+  {
+   "original": "ಸಕ್ಕರೆ ಬೇಡ",
+   "parsed": "ಸಕ್ಕರೆ ಬೇಡ",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.22,
+   "runner_up": "soy sauce",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 15
+  },
+  {
+   "original": "ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ",
+   "parsed": "ಸಾಕು ಅಷ್ಟೇ ಇವತ್ತಿಗೆ",
+   "quantity": null,
+   "unit": null,
+   "match": "tomato sauce",
+   "confidence": 0.2,
+   "runner_up": "garbage bags",
+   "status": "not_available",
+   "picks": [],
+   "why": "no close product in this store",
+   "line_no": 16
+  }
+ ],
+ "stages": [
+  {
+   "stage": "read",
+   "model": "saaras:v4",
+   "route": "batch",
+   "seconds": 9.98,
+   "audio_seconds": 60.0,
+   "pages": "",
+   "cost_inr": 0.49,
+   "retries": 0,
+   "shared": "A+C"
+  },
+  {
+   "stage": "understand",
+   "model": "rules",
+   "seconds": 0.002,
+   "cost_inr": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling only",
+   "seconds": 0.8,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 10.78,
+ "cost_inr": 0.49
+}

@@ -1,0 +1,1166 @@
+{
+ "variant": "B-typed",
+ "list_id": "V11",
+ "input_type": "voice",
+ "edge_case": "yes",
+ "transcript": [
+  "baby corn chahiye 200 gram",
+  "kadi patta chahiye ek bunch",
+  "besan ka atta",
+  "biscuit ek packet",
+  "bread sandwich ke liye",
+  "broccoli 250 grams",
+  "makhan",
+  "chaas paanch packet",
+  "mombatti",
+  "gajar",
+  "chaat masala",
+  "gud",
+  "honey",
+  "matchbox ek packet",
+  "doodh 500 ml",
+  "achaar",
+  "mutton ek kg",
+  "papaya ek piece",
+  "pineapple",
+  "pista half kilo",
+  "avalakki ondu kg",
+  "ona drakshi innoora aivattu gram",
+  "akki hattu kg",
+  "uppu ondu kg"
+ ],
+ "lines": [
+  {
+   "original": "baby corn chahiye 200 gram",
+   "product": "baby corn",
+   "quantity": 200,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "kadi patta chahiye ek bunch",
+   "product": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "besan ka atta",
+   "product": "gram flour",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "biscuit ek packet",
+   "product": "biscuit",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "bread sandwich ke liye",
+   "product": "bread",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": "sandwich"
+  },
+  {
+   "original": "broccoli 250 grams",
+   "product": "broccoli",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "makhan",
+   "product": "butter",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "chaas paanch packet",
+   "product": "buttermilk",
+   "quantity": 5,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "mombatti",
+   "product": "candle",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "gajar",
+   "product": "carrot",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "chaat masala",
+   "product": "chaat masala",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "gud",
+   "product": "jaggery",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "honey",
+   "product": "honey",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "matchbox ek packet",
+   "product": "matchbox",
+   "quantity": 1,
+   "unit": "pack",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "doodh 500 ml",
+   "product": "milk",
+   "quantity": 500,
+   "unit": "ml",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "achaar",
+   "product": "pickle",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "mutton ek kg",
+   "product": "mutton",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "papaya ek piece",
+   "product": "papaya",
+   "quantity": 1,
+   "unit": "piece",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "pineapple",
+   "product": "pineapple",
+   "quantity": null,
+   "unit": null,
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "pista half kilo",
+   "product": "pistachio",
+   "quantity": 0.5,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "avalakki ondu kg",
+   "product": "flattened rice",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "ona drakshi innoora aivattu gram",
+   "product": "raisins",
+   "quantity": 250,
+   "unit": "g",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "akki hattu kg",
+   "product": "rice",
+   "quantity": 10,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  },
+  {
+   "original": "uppu ondu kg",
+   "product": "salt",
+   "quantity": 1,
+   "unit": "kg",
+   "unsure": false,
+   "kind": null
+  }
+ ],
+ "rows": [
+  {
+   "original": "baby corn chahiye 200 gram",
+   "parsed": "baby corn",
+   "quantity": 200,
+   "unit": "g",
+   "match": "baby corn",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P980",
+     "name": "Baby Corn - Peeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 40,
+     "reason": "1 x 200 g = 200 g"
+    },
+    {
+     "item_id": "P982",
+     "name": "Baby Corn - Unpeeled",
+     "brand": "Fresho",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 45,
+     "reason": "1 x 200 g = 200 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 1
+  },
+  {
+   "original": "kadi patta chahiye ek bunch",
+   "parsed": "curry leaves",
+   "quantity": 1,
+   "unit": "bunch",
+   "match": "curry leaves",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P940",
+     "name": "Curry Leaves",
+     "brand": "Fresho",
+     "pack_size": "1 bunch (about 50 g)",
+     "count": 1,
+     "price_inr": 6,
+     "reason": "1 x 1 bunch (about 50 g) = 1 bunch"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 2
+  },
+  {
+   "original": "besan ka atta",
+   "parsed": "gram flour",
+   "quantity": null,
+   "unit": null,
+   "match": "besan",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P204",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 135,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P205",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P206",
+     "name": "Besan/Kadale Hittu - Fine",
+     "brand": "Tata Sampann",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 68,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 3
+  },
+  {
+   "original": "biscuit ek packet",
+   "parsed": "biscuit",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "biscuits",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1135",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1136",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "75 g",
+     "count": 1,
+     "price_inr": 22,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1137",
+     "name": "Dark Fantasy Choco Fills",
+     "brand": "Sunfeast",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 149,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 4
+  },
+  {
+   "original": "bread sandwich ke liye",
+   "parsed": "bread",
+   "quantity": null,
+   "unit": null,
+   "match": "bread",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P441",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "400 g",
+     "count": 1,
+     "price_inr": 54,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P442",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 27,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P443",
+     "name": "Milk Bread",
+     "brand": "Britannia",
+     "pack_size": "800 g",
+     "count": 1,
+     "price_inr": 107,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "not_available",
+   "kind": "sandwich",
+   "why": "bread isn't sold here; closest we have: bread",
+   "line_no": 5
+  },
+  {
+   "original": "broccoli 250 grams",
+   "parsed": "broccoli",
+   "quantity": 250,
+   "unit": "g",
+   "match": "broccoli",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P955",
+     "name": "Broccoli",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 62,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 6
+  },
+  {
+   "original": "makhan",
+   "parsed": "butter",
+   "quantity": null,
+   "unit": null,
+   "match": "butter",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P034",
+     "name": "Butter Chiplets (Cubes)",
+     "brand": "Amul",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P035",
+     "name": "Butter - Salted",
+     "brand": "Nandini",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 244,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P036",
+     "name": "Organic Unsalted Butter",
+     "brand": "Happy Milk",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 97,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 7
+  },
+  {
+   "original": "chaas paanch packet",
+   "parsed": "buttermilk",
+   "quantity": 5,
+   "unit": "pack",
+   "match": "buttermilk",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P055",
+     "name": "Butter Milk - Spiced",
+     "brand": "Nandini",
+     "pack_size": "200 ml",
+     "count": 5,
+     "price_inr": 75,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P056",
+     "name": "Butter Milk - Spiced",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 5,
+     "price_inr": 180,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P057",
+     "name": "Butter Milk - Spiced",
+     "brand": "Nandini",
+     "pack_size": "1 l",
+     "count": 5,
+     "price_inr": 365,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: paanch",
+   "line_no": 8
+  },
+  {
+   "original": "mombatti",
+   "parsed": "candle",
+   "quantity": null,
+   "unit": null,
+   "match": "candles",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1150",
+     "name": "Candles - White",
+     "brand": "Raju Candles",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 55,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1151",
+     "name": "Candles - White",
+     "brand": "Raju Candles",
+     "pack_size": "12 pc",
+     "count": 1,
+     "price_inr": 109,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1152",
+     "name": "Tea Light Candle - White",
+     "brand": "B Vishal",
+     "pack_size": "6 pc",
+     "count": 1,
+     "price_inr": 60,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 9
+  },
+  {
+   "original": "gajar",
+   "parsed": "carrot",
+   "quantity": null,
+   "unit": null,
+   "match": "carrot",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P921",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P922",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P923",
+     "name": "Carrot - Ooty",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 72,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 10
+  },
+  {
+   "original": "chaat masala",
+   "parsed": "chaat masala",
+   "quantity": null,
+   "unit": null,
+   "match": "chaat masala",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P810",
+     "name": "Chaat Masala",
+     "brand": "Everest",
+     "pack_size": "100 g",
+     "count": 1,
+     "price_inr": 56,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P811",
+     "name": "Chaat Masala",
+     "brand": "Everest",
+     "pack_size": "50 g",
+     "count": 1,
+     "price_inr": 28,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P812",
+     "name": "Chaat Masala",
+     "brand": "Everest",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 113,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 11
+  },
+  {
+   "original": "gud",
+   "parsed": "jaggery",
+   "quantity": null,
+   "unit": null,
+   "match": "jaggery",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P321",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 71,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P322",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 18,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P323",
+     "name": "Palm Jaggery/Bella Crystals",
+     "brand": "Draft",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 36,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 12
+  },
+  {
+   "original": "honey",
+   "parsed": "honey",
+   "quantity": null,
+   "unit": null,
+   "match": "honey",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P414",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 342,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P415",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 171,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P416",
+     "name": "Pure Honey - Super Saver Pack",
+     "brand": "Saffola",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 684,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 13
+  },
+  {
+   "original": "matchbox ek packet",
+   "parsed": "matchbox",
+   "quantity": 1,
+   "unit": "pack",
+   "match": "matchbox",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1251",
+     "name": "Safety Matches - Pack of 10",
+     "brand": "Ship",
+     "pack_size": "10 pc",
+     "count": 1,
+     "price_inr": 21,
+     "reason": "popular choice"
+    },
+    {
+     "item_id": "P1252",
+     "name": "Safety Matches - Pack of 10",
+     "brand": "Homelites",
+     "pack_size": "10 pc",
+     "count": 1,
+     "price_inr": 17,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 14
+  },
+  {
+   "original": "doodh 500 ml",
+   "parsed": "milk",
+   "quantity": 500,
+   "unit": "ml",
+   "match": "milk",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P001",
+     "name": "Toned Milk",
+     "brand": "Nandini",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 26,
+     "reason": "you ordered this before (1x); 1 x 500 ml = 500 ml"
+    },
+    {
+     "item_id": "P003",
+     "name": "Homogenized Milk",
+     "brand": "Amul",
+     "pack_size": "500 ml",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "1 x 500 ml = 500 ml"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 15
+  },
+  {
+   "original": "achaar",
+   "parsed": "pickle",
+   "quantity": null,
+   "unit": null,
+   "match": "mixed veg pickle",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P498",
+     "name": "Pickle - Mixed",
+     "brand": "Mother's Recipe",
+     "pack_size": "300 g",
+     "count": 1,
+     "price_inr": 105,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P499",
+     "name": "Pickle - Mixed",
+     "brand": "Mother's Recipe",
+     "pack_size": "200 g",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P500",
+     "name": "Pickle - Mixed",
+     "brand": "Mother's Recipe",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 175,
+     "reason": "another size"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 16
+  },
+  {
+   "original": "mutton ek kg",
+   "parsed": "mutton",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "mutton",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P111",
+     "name": "Mutton - Boneless, 2-3 pcs, Antibiotic Residue-Free, Growth Hormone-Free",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 712,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P114",
+     "name": "Mutton - Biryani Pieces, 8-10 pcs, Antibiotic Residue-Free, Growth Hormone-Free",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 872,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P117",
+     "name": "Mutton - Curry Cut, From Whole Carcass 8-10 Kgs. Antibiotic Residue-Free, Growth Hormone-Free",
+     "brand": "Fresho",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 704,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 17
+  },
+  {
+   "original": "papaya ek piece",
+   "parsed": "papaya",
+   "quantity": 1,
+   "unit": "piece",
+   "match": "papaya",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1060",
+     "name": "Papaya - Large",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 67,
+     "reason": "1 x 1 pc = 1 piece"
+    },
+    {
+     "item_id": "P1062",
+     "name": "Papaya - Small",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "1 x 1 pc = 1 piece"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: piece",
+   "line_no": 18
+  },
+  {
+   "original": "pineapple",
+   "parsed": "pineapple",
+   "quantity": null,
+   "unit": null,
+   "match": "pineapple",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1096",
+     "name": "Pineapple",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 70,
+     "reason": "popular choice; no quantity on the list, other sizes shown"
+    },
+    {
+     "item_id": "P1097",
+     "name": "Pineapple",
+     "brand": "Fresho",
+     "pack_size": "2 pc",
+     "count": 1,
+     "price_inr": 141,
+     "reason": "another size"
+    },
+    {
+     "item_id": "P1098",
+     "name": "Pineapple - Organically Grown",
+     "brand": "Fresho",
+     "pack_size": "1 pc",
+     "count": 1,
+     "price_inr": 115,
+     "reason": "another brand"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 19
+  },
+  {
+   "original": "pista half kilo",
+   "parsed": "pistachio",
+   "quantity": 0.5,
+   "unit": "kg",
+   "match": "pistachios",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1303",
+     "name": "Pista - Roasted & Salted",
+     "brand": "Grocery Farm",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 618,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1307",
+     "name": "Pistachios - Roasted & Salted",
+     "brand": "Delicious",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 670,
+     "reason": "1 x 500 g = 0.5 kg"
+    },
+    {
+     "item_id": "P1311",
+     "name": "Pista - Irani, Roasted & Salted",
+     "brand": "bb Royal",
+     "pack_size": "500 g",
+     "count": 1,
+     "price_inr": 715,
+     "reason": "1 x 500 g = 0.5 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 20
+  },
+  {
+   "original": "avalakki ondu kg",
+   "parsed": "flattened rice",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "poha",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P234",
+     "name": "Organic Poha/Avalakki",
+     "brand": "Earthon",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 98,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P239",
+     "name": "Poha - Flattened Rice",
+     "brand": "JK",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 64,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P244",
+     "name": "Thick Poha",
+     "brand": "Tata Sampann",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 73,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 21
+  },
+  {
+   "original": "ona drakshi innoora aivattu gram",
+   "parsed": "raisins",
+   "quantity": 250,
+   "unit": "g",
+   "match": "raisins",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P1277",
+     "name": "Organic - Raisins/Ona Drakshi",
+     "brand": "Turn Organic",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 153,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P1281",
+     "name": "Organic Raisins",
+     "brand": "MeraKisan",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 151,
+     "reason": "1 x 250 g = 250 g"
+    },
+    {
+     "item_id": "P1285",
+     "name": "Raisins/Ona Drakshi - Indian",
+     "brand": "bb Popular",
+     "pack_size": "250 g",
+     "count": 1,
+     "price_inr": 121,
+     "reason": "1 x 250 g = 250 g"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 22
+  },
+  {
+   "original": "akki hattu kg",
+   "parsed": "rice",
+   "quantity": 10,
+   "unit": "kg",
+   "match": "rice (sona masoori)",
+   "confidence": 0.75,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P126",
+     "name": "Sona Masuri Raw Rice/Akki - 12 Months, Pesticide Free",
+     "brand": "Safe Harvest",
+     "pack_size": "10 kg",
+     "count": 1,
+     "price_inr": 547,
+     "reason": "your usual brand; 1 x 10 kg = 10 kg"
+    },
+    {
+     "item_id": "P130",
+     "name": "Sona Masuri - Unpolished Rice/Akki",
+     "brand": "Himalayan Natives",
+     "pack_size": "10 kg",
+     "count": 1,
+     "price_inr": 708,
+     "reason": "1 x 10 kg = 10 kg"
+    },
+    {
+     "item_id": "P134",
+     "name": "Sona Masoori Raw Rice/Akki",
+     "brand": "Super Saver",
+     "pack_size": "10 kg",
+     "count": 1,
+     "price_inr": 631,
+     "reason": "1 x 10 kg = 10 kg"
+    }
+   ],
+   "note": null,
+   "status": "check",
+   "why": "word not recognised: hattu",
+   "line_no": 23
+  },
+  {
+   "original": "uppu ondu kg",
+   "parsed": "salt",
+   "quantity": 1,
+   "unit": "kg",
+   "match": "salt",
+   "confidence": 1.0,
+   "runner_up": null,
+   "picks": [
+    {
+     "item_id": "P336",
+     "name": "Iodised Crystal Salt/Uppu",
+     "brand": "Tata Salt",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P339",
+     "name": "Table Salt/Uppu",
+     "brand": "Keya",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 25,
+     "reason": "1 x 1 kg = 1 kg"
+    },
+    {
+     "item_id": "P342",
+     "name": "Sprinklers - Iodised Table Salt/Uppu",
+     "brand": "Catch",
+     "pack_size": "1 kg",
+     "count": 1,
+     "price_inr": 34,
+     "reason": "1 x 1 kg = 1 kg"
+    }
+   ],
+   "note": null,
+   "status": "ready",
+   "line_no": 24
+  }
+ ],
+ "stages": [
+  {
+   "stage": "understand (typed)",
+   "model": "gemini-4-hydrogen",
+   "seconds": 8.0,
+   "tokens_in": 638,
+   "tokens_out": 2418,
+   "cost_inr": 1.68,
+   "retries": 0
+  },
+  {
+   "stage": "match+recommend",
+   "model": "spelling + meaning (gemini-embedding-2)",
+   "seconds": 2.92,
+   "new_embeddings": 0,
+   "cost_inr": 0
+  }
+ ],
+ "error": null,
+ "seconds": 10.92,
+ "cost_inr": 1.68
+}
