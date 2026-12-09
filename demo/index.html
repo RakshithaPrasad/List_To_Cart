@@ -204,6 +204,18 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 10px
   .cartbar { display: none; }
   .reopen, .toast { bottom: 24px; }
 }
+/* customer / debug view (debug shows the pipeline, confidence, reasons, time and cost) */
+body:not(.debug) .dbg { display: none !important; }
+body.debug .cust { display: none !important; }
+.modesw { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; background: var(--bg); font-size: 11.5px; font-weight: 600; flex: none; }
+.modesw span { padding: 3px 9px; border-radius: 999px; color: var(--muted); }
+body:not(.debug) .modesw .c, body.debug .modesw .d { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.busy { display: flex; align-items: center; gap: 12px; font-weight: 600; padding: 14px 4px; }
+.spin { width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--accent-soft); border-top-color: var(--accent); animation: spin .8s linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.qtyrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 13px; }
+.qtyrow .lbl { color: var(--muted); }
+.backlist { width: 100%; margin-bottom: 12px; }
 </style>
 </head>
 <body>
@@ -226,6 +238,7 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 10px
     <div class="brandbox">
       <div class="logo">thaili<span>.</span></div>
       <div class="eta"><b>Delivery in 12 min</b><select id="household" aria-label="Delivering to"></select></div>
+      <button class="modesw" id="modeBtn" title="Customer view, or the debug view with confidence, reasons, time and cost"><span class="c">Customer</span><span class="d">Debug</span></button>
     </div>
     <div class="find">
       <label class="search"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search atta, dahi, haldi…" autocomplete="off" enterkeyhint="search"></label>
@@ -319,7 +332,8 @@ const CAT_PHOTO = { "vegetables": "tomato", "green leafy vegetables": "coriander
 const MODES = { text: "Paste your list", image: "Photo of your list", audio: "Voice note", mic: "Say your list" };
 
 const S = { items: [], byId: {}, groups: [], households: [], photos: {}, hh: "H1", cart: {}, cat: "all", q: "", mode: "text",
-            upload: { image: null, audio: null, mic: null }, review: null, sel: [] };
+            upload: { image: null, audio: null, mic: null }, review: null, sel: [], cnt: [], debug: localStorage.getItem("ltc-debug") === "1" };
+document.body.classList.toggle("debug", S.debug);
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const rupees = n => "₹" + Math.round(n).toLocaleString("en-IN");
@@ -412,13 +426,14 @@ function renderCart() {
   $("cartCount").textContent = n ? count : "Cart"; $("cartSum").textContent = n ? rupees(total) : "empty";
   $("barCount").textContent = count; $("barSum").textContent = rupees(total);
   $("cartbar").classList.toggle("hidden", !n);
-  $("cartBody").innerHTML = ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
+  const back = S.review ? `<button class="ghost-btn backlist" id="backList">↩ Back to your list (${S.review.lines.length} items)</button>` : "";
+  $("cartBody").innerHTML = back + (ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
       <div class="t"><b>${esc(r.brand)} ${esc(r.name)}</b><small>${esc(label(r))} · ${rupees(+r.price_inr)} each</small></div>
       <span class="step"><button data-dec="${id}" aria-label="Remove one">−</button><span>${S.cart[id]}</span><button data-inc="${id}" aria-label="Add one">+</button></span>
       <b style="width:58px;text-align:right">${rupees(S.cart[id] * +r.price_inr)}</b></div>`; }).join("") +
       `<div class="bill"><div><span>Items total</span><span>${rupees(total)}</span></div><div><span>Delivery</span><span>${total >= 199 ? "Free" : rupees(30)}</span></div>
        <div class="tot"><span>To pay</span><span>${rupees(total + (total >= 199 ? 0 : 30))}</span></div></div>`
-    : `<div class="empty" style="box-shadow:none">Your cart is empty.</div>`;
+    : `<div class="empty" style="box-shadow:none">Your cart is empty.</div>`);
 }
 function openCart(open) { $("drawer").classList.toggle("open", open); $("cartOverlay").classList.toggle("hidden", !open); }
 
@@ -470,7 +485,14 @@ $("audFile").addEventListener("change", e => { pickFile("audio", e.target.files[
 
 const readB64 = blob => new Promise((ok, bad) => { const f = new FileReader(); f.onload = () => ok(f.result.split(",")[1]); f.onerror = bad; f.readAsDataURL(blob); });
 
-async function shrinkImage(file) {      // big phone photos: send a 2000 px JPEG (faster, still sharp enough for handwriting)
+const IMG_OK = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"];
+async function imagePayload(file) {     // the photo as uploaded, at full resolution (as in the bake-off); only files over 10 MB are shrunk
+  let px = null;
+  try { const b = await createImageBitmap(file); px = `${b.width}x${b.height}`; } catch (e) {}
+  if (file.size <= 10 * 1024 * 1024 && IMG_OK.includes(file.type)) return { data: await readB64(file), mime: file.type, image_px: px };
+  return { ...(await shrinkImage(file)), image_px: px };
+}
+async function shrinkImage(file) {      // very big photos only: a 2000 px JPEG
   try {
     const bmp = await createImageBitmap(file);
     const k = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
@@ -537,7 +559,7 @@ function pipe(state, stats) {
 async function buildCart() {
   $("listErr").classList.add("hidden");
   const mode = S.mode;
-  let payload = { household: S.hh };
+  let payload = { household: S.hh, source: mode };
   try {
     if (mode === "text") {
       const t = $("listText").value.trim();
@@ -545,7 +567,7 @@ async function buildCart() {
       payload = { ...payload, kind: "text", text: t };
     } else if (mode === "image") {
       if (!S.upload.image) return showErr("Choose a photo of the list first.");
-      payload = { ...payload, kind: "image", ...(await shrinkImage(S.upload.image)) };
+      payload = { ...payload, kind: "image", ...(await imagePayload(S.upload.image)) };
     } else if (mode === "audio") {
       const f = S.upload.audio;
       if (!f) return showErr("Choose a voice note first.");
@@ -561,20 +583,25 @@ async function buildCart() {
 
   $("go").disabled = true;
   $("progress").classList.remove("hidden");
-  $("progress").innerHTML = pipe("busy") + `<p class="hint">Reading your list and splitting it into items…</p>`;
+  $("progress").innerHTML = `<div class="dbg">${pipe("busy")}<p class="hint">Reading your list and splitting it into items…</p></div>` +
+    `<div class="busy cust"><span class="spin"></span><span id="busyMsg">Building your cart…</span></div>`;
+  const msgs = ["Building your cart…", "Finding your items in the store…", "Picking the best options for you…", "Almost there…"];
+  let mi = 0; clearInterval(S.busyT);
+  S.busyT = setInterval(() => { const m = $("busyMsg"); if (m && mi < msgs.length - 1) m.textContent = msgs[++mi]; }, 3500);
   try {
     const res = await fetch("/api/list", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
     const out = await res.json();
     if (!res.ok) throw new Error(out.error || res.statusText);
     if (!out.lines.length) throw new Error("No grocery items found in that list.");
-    S.review = { ...out, mode };
+    S.review = { ...out, mode, added: null };
     S.sel = out.lines.map(l => l.status === "ready" && l.picks.length ? 0 : l.status === "not_available" ? -1 : null);
+    S.cnt = out.lines.map((l, i) => S.sel[i] !== null && S.sel[i] >= 0 ? l.picks[S.sel[i]].count : 1);
     $("listOverlay").classList.add("hidden");
     openReview();
   } catch (e) {
     $("progress").classList.add("hidden");
     showErr("Something went wrong: " + e.message);
-  } finally { $("go").disabled = false; }
+  } finally { $("go").disabled = false; clearInterval(S.busyT); }
 }
 
 /* ---------- review ---------- */
@@ -585,6 +612,9 @@ function closeReview() {
 }
 const picked = i => S.sel[i] !== null && S.sel[i] >= 0;
 const qtyText = l => l.quantity == null ? "no quantity given" : `${+l.quantity} ${l.unit || ""}`.trim();
+const unitPrice = p => p.price_inr / (p.count || 1);
+const custReason = r => (r || "").split("; no quantity on the list")[0];          // customers don't need the "no quantity" detail
+const custWhy = l => l.note && l.why === l.note ? l.note : l.runner_up ? `Did you mean ${l.match}? Pick the right one` : "We weren't sure about this one; pick the right item";
 
 function lineHtml(l, i) {
   let left = `<div class="orig">${esc(l.original)}</div>`;
@@ -596,18 +626,22 @@ function lineHtml(l, i) {
       <button class="ghost-btn" data-search="${esc(l.parsed || l.original)}">Search “${esc(l.parsed || l.original)}”</button></div></div>`;
     left += `<div class="conf">Closest we have, only if you want it (skipped unless you pick one)</div>`;   // FR14: a suggestion, never pre-selected
   } else
-  left += `<div class="parsed">→ <b>${esc(l.match)}</b> · ${esc(qtyText(l))}</div>`;
-  if (l.status === "check") left += `<div class="why">${esc(l.why || "please check")}</div>` +
+  left += `<div class="parsed">→ <b>${esc(l.match)}</b><span class="dbg"> · ${esc(qtyText(l))}</span>${l.quantity != null ? `<span class="cust"> · ${esc(qtyText(l))}</span>` : ""}</div>`;
+  if (l.status === "check") left += `<div class="why dbg">${esc(l.why || "please check")}</div><div class="why cust">${esc(custWhy(l))}</div>` +
     (l.runner_up ? `<div style="margin-top:6px"><button class="link" data-search="${esc(l.runner_up)}">Or browse ${esc(l.runner_up)}</button></div>` : "");
   else if (l.note) left += `<div class="conf">${esc(l.note)}</div>`;
-  if (!na) left += `<div class="conf">match confidence ${Math.round(l.confidence * 100)}%</div>`;
+  if (!na) left += `<div class="conf dbg">match confidence ${Math.round(l.confidence * 100)}%</div>`;
   const picks = l.picks.map((p, j) => { const r = S.byId[p.item_id];
     return `<button class="pick ${S.sel[i] === j ? "on" : ""}" data-line="${i}" data-pick="${j}">${j === 0 && !na ? `<span class="top">TOP PICK</span>` : ""}
       ${photo(r, p.name)}
       <span><span class="b">${esc(p.brand)}</span><span class="t" style="display:block">${esc(p.name)}</span><span class="p" style="display:block">${p.count > 1 ? p.count + " × " : ""}${esc(p.pack_size)} · ${rupees(p.price_inr)}</span>
-      <span class="rs" style="display:block">${esc(p.reason)}</span></span></button>`; }).join("");
+      <span class="rs dbg" style="display:block">${esc(p.reason)}</span>${custReason(p.reason) ? `<span class="rs cust" style="display:block">${esc(custReason(p.reason))}</span>` : ""}</span></button>`; }).join("");
   const pad = "<span></span>".repeat(Math.max(0, 3 - l.picks.length));
-  return `<div class="ln ${l.status === "check" ? "check" : na ? "na" : ""}"><div>${left}</div><div class="picks">${picks}${pad}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div></div>`;
+  const sp = picked(i) ? l.picks[S.sel[i]] : null;
+  const qty = sp ? `<div class="qtyrow"><span class="lbl">Quantity</span>
+      <span class="step"><button data-lqdec="${i}" aria-label="One less">−</button><span>${S.cnt[i]}</span><button data-lqinc="${i}" aria-label="One more">+</button></span>
+      <span>× ${esc(sp.pack_size)} · <b>${rupees(unitPrice(sp) * S.cnt[i])}</b></span></div>` : "";
+  return `<div class="ln ${l.status === "check" ? "check" : na ? "na" : ""}"><div>${left}</div><div class="picks">${picks}${pad}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div>${qty}</div>`;
 }
 
 function renderReview() {
@@ -615,10 +649,11 @@ function renderReview() {
   const n = s => L.filter(l => l.status === s).length;
   const groups = [["check", "Check these", "pick one for each, we weren't sure"], ["not_available", "Not in this store", "shown as you wrote them"], ["ready", "Ready", "top pick already selected, swap if you like"]];
   const src = { text: "pasted list", image: "photo", audio: "voice note", mic: "voice" }[R.mode];
-  $("reviewBody").innerHTML = pipe("done", st) +
+  $("reviewBody").innerHTML = `<div class="dbg">${pipe("done", st)}</div>` +
     `<div class="stats"><span class="chip"><b>${L.length}</b> items from your ${src}</span><span class="chip ok">${n("ready")} ready</span>
       <span class="chip warn">${n("check")} to check</span><span class="chip bad">${n("not_available")} not in store</span>
-      <span class="chip"><b>${st.total_s} s</b></span><span class="chip" title="${st.tokens_in} tokens in, ${st.tokens_out} out (${esc(st.model)})">≈ ₹${st.cost_inr.toFixed(2)} AI cost</span></div>
+      <span class="chip dbg"><b>${st.total_s} s</b></span><span class="chip dbg" title="${st.tokens_in} tokens in, ${st.tokens_out} out (${esc(st.model)})">≈ ₹${st.cost_inr.toFixed(2)} AI cost</span>
+      <span class="chip dbg">${st.tokens_in} in / ${st.tokens_out} out tokens</span><span class="chip dbg">call ${esc(R.call_id || "")}</span></div>
     <details class="read"><summary>What we ${R.mode === "image" ? "read" : R.mode === "text" ? "understood" : "heard"} (${R.transcript.length} items, in your words)</summary><ol>${R.transcript.map(t => `<li>${esc(t)}</li>`).join("")}</ol></details>` +
     groups.map(([s, title, sub]) => { const idx = L.map((l, i) => i).filter(i => L[i].status === s);
       return idx.length ? `<div class="rgroup"><h4>${title} <small>${idx.length} · ${sub}</small></h4>${idx.map(i => lineHtml(L[i], i)).join("")}</div>` : ""; }).join("");
@@ -627,16 +662,21 @@ function renderReview() {
 function renderReviewFoot() {
   const L = S.review.lines;
   const chosen = L.map((l, i) => picked(i) ? l.picks[S.sel[i]] : null).filter(Boolean);
-  const total = chosen.reduce((s, p) => s + p.price_inr, 0);
+  const total = L.reduce((s, l, i) => s + (picked(i) ? unitPrice(l.picks[S.sel[i]]) * S.cnt[i] : 0), 0);
   const open = L.filter((l, i) => l.status === "check" && S.sel[i] === null).length;
   $("reviewFoot").innerHTML = `<div class="sum grow"><b>${chosen.length} of ${L.length} items · ${rupees(total)}</b>${open ? `<small>${open} in Check these still need a pick</small>` : ""}</div>
-    <button class="primary-btn" id="addAll" ${chosen.length ? "" : "disabled"}>Add ${chosen.length} to cart</button>`;
+    <button class="primary-btn" id="addAll" ${chosen.length || S.review.added ? "" : "disabled"}>${S.review.added ? "Update cart" : `Add ${chosen.length} to cart`}</button>`;
 }
 function addAll() {
-  const L = S.review.lines; let n = 0;
-  L.forEach((l, i) => { if (picked(i)) { const p = l.picks[S.sel[i]]; S.cart[p.item_id] = (S.cart[p.item_id] || 0) + p.count; n++; } });
-  S.review = null; $("reviewOverlay").classList.add("hidden"); $("reopen").classList.add("hidden");
-  renderMain(); renderCart(); toast(`${n} items added to your cart`); openCart(true);
+  const R = S.review, L = R.lines, again = !!R.added; let n = 0;
+  for (const [id, c] of Object.entries(R.added || {})) { S.cart[id] = (S.cart[id] || 0) - c; if (S.cart[id] <= 0) delete S.cart[id]; }   // undo this list's last add
+  R.added = {};
+  L.forEach((l, i) => { if (picked(i)) { const id = l.picks[S.sel[i]].item_id; S.cart[id] = (S.cart[id] || 0) + S.cnt[i]; R.added[id] = (R.added[id] || 0) + S.cnt[i]; n++; } });
+  fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ call_id: R.call_id, household: S.hh,
+    choices: L.map((l, i) => ({ line: i, original: l.original, status: l.status, top_pick: l.picks[0] ? l.picks[0].item_id : null,
+      chosen: picked(i) ? l.picks[S.sel[i]].item_id : null, chosen_rank: picked(i) ? S.sel[i] : null, count: picked(i) ? S.cnt[i] : 0,
+      suggested_count: picked(i) ? l.picks[S.sel[i]].count : null, skipped: S.sel[i] === -1, update: again })) }) }).catch(() => {});
+  closeReview(); renderMain(); renderCart(); toast(again ? "Cart updated from your list" : `${n} items added to your cart`); openCart(true);
 }
 function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
 
@@ -659,7 +699,9 @@ document.addEventListener("click", e => {
   else if (d.close === "review") closeReview();
   else if (d.close === "cart") openCart(false);
   else if (d.close === "credits") $("creditsOverlay").classList.add("hidden");
-  else if (d.line !== undefined) { S.sel[+d.line] = +d.pick; renderReview(); }
+  else if (d.line !== undefined) { const i = +d.line; S.sel[i] = +d.pick; if (+d.pick >= 0) S.cnt[i] = S.review.lines[i].picks[+d.pick].count; renderReview(); }
+  else if (d.lqinc !== undefined) { S.cnt[+d.lqinc]++; renderReview(); }
+  else if (d.lqdec !== undefined) { const i = +d.lqdec; if (S.cnt[i] > 1) S.cnt[i]--; else S.sel[i] = -1; renderReview(); }
   else if (d.search) { closeReview(); S.q = d.search; $("q").value = d.search; renderCats(); renderMain(); window.scrollTo({ top: 0 }); }
   else if (b.id === "plus") toggleMenu($("menu").classList.contains("hidden"));
   else if (b.id === "go") buildCart();
@@ -669,6 +711,8 @@ document.addEventListener("click", e => {
   else if (b.id === "cartBtn" || b.id === "cartbar") openCart(true);
   else if (b.id === "addAll") addAll();
   else if (b.id === "reopen") openReview();
+  else if (b.id === "backList") { openCart(false); openReview(); }
+  else if (b.id === "modeBtn") { S.debug = !S.debug; localStorage.setItem("ltc-debug", S.debug ? "1" : "0"); document.body.classList.toggle("debug", S.debug); }
   else if (b.id === "creditsBtn") showCredits();
 });
 document.addEventListener("change", e => {

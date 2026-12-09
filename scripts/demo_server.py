@@ -3,11 +3,14 @@
 Pipeline per request: Read + Understand (Gemini, same prompt as the labelling tool) -> Match + Recommend
 (match_recommend.process, spelling + meaning search) -> the page shows a top pick + 2 alternatives per line.
 Uploads are processed in memory and never written to disk (privacy rule: don't keep images after processing).
+Every call is logged to data/demo_log/calls.jsonl (what was read, the lines, picks, time, tokens, cost; never the
+photo or audio), and what the shopper finally chose to data/demo_log/feedback.jsonl (kept / swapped / skipped per
+line, for top-pick acceptance in the user test). The folder is git-ignored.
 
 Run:  /usr/bin/python3 -I scripts/demo_server.py        then open http://127.0.0.1:8765
       PORT=9000 /usr/bin/python3 -I scripts/demo_server.py   to use another port
 """
-import base64, csv, json, os, sys, time, urllib.error, urllib.request
+import base64, csv, datetime, json, os, sys, threading, time, urllib.error, urllib.request, uuid
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,6 +20,16 @@ import match_recommend as mr
 from make_labelling_sheet import PROMPT, MODEL, TEXT_NOTE, gemini_key
 
 WEB = os.path.join(ROOT, "demo")
+LOG_DIR = os.path.join(ROOT, "data", "demo_log")
+_log_lock = threading.Lock()
+
+
+def log(name, rec):
+    """Append one JSON line to data/demo_log/<name>.jsonl."""
+    os.makedirs(LOG_DIR, exist_ok=True)
+    rec = {"time": datetime.datetime.now().isoformat(timespec="seconds"), **rec}
+    with _log_lock, open(os.path.join(LOG_DIR, name + ".jsonl"), "a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
 PORT = int(os.environ.get("PORT", 8765))
 USD_PER_M_IN, USD_PER_M_OUT, INR_PER_USD = 1.50, 7.50, 88     # Gemini 4 Hydrogen list price; thinking billed as output
 
@@ -63,6 +76,17 @@ def build_cart(payload):
                       "tokens_in": tok_in, "tokens_out": tok_out, "cost_inr": round(cost, 2), "model": MODEL}}
 
 
+def meta(payload):
+    """What the call was, without the upload itself."""
+    m = {"kind": payload.get("kind"), "source": payload.get("source"), "household": payload.get("household")}
+    if payload.get("kind") == "text":
+        m["text"] = payload.get("text")
+    else:
+        m |= {"mime": payload.get("mime"), "upload_kb": round(len(payload.get("data") or "") * 3 / 4 / 1024),
+              "image_px": payload.get("image_px")}
+    return m
+
+
 def catalog_payload():
     households = {}
     for p in mr.PAST:
@@ -94,8 +118,16 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, open(full, "rb").read(), ctype)
 
     def do_POST(self):
+        if self.path == "/api/feedback":
+            try:
+                fb = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
+                log("feedback", {"call_id": fb.get("call_id"), "household": fb.get("household"), "choices": fb.get("choices", [])})
+                return self._send(200, {"ok": True})
+            except Exception as e:
+                return self._send(400, {"error": str(e)[:200]})
         if self.path != "/api/list":
             return self._send(404, {"error": "not found"})
+        call_id, payload = uuid.uuid4().hex[:10], {}
         try:
             payload = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
             if payload.get("kind") not in ("text", "image", "audio"):
@@ -105,10 +137,17 @@ class Handler(BaseHTTPRequestHandler):
             if payload["kind"] != "text":
                 base64.b64decode(payload.get("data") or "", validate=True)
             result = build_cart(payload)
+            result["call_id"] = call_id
             print(f"  {payload['kind']:5} {len(result['lines']):2} lines  {result['stats']['total_s']} s  ₹{result['stats']['cost_inr']}")
+            log("calls", {"call_id": call_id, **meta(payload), "ok": True, "transcript": result["transcript"],
+                          "lines": [{k: r.get(k) for k in ("original", "parsed", "match", "quantity", "unit", "status",
+                                                           "confidence", "runner_up", "why", "note")} |
+                                    {"picks": [(p["item_id"], p["count"]) for p in r.get("picks", [])]} for r in result["lines"]],
+                          "stats": result["stats"]})
             self._send(200, result)
         except Exception as e:
             print("  error:", type(e).__name__, str(e)[:200])
+            log("calls", {"call_id": call_id, **meta(payload), "ok": False, "error": str(e)[:300] or type(e).__name__})
             self._send(502, {"error": str(e)[:300] or type(e).__name__})
 
     def log_message(self, *args):
