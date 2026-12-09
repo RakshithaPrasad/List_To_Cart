@@ -216,6 +216,9 @@ body:not(.debug) .modesw .c, body.debug .modesw .d { background: var(--card); co
 .qtyrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 13px; }
 .qtyrow .lbl { color: var(--muted); }
 .backlist { width: 100%; margin-bottom: 12px; }
+.clearcart { margin-left: auto; border: 0; background: none; color: var(--bad); font-weight: 600; font-size: 13px; padding: 6px 8px; border-radius: 8px; }
+.clearcart:hover { background: var(--bad-soft); }
+.clearcart + .x { margin-left: 4px; }
 </style>
 </head>
 <body>
@@ -316,7 +319,7 @@ body:not(.debug) .modesw .c, body.debug .modesw .d { background: var(--card); co
 <!-- cart -->
 <div class="overlay hidden" id="cartOverlay"></div>
 <aside class="drawer" id="drawer">
-  <div class="shead"><h3>Your cart</h3><button class="x" data-close="cart" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="shead"><h3>Your cart</h3><button class="clearcart hidden" id="clearCart">Clear cart</button><button class="x" data-close="cart" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="sbody" id="cartBody" style="flex:1"></div>
   <div class="sfoot"><button class="primary-btn" style="width:100%" disabled title="Checkout and payment are out of scope for the demo">Place order (demo: checkout is off)</button></div>
 </aside>
@@ -426,6 +429,7 @@ function renderCart() {
   $("cartCount").textContent = n ? count : "Cart"; $("cartSum").textContent = n ? rupees(total) : "empty";
   $("barCount").textContent = count; $("barSum").textContent = rupees(total);
   $("cartbar").classList.toggle("hidden", !n);
+  $("clearCart").classList.toggle("hidden", !n);
   const back = S.review ? `<button class="ghost-btn backlist" id="backList">↩ Back to your list (${S.review.lines.length} items)</button>` : "";
   $("cartBody").innerHTML = back + (ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
       <div class="t"><b>${esc(r.brand)} ${esc(r.name)}</b><small>${esc(label(r))} · ${rupees(+r.price_inr)} each</small></div>
@@ -711,6 +715,7 @@ document.addEventListener("click", e => {
   else if (b.id === "cartBtn" || b.id === "cartbar") openCart(true);
   else if (b.id === "addAll") addAll();
   else if (b.id === "reopen") openReview();
+  else if (b.id === "clearCart") { S.cart = {}; if (S.review) S.review.added = null; renderMain(); renderCart(); toast("Cart cleared"); }
   else if (b.id === "backList") { openCart(false); openReview(); }
   else if (b.id === "modeBtn") { S.debug = !S.debug; localStorage.setItem("ltc-debug", S.debug ? "1" : "0"); document.body.classList.toggle("debug", S.debug); }
   else if (b.id === "creditsBtn") showCredits();
