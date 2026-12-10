@@ -565,12 +565,12 @@ P563,vermicelli,Vermicelli,Anil,1 kg,132,staples,"semiya, shavige, sevai, seviya
 P564,vermicelli,Vermicelli,Bambino,400 g,54,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:19636,400
 P565,vermicelli,Vermicelli,Bambino,200 g,27,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:19636,200
 P566,vermicelli,Vermicelli,Bambino,1 kg,136,staples,"semiya, shavige, sevai, seviyan, bambino",yes,bigbasket:19636,1000
-P567,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,250 g,37,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:12023,250
-P568,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,500 g,74,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:12023,500
-P569,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,1 kg,148,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:12023,1000
-P570,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,250 g,39,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:8294,250
-P571,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,500 g,78,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:8294,500
-P572,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,1 kg,156,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri",yes,bigbasket:8294,1000
+P567,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,250 g,37,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri",yes,bigbasket:12023,250
+P568,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,500 g,74,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri",yes,bigbasket:12023,500
+P569,murmura,Puffed Rice/Kadle Puri - Pesticide Free,Safe Harvest,1 kg,148,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri",yes,bigbasket:12023,1000
+P570,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,250 g,39,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri",yes,bigbasket:8294,250
+P571,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,500 g,78,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri",yes,bigbasket:8294,500
+P572,murmura,Organic - Puffed Rice/Kadle Puri,bb Royal,1 kg,156,staples,"puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri",yes,bigbasket:8294,1000
 P573,papad,Papad - Jeera,Lijjat,200 g,62,staples,"happala, appalam, pappadam",yes,bigbasket:22105,200
 P574,papad,Papad - Jeera,Lijjat,100 g,31,staples,"happala, appalam, pappadam",yes,bigbasket:22105,100
 P575,papad,Papad - Jeera,Lijjat,400 g,125,staples,"happala, appalam, pappadam",yes,bigbasket:22105,400
@@ -862,18 +862,18 @@ P860,kala namak,Black Salt/Uppu Powder,Grocery Farm,100 g,34,masalas,"black salt
 P861,kala namak,Black Salt/Uppu Powder,Grocery Farm,50 g,17,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,50
 P862,kala namak,Black Salt/Uppu Powder,Grocery Farm,200 g,69,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,200
 P863,kala namak,Black Salt/Uppu Powder,Grocery Farm,500 g,172,masalas,"black salt, sanchal, kappu uppu",yes,bigbasket:3887,500
-P864,onion,Onion,Fresho,1 kg,34,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,1000
-P865,onion,Onion,Fresho,500 g,17,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,500
-P866,onion,Onion,Fresho,2 kg,65,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,2000
-P867,onion,Onion,Fresho,5 kg,156,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:11011,5000
-P868,onion,Onion - Organically Grown,Fresho,1 kg,49,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,1000
-P869,onion,Onion - Organically Grown,Fresho,500 g,24,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,500
-P870,onion,Onion - Organically Grown,Fresho,2 kg,94,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,2000
-P871,onion,Onion - Organically Grown,Fresho,5 kg,224,vegetables,"pyaz, eerulli, kanda, ullipaya",yes,bigbasket:943,5000
-P872,onion,Sambhar Onion (Small Onion),Fresho,1 kg,42,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,1000
-P873,onion,Sambhar Onion (Small Onion),Fresho,500 g,21,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,500
-P874,onion,Sambhar Onion (Small Onion),Fresho,2 kg,81,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,2000
-P875,onion,Sambhar Onion (Small Onion),Fresho,5 kg,195,vegetables,"pyaz, eerulli, kanda, ullipaya",no,bigbasket:24896,5000
+P864,onion,Onion,Fresho,1 kg,34,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:11011,1000
+P865,onion,Onion,Fresho,500 g,17,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:11011,500
+P866,onion,Onion,Fresho,2 kg,65,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:11011,2000
+P867,onion,Onion,Fresho,5 kg,156,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:11011,5000
+P868,onion,Onion - Organically Grown,Fresho,1 kg,49,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:943,1000
+P869,onion,Onion - Organically Grown,Fresho,500 g,24,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:943,500
+P870,onion,Onion - Organically Grown,Fresho,2 kg,94,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:943,2000
+P871,onion,Onion - Organically Grown,Fresho,5 kg,224,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",yes,bigbasket:943,5000
+P872,onion,Sambhar Onion (Small Onion),Fresho,1 kg,42,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",no,bigbasket:24896,1000
+P873,onion,Sambhar Onion (Small Onion),Fresho,500 g,21,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",no,bigbasket:24896,500
+P874,onion,Sambhar Onion (Small Onion),Fresho,2 kg,81,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",no,bigbasket:24896,2000
+P875,onion,Sambhar Onion (Small Onion),Fresho,5 kg,195,vegetables,"pyaz, eerulli, erulli, kanda, ullipaya",no,bigbasket:24896,5000
 P876,tomato,Tomato - Local,Fresho,1 kg,49,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:14005,1000
 P877,tomato,Tomato - Local,Fresho,500 g,25,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:14005,500
 P878,tomato,Tomato - Local,Fresho,2 kg,94,vegetables,"tamatar, tomoto, takkali",yes,bigbasket:14005,2000

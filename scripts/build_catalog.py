@@ -80,7 +80,7 @@ T = [
     ("tomato sauce", "staples", ["Tomato Ketchup & Sauces"], r"tomato|hot & sweet|sweet & spicy", r"\+|ketchup|bhoot", ["500 g"], 200, ["MAGGI", "Kissan"], "sauce, hot & sweet sauce"),
     ("ketchup", "staples", ["Tomato Ketchup & Sauces"], r"ketchup", r"\+|no salt|imported|organic", ["500 g"], 200, ["Kissan", "MAGGI", "Heinz"], "tomato ketchup, sauce"),
     ("vermicelli", "staples", ["Vermicelli"], r"vermicelli|semiya", r"\+|millet|rice", ["400 g"], 120, ["MTR", "Bambino", "Anil"], "semiya, shavige, sevai, seviyan, bambino"),
-    ("murmura", "staples", ["Poha, Sabudana & Murmura", "Organic Rice, Other Rice"], r"puff|murmur|kadle puri", r"\+|salted", ["250 g"], 120, [], "puffed rice, mandakki, kadle puri, kurmura, churmuri"),
+    ("murmura", "staples", ["Poha, Sabudana & Murmura", "Organic Rice, Other Rice"], r"puff|murmur|kadle puri", r"\+|salted", ["250 g"], 120, [], "puffed rice, mandakki, kadle puri, kurmura, churmuri, charmuri"),
     ("papad", "staples", ["Papads, Ready To Fry"], r"papad|appalam|happala", r"\+|onion|ring|mini|pani puri|chips|sago|sabudana|masala|chilli", ["200 g"], 300, ["Lijjat", "Mother", "Atish"], "happala, appalam, pappadam"),
     ("sabudana", "staples", ["Poha, Sabudana & Murmura"], r"sabudana|sago", r"\+", ["500 g"], 120, [], "sago, sabakki, javvarisi, tapioca pearls"),
     ("oats", "staples", ["Oats & Porridge"], r"oats", r"\+|masala|granola|millet|choco|flavou|muesli|fruit|nut|honey|biscuit|cookie|bar", ["1 kg"], 180, ["Quaker", "Saffola", "Kelloggs"], "rolled oats, jai, oatmeal"),
@@ -109,7 +109,7 @@ T = [
     ("chilli flakes", "masalas", ["Powdered Spices", "Whole Spices", "Blended Masalas", "Organic Masalas & Spices", "Herbs, Seasonings & Rubs", "Herbs & Seasoning", "Salts"], r"chill?i flakes", r"\+", ["40 g"], 2000, [], "red chilli flakes, pizza chilli"),
     ("kala namak", "masalas", ["Powdered Spices", "Whole Spices", "Blended Masalas", "Organic Masalas & Spices", "Herbs, Seasonings & Rubs", "Herbs & Seasoning", "Salts"], r"black salt|kala namak", r"\+|grinder", ["100 g"], 300, [], "black salt, sanchal, kappu uppu"),
     # vegetables (all Fresho in the dataset, so alternatives are varieties, not brands)
-    ("onion", "vegetables", ["Potato, Onion & Tomato", "Organic Vegetables"], r"onion", r"spring|sliced|diced|chopped|\+", ["1 kg", "2 kg"], 40, [], "pyaz, eerulli, kanda, ullipaya"),
+    ("onion", "vegetables", ["Potato, Onion & Tomato", "Organic Vegetables"], r"onion", r"spring|sliced|diced|chopped|\+", ["1 kg", "2 kg"], 40, [], "pyaz, eerulli, erulli, kanda, ullipaya"),
     ("tomato", "vegetables", ["Potato, Onion & Tomato", "Organic Vegetables"], r"tomato", r"diced|cherry|puree|green|\+", ["500 g", "1 kg"], 40, [], "tamatar, tomoto, takkali"),
     ("potato", "vegetables", ["Potato, Onion & Tomato", "Organic Vegetables"], r"potato", r"sweet|baby|\+|cut|wedges", ["1 kg"], 40, [], "aloo, aloogadde, batata"),
     ("green chilli", "vegetables", ["Lemon, Ginger & Garlic", "Indian & Exotic Herbs", "Organic Vegetables"], r"chill?i", r"\+|red|dry|bhaji|bajji", ["100 g", "250 g"], 80, [], "hari mirch, hasi menasinakai, mirchi"),
