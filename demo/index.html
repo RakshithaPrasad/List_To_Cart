@@ -435,7 +435,7 @@ function renderCart() {
   $("cartbar").classList.toggle("hidden", !n);
   $("clearCart").classList.toggle("hidden", !n);
   const back = S.review ? `<button class="ghost-btn backlist" id="backList">↩ Back to your list (${S.review.lines.length} items)</button>` : "";
-  $("cartBody").innerHTML = back + (ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
+  $("cartBody").innerHTML = back + shopBtn() + (ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
       <div class="t"><b>${esc(r.brand)} ${esc(r.name)}</b><small>${esc(label(r))} · ${rupees(+r.price_inr)} each</small></div>
       <span class="step"><button data-dec="${id}" aria-label="Remove one">−</button><span>${S.cart[id]}</span><button data-inc="${id}" aria-label="Add one">+</button></span>
       <b style="width:58px;text-align:right">${rupees(S.cart[id] * +r.price_inr)}</b></div>`; }).join("") +
@@ -681,7 +681,7 @@ function renderReview() {
   $("reviewBody").innerHTML = `<div class="dbg">${pipe("done", st)}</div>` +
     `<div class="stats"><span class="chip"><b>${L.length}</b> items from your ${src}</span><span class="chip ok">${n("ready")} ready</span>
       <span class="chip warn">${n("check")} to check</span><span class="chip bad">${n("not_available")} not in store</span>
-      <span class="chip dbg"><b>${st.total_s} s</b></span><span class="chip dbg" title="${st.tokens_in} tokens in, ${st.tokens_out} out (${esc(st.model)})">≈ ₹${st.cost_inr.toFixed(2)} AI cost</span>
+      <span class="chip dbg"><b>${st.total_s} s</b></span>${st.cached ? `<span class="chip dbg" title="Gemini reply saved earlier for this debug list; no Gemini call">cached: ${esc(st.cached)}</span>` : ""}<span class="chip dbg" title="${st.tokens_in} tokens in, ${st.tokens_out} out (${esc(st.model)})">≈ ₹${st.cost_inr.toFixed(2)} AI cost</span>
       <span class="chip dbg">${st.tokens_in} in / ${st.tokens_out} out tokens</span><span class="chip dbg">call ${esc(R.call_id || "")}</span></div>
     <details class="read"><summary>What we ${R.mode === "image" ? "read" : R.mode === "text" ? "understood" : "heard"} (${R.transcript.length} items, in your words)</summary><ol>${R.transcript.map(t => `<li>${esc(t)}</li>`).join("")}</ol></details>` +
     groups.map(([s, title, sub]) => { const idx = L.map((l, i) => i).filter(i => L[i].status === s);
@@ -694,6 +694,7 @@ function renderReviewFoot() {
   const total = L.reduce((s, l, i) => s + (picked(i) ? unitPrice(l.picks[S.sel[i]]) * S.cnt[i] : 0), 0);
   const open = L.filter((l, i) => l.status === "check" && S.sel[i] === null).length;
   $("reviewFoot").innerHTML = `<div class="sum grow"><b>${chosen.length} of ${L.length} items · ${rupees(total)}</b>${open ? `<small>${open} in Check these still need a pick</small>` : ""}</div>
+    ${S.review.added ? `<button class="ghost-btn" id="shopIm" style="border-color:var(--accent);color:var(--accent)">Shop on Instamart ›</button>` : ""}
     <button class="primary-btn" id="addAll" ${chosen.length || S.review.added ? "" : "disabled"}>${S.review.added ? "Update cart" : `Add ${chosen.length} to cart`}</button>`;
 }
 function addAll() {
@@ -707,6 +708,34 @@ function addAll() {
       suggested_count: picked(i) ? l.picks[S.sel[i]].count : null, skipped: S.sel[i] === -1, update: again })) }) }).catch(() => {});
   closeReview(); renderMain(); renderCart(); toast(again ? "Cart updated from your list" : `${n} items added to your cart`); openCart(true);
 }
+/* ---------- "Shop on Instamart": open the real store with this list; our Chrome extension (extension/) shows the lines as a panel there ---------- */
+const SRC_LABEL = { image: "from a handwritten list", audio: "from a voice note", mic: "from a voice recording", text: "from a typed list" };
+// the words as written, minus quantity words and units ("Dhai kilo pyaaz" -> "pyaaz"); the quantity is added back as numbers
+const QTY_WORDS = new Set(("kg kgs kilo kilos g gm gms gram grams gr l lt ltr ltrs litre litres liter liters ml pack packs packet packets pkt pkts " +
+  "bunch bunches kattu katta gaddi pc pcs piece pieces nos no dozen box boxes " +
+  "ek do teen char chaar paanch panch chhe saat aath nau das aadha adha aada dhai dedh sawa paav pav " +
+  "ondu eradu mooru nalku aidu ardha kaal one two three four five six seven eight nine ten half quarter").split(" "));
+function writtenName(l) {
+  const o = (l.original || "").toLowerCase();
+  if (/[^\x00-\x7F]/.test(o)) return l.parsed || l.original;          // Kannada or Hindi script: Instamart search needs English letters
+  const w = o.replace(/[\d½¼¾\/.,;:()\-–]+/g, " ").split(/\s+/).filter(t => t && !QTY_WORDS.has(t)).join(" ");
+  return w || l.parsed || l.original;
+}
+function shopLines(R) {          // every line: the written word + its quantity, in the list's own order (the shopper picks on Instamart)
+  const pos = l => { const i = R.transcript.indexOf(l.original); return i < 0 ? 999 : i; };
+  return [...R.lines].sort((a, b) => pos(a) - pos(b))
+    .map(l => [writtenName(l), l.quantity == null ? "" : `${+l.quantity} ${l.unit || ""}`].join(" ").replace(/\s+/g, " ").trim());
+}
+function shopInstamart() {
+  const R = S.review, lines = shopLines(R);
+  const source = R.typed ? SRC_LABEL.text : SRC_LABEL[R.mode];
+  const pack = btoa(unescape(encodeURIComponent(JSON.stringify({ id: R.call_id, source, lines })))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  window.open(`https://www.swiggy.com/instamart/search?custom_back=true&query=${encodeURIComponent(lines[0])}#l2c=${pack}`, "instamart");
+  fetch("/api/event", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ type: "shop_instamart", call_id: R.call_id, source, lines }) }).catch(() => {});
+}
+const shopBtn = () => S.review && S.review.added ? `<button class="ghost-btn" id="shopIm" style="width:100%;margin-bottom:10px;border-color:var(--accent);color:var(--accent)">Shop on Instamart ›</button>` : "";
+
 function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
 
 function showCredits() {
@@ -740,6 +769,7 @@ document.addEventListener("click", e => {
   else if (b.id === "sample") $("listText").value = SAMPLE;
   else if (b.id === "cartBtn" || b.id === "cartbar") openCart(true);
   else if (b.id === "addAll") addAll();
+  else if (b.id === "shopIm") shopInstamart();
   else if (b.id === "reopen") openReview();
   else if (b.id === "clearCart") { S.cart = {}; if (S.review) S.review.added = null; renderMain(); renderCart(); toast("Cart cleared"); }
   else if (b.id === "backList") { openCart(false); openReview(); }

@@ -28,3 +28,6 @@ data/experiments/**/input-*
 
 # Shows a delivery address
 data/competitor-check/instamart-test03-voice.png
+
+# Demo debug lists: Gemini readings cached by the demo server
+data/lists/*/debug/cache/

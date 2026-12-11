@@ -5,12 +5,16 @@ Pipeline per request: Read + Understand (Gemini, same prompt as the labelling to
 Uploads are processed in memory and never written to disk (privacy rule: don't keep images after processing).
 Every call is logged to data/demo_log/calls.jsonl (what was read, the lines, picks, time, tokens, cost; never the
 photo or audio), and what the shopper finally chose to data/demo_log/feedback.jsonl (kept / swapped / skipped per
-line, for top-pick acceptance in the user test). The folder is git-ignored.
+line, for top-pick acceptance in the user test). "Shop on Instamart" taps and the Instamart panel's line
+clicks go to data/demo_log/instamart.jsonl. The folder is git-ignored.
+Debug lists: a photo or voice note uploaded with the same bytes as a file in data/lists/photos/debug/ or
+data/lists/voice/debug/ is read by Gemini once; the reply is saved to debug/cache/<name>.json and reused on
+every later upload (no Gemini call, ₹0; Match + Recommend still run fresh). Delete the .json to re-read it.
 
 Run:  /usr/bin/python3 -I scripts/demo_server.py        then open http://127.0.0.1:8765
       PORT=9000 /usr/bin/python3 -I scripts/demo_server.py   to use another port
 """
-import base64, csv, datetime, json, os, sys, threading, time, urllib.error, urllib.request, uuid
+import base64, csv, hashlib, datetime, json, os, sys, threading, time, urllib.error, urllib.request, uuid
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -60,9 +64,43 @@ def read_list(kind, data=None, mime=None, text=None):
                 raise RuntimeError("Gemini did not return a readable list")
 
 
+DEBUG_DIRS = [os.path.join(ROOT, "data", "lists", d, "debug") for d in ("photos", "voice")]
+
+
+def debug_match(data_b64):
+    """Path of the debug list file with exactly these bytes, or None."""
+    digest = hashlib.sha256(base64.b64decode(data_b64)).hexdigest()
+    for d in DEBUG_DIRS:
+        for name in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+            f = os.path.join(d, name)
+            if os.path.isfile(f) and not name.startswith("."):
+                with open(f, "rb") as fh:
+                    if hashlib.sha256(fh.read()).hexdigest() == digest:
+                        return f
+    return None
+
+
+def cached_read(payload):
+    """read_list, but a debug list's Gemini reply is saved once and reused. Returns (items, seconds, usage, cached_as)."""
+    src = debug_match(payload["data"]) if payload["kind"] != "text" else None
+    if not src:
+        return (*read_list(payload["kind"], payload.get("data"), payload.get("mime"), payload.get("text")), None)
+    name = os.path.basename(src)
+    cache = os.path.join(os.path.dirname(src), "cache", os.path.splitext(name)[0] + ".json")
+    if os.path.exists(cache):
+        with open(cache, encoding="utf-8") as f:
+            return json.load(f)["items"], 0.0, {}, name
+    items, secs, usage = read_list(payload["kind"], payload.get("data"), payload.get("mime"))
+    os.makedirs(os.path.dirname(cache), exist_ok=True)
+    with open(cache, "w", encoding="utf-8") as f:
+        json.dump({"file": name, "model": MODEL, "saved": datetime.datetime.now().isoformat(timespec="seconds"),
+                   "read_s": secs, "usage": usage, "items": items}, f, ensure_ascii=False, indent=1)
+    return items, secs, usage, None                     # this call was real; the next one is cached
+
+
 def build_cart(payload):
     t0 = time.time()
-    items, read_s, usage = read_list(payload["kind"], payload.get("data"), payload.get("mime"), payload.get("text"))
+    items, read_s, usage, cached_as = cached_read(payload)
     lines = [{"original": it.get("written"), "product": it.get("product_en"), "quantity": it.get("quantity"),
               "unit": (it.get("unit") or "").lower() or None, "unsure": it.get("unsure"), "kind": it.get("kind")} for it in items]
     t1 = time.time()
@@ -73,7 +111,8 @@ def build_cart(payload):
     cost = (tok_in * USD_PER_M_IN + tok_out * USD_PER_M_OUT) / 1e6 * INR_PER_USD
     return {"lines": rows, "transcript": [it.get("written") for it in items],
             "stats": {"read_s": read_s, "match_s": match_s, "total_s": round(time.time() - t0, 1),
-                      "tokens_in": tok_in, "tokens_out": tok_out, "cost_inr": round(cost, 2), "model": MODEL}}
+                      "tokens_in": tok_in, "tokens_out": tok_out, "cost_inr": round(cost, 2), "model": MODEL,
+                      **({"cached": cached_as} if cached_as else {})}}
 
 
 def meta(payload):
@@ -122,6 +161,13 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 fb = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
                 log("feedback", {"call_id": fb.get("call_id"), "household": fb.get("household"), "choices": fb.get("choices", [])})
+                return self._send(200, {"ok": True})
+            except Exception as e:
+                return self._send(400, {"error": str(e)[:200]})
+        if self.path == "/api/event":          # "Shop on Instamart" taps and panel line clicks -> instamart.jsonl
+            try:
+                ev = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
+                log("instamart", {k: ev.get(k) for k in ("type", "call_id", "source", "line", "line_no", "lines") if k in ev})
                 return self._send(200, {"ok": True})
             except Exception as e:
                 return self._send(400, {"error": str(e)[:200]})

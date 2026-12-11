@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "List to Cart: Instamart list panel",
+  "version": "1.0",
+  "description": "Shows a list from the List to Cart demo (thaili) as a panel on Instamart. Click a line to search it; the shopper picks and adds. Never adds to the cart itself.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.swiggy.com/instamart*"],
+      "js": ["panel.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "background": { "service_worker": "background.js" },
+  "host_permissions": ["http://127.0.0.1:8765/*"]
+}

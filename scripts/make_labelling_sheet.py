@@ -1,6 +1,6 @@
 """Labelling tool: builds the golden-set answer key, pre-filled so the user only corrects it.
 
-1. Finds every list in data/lists/photos/ and data/lists/voice/ (sub-folder "different/" = edge cases),
+1. Finds every list in data/lists/photos/ and data/lists/voice/ (sub-folder "different/" = edge cases; "debug/" is skipped),
    gives each a stable id (P01, V01, ...) in data/lists/index.csv, and spots duplicates by file content.
 2. Asks Gemini to read each list: one row per item, the text as written or said, plus an English product
    name, quantity and unit. Answers are cached in data/labels/prefill/<id>.json, so reruns cost nothing.
@@ -64,7 +64,8 @@ def find_inputs(include_tests):
     found = []
     for kind, folder, types in (("photo", "photos", PHOTO), ("voice", "voice", VOICE)):
         base = os.path.join(LISTS, folder)
-        for dirpath, _, files in os.walk(base):
+        for dirpath, dirs, files in os.walk(base):
+            dirs[:] = [d for d in dirs if d != "debug"]     # debug/ = demo test files, not dataset lists
             for f in sorted(files):
                 if os.path.splitext(f)[1].lower() in types:
                     p = os.path.join(dirpath, f)

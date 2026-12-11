@@ -1,0 +1,30 @@
+{"time": "2026-12-11T17:32:24", "type": "shop_instamart", "call_id": "8f586b7d39", "source": "from a handwritten list", "lines": ["sooji 1 kg", "chakkuli 2 pack", "kasuri methi", "dove soap bar", "detergent liquid", "dhaniya 1 bunch", "pasta penne", "tomato sauce", "olive oil 1 l", "coconut"]}
+{"time": "2026-12-11T17:32:29", "type": "panel_search", "call_id": "8f586b7d39", "line": "sooji 1 kg", "line_no": 1}
+{"time": "2026-12-11T17:32:34", "type": "panel_search", "call_id": "8f586b7d39", "line": "chakkuli 2 pack", "line_no": 2}
+{"time": "2026-12-11T17:32:40", "type": "panel_search", "call_id": "8f586b7d39", "line": "kasuri methi", "line_no": 3}
+{"time": "2026-12-11T17:32:49", "type": "panel_search", "call_id": "8f586b7d39", "line": "dove soap bar", "line_no": 4}
+{"time": "2026-12-11T17:33:08", "type": "panel_search", "call_id": "8f586b7d39", "line": "detergent liquid", "line_no": 5}
+{"time": "2026-12-11T17:33:20", "type": "panel_search", "call_id": "8f586b7d39", "line": "coconut", "line_no": 10}
+{"time": "2026-12-11T17:33:26", "type": "panel_search", "call_id": "8f586b7d39", "line": "pasta penne", "line_no": 7}
+{"time": "2026-12-11T17:33:30", "type": "panel_search", "call_id": "8f586b7d39", "line": "tomato sauce", "line_no": 8}
+{"time": "2026-12-11T17:33:35", "type": "panel_search", "call_id": "8f586b7d39", "line": "dhaniya 1 bunch", "line_no": 6}
+{"time": "2026-12-11T17:34:01", "type": "panel_search", "call_id": "8f586b7d39", "line": "olive oil 1 l", "line_no": 9}
+{"time": "2026-12-11T17:34:48", "type": "panel_search", "call_id": "8f586b7d39", "line": "chakkuli 2 pack", "line_no": 2}
+{"time": "2026-12-11T17:34:49", "type": "panel_search", "call_id": "8f586b7d39", "line": "sooji 1 kg", "line_no": 1}
+{"time": "2026-12-11T17:34:55", "type": "panel_search", "call_id": "8f586b7d39", "line": "dhaniya 1 bunch", "line_no": 6}
+{"time": "2026-12-11T17:35:08", "type": "panel_search", "call_id": "8f586b7d39", "line": "sooji 1 kg", "line_no": 1}
+{"time": "2026-12-11T17:35:11", "type": "panel_search", "call_id": "8f586b7d39", "line": "chakkuli 2 pack", "line_no": 2}
+{"time": "2026-12-11T17:35:12", "type": "panel_search", "call_id": "8f586b7d39", "line": "dove soap bar", "line_no": 4}
+{"time": "2026-12-11T18:03:43", "type": "shop_instamart", "call_id": "2444487fdb", "source": "from a handwritten list", "lines": ["sooji 1 kg", "chakkuli 2 pack", "kasuri methi", "dove soap bar", "detergent liquid", "dhaniya 1 bunch", "pasta penne", "tomato sauce", "olive oil 1 l", "coconut"]}
+{"time": "2026-12-11T18:03:56", "type": "panel_search", "call_id": "2444487fdb", "line": "sooji 1 kg", "line_no": 1}
+{"time": "2026-12-11T18:04:01", "type": "panel_search", "call_id": "2444487fdb", "line": "chakkuli 2 pack", "line_no": 2}
+{"time": "2026-12-11T18:04:13", "type": "panel_search", "call_id": "2444487fdb", "line": "sooji 1 kg", "line_no": 1}
+{"time": "2026-12-11T18:04:17", "type": "panel_search", "call_id": "2444487fdb", "line": "chakkuli 2 pack", "line_no": 2}
+{"time": "2026-12-11T18:04:22", "type": "panel_search", "call_id": "2444487fdb", "line": "kasuri methi", "line_no": 3}
+{"time": "2026-12-11T18:04:27", "type": "panel_search", "call_id": "2444487fdb", "line": "coconut", "line_no": 10}
+{"time": "2026-12-11T18:04:35", "type": "panel_search", "call_id": "2444487fdb", "line": "pasta penne", "line_no": 7}
+{"time": "2026-12-11T18:04:43", "type": "panel_search", "call_id": "2444487fdb", "line": "dove soap bar", "line_no": 4}
+{"time": "2026-12-11T18:04:46", "type": "panel_search", "call_id": "2444487fdb", "line": "detergent liquid", "line_no": 5}
+{"time": "2026-12-11T18:04:52", "type": "panel_search", "call_id": "2444487fdb", "line": "dhaniya 1 bunch", "line_no": 6}
+{"time": "2026-12-11T18:05:05", "type": "panel_search", "call_id": "2444487fdb", "line": "tomato sauce", "line_no": 8}
+{"time": "2026-12-11T18:05:12", "type": "panel_search", "call_id": "2444487fdb", "line": "olive oil 1 l", "line_no": 9}
