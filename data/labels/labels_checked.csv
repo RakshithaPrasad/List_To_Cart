@@ -93,7 +93,7 @@ P07,tuning,photo,no,12,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1,kg,,,che
 P07,tuning,photo,no,13,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5,kg,,,checked,,Gemini: Thin flattened rice; match 1.00
 P07,tuning,photo,no,14,Livesta powder - 1/2 kg.,coffee powder,0.5,kg,,,checked,Livesta = coffee powder (user),Gemini: Livesta coffee powder; match 0.75
 P07,tuning,photo,no,15,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10,kg,,,checked,,Gemini: Meal rice; match 0.99
-P07,tuning,photo,no,16,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2,kg,,,checked,,Gemini: Jeera rice; match 1.00
+P07,tuning,photo,no,16,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2,kg,yes,,checked,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",Gemini: Jeera rice; match 1.00
 P07,tuning,photo,no,17,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1,kg,,,checked,,Gemini: Urad dal; match 1.00
 P07,tuning,photo,no,18,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5,kg,,,checked,,Gemini: Toor dal; match 1.00
 P07,tuning,photo,no,19,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,,,checked,,Gemini: Rock salt; match 0.99
@@ -257,7 +257,7 @@ V06,test,voice,no,13,ಬಾಳೆಹಣ್ಣು ಒಂದು ಡಜನ್,banan
 V06,test,voice,no,14,ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಎರಡು ಕಟ್ಟು,coriander leaves,2,bunch,,,checked,,Gemini: coriander leaves; match 1.00
 V06,test,voice,no,15,ತುಪ್ಪ ಐನೂರು ಮಿಲಿ,ghee,500,ml,,,checked,,Gemini: ghee; match 1.00
 V07,test,voice,no,1,चावल पांच किलो,rice (sona masoori),5,kg,,,checked,,Gemini: rice; match 1.00
-V07,test,voice,no,2,आटा दो किलो,besan,2,kg,,,checked,,Gemini: flour; match 1.00
+V07,test,voice,no,2,आटा दो किलो,wheat atta,2,kg,,,checked,"label fix (user, Day 10): आटा = wheat atta, not besan",Gemini: flour; match 1.00
 V07,test,voice,no,3,चीनी एक किलो,sugar,1,kg,,,checked,,Gemini: sugar; match 1.00
 V07,test,voice,no,4,दूध दो लीटर,milk,2,l,,,checked,,Gemini: milk; match 1.00
 V07,test,voice,no,5,दही पांच सौ ग्राम,curd,500,g,,,checked,,Gemini: curd; match 1.00

@@ -1,0 +1,216 @@
+list_id,line_no,kind,written_text,app_type,app_status,human,judge,agree,judge_reason
+P01,1,product,ondu kg akki,rice (sona masoori),ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P01,2,product,half kg sugar,sugar,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P01,3,product,jola,jowar,ready,right,right,True,The app understood the customer's request for jowar (sorghum) and the quantity is correct.
+P01,4,product,peanut butter,peanut butter,ready,right,right,True,The store sells peanut butter and the app's product type matches the request.
+P01,5,product,clarified butter,ghee,ready,right,right,True,"The app understood the request for clarified butter (ghee) and the quantity is none, which is acceptable."
+P01,6,product,kottambari soppu,coriander leaves,ready,right,right,True,"The app understood the customer's request for coriander leaves correctly and the status is 'Ready', which is acceptable."
+P01,7,product,Jeerige - 200 gms.,cumin seeds,ready,right,right,True,The app understood the product type correctly and the quantity matches the customer's request.
+P02,1,product,ಅಕ್ಕಿ ಹಿಟ್ಟು - 2 kg,rice flour,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P02,2,product,3 pack - dahi,curd,ready,right,right,True,The app understood the product type correctly and the quantity is within acceptable limits for a 3-pack of curd.
+P02,3,product,Groundnut oil - five litre,groundnut oil,ready,right,wrong,False,The store does not sell groundnut oil in 5 litre quantities.
+P02,4,product,Tuppa - 2 litre,ghee,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P02,5,product,ಪನೀರ್ - 200 gms,paneer,ready,right,right,True,The app understood the product type (paneer) and the quantity (200 g) correctly and the store sells paneer.
+P02,6,product,Tofu,tofu,ready,right,right,True,Tofu is sold at the store and the app's status and product type are correct.
+P02,7,product,Coffee powder - 500 gms,coffee powder,ready,right,right,True,The app's product type and quantity match the request
+P02,8,product,1 kg - poha,poha,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+V01,1,product,1 kg akki hittu,rice flour,ready,right,right,True,The app understood the correct product type and quantity for rice flour (1 kg).
+V01,2,product,eradu kg godhi hittu,wheat atta,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+V01,3,product,one pack coriander leaves,coriander leaves,ready,right,right,True,The app understood the product type correctly and the quantity is within acceptable limits for a pack of coriander leaves.
+V01,4,product,500 grams poha,poha,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+V01,5,product,dahi,curd,ready,right,right,True,Curd is sold at the store and the app's product type and quantity match the request
+V01,6,product,milk,milk,ready,right,right,True,The app understood the customer's request for milk and provided a suitable product type and quantity.
+V01,7,product,honey,honey,ready,right,right,True,The store sells honey and the app's product type matches the request.
+V01,8,product,peanut butter one box,peanut butter,ready,right,right,True,The app's product type matches the request for peanut butter and the quantity is correctly understood as 1 box.
+V02,1,product,egg one dozen,eggs,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+V02,2,product,chicken 1 kg,chicken,ready,right,right,True,The app understood the request for 1 kg of chicken correctly.
+V02,3,product,olive oil 500 ml,olive oil,ready,right,right,True,The app understood the product type correctly and the quantity is the same as what was written.
+V02,4,product,peanut butter one box,peanut butter,ready,right,right,True,The app understood the product type correctly and the quantity is consistent with what the store sells.
+V02,5,product,noodles 500 grams,noodles,check,right,wrong,False,The app's top pick is not the exact product type requested and the quantity is different.
+V02,6,product,jowar atta 2 kg,jowar flour,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+V02,7,product,ghee 500 grams,ghee,ready,right,right,True,The app understood the product type correctly and the quantity is within acceptable limits.
+V02,8,product,1 kg sakkare,sugar,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+P07,1,not_in_catalog,Deepa oil - 3 l.,olive oil,not_available,right,wrong,False,"The app's product type (olive oil) is correct, but the quantity (3 l) is not available in the store."
+P07,2,category,Fortune - 3 l.,coconut oil,check,right,wrong,False,The app's product type (cooking oil) does not match the store's product types (coconut oil).
+P07,3,product,Coconut oil - 1/2 l.,coconut oil,ready,right,right,True,The app understood the quantity correctly and the product type is what the customer asked for.
+P07,4,product,ಗೋಧಿ ಹಿಟ್ಟು - 3 kg,wheat atta,ready,right,right,True,The app understood the quantity correctly and provided a suitable product type.
+P07,5,product,ಅಕ್ಕಿ ಹಿಟ್ಟು - 1 kg,rice flour,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P07,6,product,Sugar - 3 kg.,sugar,ready,right,right,True,The app's product type matches the requested item (sugar) and the quantity is correctly understood (3 kg).
+P07,7,product,Ganesha shavige - 1/2 kg,vermicelli,not_available,wrong,wrong,True,"The app's product type (vermicelli) matches the customer's request, but the quantity (0.5 kg) does not match the quantity understood by the app (1/2 kg)."
+P07,8,product,Bambino - 1/2 kg,vermicelli,check,right,right,True,The app understood the quantity correctly and the product type is what the customer asked for.
+P07,9,product,Ragi ಹಿಟ್ಟು - 1 kg,ragi flour,ready,right,right,True,The app understood the request correctly and the product type matches the store's inventory.
+P07,10,product,ಉಪ್ಪಿಟ್ಟು ರವೆ - 1 kg,vermicelli,not_available,wrong,wrong,True,"The store does not sell vermicelli, only vermicelli (roasted)"
+P07,11,product,ದಪ್ಪ ಅಕ್ಕಿ - 2 kg.,rice (sona masoori),ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P07,12,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,ready,right,wrong,False,The app understood 'flattened rice' but the store does not sell flattened rice under that name.
+P07,13,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,ready,right,wrong,False,The app's product type 'poha' does not match the requested item 'flattened rice'.
+P07,14,product,Livesta powder - 1/2 kg.,coffee powder,check,right,right,True,The app's product type (coffee powder) matches the requested item and the quantity (0.5 kg) is correctly understood.
+P07,15,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P07,16,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,ready,right,wrong,False,App's product type 'cumin seeds' does not match the requested product 'rice'
+P07,17,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P07,18,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+P07,19,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,ready,right,right,True,The app understood the product type (salt) correctly and the quantity (1) matches the customer's request.
+P07,20,product,Barnavita - 500 g.,health drink,check,right,right,True,The app's product type (health drink) matches the store's product list and the app's status (Check these) is correct for a health drink.
+P07,21,not_in_catalog,Gayathri powder - 1/2 kg.,coffee powder,not_available,right,wrong,False,"The app understood the quantity as 0.5 kg but the store only sells 0.5 kg as 'Gayathri powder', not 'Coffee - Powder, Extra Strong, 500 g x 1'"
+P07,22,product,Red label - 1/4 kg.,tea,ready,right,right,True,The app's product type (tea) matches the store's inventory and the quantity (0.25 kg) matches the customer's request (1/4 kg).
+P07,23,product,ಸಾಸಿವೆ - 200 g.,mustard seeds,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P07,24,product,ಜೀರಿಗೆ - 200 g.,cumin seeds,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P07,25,product,Sabudana - 1 kg.,sabudana,ready,right,right,True,The app's product type (sabudana) matches the customer's request and the understood quantity (1 kg) is correct.
+P07,26,product,Maggi - pack of 8.,noodles,ready,right,wrong,False,"The app's product type (noodles) does not match the store's product types (Maggi noodles are a specific brand of instant noodles, not a general category of noodles)."
+P07,27,product,Dark fantasy - 2 pack.,biscuits,ready,right,right,True,The app understood the product type (biscuits) correctly and the quantity (2 pack) is consistent with the store's inventory.
+P07,28,product,Cashew - 1/4 kg.,cashews,ready,right,right,True,The app understood the quantity correctly and the product type is what the customer asked for.
+P07,29,not_in_catalog,Surf Top load - 2 l.,detergent powder,not_available,right,wrong,False,The app's product type (detergent powder) does not match the store's product types (detergent).
+P07,30,product,Comfort - 1 l.,fabric conditioner,check,right,wrong,False,"The app's product type is fabric conditioner, but the store does not sell perfume or fabric conditioner under that name."
+P07,31,product,Vim bar - 2 big,dishwash bar,ready,right,right,True,The app's product type (dishwash bar) matches the store's inventory and the quantity (2 pieces) is correctly understood.
+P07,32,product,Lux - 5.,bath soap,ready,right,right,True,The app's product type (bath soap) matches the store's offerings and the quantity (5 piece) is correctly understood.
+P07,33,product,ಹೆಸರು ಬೇಳೆ - 1/4 kg.,moong dal,ready,right,right,True,"The app understood the quantity correctly even though the exact quantity (1/4 kg) is not exactly 0.25 kg, which is still within the acceptable range for Ready status."
+P07,34,product,Bansi rave - 1/4 kg.,sooji / rava,not_available,wrong,wrong,True,The app's product type (sooji / rava) does not match the requested item (Bansi rave).
+P07,35,product,Garlic ginger paste - 200 g.,ginger,check,right,right,True,"The app's product type (ginger) matches the requested item (garlic ginger - paste), and the quantity (200 g) is within the acceptable range (100 g x 2)."
+P08,1,not_in_catalog,Sourdough bread,bread,not_available,right,wrong,False,Sourdough bread is not sold at this store
+P08,2,not_in_catalog,A2 Milk - 1 litre,milk,not_available,right,wrong,False,A2 Milk is not sold in the store
+P08,3,not_in_catalog,Greek yogurt - 2,curd,not_available,right,wrong,False,Greek yogurt is not sold at this store
+P08,4,product,Avocado - 2,avocado,ready,right,right,True,The app's product type matches the requested avocado and the quantity is correctly understood as 2.
+P08,5,not_in_catalog,Cheri tomato - 1 box,tomato,not_available,right,wrong,False,"The app's status is 'Not available', which is incorrect as the store sells tomatoes."
+P08,6,product,Mirch -,green chilli,check,right,right,True,"The app understood the request for green chilli and the status is 'Check these', which is acceptable."
+P08,7,not_in_catalog,Pasta,noodles,check,wrong,right,False,"The app's product type (noodles) matches the customer's request for pasta, and the status is 'Check these', allowing the customer to choose the appropriate product."
+P08,8,not_in_catalog,Mozzarella (fresh),cream,not_available,right,wrong,False,"The app understood 'mozzarella' which is a specific type of cheese, not cream"
+P08,9,product,Brocolli,broccoli,ready,right,right,True,The app understood the customer's request for broccoli and the quantity (250 g) correctly.
+P08,10,product,Oats,oats,ready,right,right,True,The app understood the customer's request for oats and the quantity (1 kg) correctly.
+P08,11,product,Pudina,mint,ready,right,right,True,"The app understood the customer's request for mint and the quantity is none, which is acceptable as no quantity was written."
+P08,12,not_in_catalog,Lal Gajar,carrot,not_available,right,wrong,False,The store does not sell the product 'Lal Gajar'
+P10,1,product,2 brocoli,broccoli,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+P10,2,product,chaas 5 pack.,buttermilk,ready,right,right,True,"The app understood the product type correctly as buttermilk and the quantity as 5 packs, which matches the customer's request."
+P10,3,product,salted benne - 200 gms.,butter,ready,right,wrong,False,"App's product type is butter, but the line asks for salted benne which is not butter"
+P10,4,product,dhaniya masala - 2 packets,coriander powder,ready,right,right,True,"The app's product type (coriander powder) matches the customer's request for dhaniya masala, and the quantity (2 packets) is understood correctly as 2 packs."
+P10,5,product,paneer,paneer,ready,right,right,True,The app understood the product type correctly and the quantity specified (200 g) matches the quantity requested.
+P10,6,product,tofu - 200 gm each,tofu,ready,right,right,True,The app understood the product type correctly and the quantity is within the acceptable range.
+P10,7,product,doodh - 500 ml.,milk,ready,right,right,True,The app understood the product type (milk) and the quantity (500 ml) correctly.
+P10,8,product,cheese,cheese slices,ready,right,right,True,"The app understood the request for cheese and the quantity is not specified, which is acceptable as 'Ready' status indicates the customer can choose the quantity."
+P10,9,product,soy sauce - 500 ml.,soy sauce,ready,right,right,True,The app understood the product type and quantity correctly.
+P10,10,product,tumeric,turmeric powder,ready,right,right,True,The app understood the request for turmeric and provided the correct product type (turmeric powder) and quantity (100 g x 1).
+P10,11,product,sompu - 50 gm,fennel seeds,ready,right,right,True,The app understood the product type correctly and the quantity matches the customer's request.
+P11,1,product,Nimbu - 5,lemon,ready,right,right,True,"The app understood the customer's request for 5 pieces of lemon, which is a product the store sells."
+P11,2,product,menthe soppu - 100 gms,methi,ready,right,right,True,The app understood the quantity correctly and the product type matches the requested item.
+P11,3,product,beetroot - 500 gms,beetroot,ready,right,right,True,The app understood the product type and quantity correctly.
+P11,4,product,500 ml dishwash liquid.,dishwash liquid,ready,right,right,True,The app's product type matches the requested dishwash liquid and the quantity is correctly understood.
+P11,5,product,ziplock bags,ziplock bags,ready,right,right,True,The app's product type matches the requested item 'ziplock bags' and the status 'Ready' is acceptable as it's a top pick pre-selected.
+P11,6,product,Batteries.,batteries,ready,right,right,True,The app understood the product type 'batteries' correctly and the status 'Ready' is acceptable as it's a common product available in the store.
+P11,7,product,200 gms of pumpkin seeds,pumpkin seeds,ready,right,right,True,The app understood the product type correctly and the quantity matches the customer's request.
+P11,8,product,100 gms of chia seeds.,chia seeds,ready,right,right,True,The app's product type matches the request for chia seeds and the quantity is correctly understood as 100 g.
+P11,9,product,chicken for curry - 1 kg.,chicken,ready,right,right,True,The app's product type (chicken) matches the customer's request and the quantity (1 kg) is understood correctly.
+P11,10,product,Sabja seeds.,sabja,ready,right,wrong,False,The app understood 'basil seeds' which is not what the customer asked for (sabja seeds).
+P11,11,product,tuppa - 1 litre.,ghee,ready,right,right,True,"The app understood the product type correctly as ghee and the quantity as 1 l, which matches the customer's request for 1 litre of ghee."
+P14,1,product,Tissue paper - 2 box,tissues,ready,right,wrong,False,"The app's top pick is not a tissue, which is what the store sells."
+P14,2,product,Aluminium foil.,aluminium foil,ready,right,right,True,The app's product type (aluminium foil) matches the store's product list and the quantity understood by the app (none) is consistent with the store's inventory.
+P14,3,product,Haalu -> 1 pack each.,milk,ready,right,right,True,The app understood the request for milk (1 pack) and the store sells milk.
+P14,4,product,Mosaru -> 1 pack each.,curd,ready,right,right,True,The app understood the product type correctly as 'curd' and the quantity '1 pack' which matches the customer's request for 'Mosaru -> 1 pack each.'
+P14,5,product,Olive oil.,olive oil,ready,right,right,True,"The app understood the customer's request for olive oil correctly and the status is 'Ready', which is acceptable for a top pick pre-selected."
+P14,6,product,Mint leaves. / pudina,mint,ready,right,right,True,The app's product type (mint leaves) matches the customer's request and the quantity (none) is correctly understood.
+P14,7,not_in_catalog,Yogurt - greek - 2,curd,not_available,right,wrong,False,The app's product type 'curd' does not match the customer's request for 'greek yogurt'
+P14,8,product,Sweet lassi - 200 ml,lassi,ready,right,right,True,The app understood the product type and quantity correctly.
+P14,9,product,Besan ka atta - 1 kg.,besan,ready,right,right,True,The app's product type 'besan' matches the requested 'gram flour' and the quantity '1 kg' is correctly understood.
+V05,1,product,Rice 5 kg,rice (sona masoori),ready,right,right,True,The app's product type (Sona Masuri Raw Rice/Akki) matches the requested item (rice) and the quantity (5 kg) is correctly understood.
+V05,2,product,Wheat flour 2 kg,wheat atta,ready,right,right,True,The app's product type (wheat atta) matches the store's product and the quantity (2 kg) is correctly understood.
+V05,3,product,Sugar 1 kg,sugar,ready,right,right,True,The app understood the product type and quantity correctly.
+V05,4,product,Milk 2 liters,milk,ready,right,right,True,The app understood the request for 2 liters of milk correctly.
+V05,5,product,Curd 500 gram,curd,ready,right,right,True,The app understood the product type and quantity correctly.
+V05,6,product,Toor dal 1 kg,toor dal,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+V05,7,product,Onion 3 kg,onion,ready,right,right,True,The app's product type matches the requested item and the quantity is correctly understood.
+V05,8,product,Potato 1.5 kg,potato,ready,right,right,True,The app's product type matches the request for 'potato' and the quantity (1.5 kg) is correctly understood as 1.5 kg.
+V05,9,not_in_catalog,Coconut 2,coconut oil,ready,wrong,wrong,True,"Coconut is a whole coconut, not coconut oil"
+V05,10,category,Cooking oil 1 liter,coconut oil,check,right,wrong,False,"The store does not sell coconut oil, only cooking oil."
+V05,11,product,Tea powder 250 grams,tea,ready,right,right,True,The app's product type (tea) matches the requested item and the quantity (250 g) is correctly understood.
+V05,12,product,Eggs 1 dozen,eggs,ready,right,right,True,The app correctly identified 'eggs' and the quantity '1 dozen' (which is 12) as the customer's request.
+V05,13,product,Bananas 1 dozen,banana,ready,right,right,True,The app understood the product type correctly as 'bananas' and the quantity '1 dozen' which is equivalent to 12 bananas.
+V05,14,product,Coriander leaves 2 bunches,coriander leaves,ready,right,right,True,"The app's product type (coriander leaves) matches the customer's request and the quantity (2 bunches) is understood as 2 units, which is consistent with the customer's request."
+V05,15,product,Ghee 500 ml,ghee,ready,right,right,True,The app understood the product type and quantity correctly.
+V08,1,product,one candle,candles,check,right,right,True,The app's product type (candles) matches the customer's request and the quantity (1 piece) is correctly understood.
+V08,2,not_in_catalog,one ice cream,cream,check,wrong,wrong,True,The store does not sell ice cream
+V08,3,product,one broccoli,broccoli,ready,right,right,True,The app understood the customer's request for one broccoli and the quantity is correct.
+V08,4,product,5 kg rice,rice (sona masoori),ready,right,right,True,The app understood the quantity correctly and the product type is what the customer asked for.
+V08,5,product,2 kg atta,wheat atta,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+V08,6,product,ondu kg akki hittu,rice flour,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+V08,7,not_in_catalog,eradu kg ragi,ragi flour,ready,wrong,right,False,The app understood the quantity correctly and the product type matches what the store sells.
+V08,8,product,spinach eradu kante,spinach,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+V08,9,product,kothambari soppu ondu kante,coriander leaves,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+V08,10,product,green chillies 500 grams,green chilli,ready,right,right,True,The app's product type (green chilli) matches the request and the quantity (500 g) is understood correctly.
+V08,11,product,uppu 500 gram,salt,ready,right,right,True,The app understood the product type (salt) correctly and the quantity (500 g) is the same as what was written.
+V09,1,product,एक किलो प्याज,onion,ready,right,right,True,"The app understood the request correctly with the product type 'onion' and the quantity 1 kg, which matches the customer's request for 1 kg of प्याज (onion)."
+V09,2,product,एक किलो टमाटर,tomato,ready,right,right,True,"The app understood the customer's request correctly for a 1 kg of tomato, which the store sells."
+V09,3,product,एक किलो आलू,potato,ready,right,right,True,The app understood the customer's request correctly for potato (1 kg) which the store sells.
+V09,4,product,हरी मिर्च,green chilli,ready,right,right,True,"The app understood the customer's request for green chilli correctly and the status is 'Ready', which is acceptable."
+V09,5,product,अदरक,ginger,ready,right,right,True,"The app understood the customer's request for ginger, which the store sells, and the quantity (100 g) is acceptable."
+V09,6,product,ढाई सौ ग्राम लहसुन,garlic,ready,right,right,True,The app understood the quantity correctly and the product type matches the store's inventory.
+V09,7,product,धनिया पत्ता,coriander leaves,ready,right,right,True,"The app understood the customer's request for coriander leaves correctly and the quantity is not specified, so 'Ready' status is acceptable."
+V09,8,product,कड़ी पत्ता,curry leaves,ready,right,right,True,"The app understood the customer's request for curry leaves correctly and the quantity is not specified, so no specific quantity is expected."
+V09,9,product,आधा किलो नींबू,lemon,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+V09,10,product,आधा किलो गाजर,carrot,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+V09,11,product,आधा किलो बीन्स,beans,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+V09,12,product,शिमला मिर्च,capsicum,ready,right,right,True,The app understood the quantity correctly (none) and the product type is what the line asks for (capsicum).
+V09,13,not_in_catalog,दो नारियल,coconut oil,ready,wrong,wrong,True,The app understood 'coconut' but the store does not sell coconut as a product type.
+V09,14,product,कसूरी मेथी,methi seeds,check,right,right,True,"The app understood the request for methi seeds, which the store sells, and the quantity is not specified, so 'Check these' is appropriate."
+V09,15,product,सब्जी मसाला,sambar powder,not_available,wrong,wrong,True,"The store does not sell sambar powder, only sabji masala."
+P15,1,product,Butter 200 gms,butter,ready,right,wrong,False,App's top pick is not butter but Butter Chiplets (Cubes)
+P15,2,product,tofu 1 pack,tofu,ready,right,wrong,False,"Store does not sell Organic Masala Tofu - Soy Paneer, only tofu"
+P15,3,product,milk 1 litre,milk,ready,right,right,True,The app understood the product type and quantity correctly.
+P15,4,product,curd - 500 ml,curd,ready,right,right,True,The app understood the product type correctly and the quantity is within acceptable limits.
+P15,5,product,beans & carrot 1/4 kg each,beans,check,right,right,True,The app's product type (beans) matches the customer's request and the understood quantity (0.25 kg) matches the written quantity (1/4 kg).
+P15,6,product,beans & carrot 1/4 kg each,carrot,ready,right,right,True,The app's product type (carrot) matches the customer's request and the understood quantity (0.25 kg) matches the written quantity (1/4 kg).
+P15,7,product,banana - 4 pcs,banana,check,right,right,True,The app's product type matches the request for 'banana' and the quantity is correctly understood as '4 pcs'.
+P15,8,product,lemon - 250 gms,lemon,ready,right,right,True,The app understood the product type correctly and the quantity is within acceptable limits.
+P15,9,product,erulli - 500 gms,onion,check,right,right,True,The app's product type (onion) matches the customer's request and the quantity (500 g) is correctly understood.
+P15,10,product,1 kg godambi,cashews,ready,right,right,True,The app understood the product type correctly as cashews and the quantity is 1 kg which matches the customer's request.
+P15,11,product,kishmish - 250 gms,raisins,ready,right,right,True,The app understood the product type and quantity correctly.
+P18,1,product,Akki hittu,rice flour,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P18,2,product,Jola hittu,jowar flour,ready,right,right,True,The app understood the quantity correctly and the product type is what the customer asked for.
+P18,3,product,Besan,besan,ready,right,right,True,The app understood the product type correctly and the quantity matches the customer's request.
+P18,4,product,Godhi hittu,wheat atta,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P18,5,product,Rave,sooji / rava,ready,right,right,True,The app understood the request for 1 kg of semolina (sooji/rava) and selected the correct product type and quantity.
+P18,6,product,Akki - basmati,basmati rice,ready,right,right,True,The app understood the product type correctly and the quantity is what was written.
+P18,7,product,Rave - sanna rave,sooji / rava,check,right,right,True,The app's product type (sooji / rava) matches the store's product list and the quantity (1 kg) is correctly understood.
+P18,8,product,Akki hittu,rice flour,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P18,9,product,Avalakki - paper,poha,ready,right,wrong,False,"Avalakki is not a product type sold in the store, it is a local-language name for flattened rice which is a product type."
+P20,1,product,Godhi hittu - 5 kg.,wheat atta,ready,right,right,True,The app understood the product type correctly and the quantity matches the customer's request.
+P20,2,product,Akki hithi - 2 kg,rice flour,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P20,3,product,Bread - 1 pack,bread,ready,right,wrong,False,Store does not sell bread
+P20,4,not_in_catalog,Cream cheese,cream,check,wrong,right,False,"The app's product type 'cream' matches the customer's request for 'cream cheese', and the quantity is correctly represented as none."
+P20,5,product,500gm - Paneer,paneer,ready,right,right,True,The app understood the product type correctly and the quantity specified is within the acceptable range.
+P20,6,category,Oil - 500ml .,olive oil,ready,wrong,right,False,The app's product type (olive oil) matches the store's inventory and the quantity (500 ml) is correct.
+P20,7,not_in_catalog,Ghee - organic - 1 kg.,ghee,not_available,right,wrong,False,"The app's product type is 'ghee', but the store does not sell 'organic ghee'."
+P20,8,product,ಮೊಸರು - arda litre,curd,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P20,9,not_in_catalog,kaal kg kadle,chana dal,check,wrong,right,False,The app understood the quantity correctly and the product type is what the line asks for.
+P20,10,product,aada kilo besan,besan,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+P20,11,product,chawal basmati 1kg.,basmati rice,ready,right,right,True,"The app understood the product type correctly as 'basmati rice' and the quantity as 1 kg, which matches the customer's request."
+P22,1,product,Lime dishwash liquid - 500ml.,dishwash liquid,ready,right,right,True,The app's product type (dishwash liquid) matches the store's inventory and the quantity (500 ml) is correct.
+P22,2,product,Washing powder - Surf excel.,detergent powder,ready,right,wrong,False,The app's product type (detergent powder) does not match the customer's request (Surf excel washing powder).
+P22,3,not_in_catalog,Dettol,toilet cleaner,not_available,right,wrong,False,Dettol is a brand name and not a specific product type sold by the store
+P22,4,product,Comfort conditioner - fabric,fabric conditioner,ready,right,wrong,False,The app's product type is not what the line asks for
+P22,5,product,Scrubber,scrub pad,ready,right,right,True,The app's product type (scrub pad) matches the store's product list and the status is 'Ready' which is acceptable.
+P22,6,product,Harpic - 3l.,toilet cleaner,ready,right,right,True,Harpic is a brand name for toilet cleaner and the app's status Ready is acceptable as it's a top pick pre-selected
+P22,7,product,kiwi - 1 box,kiwi,ready,right,right,True,The app understood the product type and quantity correctly.
+P22,8,product,charmuri,murmura,check,right,right,True,"The app's product type (murmura) matches the store's product list and the quantity is not specified, so the app's status of 'Check these' is correct."
+P22,9,product,makhana,makhana,ready,right,right,True,The app understood the product type correctly and the quantity is consistent with the store's offerings.
+P22,10,product,mosquito coil - 1 piece.,mosquito coil,check,right,right,True,"The app's product type matches the requested item and the status is 'Check these', which is acceptable."
+V11,1,product,baby corn chahiye 200 gram,baby corn,ready,right,right,True,The app understood the product type and quantity correctly.
+V11,2,product,kadi patta chahiye ek bunch,curry leaves,ready,right,right,True,The app understood the quantity correctly and the product type matches the request.
+V11,3,product,besan ka atta,besan,ready,right,right,True,"The app understood the request for gram flour and the quantity is not specified, which is acceptable as the app's status is 'Ready'."
+V11,4,product,biscuit ek packet,biscuits,ready,right,right,True,The app understood the product type correctly and the quantity is within the acceptable range for the product.
+V11,5,product,bread sandwich ke liye,bread,not_available,wrong,wrong,True,Store does not sell bread for sandwiches
+V11,6,product,broccoli 250 grams,broccoli,ready,right,right,True,The app understood the product type and quantity correctly.
+V11,7,product,makhan,butter,ready,right,wrong,False,"The store does not sell 'makhan', it only sells 'butter'."
+V11,8,product,chaas paanch packet,buttermilk,check,right,right,True,"Buttermilk is a common product that the store sells, and the app's status is 'Check these', which is acceptable."
+V11,9,product,mombatti,candles,ready,right,right,True,The app understood the request for candles correctly and the status is 'Ready' which is acceptable for a top pick pre-selected.
+V11,10,product,gajar,carrot,ready,right,right,True,The app understood the customer's request for carrot and the quantity is correct.
+V11,11,product,chaat masala,chaat masala,ready,right,right,True,The app understood the product type correctly and the quantity is consistent with the store's offerings.
+V11,12,product,gud,jaggery,ready,right,right,True,Jaggery is sold at the store and the app's product type matches the request.
+V11,13,product,honey,honey,ready,right,right,True,The store sells honey and the app's product type matches the request.
+V11,14,product,matchbox ek packet,matchbox,ready,right,right,True,The app understood the product type correctly and the quantity is consistent with the customer's request.
+V11,15,product,doodh 500 ml,milk,ready,right,right,True,"The app understood the product type (milk) and the quantity (500 ml) correctly and the status is 'Ready', which is acceptable."
+V11,16,product,achaar,mixed veg pickle,ready,right,right,True,Mixed veg pickle is a product type the store sells and the app's status and quantity match the request
+V11,17,product,mutton ek kg,mutton,ready,right,right,True,The app understood the product type (mutton) and quantity (1 kg) correctly.
+V11,18,product,papaya ek piece,papaya,check,right,right,True,The app understood the customer's request for 'papaya ek piece' correctly and offered a suitable product type and quantity.
+V11,20,product,pineapple,pineapple,ready,right,right,True,The app understood the customer's request for pineapple and the quantity is correct.
+V11,21,product,pista half kilo,pistachios,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+V11,22,product,avalakki ondu kg,poha,ready,right,wrong,False,The store does not sell avalakki or poha
+V11,23,product,ona drakshi innoora aivattu gram,raisins,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.
+V11,24,product,akki hattu kg,rice (sona masoori),check,right,right,True,The app understood the quantity correctly and the product type is what the customer asked for.
+V11,25,product,uppu ondu kg,salt,ready,right,right,True,The app understood the quantity correctly and the product type matches what the store sells.

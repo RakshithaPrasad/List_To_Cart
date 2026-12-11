@@ -45,7 +45,7 @@ A,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1 kg,,�
 A,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲ್ಯ - 1/2 kg.,Paper ಅವಲ್ಯ,kitchen towel,0.5 kg,not_available,0.52,no,no,yes,no,said_not_available,read or understand,,
 A,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta pounds - 1/2kg.,Livesta pounds,tea,0.5 kg,not_available,0.39,no,no,yes,no,said_not_available,read or understand,livesta,no
 A,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಉದ್ದ ಅಕ್ಕಿ - 10 kg.,ಉದ್ದ ಅಕ್ಕಿ,tomato sauce,10.0 kg,not_available,0.22,no,no,yes,no,said_not_available,read or understand,,
-A,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಬೇರಿಗೆ ಅಗ್ಗ-2kg.,ಬೇರಿಗೆ ಅಗ್ಗ-2,tissues,kg,not_available,0.23,no,no,yes,no,said_not_available;wrong_quantity,understand (quantity),,
+A,P07,16,photo,no,not_in_catalog,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2 kg,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",ಬೇರಿಗೆ ಅಗ್ಗ-2kg.,ಬೇರಿಗೆ ಅಗ್ಗ-2,tissues,kg,not_available,0.23,yes,,,no,,,,
 A,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೆಲೆ - 1kg.,ಉದ್ದಿನ ಬೆಲೆ,tissues,1.0 kg,not_available,0.23,no,no,yes,no,said_not_available,read or understand,,
 A,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೂಗಲೀ ಬೆಲೆ- 1/2kg.,ತೂಗಲೀ ಬೆಲೆ,tissues,0.5 kg,not_available,0.23,no,no,yes,no,said_not_available,read or understand,,
 A,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,ಕಲ್ಲು ಉಪ್ಪು,tomato sauce,1.0,not_available,0.22,no,no,yes,no,said_not_available,read or understand,,
@@ -291,7 +291,7 @@ B,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1 kg,,�
 B,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,flattened rice,poha,0.5 kg,ready,1.0,yes,yes,yes,no,,,,
 B,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta powder - 1/2 kg.,coffee powder,coffee powder,0.5 kg,check,0.75,yes,yes,yes,no,,,livesta,no
 B,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice,rice (sona masoori),10 kg,ready,1.0,yes,yes,yes,no,,,,
-B,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,rice,cumin seeds,2 kg,ready,0.9,yes,yes,yes,no,,,,
+B,P07,16,photo,no,not_in_catalog,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2 kg,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,rice,cumin seeds,2 kg,ready,0.9,no,,,yes,lookalike_picked,match,,
 B,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,urad dal,1 kg,ready,1.0,yes,yes,yes,no,,,,
 B,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೊಗರೀ ಬೇಳೆ - 1/2 kg.,toor dal,toor dal,0.5 kg,ready,1.0,yes,yes,yes,no,,,,
 B,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,salt,1,ready,1.0,yes,yes,yes,no,,,,
@@ -506,7 +506,7 @@ C,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1 kg,,a
 C,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,aval,aval,poha,1 kg,ready,1.0,no,no,yes,yes,wrong_quantity,understand (quantity),,
 C,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),,,,,missing,,no,,,no,missing_line,read or understand (line not found),livesta,
 C,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,pounds,pounds,prawns,0.5 kg,not_available,0.47,no,no,yes,no,said_not_available;wrong_quantity,understand (quantity),,
-C,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,,,,,missing,,no,,,no,missing_line,read or understand (line not found),,
+C,P07,16,photo,no,not_in_catalog,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2 kg,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",,,,,missing,,no,,,no,missing_line,read or understand (line not found),,
 C,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,urad dal,urad dal,urad dal,1 kg,ready,1.0,yes,yes,yes,no,,,,
 C,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,,,,,missing,,no,,,no,missing_line,read or understand (line not found),,
 C,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,rock salt,rock salt,salt,1 null,ready,0.99,yes,yes,yes,no,,,,
@@ -734,7 +734,7 @@ A-typed,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1
 A-typed,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,Paper ಅವಲಕ್ಕಿ,kitchen towel,0.5 kg,not_available,0.5,no,no,yes,no,said_not_available,understand (typed list: no read step),,
 A-typed,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta powder - 1/2 kg.,Livesta powder,rice flour,0.5 kg,check,0.51,no,no,yes,no,wrong_product,understand (typed list: no read step),livesta,no
 A-typed,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಊಟದ ಅಕ್ಕಿ - 10 kg.,ಊಟದ ಅಕ್ಕಿ,sooji / rava,10.0 kg,not_available,0.19,no,no,yes,no,said_not_available,understand (typed list: no read step),,
-A-typed,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,ಜೀರಿಗೆ ಅಕ್ಕಿ,tissues,2.0 kg,not_available,0.23,no,no,yes,no,said_not_available,understand (typed list: no read step),,
+A-typed,P07,16,photo,no,not_in_catalog,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2 kg,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,ಜೀರಿಗೆ ಅಕ್ಕಿ,tissues,2.0 kg,not_available,0.23,yes,,,no,,,,
 A-typed,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,ಉದ್ದಿನ ಬೇಳೆ,tissues,1.0 kg,not_available,0.23,no,no,yes,no,said_not_available,understand (typed list: no read step),,
 A-typed,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,ತೊಗರಿ ಬೇಳೆ,tissues,0.5 kg,not_available,0.23,no,no,yes,no,said_not_available,understand (typed list: no read step),,
 A-typed,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,ಕಲ್ಲು ಉಪ್ಪು,tomato sauce,1.0,not_available,0.22,no,no,yes,no,said_not_available,understand (typed list: no read step),,
@@ -949,7 +949,7 @@ B-typed,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1
 B-typed,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,flattened rice,poha,0.5 kg,ready,1.0,yes,yes,yes,no,,,,
 B-typed,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta powder - 1/2 kg.,Livesta powder,jeera powder,0.5 kg,not_available,0.26,no,no,yes,no,said_not_available,understand (typed list: no read step),livesta,no
 B-typed,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice,rice (sona masoori),10 kg,ready,1.0,yes,yes,yes,no,,,,
-B-typed,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,jeera rice,cumin seeds,2 kg,ready,1.0,yes,yes,yes,no,,,,
+B-typed,P07,16,photo,no,not_in_catalog,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2 kg,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,jeera rice,cumin seeds,2 kg,ready,1.0,no,,,yes,lookalike_picked,match,,
 B-typed,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,urad dal,1 kg,ready,1.0,yes,yes,yes,no,,,,
 B-typed,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,toor dal,0.5 kg,ready,1.0,yes,yes,yes,no,,,,
 B-typed,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,rock salt,salt,1,ready,0.99,yes,yes,yes,no,,,,
@@ -1166,7 +1166,7 @@ C-typed,P07,12,photo,no,product,ದಪ್ಪ ಅವಲಕ್ಕಿ - 1 kg,poha,1
 C-typed,P07,13,photo,no,product,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,poha,0.5 kg,,Paper ಅವಲಕ್ಕಿ - 1/2 kg.,flattened rice,poha,0.5 kg,ready,1.0,yes,yes,yes,no,,,,
 C-typed,P07,14,photo,no,product,Livesta powder - 1/2 kg.,coffee powder,0.5 kg,Livesta = coffee powder (user),Livesta powder - 1/2 kg.,multigrain flour,besan,0.5 kg,not_available,0.66,no,no,yes,no,said_not_available,understand (typed list: no read step),livesta,no
 C-typed,P07,15,photo,no,product,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice (sona masoori),10 kg,,ಊಟದ ಅಕ್ಕಿ - 10 kg.,rice,rice (sona masoori),10 kg,ready,1.0,yes,yes,yes,no,,,,
-C-typed,P07,16,photo,no,product,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,cumin seeds,2 kg,,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,rice,rice (sona masoori),2 kg,not_available,1.0,no,no,yes,no,said_not_available,understand (typed list: no read step),,
+C-typed,P07,16,photo,no,not_in_catalog,ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,,2 kg,"label fix (user, Day 10): jeerige akki = jeerige rice, a rice variety the store doesn't carry; not in the catalog (was cumin seeds)",ಜೀರಿಗೆ ಅಕ್ಕಿ - 2 kg.,rice,rice (sona masoori),2 kg,not_available,1.0,yes,,,no,,,,
 C-typed,P07,17,photo,no,product,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,urad dal,1 kg,,ಉದ್ದಿನ ಬೇಳೆ - 1 kg.,lentils,masoor dal,1 kg,ready,1.0,no,no,yes,yes,wrong_product,understand (typed list: no read step),,
 C-typed,P07,18,photo,no,product,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,toor dal,0.5 kg,,ತೊಗರಿ ಬೇಳೆ - 1/2 kg.,lentils,masoor dal,0.5 kg,check,0.7,no,no,yes,no,wrong_product,understand (typed list: no read step),,
 C-typed,P07,19,photo,no,product,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,1,,ಕಲ್ಲು ಉಪ್ಪು - 1,salt,salt,1,not_available,1.0,no,yes,yes,no,said_not_available,match,,

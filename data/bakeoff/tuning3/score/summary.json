@@ -8,12 +8,12 @@
    "labelled_lines": 215,
    "extra_lines": 31,
    "missing_lines": 23,
-   "line_accuracy": 0.3943089430894309,
-   "labelled_lines_right": 97,
-   "product_type_right": 0.5284974093264249,
-   "top3_hit": 0.5051020408163265,
-   "product_lines": 193,
-   "not_available_handled": "7 of 19",
+   "line_accuracy": 0.3983739837398374,
+   "labelled_lines_right": 98,
+   "product_type_right": 0.53125,
+   "top3_hit": 0.5076923076923077,
+   "product_lines": 192,
+   "not_available_handled": "8 of 20",
    "category_handled": "2 of 3",
    "confidently_wrong": 13,
    "ask_back_rate": 0.22869955156950672,
@@ -24,25 +24,25 @@
    "p50_seconds": 4.33,
    "p95_seconds": 13.49,
    "tags": {
-    "said_not_available": 57,
+    "said_not_available": 56,
     "wrong_product": 11,
     "lookalike_picked": 12,
     "category_said_not_available": 1,
-    "wrong_quantity": 30,
+    "wrong_quantity": 29,
     "extra_line": 31,
     "missing_line": 23
    },
    "stage_hints": {
     "read or understand": 54,
     "match": 13,
-    "understand (quantity)": 27,
+    "understand (quantity)": 26,
     "understand (extra or cancelled item, or a bad split)": 31,
     "read or understand (line not found)": 23
    },
    "by_group": {
     "photo, normal": {
      "lines": 62,
-     "line_accuracy": 0.5396825396825397
+     "line_accuracy": 0.5555555555555556
     },
     "photo, edge case": {
      "lines": 72,
@@ -65,14 +65,14 @@
    "labelled_lines": 215,
    "extra_lines": 0,
    "missing_lines": 0,
-   "line_accuracy": 0.9395348837209302,
-   "labelled_lines_right": 202,
-   "product_type_right": 0.9740932642487047,
-   "top3_hit": 0.9846938775510204,
-   "product_lines": 193,
-   "not_available_handled": "12 of 19",
+   "line_accuracy": 0.9348837209302325,
+   "labelled_lines_right": 201,
+   "product_type_right": 0.9739583333333334,
+   "top3_hit": 0.9846153846153847,
+   "product_lines": 192,
+   "not_available_handled": "12 of 20",
    "category_handled": "2 of 3",
-   "confidently_wrong": 4,
+   "confidently_wrong": 5,
    "ask_back_rate": 0.11162790697674418,
    "named_brand_shown": "10 of 14",
    "cost_per_list_inr": 1.192,
@@ -82,17 +82,17 @@
    "p95_seconds": 22.34,
    "tags": {
     "said_not_available": 5,
-    "lookalike_picked": 7,
+    "lookalike_picked": 8,
     "category_forced": 1
    },
    "stage_hints": {
-    "match": 10,
+    "match": 11,
     "read+understand": 3
    },
    "by_group": {
     "photo, normal": {
      "lines": 62,
-     "line_accuracy": 0.9354838709677419
+     "line_accuracy": 0.9193548387096774
     },
     "photo, edge case": {
      "lines": 72,
@@ -117,10 +117,10 @@
    "missing_lines": 31,
    "line_accuracy": 0.5833333333333334,
    "labelled_lines_right": 133,
-   "product_type_right": 0.7409326424870466,
-   "top3_hit": 0.7244897959183674,
-   "product_lines": 193,
-   "not_available_handled": "10 of 19",
+   "product_type_right": 0.7447916666666666,
+   "top3_hit": 0.7282051282051282,
+   "product_lines": 192,
+   "not_available_handled": "10 of 20",
    "category_handled": "1 of 3",
    "confidently_wrong": 33,
    "ask_back_rate": 0.16243654822335024,
@@ -172,12 +172,12 @@
    "labelled_lines": 215,
    "extra_lines": 0,
    "missing_lines": 0,
-   "line_accuracy": 0.6790697674418604,
-   "labelled_lines_right": 146,
-   "product_type_right": 0.7823834196891192,
-   "top3_hit": 0.7704081632653061,
-   "product_lines": 193,
-   "not_available_handled": "4 of 19",
+   "line_accuracy": 0.6837209302325581,
+   "labelled_lines_right": 147,
+   "product_type_right": 0.7864583333333334,
+   "top3_hit": 0.7743589743589744,
+   "product_lines": 192,
+   "not_available_handled": "5 of 20",
    "category_handled": "2 of 3",
    "confidently_wrong": 17,
    "ask_back_rate": 0.25116279069767444,
@@ -188,21 +188,21 @@
    "p50_seconds": 0.83,
    "p95_seconds": 1.97,
    "tags": {
-    "said_not_available": 32,
+    "said_not_available": 31,
     "lookalike_picked": 15,
     "category_said_not_available": 1,
     "wrong_product": 10,
     "wrong_quantity": 13
    },
    "stage_hints": {
-    "understand (typed list: no read step)": 38,
+    "understand (typed list: no read step)": 37,
     "match": 18,
     "understand (quantity)": 12
    },
    "by_group": {
     "photo, normal": {
      "lines": 62,
-     "line_accuracy": 0.5161290322580645
+     "line_accuracy": 0.532258064516129
     },
     "photo, edge case": {
      "lines": 72,
@@ -225,14 +225,14 @@
    "labelled_lines": 215,
    "extra_lines": 2,
    "missing_lines": 0,
-   "line_accuracy": 0.8755760368663594,
-   "labelled_lines_right": 190,
-   "product_type_right": 0.9637305699481865,
-   "top3_hit": 0.9744897959183674,
-   "product_lines": 193,
-   "not_available_handled": "12 of 19",
+   "line_accuracy": 0.8709677419354839,
+   "labelled_lines_right": 189,
+   "product_type_right": 0.9635416666666666,
+   "top3_hit": 0.9743589743589743,
+   "product_lines": 192,
+   "not_available_handled": "12 of 20",
    "category_handled": "2 of 3",
-   "confidently_wrong": 14,
+   "confidently_wrong": 15,
    "ask_back_rate": 0.1152073732718894,
    "named_brand_shown": "9 of 14",
    "cost_per_list_inr": 1.091,
@@ -243,21 +243,21 @@
    "tags": {
     "wrong_product": 1,
     "said_not_available": 6,
-    "lookalike_picked": 7,
+    "lookalike_picked": 8,
     "wrong_quantity": 10,
     "extra_line": 2,
     "category_forced": 1
    },
    "stage_hints": {
     "understand (typed list: no read step)": 5,
-    "match": 10,
+    "match": 11,
     "understand (quantity)": 10,
     "understand (extra or cancelled item, or a bad split)": 2
    },
    "by_group": {
     "photo, normal": {
      "lines": 62,
-     "line_accuracy": 0.9032258064516129
+     "line_accuracy": 0.8870967741935484
     },
     "photo, edge case": {
      "lines": 72,
@@ -280,12 +280,12 @@
    "labelled_lines": 215,
    "extra_lines": 1,
    "missing_lines": 1,
-   "line_accuracy": 0.7870370370370371,
-   "labelled_lines_right": 170,
-   "product_type_right": 0.8808290155440415,
-   "top3_hit": 0.9030612244897959,
-   "product_lines": 193,
-   "not_available_handled": "11 of 19",
+   "line_accuracy": 0.7916666666666666,
+   "labelled_lines_right": 171,
+   "product_type_right": 0.8854166666666666,
+   "top3_hit": 0.9076923076923077,
+   "product_lines": 192,
+   "not_available_handled": "12 of 20",
    "category_handled": "2 of 3",
    "confidently_wrong": 21,
    "ask_back_rate": 0.13488372093023257,
@@ -296,7 +296,7 @@
    "p50_seconds": 4.01,
    "p95_seconds": 28.04,
    "tags": {
-    "said_not_available": 13,
+    "said_not_available": 12,
     "wrong_quantity": 18,
     "lookalike_picked": 8,
     "wrong_product": 9,
@@ -307,14 +307,14 @@
    "stage_hints": {
     "match": 13,
     "understand (quantity)": 17,
-    "understand (typed list: no read step)": 14,
+    "understand (typed list: no read step)": 13,
     "understand (line not found)": 1,
     "understand (extra or cancelled item, or a bad split)": 1
    },
    "by_group": {
     "photo, normal": {
      "lines": 62,
-     "line_accuracy": 0.7258064516129032
+     "line_accuracy": 0.7419354838709677
     },
     "photo, edge case": {
      "lines": 72,

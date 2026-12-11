@@ -4,15 +4,15 @@
 
 | Metric | A | B | C | A-typed | B-typed | C-typed |
 |---|---|---|---|---|---|---|
-| Line accuracy (target 85%; extra lines count against it) | 35% | 88% | 58% | 49% | 88% | 73% |
-| Labelled lines right | 83 of 207 | 183 of 207 | 125 of 207 | 102 of 207 | 183 of 207 | 152 of 207 |
-| Product type right (product lines) | 45% | 95% | 71% | 50% | 95% | 83% |
-| Top-3 hit (target 90%) | 41% | 95% | 70% | 47% | 95% | 83% |
+| Line accuracy (target 85%; extra lines count against it) | 35% | 88% | 58% | 49% | 88% | 72% |
+| Labelled lines right | 83 of 207 | 182 of 207 | 124 of 207 | 102 of 207 | 182 of 207 | 151 of 207 |
+| Product type right (product lines) | 45% | 94% | 70% | 50% | 94% | 82% |
+| Top-3 hit (target 90%) | 41% | 95% | 69% | 47% | 95% | 83% |
 | "Not available" handled | 16 of 30 | 15 of 30 | 10 of 30 | 18 of 30 | 15 of 30 | 11 of 30 |
 | Category lines handled | 1 of 4 | 4 of 4 | 3 of 4 | 1 of 4 | 4 of 4 | 4 of 4 |
 | Extra lines (e.g. cancelled item kept) | 33 | 0 | 7 | 0 | 0 | 2 |
 | Missing lines | 21 | 0 | 43 | 0 | 0 | 12 |
-| Confidently wrong (ready but wrong) | 8 | 6 | 14 | 6 | 6 | 16 |
+| Confidently wrong (ready but wrong) | 8 | 7 | 15 | 6 | 7 | 17 |
 | Ask-back rate (Check these; target ≤ 20%) | 24% | 18% | 26% | 17% | 19% | 24% |
 | Cost per list, ₹ (photo / voice) | 0.463 (0.5 / 0.394) | 1.213 (1.015 / 1.577) | 0.863 (0.905 / 0.785) | 0.0 (0.0 / 0.0) | 1.046 (0.884 / 1.343) | 0.194 (0.226 / 0.135) |
 | Time per list, p50 / p95 (s) | 5.58 / 10.27 | 12.61 / 22.11 | 21.12 / 78.39 | 0.98 / 2.78 | 8.65 / 22.1 | 8.71 / 34.02 |
@@ -27,7 +27,7 @@
 | photo, edge case | 48% (65 lines) | 92% (65 lines) | 76% (65 lines) | 88% (65 lines) | 92% (65 lines) | 64% (65 lines) |
 | photo, normal | 63% (48 lines) | 81% (48 lines) | 39% (48 lines) | 69% (48 lines) | 81% (48 lines) | 75% (48 lines) |
 | voice, edge case | 10% (42 lines) | 88% (42 lines) | 28% (42 lines) | 17% (42 lines) | 90% (42 lines) | 74% (42 lines) |
-| voice, normal | 10% (52 lines) | 90% (52 lines) | 83% (52 lines) | 10% (52 lines) | 88% (52 lines) | 81% (52 lines) |
+| voice, normal | 10% (52 lines) | 88% (52 lines) | 81% (52 lines) | 10% (52 lines) | 87% (52 lines) | 79% (52 lines) |
 
 ## Error types
 
@@ -39,14 +39,14 @@
 | lookalike_picked | 12 | 15 | 12 | 12 | 15 | 19 |
 | missing_line | 21 | 0 | 43 | 0 | 0 | 12 |
 | said_not_available | 72 | 5 | 8 | 83 | 4 | 11 |
-| wrong_product | 5 | 4 | 8 | 4 | 5 | 7 |
+| wrong_product | 5 | 5 | 9 | 4 | 6 | 8 |
 | wrong_quantity | 27 | 0 | 12 | 16 | 0 | 6 |
 
 ## Where it went wrong (hint)
 
 | Step | A | B | C | A-typed | B-typed | C-typed |
 |---|---|---|---|---|---|---|
-| match | 14 | 20 | 19 | 15 | 20 | 29 |
+| match | 14 | 21 | 20 | 15 | 21 | 30 |
 | read or understand | 61 | 0 | 8 | 0 | 0 | 0 |
 | read or understand (line not found) | 21 | 0 | 43 | 0 | 0 | 0 |
 | read+understand | 0 | 4 | 0 | 0 | 0 | 0 |

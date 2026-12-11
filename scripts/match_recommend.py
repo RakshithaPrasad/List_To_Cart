@@ -52,7 +52,8 @@ for r in CATALOG:
         t.add(norm(part))
 TERMS = {k: {x for x in v if x} for k, v in TERMS.items()}
 VOCAB = {w for terms in TERMS.values() for t in terms for w in t.split()} | {
-    "and", "of", "the", "for", "big", "small", "fresh", "loose", "packet", "powder", "leaves", "seeds"}
+    "and", "of", "the", "for", "big", "small", "fresh", "loose", "packet", "powder", "leaves", "seeds",
+    "piece", "pieces", "kilo", "kilos", "packets", "each"}    # quantity words: never a reason to doubt a match
 
 
 KIND_WORDS = {}      # every word in a type's names, brands and also-called names, digits kept ("a2")
