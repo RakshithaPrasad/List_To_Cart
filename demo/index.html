@@ -151,6 +151,14 @@ details.read ol { margin: 8px 0 0; padding-left: 22px; }
 .picks > .pick, .picks > span { flex: 0 0 210px; scroll-snap-align: start; }
 .picks > .more-sep { flex: 0 0 auto; max-width: 92px; align-self: center; font-size: 11px; font-weight: 600; color: var(--muted); text-align: center; line-height: 1.3; padding: 0 2px; }
 .car { display: none; }
+.imaddr { margin-left: auto; border: 1px solid var(--line); border-radius: 10px; padding: 6px 8px; font: inherit; font-size: 13px; background: #fff; max-width: 52%; }
+.shead .imaddr + .x { margin-left: 0; }
+.pick .ph img.im { object-fit: contain; background: #fff; }
+.imtag { position: absolute; top: -8px; right: 8px; background: #ff5200; color: #fff; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 6px; }
+#imBody .ln > div:first-child .ph { width: 56px; height: 56px; aspect-ratio: auto; flex: none; }
+#imBody .ln > div:first-child .ph .ini { font-size: 18px; }
+.imdone { text-align: center; padding: 18px 6px; }
+.imdone h4 { margin: 6px 0 4px; font-size: 18px; }
 .pick { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; text-align: left; display: flex; gap: 9px; align-items: flex-start; position: relative; }
 .pick:hover { border-color: #9cc6be; }
 .pick.on { border-color: var(--brand); background: var(--brand-soft); box-shadow: inset 0 0 0 1px var(--brand); }
@@ -317,6 +325,15 @@ body:not(.debug) .modesw .c, body.debug .modesw .d { background: var(--card); co
   </div>
 </div>
 
+<!-- real Instamart cart (Swiggy MCP) -->
+<div class="overlay hidden" id="imOverlay">
+  <div class="sheet wide">
+    <div class="shead"><h3>Your Instamart cart</h3><select id="imAddr" class="imaddr" aria-label="Delivery address"></select><button class="x" data-close="im" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+    <div class="sbody" id="imBody"></div>
+    <div class="sfoot" id="imFoot"></div>
+  </div>
+</div>
+
 <!-- photo credits -->
 <div class="overlay hidden" id="creditsOverlay">
   <div class="sheet">
@@ -442,7 +459,7 @@ function renderCart() {
   $("cartbar").classList.toggle("hidden", !n);
   $("clearCart").classList.toggle("hidden", !n);
   const back = S.review ? `<button class="ghost-btn backlist" id="backList">↩ Back to your list (${S.review.lines.length} items)</button>` : "";
-  $("cartBody").innerHTML = back + shopBtn() + (ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
+  $("cartBody").innerHTML = back + (ids.length || gapLines().length ? `<button class="primary-btn accent" id="imOpen" style="width:100%;margin-bottom:8px">Build my Instamart cart ›</button>` : "") + shopBtn() + (ids.length ? ids.map(id => { const r = S.byId[id]; return `<div class="ci">${photo(r, r.name)}
       <div class="t"><b>${esc(r.brand)} ${esc(r.name)}</b><small>${esc(label(r))} · ${rupees(+r.price_inr)} each</small></div>
       <span class="step"><button data-dec="${id}" aria-label="Remove one">−</button><span>${S.cart[id]}</span><button data-inc="${id}" aria-label="Add one">+</button></span>
       <b style="width:58px;text-align:right">${rupees(S.cart[id] * +r.price_inr)}</b></div>`; }).join("") +
@@ -713,7 +730,8 @@ function addAll() {
   const R = S.review, L = R.lines, again = !!R.added; let n = 0;
   for (const [id, c] of Object.entries(R.added || {})) { S.cart[id] = (S.cart[id] || 0) - c; if (S.cart[id] <= 0) delete S.cart[id]; }   // undo this list's last add
   R.added = {};
-  if (!S.shopped.includes(R)) S.shopped.push(R);                   // "Shop on Instamart" sends every list added, not just this one
+  if (!S.shopped.includes(R)) S.shopped.push(R);
+  R.sel = [...S.sel];                                               // which lines got a product (Instamart builder reads this)                   // "Shop on Instamart" sends every list added, not just this one
   L.forEach((l, i) => { if (picked(i)) { const id = l.picks[S.sel[i]].item_id; S.cart[id] = (S.cart[id] || 0) + S.cnt[i]; R.added[id] = (R.added[id] || 0) + S.cnt[i]; n++; } });
   fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ call_id: R.call_id, household: S.hh,
     choices: L.map((l, i) => ({ line: i, original: l.original, status: l.status, top_pick: l.picks[0] ? l.picks[0].item_id : null,
@@ -760,6 +778,110 @@ function shopInstamart() {          // the whole cart: every list added (in the 
 }
 const shopBtn = () => Object.keys(S.cart).length ? `<button class="ghost-btn" id="shopIm" style="width:100%;margin-bottom:10px;border-color:var(--accent);color:var(--accent)">Shop on Instamart ›</button>` : "";
 
+/* ---------- "Build my Instamart cart": the thaili cart, matched to real Instamart products through Swiggy's MCP ----------
+   The server searches Instamart once per cart item. Same brand + pack arrives pre-selected; anything else the shopper picks.
+   "Not in this store" lines of the lists added are searched too (as understood), in their own group, nothing pre-selected.
+   "Add to my Instamart cart" keeps what is already in the Instamart cart and never checks out. */
+const imPost = (url, body) => fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+  .then(async r => { const j = await r.json(); if (!r.ok) throw new Error(j.error || r.statusText); return j; });
+async function openIm() {
+  S.im = { ...(S.im || {}), items: null, result: null, err: null };
+  $("imOverlay").classList.remove("hidden"); renderIm();
+  try {
+    if (!S.im.addresses) {
+      S.im.addresses = (await fetch("/api/im/addresses").then(async r => { const j = await r.json(); if (!r.ok) throw new Error(j.error); return j; })).addresses;
+      S.im.address = (S.im.addresses.find(a => a.default) || S.im.addresses[0] || {}).id;
+      $("imAddr").innerHTML = S.im.addresses.map(a => `<option value="${esc(a.id)}">${esc(a.label)}${a.area ? " · " + esc(a.area) : ""}</option>`).join("");
+    }
+    $("imAddr").value = S.im.address;
+    await imMatch();
+  } catch (e) { S.im.err = e.message; renderIm(); }
+}
+function gapLines() {        // "Not in this store" lines of the lists added, unless a suggested product was taken; deduped
+  const out = new Map();
+  S.shopped.filter(r => r.added).forEach(r => r.lines.forEach((l, i) => {
+    if (l.status !== "not_available" || (r.sel && r.sel[i] >= 0)) return;
+    const what = (l.parsed || l.original || "").trim(), kind = (l.kind || "").trim();
+    const text = kind && !what.toLowerCase().includes(kind.toLowerCase()) ? `${kind} ${what}` : what;
+    if (text && !out.has(text.toLowerCase())) out.set(text.toLowerCase(), { text, quantity: l.quantity, unit: l.unit, original: l.original });
+  }));
+  return [...out.values()];
+}
+async function imMatch() {
+  S.im.ids = Object.keys(S.cart); S.im.gaps = gapLines(); S.im.items = null; S.im.result = null; S.im.err = null; renderIm();
+  try {
+    const out = await imPost("/api/im/match", { address_id: S.im.address, items: S.im.ids.map(id => ({ item_id: id, count: S.cart[id] })),
+                                                lines: S.im.gaps.map(({ text, quantity, unit }) => ({ text, quantity, unit })) });
+    const orig = Object.fromEntries(S.im.gaps.map(g => [g.text, g.original]));
+    S.im.items = out.items.map(o => ({ ...o, type: "item" })).concat((out.lines || []).map(o => ({ ...o, type: "line", original: orig[o.text] })))
+      .map(o => ({ ...o, sel: o.selected === null ? null : o.selected, qty: o.selected === null ? 1 : o.options[o.selected].qty }));
+    S.im.secs = out.seconds;
+  } catch (e) { S.im.err = e.message; }
+  renderIm();
+}
+$("imAddr").addEventListener("change", e => { S.im.address = e.target.value; imMatch(); });
+function imRow(o, i) {
+  let left;
+  if (o.type === "line") {
+    left = `<div class="orig" style="font-size:14px">${esc(o.original || o.text)}</div><div class="parsed">searched as “${esc(o.text)}” · not in thaili's store</div>`;
+  } else {
+    const r = S.byId[o.item_id], cnt = S.cart[o.item_id];
+    left = `<div style="display:flex;gap:10px;align-items:center">${photo(r, r.name)}<div><div class="orig" style="font-size:14px">${esc(r.brand)} ${esc(r.name)}</div>
+    <div class="parsed">${cnt} × ${esc(label(r))} in thaili</div></div></div>`;
+  }
+  if (o.error) left += `<div class="why">Instamart search failed: ${esc(o.error)}</div>`;
+  else if (!o.options.length) left += `<div class="why">Not found on Instamart at this address</div>`;
+  else if (o.type === "line" && o.sel === null) left += `<div class="why">${o.loose ? "No close match on Instamart; pick one only if it fits" : "Found on Instamart; pick one or skip"}</div>`;
+  else if (o.loose) left += `<div class="why">No close match on Instamart; pick one only if it fits</div>`;
+  else if (o.sel === null) left += `<div class="why">Not the same brand and pack on Instamart; pick one</div>`;
+  const cards = o.options.map((x, j) => `<button class="pick ${o.sel === j ? "on" : ""}" data-imline="${i}" data-impick="${j}">${x.exact ? `<span class="imtag">SAME BRAND &amp; PACK</span>` : ""}
+      <div class="ph">${x.image ? `<img class="im" src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="ini">${esc((x.brand || "?")[0])}</span>`}</div>
+      <span><span class="b">${esc(x.brand)}</span><span class="t" style="display:block">${esc(x.name)}</span>
+      <span class="p" style="display:block">${esc(x.pack)} · ${rupees(x.price)}${x.mrp && x.mrp > x.price ? ` <s style="color:var(--muted);font-weight:400">${rupees(x.mrp)}</s>` : ""}</span></span></button>`).join("");
+  const car = o.options.length > 3, sp = o.sel !== null && o.sel >= 0 ? o.options[o.sel] : null;
+  const qty = sp ? `<div class="qtyrow"><span class="lbl">Quantity</span><span class="step"><button data-imdec="${i}" aria-label="One less">−</button><span>${o.qty}</span><button data-iminc="${i}" aria-label="One more">+</button></span>
+      <span>× ${esc(sp.pack)} · <b>${rupees(sp.price * o.qty)}</b></span></div>` : "";
+  return `<div class="ln ${o.sel === null && o.options.length ? "check" : ""}"><div>${left}</div><div class="pickwrap">${car ? `<button class="car" data-car="-1" aria-label="Previous options">‹</button>` : ""}<div class="picks" data-imrow="${i}">${cards}${"<span></span>".repeat(Math.max(0, 3 - o.options.length))}</div>${car ? `<button class="car" data-car="1" aria-label="More options">›</button>` : ""}<button class="skip ${o.sel === -1 ? "on" : ""}" data-imline="${i}" data-impick="-1">Skip</button></div>${qty}</div>`;
+}
+function renderIm() {
+  const I = S.im, body = $("imBody"), foot = $("imFoot");
+  const scrolled = [...body.querySelectorAll(".picks")].map(e => [e.dataset.imrow, e.scrollLeft]);
+  if (I.err) { body.innerHTML = `<div class="empty" style="box-shadow:none">Couldn't reach Instamart: ${esc(I.err)}${/sign/.test(I.err) ? "<br><br>Sign in once with <code>scripts/swiggy_mcp.py login</code>, then try again." : ""}</div>`; foot.innerHTML = ""; return; }
+  if (I.result) {
+    const R = I.result;
+    body.innerHTML = `<div class="imdone"><div style="font-size:34px">✓</div><h4>Added to your Instamart cart</h4>
+      <p class="hint">${R.in_cart} items in your Instamart cart${R.kept_existing ? ` (${R.kept_existing} were already there and kept)` : ""}${R.to_pay ? ` · Instamart says to pay ${esc(R.to_pay)}` : ""}.</p>
+      ${R.out_of_stock.length ? `<p class="hint">Went out of stock: ${esc(R.out_of_stock.join(", "))}</p>` : ""}${R.reduced.length ? `<p class="hint">Quantity capped: ${esc(R.reduced.join("; "))}</p>` : ""}
+      <p class="hint">Review it and place the order in Instamart. thaili never checks out or pays.</p></div>`;
+    foot.innerHTML = `<div class="grow"></div><button class="primary-btn accent" id="imGo">Open Instamart cart ›</button>`;
+    return;
+  }
+  if (!I.items) { body.innerHTML = `<div class="empty" style="box-shadow:none">Searching Instamart for ${Object.keys(S.cart).length + (I.gaps || []).length} items…</div>`; foot.innerHTML = ""; return; }
+  const chosen = I.items.filter(o => o.sel !== null && o.sel >= 0), open = I.items.filter(o => o.sel === null && o.options.length).length;
+  const total = chosen.reduce((s, o) => s + o.options[o.sel].price * o.qty, 0);
+  body.innerHTML = `<p class="hint" style="margin:0 0 12px">Real Instamart products at this address, live prices${S.debug && I.secs != null ? ` · searched in ${I.secs} s` : ""}. Same brand and pack are pre-selected; pick the rest or skip them.</p>` +
+    [["item", "From your thaili cart", "same brand and pack pre-selected"], ["line", "Not in thaili's store, found on Instamart", "nothing pre-selected; pick only what you want"]]
+      .map(([t, title, sub]) => { const idx = I.items.map((o, i) => i).filter(i => I.items[i].type === t);
+        return idx.length ? `<div class="rgroup"><h4>${title} <small>${idx.length} · ${sub}</small></h4>${idx.map(i => imRow(I.items[i], i)).join("")}</div>` : ""; }).join("");
+  scrolled.forEach(([row, x]) => { const e = body.querySelector(`.picks[data-imrow="${row}"]`); if (e) e.scrollLeft = x; });
+  foot.innerHTML = `<div class="sum grow"><b>${chosen.length} of ${I.items.length} items · ${rupees(total)}</b><small>${open ? `${open} still need a pick · ` : ""}at Instamart prices</small></div>
+    <button class="primary-btn accent" id="imFill" ${chosen.length ? "" : "disabled"}>Add ${chosen.length} to my Instamart cart</button>`;
+}
+async function imFill() {
+  const I = S.im, picks = [], choices = [];
+  I.items.forEach((o, i) => {
+    const picked = o.sel !== null && o.sel >= 0;
+    const kind = o.type === "line" ? (picked ? "not_in_catalog_picked" : "not_in_catalog_skipped")
+               : !picked ? "skipped" : o.options[o.sel].exact ? "exact" : "other";
+    choices.push(o.type === "line" ? { line: o.text, kind } : { item_id: o.item_id, kind });
+    if (kind !== "skipped") picks.push({ spinId: o.options[o.sel].spinId, skuId: o.options[o.sel].skuId, quantity: o.qty });
+  });
+  $("imFill").disabled = true; $("imFill").textContent = "Adding…";
+  try { I.result = await imPost("/api/im/fill", { address_id: I.address, picks, choices }); }
+  catch (e) { toast("Instamart didn't accept the cart: " + e.message); $("imFill").disabled = false; $("imFill").textContent = "Try again"; return; }
+  renderIm();
+}
+
 function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
 
 function showCredits() {
@@ -773,7 +895,14 @@ document.addEventListener("click", e => {
   if (!e.target.closest("#menu, #plus")) toggleMenu(false);
   const b = e.target.closest("button"); if (!b) return;
   const d = b.dataset;
-  if (d.car) { const r = document.querySelector(`#reviewBody .picks[data-row="${d.row}"]`); if (r) r.scrollBy({ left: +d.car * r.clientWidth * 0.9, behavior: "smooth" }); }
+  if (d.car) { const r = b.parentElement.querySelector(".picks"); if (r) r.scrollBy({ left: +d.car * r.clientWidth * 0.9, behavior: "smooth" }); }
+  else if (b.id === "imOpen") { openCart(false); openIm(); }
+  else if (d.close === "im") $("imOverlay").classList.add("hidden");
+  else if (d.imline !== undefined) { const i = +d.imline, o = S.im.items[i]; o.sel = +d.impick; if (o.sel >= 0) o.qty = o.options[o.sel].qty; renderIm(); }
+  else if (d.imdec !== undefined) { const o = S.im.items[+d.imdec]; o.qty = Math.max(1, o.qty - 1); renderIm(); }
+  else if (d.iminc !== undefined) { const o = S.im.items[+d.iminc], m = o.options[o.sel].max; o.qty = m ? Math.min(m, o.qty + 1) : o.qty + 1; renderIm(); }
+  else if (b.id === "imFill") imFill();
+  else if (b.id === "imGo") window.open(S.im.result.cart_url.replace("l2c_fresh=1", "l2c_fresh=" + Date.now()), "instamart");   // new value = a real page load
   else if (d.inc) setQty(d.inc, (S.cart[d.inc] || 0) + 1);
   else if (d.dec) setQty(d.dec, (S.cart[d.dec] || 0) - 1);
   else if (d.cat) { S.cat = d.cat; S.q = ""; $("q").value = ""; renderCats(); renderMain(); window.scrollTo({ top: 0 }); }

@@ -47,3 +47,30 @@
 {"time": "2026-12-12T10:55:24", "type": "shop_instamart", "call_id": "e4328e3508", "source": "from a handwritten list", "lines": ["sooji 1 kg", "chakkuli 2 pack", "kasuri methi", "dove soap bar", "detergent liquid", "dhaniya 1 bunch", "pasta penne", "tomato sauce", "olive oil 1 l", "coconut"]}
 {"time": "2026-12-12T10:55:47", "type": "panel_search", "call_id": "e4328e3508", "line": "sooji 1 kg", "line_no": 1}
 {"time": "2026-12-12T11:04:35", "type": "panel_search", "call_id": "e4328e3508", "line": "chakkuli 2 pack", "line_no": 2}
+{"time": "2026-12-12T12:18:33", "type": "im_match", "n_items": 5, "seconds": 1.1, "n_exact": 3, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T12:18:51", "type": "im_match", "n_items": 5, "seconds": 1.0, "n_exact": 3, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T12:19:18", "type": "im_match", "n_items": 5, "seconds": 1.0, "n_exact": 3, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T13:01:05", "type": "im_match", "n_items": 5, "seconds": 1.4, "n_exact": 2, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T13:01:19", "type": "im_fill", "choices": [{"item_id": "P219", "kind": "other"}, {"item_id": "P939", "kind": "other"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "other"}], "n_sent": 5, "kept_existing": 1, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T13:29:40", "type": "im_match", "n_items": 9, "seconds": 1.9, "n_exact": 3, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T13:30:40", "type": "im_fill", "choices": [{"item_id": "P707", "kind": "other"}, {"item_id": "P1145", "kind": "other"}, {"item_id": "P1183", "kind": "other"}, {"item_id": "P433", "kind": "exact"}, {"item_id": "P219", "kind": "other"}, {"item_id": "P939", "kind": "other"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "other"}], "n_sent": 9, "kept_existing": 1, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T13:35:35", "type": "im_match", "n_items": 5, "seconds": 1.1, "n_exact": 2, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T13:36:05", "type": "im_fill", "choices": [{"item_id": "P219", "kind": "skipped"}, {"item_id": "P939", "kind": "skipped"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "other"}], "n_sent": 3, "kept_existing": 1, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T14:58:23", "type": "im_fresh_cart"}
+{"time": "2026-12-12T15:00:13", "type": "im_match", "n_items": 5, "seconds": 1.1, "n_exact": 2, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T15:00:18", "type": "im_fill", "choices": [{"item_id": "P219", "kind": "skipped"}, {"item_id": "P939", "kind": "skipped"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "skipped"}], "n_sent": 2, "kept_existing": 3, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T15:00:20", "type": "im_fresh_cart"}
+{"time": "2026-12-12T15:00:47", "type": "im_match", "n_items": 5, "seconds": 1.0, "n_exact": 2, "n_no_close_match": 0, "n_failed": 0}
+{"time": "2026-12-12T15:00:54", "type": "im_fill", "choices": [{"item_id": "P219", "kind": "other"}, {"item_id": "P939", "kind": "other"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "other"}], "n_sent": 5, "kept_existing": 0, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T15:00:55", "type": "im_fresh_cart"}
+{"time": "2026-12-12T15:04:36", "type": "im_match", "n_items": 1, "seconds": 0.8, "n_exact": 1, "n_no_close_match": 0, "n_failed": 0, "n_not_in_catalog": 2, "n_not_in_catalog_found": 2}
+{"time": "2026-12-12T15:06:19", "type": "im_match", "n_items": 5, "seconds": 2.1, "n_exact": 2, "n_no_close_match": 0, "n_failed": 0, "n_not_in_catalog": 4, "n_not_in_catalog_found": 2}
+{"time": "2026-12-12T15:06:50", "type": "im_fill", "choices": [{"item_id": "P219", "kind": "other"}, {"item_id": "P939", "kind": "other"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "other"}, {"line": "chakkuli", "kind": "not_in_catalog_picked"}, {"line": "Dove bar soap", "kind": "not_in_catalog_picked"}, {"line": "liquid detergent", "kind": "not_in_catalog_picked"}, {"line": "penne pasta", "kind": "not_in_catalog_picked"}], "n_sent": 9, "kept_existing": 0, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T15:06:53", "type": "im_fresh_cart"}
+{"time": "2026-12-12T15:08:59", "type": "im_clear", "removed": 9}
+{"time": "2026-12-12T15:09:00", "type": "im_fresh_cart"}
+{"time": "2026-12-12T15:09:43", "type": "im_match", "n_items": 5, "seconds": 1.8, "n_exact": 2, "n_no_close_match": 0, "n_failed": 0, "n_not_in_catalog": 4, "n_not_in_catalog_found": 2}
+{"time": "2026-12-12T15:10:10", "type": "im_fill", "choices": [{"item_id": "P219", "kind": "other"}, {"item_id": "P939", "kind": "other"}, {"item_id": "P540", "kind": "exact"}, {"item_id": "P369", "kind": "exact"}, {"item_id": "P381", "kind": "other"}, {"line": "chakkuli", "kind": "not_in_catalog_picked"}, {"line": "Dove bar soap", "kind": "not_in_catalog_picked"}, {"line": "liquid detergent", "kind": "not_in_catalog_picked"}, {"line": "penne pasta", "kind": "not_in_catalog_picked"}], "n_sent": 9, "kept_existing": 0, "n_out_of_stock": 0, "n_reduced": 0}
+{"time": "2026-12-12T15:10:12", "type": "im_fresh_cart"}
+{"time": "2026-12-12T15:10:24", "type": "im_clear", "removed": 9}
+{"time": "2026-12-12T15:10:24", "type": "im_fresh_cart"}

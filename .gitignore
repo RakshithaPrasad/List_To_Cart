@@ -31,3 +31,6 @@ data/competitor-check/instamart-test03-voice.png
 
 # Demo debug lists: Gemini readings cached by the demo server
 data/lists/*/debug/cache/
+
+# Swiggy MCP sign-in (client id and token)
+data/swiggy/

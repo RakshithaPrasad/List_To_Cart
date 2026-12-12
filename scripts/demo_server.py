@@ -6,7 +6,8 @@ Uploads are processed in memory and never written to disk (privacy rule: don't k
 Every call is logged to data/demo_log/calls.jsonl (what was read, the lines, picks, time, tokens, cost; never the
 photo or audio), and what the shopper finally chose to data/demo_log/feedback.jsonl (kept / swapped / skipped per
 line, for top-pick acceptance in the user test). "Shop on Instamart" taps and the Instamart panel's line
-clicks go to data/demo_log/instamart.jsonl. The folder is git-ignored.
+clicks go to data/demo_log/instamart.jsonl, with "Build my Instamart cart" (Swiggy MCP, scripts/instamart.py):
+the shopper's choices only (exact / other / skipped by thaili item ID), never Instamart's products or prices.
 Debug lists: a photo or voice note uploaded with the same bytes as a file in data/lists/photos/debug/ or
 data/lists/voice/debug/ is read by Gemini once; the reply is saved to debug/cache/<name>.json and reused on
 every later upload (no Gemini call, ₹0; Match + Recommend still run fresh). Delete the .json to re-read it.
@@ -21,6 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import match_recommend as mr
+import instamart as im          # Swiggy Instamart MCP: search + fill the real cart
 from make_labelling_sheet import PROMPT, MODEL, TEXT_NOTE, gemini_key
 
 WEB = os.path.join(ROOT, "demo")
@@ -182,6 +184,11 @@ class Handler(BaseHTTPRequestHandler):
         path = self.path.split("?")[0]
         if path == "/api/catalog":
             return self._send(200, catalog_payload())
+        if path == "/api/im/addresses":         # Swiggy Instamart (MCP): saved addresses as label + area
+            try:
+                return self._send(200, {"addresses": im.addresses()})
+            except Exception as e:
+                return self._send(502, {"error": str(e)[:300]})
         name = "index.html" if path == "/" else path.lstrip("/")
         full = os.path.realpath(os.path.join(WEB, name))
         if not full.startswith(os.path.realpath(WEB) + os.sep) or not os.path.isfile(full):
@@ -192,6 +199,35 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, open(full, "rb").read(), ctype)
 
     def do_POST(self):
+        if self.path == "/api/im/clear":         # the extension's Clear cart button on Instamart (after a confirm)
+            try:
+                res = im.clear()
+                log("instamart", {"type": "im_clear", "removed": res["removed"]})
+                return self._send(200, res)
+            except Exception as e:
+                log("instamart", {"type": "im_error", "path": self.path, "error": str(e)[:300]})
+                return self._send(502, {"error": str(e)[:300]})
+        if self.path in ("/api/im/match", "/api/im/fill"):      # build the real Instamart cart (never checkout)
+            try:
+                body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
+                if self.path == "/api/im/match":
+                    out, lines, secs = im.match(body["items"], body["address_id"], body.get("lines", []))
+                    log("instamart", {"type": "im_match", "n_items": len(out), "seconds": secs,
+                                      "n_exact": sum(o["selected"] is not None for o in out),
+                                      "n_no_close_match": sum(bool(o.get("loose")) for o in out),
+                                      "n_failed": sum("error" in o for o in out + lines),
+                                      "n_not_in_catalog": len(lines),
+                                      "n_not_in_catalog_found": sum(bool(o["options"]) and not o.get("loose") for o in lines)})
+                    return self._send(200, {"items": out, "lines": lines, "seconds": secs})
+                res = im.fill(body["address_id"], body["picks"])
+                log("instamart", {"type": "im_fill", "choices": body.get("choices", []), "n_sent": len(body["picks"]),
+                                  "kept_existing": res["kept_existing"], "n_out_of_stock": len(res["out_of_stock"]),
+                                  "n_reduced": len(res["reduced"])})
+                return self._send(200, res)
+            except Exception as e:
+                print("  instamart error:", str(e)[:200])
+                log("instamart", {"type": "im_error", "path": self.path, "error": str(e)[:300]})
+                return self._send(502, {"error": str(e)[:300]})
         if self.path == "/api/feedback":
             try:
                 fb = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))

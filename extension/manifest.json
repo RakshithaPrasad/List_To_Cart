@@ -1,15 +1,25 @@
 {
   "manifest_version": 3,
-  "name": "List to Cart: Instamart list panel",
-  "version": "1.0",
-  "description": "Shows a list from the List to Cart demo (thaili) as a panel on Instamart. Click a line to search it; the shopper picks and adds. Never adds to the cart itself.",
+  "name": "List to Cart: Instamart helper",
+  "version": "1.2",
+  "description": "For the List to Cart demo (thaili). Shows a list as a panel on Instamart (click a line to search; the shopper picks and adds), and when thaili opens the Instamart cart it clears the website's stale saved copy of the cart so the page shows the cart Swiggy holds. A Clear cart button empties the real cart after a confirm. Never adds to the cart by itself, checks out or pays.",
   "content_scripts": [
     {
-      "matches": ["https://www.swiggy.com/instamart*"],
-      "js": ["panel.js"],
+      "matches": [
+        "https://www.swiggy.com/instamart*"
+      ],
+      "js": [
+        "fresh.js",
+        "panel.js",
+        "clear.js"
+      ],
       "run_at": "document_start"
     }
   ],
-  "background": { "service_worker": "background.js" },
-  "host_permissions": ["http://127.0.0.1:8765/*"]
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "http://127.0.0.1:8765/*"
+  ]
 }
