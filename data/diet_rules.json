@@ -1,0 +1,119 @@
+{
+  "_note": "Checked by code after the recipe comes back (scripts/recipes.py). A word in 'forbid' found in an ingredient's name or product type breaks the diet, unless a phrase in 'allow' is also there. Words match whole words, plural s allowed.",
+  "jain": {
+    "label": "Jain",
+    "rule": "No onion, garlic, potato, carrot, beetroot, ginger, radish or other root vegetables; no mushroom or honey; no egg, meat or fish",
+    "forbid": [
+      "onion",
+      "garlic",
+      "potato",
+      "carrot",
+      "beetroot",
+      "beet",
+      "ginger",
+      "radish",
+      "mooli",
+      "yam",
+      "turnip",
+      "arbi",
+      "colocasia",
+      "shallot",
+      "leek",
+      "chive",
+      "mushroom",
+      "honey",
+      "egg",
+      "egg white",
+      "egg yolk",
+      "mayonnaise",
+      "chicken",
+      "mutton",
+      "fish",
+      "prawn",
+      "meat",
+      "gelatin"
+    ],
+    "allow": [
+      "eggless"
+    ],
+    "substitutes": "raw banana for potato; hing for onion and garlic"
+  },
+  "eggless": {
+    "label": "Eggless",
+    "rule": "No egg in any form",
+    "forbid": [
+      "egg",
+      "egg white",
+      "egg yolk",
+      "mayonnaise"
+    ],
+    "allow": [
+      "eggless"
+    ],
+    "substitutes": "curd, condensed milk, or baking soda with vinegar"
+  },
+  "no_onion_garlic": {
+    "label": "No onion, garlic",
+    "rule": "No onion or garlic",
+    "forbid": [
+      "onion",
+      "garlic",
+      "shallot",
+      "leek",
+      "chive"
+    ],
+    "allow": [],
+    "substitutes": "hing"
+  },
+  "vegan": {
+    "label": "Vegan",
+    "rule": "No milk, curd, paneer, ghee, butter, cream, cheese, lassi, honey, egg (or egg-based mayonnaise), meat or fish",
+    "forbid": [
+      "milk",
+      "curd",
+      "yogurt",
+      "yoghurt",
+      "dahi",
+      "paneer",
+      "ghee",
+      "butter",
+      "cream",
+      "cheese",
+      "honey",
+      "khoya",
+      "mawa",
+      "whey",
+      "buttermilk",
+      "malai",
+      "egg",
+      "chicken",
+      "mutton",
+      "fish",
+      "prawn",
+      "meat",
+      "gelatin",
+      "mayonnaise",
+      "chhena",
+      "ice cream",
+      "lassi"
+    ],
+    "allow": [
+      "peanut butter",
+      "almond butter",
+      "cocoa butter",
+      "coconut milk",
+      "coconut cream",
+      "almond milk",
+      "soy milk",
+      "oat milk",
+      "cashew milk",
+      "cashew cream",
+      "vegan",
+      "plant-based",
+      "dairy-free",
+      "butter paper",
+      "cream of tartar"
+    ],
+    "substitutes": "plant milk, tofu, oil"
+  }
+}

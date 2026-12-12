@@ -74,3 +74,7 @@
 {"time": "2026-12-12T15:10:12", "type": "im_fresh_cart"}
 {"time": "2026-12-12T15:10:24", "type": "im_clear", "removed": 9}
 {"time": "2026-12-12T15:10:24", "type": "im_fresh_cart"}
+{"time": "2026-12-12T16:28:05", "type": "im_error", "path": "/api/im/addresses", "error": "rate_limited"}
+{"time": "2026-12-12T16:36:35", "type": "im_error", "path": "/api/im/addresses", "error": "rate_limited"}
+{"time": "2026-12-12T16:38:25", "type": "im_error", "path": "/api/im/addresses", "error": "rate_limited"}
+{"time": "2026-12-12T16:38:48", "type": "im_error", "path": "/api/im/addresses", "error": "rate_limited"}

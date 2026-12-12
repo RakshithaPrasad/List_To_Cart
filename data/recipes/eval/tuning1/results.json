@@ -1,0 +1,1442 @@
+{
+ "run": {
+  "run_id": "tuning1",
+  "split": "tuning",
+  "fingerprint": "bdcae5bd4eca",
+  "version": "v2",
+  "when": "2026-12-12 16:03",
+  "frozen_from": null,
+  "cases": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6",
+   "T7",
+   "T8"
+  ]
+ },
+ "results": [
+  {
+   "id": "T1",
+   "label": "fish curry, 4",
+   "cached": false,
+   "n_lines": 15,
+   "seconds": 8.3,
+   "cost_inr": 1.46,
+   "retried": false,
+   "kg": 0.5,
+   "lines": [
+    {
+     "name": "rohu fish",
+     "product_type": "rohu",
+     "need": 500.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "onion",
+     "product_type": "onion",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tomato",
+     "product_type": "tomato",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "ginger",
+     "product_type": "ginger",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "garlic",
+     "product_type": "garlic",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "green chilli",
+     "product_type": "green chilli",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "curry leaves",
+     "product_type": "curry leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "coriander leaves",
+     "product_type": "coriander leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "tamarind",
+     "product_type": "tamarind",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "sunflower oil",
+     "product_type": "sunflower oil",
+     "need": 45.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "mustard seeds",
+     "product_type": "mustard seeds",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "chilli powder",
+     "product_type": "chilli powder",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "coriander powder",
+     "product_type": "coriander powder",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "salt",
+     "product_type": "salt",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    }
+   ],
+   "steps": [
+    "Marinate the fish pieces with half the turmeric powder and a little salt for 15 minutes.",
+    "Soak tamarind in warm water for 10 minutes, then squeeze and strain the pulp.",
+    "Grind ginger, garlic, and green chillies into a smooth paste.",
+    "Heat oil in a pan, add mustard seeds and curry leaves, and let them splutter.",
+    "Add finely chopped onions and sauté until golden brown, then add the ginger-garlic paste and cook for 2 minutes.",
+    "Add chopped tomatoes, remaining turmeric, chilli powder, coriander powder, and salt; cook until oil separates.",
+    "Pour in the tamarind pulp and 350 ml of water, bring to a boil, and simmer for 5 minutes.",
+    "Gently slide in the fish pieces, cover, and simmer on low heat for 8 to 10 minutes until cooked; garnish with coriander leaves."
+   ],
+   "score": {
+    "found": [
+     "fish",
+     "onion or shallots",
+     "tamarind",
+     "turmeric",
+     "red chilli powder",
+     "coriander powder",
+     "curry leaves",
+     "green chilli",
+     "garlic",
+     "ginger",
+     "mustard seeds",
+     "oil",
+     "salt"
+    ],
+    "missing": [
+     "fenugreek seeds"
+    ],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "fish",
+      "need": 500.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        300,
+        625
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 0.929,
+    "precision": 1.0,
+    "coverage": 1.0
+   }
+  },
+  {
+   "id": "T2",
+   "label": "dal khichdi, 4, Jain",
+   "cached": false,
+   "n_lines": 11,
+   "seconds": 5.7,
+   "cost_inr": 1.0,
+   "retried": false,
+   "kg": 0.5,
+   "lines": [
+    {
+     "name": "basmati rice",
+     "product_type": "basmati rice",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "moong dal",
+     "product_type": "moong dal",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "ghee",
+     "product_type": "ghee",
+     "need": 30.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "cumin seeds",
+     "product_type": "cumin seeds",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "hing",
+     "product_type": "hing",
+     "need": 1.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "curry leaves",
+     "product_type": "curry leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "green chilli",
+     "product_type": "green chilli",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tomato",
+     "product_type": "tomato",
+     "need": 100.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 3.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "salt",
+     "product_type": "salt",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "coriander leaves",
+     "product_type": "coriander leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    }
+   ],
+   "steps": [
+    "Wash the basmati rice and moong dal thoroughly and soak them together for 15 minutes, then drain.",
+    "Heat ghee in a pressure cooker and add cumin seeds, hing, curry leaves, and slit green chillies.",
+    "Add chopped tomatoes, turmeric powder, and salt, and sauté until the tomatoes turn soft.",
+    "Add the drained rice and dal along with 4 cups of water and stir well.",
+    "Close the lid and pressure cook for 3 to 4 whistles until soft and mushy.",
+    "Let the pressure release naturally, mash lightly, garnish with chopped coriander leaves, and serve hot."
+   ],
+   "score": {
+    "found": [
+     "rice",
+     "moong dal",
+     "ghee",
+     "cumin seeds",
+     "hing",
+     "turmeric",
+     "tomato",
+     "chilli (green chilli or chilli powder)",
+     "salt"
+    ],
+    "missing": [],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "rice",
+      "need": 200.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        100,
+        240
+       ]
+      },
+      "ok": true
+     },
+     {
+      "name": "moong dal",
+      "need": 150.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        100,
+        250
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 1.0,
+    "precision": 1.0,
+    "coverage": 1.0
+   }
+  },
+  {
+   "id": "T3",
+   "label": "palak paneer, 6",
+   "cached": false,
+   "n_lines": 15,
+   "seconds": 6.5,
+   "cost_inr": 1.23,
+   "retried": false,
+   "kg": 1.0,
+   "lines": [
+    {
+     "name": "spinach",
+     "product_type": "spinach",
+     "need": 2.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "paneer",
+     "product_type": "paneer",
+     "need": 400.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "onion",
+     "product_type": "onion",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tomato",
+     "product_type": "tomato",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "garlic",
+     "product_type": "garlic",
+     "need": 20.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "ginger",
+     "product_type": "ginger",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "green chilli",
+     "product_type": "green chilli",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "ghee",
+     "product_type": "ghee",
+     "need": 30.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "cumin seeds",
+     "product_type": "cumin seeds",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 3.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "chilli powder",
+     "product_type": "chilli powder",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "coriander powder",
+     "product_type": "coriander powder",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "garam masala",
+     "product_type": "garam masala",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cream",
+     "product_type": "cream",
+     "need": 50.0,
+     "unit": "ml",
+     "pantry": false
+    },
+    {
+     "name": "salt",
+     "product_type": "salt",
+     "need": 8.0,
+     "unit": "g",
+     "pantry": true
+    }
+   ],
+   "steps": [
+    "Wash spinach leaves, blanch in boiling water for 2 minutes, then transfer to cold water and blend into a smooth puree.",
+    "Heat ghee in a pan and add cumin seeds until they splutter.",
+    "Add finely chopped garlic, ginger, and green chillies, and saute for a minute.",
+    "Add chopped onions and cook until golden brown.",
+    "Add chopped tomatoes, turmeric, chilli powder, coriander powder, and salt; cook until tomatoes soften.",
+    "Pour in the spinach puree and simmer for 5 minutes.",
+    "Add paneer cubes and garam masala, then cook gently for another 3 to 4 minutes.",
+    "Stir in the cream, turn off the heat, and serve hot."
+   ],
+   "score": {
+    "found": [
+     "spinach",
+     "paneer",
+     "onion",
+     "tomato",
+     "ginger",
+     "garlic",
+     "green chilli",
+     "garam masala",
+     "oil or butter",
+     "salt"
+    ],
+    "missing": [
+     "kasuri methi"
+    ],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "spinach",
+      "need": 2.0,
+      "unit": "bunch",
+      "expected": {
+       "g": [
+        180,
+        450
+       ],
+       "bunch": [
+        1,
+        3
+       ]
+      },
+      "ok": true
+     },
+     {
+      "name": "paneer",
+      "need": 400.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        280,
+        470
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 0.909,
+    "precision": 1.0,
+    "coverage": 1.0
+   }
+  },
+  {
+   "id": "T4",
+   "label": "rajma chawal, 6, No onion, garlic",
+   "cached": false,
+   "n_lines": 18,
+   "seconds": 7.9,
+   "cost_inr": 1.46,
+   "retried": false,
+   "kg": 1.0,
+   "lines": [
+    {
+     "name": "kidney beans",
+     "product_type": "rajma",
+     "need": 300.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "basmati rice",
+     "product_type": "basmati rice",
+     "need": 450.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tomatoes",
+     "product_type": "tomato",
+     "need": 400.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "ginger",
+     "product_type": "ginger",
+     "need": 20.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "green chillies",
+     "product_type": "green chilli",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "coriander leaves",
+     "product_type": "coriander leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "sunflower oil",
+     "product_type": "sunflower oil",
+     "need": 30.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "ghee",
+     "product_type": "ghee",
+     "need": 15.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "asafoetida",
+     "product_type": "hing",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cumin seeds",
+     "product_type": "cumin seeds",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "bay leaves",
+     "product_type": "bay leaves",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cinnamon",
+     "product_type": "cinnamon",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cardamom",
+     "product_type": "cardamom",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "red chilli powder",
+     "product_type": "chilli powder",
+     "need": 8.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "coriander powder",
+     "product_type": "coriander powder",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "garam masala",
+     "product_type": "garam masala",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "salt",
+     "product_type": "salt",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": true
+    }
+   ],
+   "steps": [
+    "Soak the rajma overnight, then pressure cook with salt, bay leaves, cinnamon, and cardamom until soft.",
+    "Wash and soak the basmati rice for 20 minutes, then boil with a little salt until fluffy and drain.",
+    "Blend the tomatoes, ginger, and green chillies into a smooth puree.",
+    "Heat oil and ghee in a pan, add cumin seeds and hing, and let them splutter.",
+    "Pour in the tomato puree and cook until the oil separates from the masala.",
+    "Add turmeric, chilli powder, coriander powder, and garam masala, stirring for a minute.",
+    "Add the cooked rajma along with its broth, mash a few beans for thickness, and simmer for 15 minutes.",
+    "Garnish with chopped coriander leaves and serve hot with the steamed basmati rice."
+   ],
+   "score": {
+    "found": [
+     "rajma",
+     "rice",
+     "tomato",
+     "ginger",
+     "green chilli",
+     "cumin seeds",
+     "turmeric",
+     "red chilli powder",
+     "coriander powder",
+     "garam masala",
+     "coriander leaves",
+     "ghee or oil",
+     "salt"
+    ],
+    "missing": [
+     "kasuri methi"
+    ],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "rajma",
+      "need": 300.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        215,
+        450
+       ]
+      },
+      "ok": true
+     },
+     {
+      "name": "tomato",
+      "need": 400.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        340,
+        840
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 0.929,
+    "precision": 1.0,
+    "coverage": 1.0
+   }
+  },
+  {
+   "id": "T5",
+   "label": "dal tadka, 3, Vegan",
+   "cached": false,
+   "n_lines": 14,
+   "seconds": 6.6,
+   "cost_inr": 1.19,
+   "retried": false,
+   "kg": 0.5,
+   "lines": [
+    {
+     "name": "Toor dal",
+     "product_type": "toor dal",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "Onion",
+     "product_type": "onion",
+     "need": 100.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "Tomato",
+     "product_type": "tomato",
+     "need": 120.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "Garlic",
+     "product_type": "garlic",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "Ginger",
+     "product_type": "ginger",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "Green chilli",
+     "product_type": "green chilli",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "Coriander leaves",
+     "product_type": "coriander leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "Sunflower oil",
+     "product_type": "sunflower oil",
+     "need": 30.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "Cumin seeds",
+     "product_type": "cumin seeds",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "Asafoetida (hing)",
+     "product_type": "hing",
+     "need": 1.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "Turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 3.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "Red chilli powder",
+     "product_type": "chilli powder",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "Garam masala",
+     "product_type": "garam masala",
+     "need": 3.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "Salt",
+     "product_type": "salt",
+     "need": 8.0,
+     "unit": "g",
+     "pantry": true
+    }
+   ],
+   "steps": [
+    "Rinse the toor dal well and pressure cook with turmeric powder, salt, and enough water until soft and mushy.",
+    "Mash the cooked dal lightly and set aside.",
+    "Finely chop the onion, tomato, garlic, ginger, green chillies, and coriander leaves.",
+    "Heat sunflower oil in a pan and add cumin seeds and hing until they splutter.",
+    "Add chopped garlic, ginger, and green chillies, and saute for a minute until fragrant.",
+    "Add chopped onions and cook until golden brown, then add tomatoes and cook until soft.",
+    "Stir in red chilli powder and garam masala, then pour the cooked dal into the pan.",
+    "Simmer for 5 minutes, garnish with fresh coriander leaves, and serve hot."
+   ],
+   "score": {
+    "found": [
+     "toor dal",
+     "onion",
+     "tomato",
+     "garlic",
+     "ginger",
+     "green chilli",
+     "turmeric",
+     "red chilli powder",
+     "cumin seeds",
+     "hing",
+     "coriander leaves",
+     "garam masala",
+     "oil",
+     "salt"
+    ],
+    "missing": [
+     "dried red chillies",
+     "kasuri methi"
+    ],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "toor dal",
+      "need": 150.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        110,
+        280
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 0.875,
+    "precision": 1.0,
+    "coverage": 1.0
+   }
+  },
+  {
+   "id": "T6",
+   "label": "bisi bele bath, 4",
+   "cached": false,
+   "n_lines": 18,
+   "seconds": 8.0,
+   "cost_inr": 1.45,
+   "retried": false,
+   "kg": 0.5,
+   "lines": [
+    {
+     "name": "sona masoori rice",
+     "product_type": "rice (sona masoori)",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "toor dal",
+     "product_type": "toor dal",
+     "need": 100.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tamarind",
+     "product_type": "tamarind",
+     "need": 20.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "jaggery",
+     "product_type": "jaggery",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "carrot",
+     "product_type": "carrot",
+     "need": 80.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "french beans",
+     "product_type": "beans",
+     "need": 80.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "green peas",
+     "product_type": "green peas",
+     "need": 50.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "potato",
+     "product_type": "potato",
+     "need": 80.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "onion",
+     "product_type": "onion",
+     "need": 80.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tomato",
+     "product_type": "tomato",
+     "need": 80.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "bisi bele bath powder",
+     "product_type": null,
+     "need": 25.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 3.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "salt",
+     "product_type": "salt",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "ghee",
+     "product_type": "ghee",
+     "need": 45.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "mustard seeds",
+     "product_type": "mustard seeds",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "hing",
+     "product_type": "hing",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "curry leaves",
+     "product_type": "curry leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "cashews",
+     "product_type": "cashews",
+     "need": 20.0,
+     "unit": "g",
+     "pantry": false
+    }
+   ],
+   "steps": [
+    "Soak tamarind in warm water for 15 minutes and extract the pulp.",
+    "Wash rice and toor dal, then pressure cook them together with turmeric powder and enough water until soft and mushy.",
+    "Chop carrot, beans, potato, onion, and tomato into small pieces.",
+    "Boil the chopped vegetables and green peas in water with a little salt until tender.",
+    "Add tamarind extract, jaggery, bisi bele bath powder, and salt to the cooked vegetables and simmer for 5 minutes.",
+    "Mix the cooked rice and dal into the vegetable mixture, adding hot water if needed for a porridge-like consistency.",
+    "Heat ghee in a small pan, add mustard seeds, hing, curry leaves, and cashews, and fry until cashews turn golden.",
+    "Pour the tempering over the bisi bele bath, mix well, and serve hot."
+   ],
+   "score": {
+    "found": [
+     "rice",
+     "toor dal",
+     "tamarind",
+     "bisi bele bath powder or its spices",
+     "carrot",
+     "green peas",
+     "beans",
+     "ghee",
+     "cashews",
+     "curry leaves",
+     "mustard seeds",
+     "hing",
+     "salt"
+    ],
+    "missing": [
+     "dried red chillies"
+    ],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "rice",
+      "need": 200.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        70,
+        175
+       ]
+      },
+      "ok": false
+     },
+     {
+      "name": "toor dal",
+      "need": 100.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        75,
+        125
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 0.929,
+    "precision": 1.0,
+    "coverage": 0.944
+   }
+  },
+  {
+   "id": "T7",
+   "label": "veg biryani, 8, Jain",
+   "cached": false,
+   "n_lines": 27,
+   "seconds": 8.6,
+   "cost_inr": 1.58,
+   "retried": false,
+   "kg": 1.0,
+   "lines": [
+    {
+     "name": "basmati rice",
+     "product_type": "basmati rice",
+     "need": 600.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "cauliflower",
+     "product_type": "cauliflower",
+     "need": 1.0,
+     "unit": "pc",
+     "pantry": false
+    },
+    {
+     "name": "french beans",
+     "product_type": "beans",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "green peas",
+     "product_type": "green peas",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "capsicum",
+     "product_type": "capsicum",
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "paneer",
+     "product_type": "paneer",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "tomatoes",
+     "product_type": "tomato",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "curd",
+     "product_type": "curd",
+     "need": 200.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "ghee",
+     "product_type": "ghee",
+     "need": 60.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "sunflower oil",
+     "product_type": "sunflower oil",
+     "need": 30.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "bay leaves",
+     "product_type": "bay leaves",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cinnamon",
+     "product_type": "cinnamon",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cloves",
+     "product_type": "cloves",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cardamom",
+     "product_type": "cardamom",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "cumin seeds",
+     "product_type": "cumin seeds",
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "hing",
+     "product_type": "hing",
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "green chillies",
+     "product_type": "green chilli",
+     "need": 15.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "turmeric powder",
+     "product_type": "turmeric powder",
+     "need": 3.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "red chilli powder",
+     "product_type": "chilli powder",
+     "need": 8.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "coriander powder",
+     "product_type": "coriander powder",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "garam masala",
+     "product_type": "garam masala",
+     "need": 10.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "salt",
+     "product_type": "salt",
+     "need": 18.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "coriander leaves",
+     "product_type": "coriander leaves",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "mint leaves",
+     "product_type": "mint",
+     "need": 1.0,
+     "unit": "bunch",
+     "pantry": false
+    },
+    {
+     "name": "cashews",
+     "product_type": "cashews",
+     "need": 30.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "raisins",
+     "product_type": "raisins",
+     "need": 20.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "lemon",
+     "product_type": "lemon",
+     "need": 50.0,
+     "unit": "g",
+     "pantry": false
+    }
+   ],
+   "steps": [
+    "Wash and soak basmati rice for 30 minutes, then parboil it with half the whole spices and salt until 70% cooked, and drain.",
+    "Heat ghee and oil in a heavy-bottomed pot, fry cashews and raisins until golden, and set aside.",
+    "In the same pot, temper cumin seeds, hing, remaining whole spices, and slit green chillies.",
+    "Add chopped tomatoes and cook until soft, then stir in turmeric, chilli powder, coriander powder, and garam masala.",
+    "Add cauliflower florets, beans, green peas, capsicum, and paneer cubes; cook for 5 minutes.",
+    "Lower the heat, whisk in curd, chopped mint, and coriander leaves, and simmer until vegetables are tender.",
+    "Layer the parboiled rice over the vegetable gravy, drizzle lemon juice, and top with fried cashews and raisins.",
+    "Cover tightly and cook on low heat (dum) for 15 minutes until aromatic and fluffy."
+   ],
+   "score": {
+    "found": [
+     "basmati rice",
+     "curd",
+     "mint",
+     "coriander leaves",
+     "green chilli",
+     "ghee or oil",
+     "bay leaves",
+     "cinnamon",
+     "cloves",
+     "cardamom",
+     "cumin or shahi jeera",
+     "beans",
+     "green peas",
+     "biryani masala or garam masala",
+     "red chilli powder",
+     "turmeric",
+     "salt"
+    ],
+    "missing": [],
+    "extras": [
+     "coriander powder"
+    ],
+    "amounts": [
+     {
+      "name": "basmati rice",
+      "need": 600.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        530,
+        1270
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 1.0,
+    "precision": 0.963,
+    "coverage": 1.0
+   }
+  },
+  {
+   "id": "T8",
+   "label": "vanilla cake, 5, Eggless",
+   "cached": false,
+   "n_lines": 8,
+   "seconds": 6.2,
+   "cost_inr": 1.03,
+   "retried": false,
+   "kg": 0.5,
+   "lines": [
+    {
+     "name": "all-purpose flour (maida)",
+     "product_type": null,
+     "need": 150.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "powdered sugar",
+     "product_type": "sugar",
+     "need": 120.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "curd",
+     "product_type": "curd",
+     "need": 100.0,
+     "unit": "g",
+     "pantry": false
+    },
+    {
+     "name": "sunflower oil",
+     "product_type": "sunflower oil",
+     "need": 60.0,
+     "unit": "ml",
+     "pantry": true
+    },
+    {
+     "name": "milk",
+     "product_type": "milk",
+     "need": 80.0,
+     "unit": "ml",
+     "pantry": false
+    },
+    {
+     "name": "baking powder",
+     "product_type": null,
+     "need": 5.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "baking soda",
+     "product_type": null,
+     "need": 2.0,
+     "unit": "g",
+     "pantry": true
+    },
+    {
+     "name": "vanilla essence",
+     "product_type": null,
+     "need": 5.0,
+     "unit": "ml",
+     "pantry": false
+    }
+   ],
+   "steps": [
+    "Preheat the oven to 180°C and grease a 6-inch cake tin.",
+    "Whisk together curd, powdered sugar, sunflower oil, and vanilla essence until smooth.",
+    "Sift in the all-purpose flour, baking powder, and baking soda.",
+    "Gently fold the dry ingredients into the wet mixture, adding milk gradually to form a smooth, lump-free batter.",
+    "Pour the batter into the greased tin and tap gently to remove air bubbles.",
+    "Bake at 180°C for 30 to 35 minutes until a toothpick inserted in the center comes out clean.",
+    "Cool the cake in the tin for 10 minutes, then transfer to a wire rack to cool completely before slicing."
+   ],
+   "score": {
+    "found": [
+     "maida (all-purpose flour)",
+     "sugar",
+     "baking powder",
+     "baking soda",
+     "milk",
+     "vanilla",
+     "oil or butter"
+    ],
+    "missing": [],
+    "extras": [],
+    "amounts": [
+     {
+      "name": "maida (all-purpose flour)",
+      "need": 150.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        110,
+        225
+       ]
+      },
+      "ok": true
+     },
+     {
+      "name": "sugar",
+      "need": 120.0,
+      "unit": "g",
+      "expected": {
+       "g": [
+        86,
+        200
+       ]
+      },
+      "ok": true
+     }
+    ],
+    "violations": [],
+    "recall": 1.0,
+    "precision": 1.0,
+    "coverage": 0.5
+   }
+  }
+ ]
+}

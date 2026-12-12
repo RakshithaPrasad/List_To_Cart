@@ -11,7 +11,7 @@ Run from the project root:
   /usr/bin/python3 -I scripts/swiggy_mcp.py login        sign in once (opens the browser), then lists the tools
   /usr/bin/python3 -I scripts/swiggy_mcp.py tools        list Instamart tools (checks the token works)
 """
-import base64, hashlib, http.server, json, os, secrets, sys, threading, time, urllib.error, urllib.parse, urllib.request, webbrowser
+import base64, hashlib, http.server, json, os, re, secrets, sys, threading, time, urllib.error, urllib.parse, urllib.request, webbrowser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "data", "swiggy")
@@ -123,6 +123,17 @@ def access_token():
     return new["access_token"]
 
 
+class RateLimited(RuntimeError):
+    """Swiggy's gateway said 429 Too Many Requests (per-user caps, numbers not published). Never retry at once."""
+
+    def __init__(self, retry_after):
+        try:
+            self.retry_after = int(retry_after) if retry_after else None
+        except ValueError:
+            self.retry_after = None
+        super().__init__("Swiggy MCP said 429: too many requests")
+
+
 class Session:
     """One MCP session over Streamable HTTP (JSON-RPC; replies come as JSON or as server-sent events)."""
 
@@ -147,6 +158,8 @@ class Session:
         try:
             resp = urllib.request.urlopen(req, timeout=60)
         except urllib.error.HTTPError as e:
+            if e.code == 429:
+                raise RateLimited(e.headers.get("Retry-After"))
             raise RuntimeError(f"Swiggy MCP said {e.code}: {e.read().decode()[:300]}")
         self.sid = resp.headers.get("Mcp-Session-Id") or self.sid
         if notify:
@@ -162,6 +175,8 @@ class Session:
                         break
         m = json.loads(body)
         if "error" in m:
+            if re.search(r"(?i)too many|rate.?limit", str(m["error"])):     # the docs: 429 can also come as JSON-RPC -32000
+                raise RateLimited(None)
             raise RuntimeError(f"Swiggy MCP error: {m['error']}")
         return m["result"]
 

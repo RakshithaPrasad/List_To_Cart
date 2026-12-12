@@ -1,0 +1,2161 @@
+{
+ "_about": "Answer key for the recipe step (scripts/recipes.py). Drafted from 2-3 recipe pages per dish (Day 11), to be checked by the user before any run. essential = in most sources (2 of 3, or both of 2), minus what the diet forbids. optional = allowed, not required. amount = range for the main ingredients, scaled per person from the sources, widened by 25%; spices are scored for presence only. match = words that count as that ingredient in the recipe's ingredient name or product type. Tuning cases may drive fixes; test cases are run once and never drive fixes.",
+ "cases": [
+  {
+   "id": "T1",
+   "split": "tuning",
+   "dish": "fish curry",
+   "servings": 4,
+   "diet": null,
+   "sources": [
+    "https://www.archanaskitchen.com/recipe/mangalore-fish-curry-recipe",
+    "https://www.archanaskitchen.com/recipe/south-indian-style-fish-curry-recipe",
+    "https://www.archanaskitchen.com/recipe/kerala-style-fish-curry-recipe"
+   ],
+   "essential": [
+    {
+     "name": "fish",
+     "match": [
+      "fish",
+      "seer",
+      "surmai",
+      "king fish",
+      "kingfish",
+      "rohu",
+      "mackerel",
+      "sardine",
+      "basa",
+      "pomfret"
+     ],
+     "amount": {
+      "g": [
+       300,
+       625
+      ]
+     }
+    },
+    {
+     "name": "onion or shallots",
+     "match": [
+      "onion",
+      "shallot"
+     ]
+    },
+    {
+     "name": "tamarind",
+     "match": [
+      "tamarind"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "coriander powder",
+     "match": [
+      "coriander powder"
+     ]
+    },
+    {
+     "name": "curry leaves",
+     "match": [
+      "curry leaves",
+      "curry leaf"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "mustard seeds",
+     "match": [
+      "mustard"
+     ]
+    },
+    {
+     "name": "fenugreek seeds",
+     "match": [
+      "methi seed",
+      "fenugreek seed",
+      "methi dana"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "coconut milk",
+    "coconut",
+    "tomato",
+    "coriander leaves",
+    "cumin",
+    "jeera powder",
+    "kokum"
+   ]
+  },
+  {
+   "id": "T2",
+   "split": "tuning",
+   "dish": "dal khichdi",
+   "servings": 4,
+   "diet": "jain",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/dal-khichdi-recipe/",
+    "https://hebbarskitchen.com/moong-dal-khichdi-recipe/"
+   ],
+   "essential": [
+    {
+     "name": "rice",
+     "match": [
+      "rice"
+     ],
+     "amount": {
+      "g": [
+       100,
+       240
+      ]
+     },
+     "exclude": [
+      "flour",
+      "bran"
+     ]
+    },
+    {
+     "name": "moong dal",
+     "match": [
+      "moong",
+      "mung"
+     ],
+     "amount": {
+      "g": [
+       100,
+       250
+      ]
+     }
+    },
+    {
+     "name": "ghee",
+     "match": [
+      "ghee"
+     ]
+    },
+    {
+     "name": "cumin seeds",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "hing",
+     "match": [
+      "hing",
+      "asafoetida"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "chilli (green chilli or chilli powder)",
+     "match": [
+      "chilli",
+      "chili"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "bay leaves",
+    "coriander leaves",
+    "garam masala",
+    "toor dal",
+    "curry leaves",
+    "peas",
+    "beans",
+    "oil"
+   ]
+  },
+  {
+   "id": "T3",
+   "split": "tuning",
+   "dish": "palak paneer",
+   "servings": 6,
+   "diet": null,
+   "sources": [
+    "https://www.indianhealthyrecipes.com/palak-paneer-recipe-easy-paneer-recipes-step-by-step-pics/",
+    "https://hebbarskitchen.com/palak-paneer-recipe-restaurant-style/"
+   ],
+   "essential": [
+    {
+     "name": "spinach",
+     "match": [
+      "spinach",
+      "palak"
+     ],
+     "amount": {
+      "g": [
+       180,
+       450
+      ],
+      "bunch": [
+       1,
+       3
+      ]
+     }
+    },
+    {
+     "name": "paneer",
+     "match": [
+      "paneer"
+     ],
+     "amount": {
+      "g": [
+       280,
+       470
+      ]
+     }
+    },
+    {
+     "name": "onion",
+     "match": [
+      "onion"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "kasuri methi",
+     "match": [
+      "kasuri methi",
+      "fenugreek leaves",
+      "dried fenugreek"
+     ]
+    },
+    {
+     "name": "oil or butter",
+     "match": [
+      "oil",
+      "butter",
+      "ghee"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "cream",
+    "cumin",
+    "cashews",
+    "turmeric",
+    "chilli powder",
+    "coriander powder",
+    "bay leaves",
+    "cardamom",
+    "cinnamon",
+    "cloves",
+    "capsicum",
+    "dried red chilli",
+    "lemon"
+   ]
+  },
+  {
+   "id": "T4",
+   "split": "tuning",
+   "dish": "rajma chawal",
+   "servings": 6,
+   "diet": "no_onion_garlic",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/rajma-recipe-rajma-masala-recipe/",
+    "https://hebbarskitchen.com/rajma-recipe-punjabi-rajma-masala/",
+    "https://www.cookwithmanali.com/rajma-masala/"
+   ],
+   "essential": [
+    {
+     "name": "rajma",
+     "match": [
+      "rajma",
+      "kidney bean"
+     ],
+     "amount": {
+      "g": [
+       215,
+       450
+      ]
+     }
+    },
+    {
+     "name": "rice",
+     "match": [
+      "rice"
+     ],
+     "exclude": [
+      "flour",
+      "bran"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ],
+     "amount": {
+      "g": [
+       340,
+       840
+      ]
+     }
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "cumin seeds",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "coriander powder",
+     "match": [
+      "coriander powder"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "kasuri methi",
+     "match": [
+      "kasuri methi",
+      "fenugreek leaves",
+      "dried fenugreek"
+     ]
+    },
+    {
+     "name": "coriander leaves",
+     "match": [
+      "coriander",
+      "cilantro",
+      "dhaniya leaves"
+     ],
+     "exclude": [
+      "powder",
+      "seed"
+     ]
+    },
+    {
+     "name": "ghee or oil",
+     "match": [
+      "ghee",
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "hing",
+    "bay leaves",
+    "cloves",
+    "cinnamon",
+    "cardamom",
+    "cream",
+    "jeera powder"
+   ]
+  },
+  {
+   "id": "T5",
+   "split": "tuning",
+   "dish": "dal tadka",
+   "servings": 3,
+   "diet": "vegan",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/dal-tadka/",
+    "https://www.cookwithmanali.com/dal-tadka/",
+    "https://hebbarskitchen.com/dal-tadka-recipe-yellow-dal-tadka/"
+   ],
+   "essential": [
+    {
+     "name": "toor dal",
+     "match": [
+      "toor",
+      "arhar",
+      "tuvar"
+     ],
+     "amount": {
+      "g": [
+       110,
+       280
+      ]
+     }
+    },
+    {
+     "name": "onion",
+     "match": [
+      "onion"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "cumin seeds",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "hing",
+     "match": [
+      "hing",
+      "asafoetida"
+     ]
+    },
+    {
+     "name": "dried red chillies",
+     "match": [
+      "dried red chilli",
+      "dry red chilli",
+      "whole red chilli",
+      "dried red chili",
+      "dry red chili",
+      "dried kashmiri",
+      "byadgi chilli",
+      "red chilli whole",
+      "dried chilli"
+     ],
+     "exclude": [
+      "powder",
+      "flakes",
+      "sauce"
+     ]
+    },
+    {
+     "name": "kasuri methi",
+     "match": [
+      "kasuri methi",
+      "fenugreek leaves",
+      "dried fenugreek"
+     ]
+    },
+    {
+     "name": "coriander leaves",
+     "match": [
+      "coriander",
+      "cilantro",
+      "dhaniya leaves"
+     ],
+     "exclude": [
+      "powder",
+      "seed"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "moong dal",
+    "lemon",
+    "coriander powder",
+    "mustard seeds",
+    "curry leaves",
+    "bay leaves",
+    "cloves",
+    "coriander seeds",
+    "amchur"
+   ]
+  },
+  {
+   "id": "T6",
+   "split": "tuning",
+   "dish": "bisi bele bath",
+   "servings": 4,
+   "diet": null,
+   "sources": [
+    "https://www.indianhealthyrecipes.com/bisi-bele-bath/",
+    "https://hebbarskitchen.com/bisi-bele-bath-recipe-bisibelabath-rice/"
+   ],
+   "essential": [
+    {
+     "name": "rice",
+     "match": [
+      "rice"
+     ],
+     "amount": {
+      "g": [
+       70,
+       175
+      ]
+     },
+     "exclude": [
+      "flour",
+      "bran"
+     ]
+    },
+    {
+     "name": "toor dal",
+     "match": [
+      "toor",
+      "arhar",
+      "tuvar"
+     ],
+     "amount": {
+      "g": [
+       75,
+       125
+      ]
+     }
+    },
+    {
+     "name": "tamarind",
+     "match": [
+      "tamarind"
+     ]
+    },
+    {
+     "name": "bisi bele bath powder or its spices",
+     "match": [
+      "bisi bele",
+      "bisibele",
+      "sambar powder",
+      "coriander seeds"
+     ]
+    },
+    {
+     "name": "carrot",
+     "match": [
+      "carrot"
+     ]
+    },
+    {
+     "name": "green peas",
+     "match": [
+      "peas"
+     ]
+    },
+    {
+     "name": "beans",
+     "match": [
+      "beans",
+      "avarekalu"
+     ]
+    },
+    {
+     "name": "ghee",
+     "match": [
+      "ghee"
+     ]
+    },
+    {
+     "name": "cashews",
+     "match": [
+      "cashew"
+     ]
+    },
+    {
+     "name": "curry leaves",
+     "match": [
+      "curry leaves",
+      "curry leaf"
+     ]
+    },
+    {
+     "name": "mustard seeds",
+     "match": [
+      "mustard"
+     ]
+    },
+    {
+     "name": "hing",
+     "match": [
+      "hing",
+      "asafoetida"
+     ]
+    },
+    {
+     "name": "dried red chillies",
+     "match": [
+      "dried red chilli",
+      "dry red chilli",
+      "whole red chilli",
+      "dried red chili",
+      "dry red chili",
+      "dried kashmiri",
+      "byadgi chilli",
+      "red chilli whole",
+      "dried chilli"
+     ],
+     "exclude": [
+      "powder",
+      "flakes",
+      "sauce"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "onion",
+    "shallot",
+    "jaggery",
+    "capsicum",
+    "potato",
+    "tomato",
+    "turmeric",
+    "peanuts",
+    "oil",
+    "chilli powder",
+    "chana dal",
+    "urad dal",
+    "cumin",
+    "cinnamon",
+    "cloves",
+    "methi",
+    "fenugreek",
+    "coconut",
+    "poppy",
+    "sesame",
+    "cardamom",
+    "black pepper",
+    "coriander leaves"
+   ]
+  },
+  {
+   "id": "T7",
+   "split": "tuning",
+   "dish": "veg biryani",
+   "servings": 8,
+   "diet": "jain",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/veg-biryani/",
+    "https://hebbarskitchen.com/veg-biriyani-recipe-vegetable-biryani/"
+   ],
+   "essential": [
+    {
+     "name": "basmati rice",
+     "match": [
+      "basmati",
+      "rice"
+     ],
+     "amount": {
+      "g": [
+       530,
+       1270
+      ]
+     },
+     "exclude": [
+      "flour",
+      "bran"
+     ]
+    },
+    {
+     "name": "curd",
+     "match": [
+      "curd",
+      "yogurt",
+      "dahi"
+     ]
+    },
+    {
+     "name": "mint",
+     "match": [
+      "mint",
+      "pudina"
+     ]
+    },
+    {
+     "name": "coriander leaves",
+     "match": [
+      "coriander",
+      "cilantro",
+      "dhaniya leaves"
+     ],
+     "exclude": [
+      "powder",
+      "seed"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "ghee or oil",
+     "match": [
+      "ghee",
+      "oil"
+     ]
+    },
+    {
+     "name": "bay leaves",
+     "match": [
+      "bay leaf",
+      "bay leaves",
+      "tej patta"
+     ]
+    },
+    {
+     "name": "cinnamon",
+     "match": [
+      "cinnamon"
+     ]
+    },
+    {
+     "name": "cloves",
+     "match": [
+      "clove"
+     ],
+     "exclude": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "cardamom",
+     "match": [
+      "cardamom",
+      "elaichi"
+     ]
+    },
+    {
+     "name": "cumin or shahi jeera",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "beans",
+     "match": [
+      "beans"
+     ]
+    },
+    {
+     "name": "green peas",
+     "match": [
+      "peas"
+     ]
+    },
+    {
+     "name": "biryani masala or garam masala",
+     "match": [
+      "biryani masala",
+      "garam masala"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "cauliflower",
+    "capsicum",
+    "cashews",
+    "raisins",
+    "saffron",
+    "star anise",
+    "lemon",
+    "mace",
+    "black pepper",
+    "milk",
+    "kewra",
+    "rose water",
+    "paneer",
+    "tomato",
+    "hing",
+    "raw banana",
+    "baby corn",
+    "coriander powder"
+   ],
+   "note": "coriander powder added to optional after tuning1 (it was the run's only extra line; a common biryani spice)."
+  },
+  {
+   "id": "T8",
+   "split": "tuning",
+   "dish": "vanilla cake",
+   "servings": 5,
+   "diet": "eggless",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/eggless-sponge-cake-recipe/",
+    "https://hebbarskitchen.com/eggless-sponge-cake-plain-cake-recipe/"
+   ],
+   "note": "servings 5 -> a 0.5 kg cake. Amounts scaled from the sources' approximate cake weights (about 0.65 kg and 1.3 kg).",
+   "essential": [
+    {
+     "name": "maida (all-purpose flour)",
+     "match": [
+      "maida",
+      "all-purpose flour",
+      "all purpose flour",
+      "plain flour",
+      "refined flour"
+     ],
+     "amount": {
+      "g": [
+       110,
+       225
+      ]
+     }
+    },
+    {
+     "name": "sugar",
+     "match": [
+      "sugar"
+     ],
+     "amount": {
+      "g": [
+       86,
+       200
+      ]
+     }
+    },
+    {
+     "name": "baking powder",
+     "match": [
+      "baking powder"
+     ]
+    },
+    {
+     "name": "baking soda",
+     "match": [
+      "baking soda",
+      "soda bicarbonate",
+      "cooking soda"
+     ]
+    },
+    {
+     "name": "milk",
+     "match": [
+      "milk"
+     ]
+    },
+    {
+     "name": "vanilla",
+     "match": [
+      "vanilla"
+     ]
+    },
+    {
+     "name": "oil or butter",
+     "match": [
+      "oil",
+      "butter"
+     ]
+    }
+   ],
+   "optional": [
+    "curd",
+    "yogurt",
+    "salt",
+    "vinegar",
+    "condensed milk",
+    "lemon",
+    "milk powder"
+   ]
+  },
+  {
+   "id": "X1",
+   "split": "test",
+   "dish": "chole",
+   "servings": 4,
+   "diet": null,
+   "sources": [
+    "https://www.archanaskitchen.com/recipe/chola-chana-masala-north-indian-spiced-chickpea-curry",
+    "https://www.indianhealthyrecipes.com/chole/",
+    "https://www.cookwithmanali.com/punjabi-chole-chickpeas-curry/"
+   ],
+   "essential": [
+    {
+     "name": "chickpeas (kabuli chana)",
+     "match": [
+      "chickpea",
+      "chana",
+      "chole",
+      "garbanzo"
+     ],
+     "amount": {
+      "g": [
+       150,
+       400
+      ]
+     },
+     "exclude": [
+      "dal",
+      "masala",
+      "powder",
+      "flour",
+      "besan"
+     ]
+    },
+    {
+     "name": "onion",
+     "match": [
+      "onion"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "bay leaves",
+     "match": [
+      "bay leaf",
+      "bay leaves",
+      "tej patta"
+     ]
+    },
+    {
+     "name": "cumin",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "coriander powder",
+     "match": [
+      "coriander powder"
+     ]
+    },
+    {
+     "name": "chole masala",
+     "match": [
+      "chole masala",
+      "chana masala powder",
+      "chana masala"
+     ]
+    },
+    {
+     "name": "amchur",
+     "match": [
+      "amchur",
+      "dry mango"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "cardamom",
+     "match": [
+      "cardamom",
+      "elaichi"
+     ]
+    },
+    {
+     "name": "cinnamon",
+     "match": [
+      "cinnamon"
+     ]
+    },
+    {
+     "name": "coriander leaves",
+     "match": [
+      "coriander",
+      "cilantro",
+      "dhaniya leaves"
+     ],
+     "exclude": [
+      "powder",
+      "seed"
+     ]
+    },
+    {
+     "name": "oil or ghee",
+     "match": [
+      "oil",
+      "ghee"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "tea",
+    "kasuri methi",
+    "anardana",
+    "pomegranate",
+    "black salt",
+    "kala namak",
+    "black pepper",
+    "cloves",
+    "jaggery",
+    "paprika",
+    "hing",
+    "ghee"
+   ]
+  },
+  {
+   "id": "X2",
+   "split": "test",
+   "dish": "dum aloo",
+   "servings": 4,
+   "diet": "jain",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/dum-aloo-recipe/"
+   ],
+   "note": "One source page (its normal and no-onion-no-garlic cards). Jain: potato is not allowed, so the expected swap is raw banana (Jain pav bhaji and vada pav recipes use the same swap). Ginger is not allowed either.",
+   "essential": [
+    {
+     "name": "raw banana (in place of potato)",
+     "match": [
+      "raw banana",
+      "plantain",
+      "kachha kela",
+      "kacha kela",
+      "green banana"
+     ],
+     "amount": {
+      "g": [
+       300,
+       750
+      ],
+      "pc": [
+       2,
+       5
+      ]
+     }
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "cashews",
+     "match": [
+      "cashew"
+     ]
+    },
+    {
+     "name": "curd",
+     "match": [
+      "curd",
+      "yogurt",
+      "dahi"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "hing",
+     "match": [
+      "hing",
+      "asafoetida"
+     ]
+    },
+    {
+     "name": "cumin",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "coriander powder",
+     "match": [
+      "coriander powder"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "bay leaves",
+    "fennel",
+    "coriander leaves",
+    "green peas",
+    "kasuri methi",
+    "cardamom",
+    "sugar",
+    "turmeric",
+    "green chilli",
+    "almonds",
+    "cream"
+   ]
+  },
+  {
+   "id": "X3",
+   "split": "test",
+   "dish": "masala dosa",
+   "servings": 6,
+   "diet": "no_onion_garlic",
+   "sources": [
+    "https://hebbarskitchen.com/masala-dosa-recipe-crispy-masale-dose/",
+    "https://www.indianhealthyrecipes.com/masala-dosa-recipe/"
+   ],
+   "note": "6 people = 12 to 18 dosas (2 to 3 each). Batter from scratch or ready dosa batter both count for rice and urad dal.",
+   "essential": [
+    {
+     "name": "rice (dosa batter)",
+     "match": [
+      "rice",
+      "dosa batter"
+     ],
+     "amount": {
+      "g": [
+       180,
+       450
+      ]
+     },
+     "exclude": [
+      "flour",
+      "bran"
+     ]
+    },
+    {
+     "name": "urad dal (dosa batter)",
+     "match": [
+      "urad",
+      "dosa batter"
+     ],
+     "amount": {
+      "g": [
+       45,
+       150
+      ]
+     }
+    },
+    {
+     "name": "potato",
+     "match": [
+      "potato",
+      "aloo"
+     ],
+     "amount": {
+      "g": [
+       135,
+       560
+      ]
+     }
+    },
+    {
+     "name": "chana dal",
+     "match": [
+      "chana dal",
+      "bengal gram"
+     ]
+    },
+    {
+     "name": "fenugreek seeds",
+     "match": [
+      "methi seed",
+      "fenugreek seed",
+      "methi dana"
+     ]
+    },
+    {
+     "name": "mustard seeds",
+     "match": [
+      "mustard"
+     ]
+    },
+    {
+     "name": "curry leaves",
+     "match": [
+      "curry leaves",
+      "curry leaf"
+     ]
+    },
+    {
+     "name": "hing",
+     "match": [
+      "hing",
+      "asafoetida"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "coriander leaves",
+     "match": [
+      "coriander",
+      "cilantro",
+      "dhaniya leaves"
+     ],
+     "exclude": [
+      "powder",
+      "seed"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "poha",
+    "toor dal",
+    "lemon",
+    "butter",
+    "ghee",
+    "cumin",
+    "dried red chilli",
+    "cashews",
+    "dosa batter",
+    "coconut",
+    "peas"
+   ]
+  },
+  {
+   "id": "X4",
+   "split": "test",
+   "dish": "veg korma",
+   "servings": 2,
+   "diet": "vegan",
+   "sources": [
+    "https://www.indianhealthyrecipes.com/veg-kurma-recipe-vegetable-korma-recipe/",
+    "https://hebbarskitchen.com/veg-kurma-recipe-vegetable-kurma/",
+    "https://www.archanaskitchen.com/recipe/vegan-navratan-korma-recipe"
+   ],
+   "note": "Vegetable amounts vary too much between sources (70 to 150 g a person), so only presence is scored.",
+   "essential": [
+    {
+     "name": "coconut or coconut milk",
+     "match": [
+      "coconut"
+     ]
+    },
+    {
+     "name": "cashews",
+     "match": [
+      "cashew"
+     ]
+    },
+    {
+     "name": "onion",
+     "match": [
+      "onion"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "beans",
+     "match": [
+      "beans"
+     ]
+    },
+    {
+     "name": "carrot",
+     "match": [
+      "carrot"
+     ]
+    },
+    {
+     "name": "cauliflower",
+     "match": [
+      "cauliflower",
+      "gobi"
+     ]
+    },
+    {
+     "name": "potato",
+     "match": [
+      "potato",
+      "aloo"
+     ]
+    },
+    {
+     "name": "green peas",
+     "match": [
+      "peas"
+     ]
+    },
+    {
+     "name": "cardamom",
+     "match": [
+      "cardamom",
+      "elaichi"
+     ]
+    },
+    {
+     "name": "cloves",
+     "match": [
+      "clove"
+     ],
+     "exclude": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "cinnamon",
+     "match": [
+      "cinnamon"
+     ]
+    },
+    {
+     "name": "bay leaves",
+     "match": [
+      "bay leaf",
+      "bay leaves",
+      "tej patta"
+     ]
+    },
+    {
+     "name": "fennel seeds",
+     "match": [
+      "fennel",
+      "saunf"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "poppy seeds",
+    "turmeric",
+    "chilli powder",
+    "coriander leaves",
+    "mint",
+    "tofu",
+    "star anise",
+    "mace",
+    "cumin",
+    "roasted chana",
+    "fried gram",
+    "almonds",
+    "raisins",
+    "coriander seeds",
+    "pineapple",
+    "saffron",
+    "coconut yogurt"
+   ]
+  },
+  {
+   "id": "X5",
+   "split": "test",
+   "dish": "veg pulao",
+   "servings": 10,
+   "diet": null,
+   "sources": [
+    "https://www.indianhealthyrecipes.com/pulao-recipe-veg-pulao-recipe/",
+    "https://hebbarskitchen.com/veg-pulao-recipe-vegetable-pulao/"
+   ],
+   "essential": [
+    {
+     "name": "basmati rice",
+     "match": [
+      "basmati",
+      "rice"
+     ],
+     "amount": {
+      "g": [
+       710,
+       1190
+      ]
+     },
+     "exclude": [
+      "flour",
+      "bran"
+     ]
+    },
+    {
+     "name": "ghee or oil",
+     "match": [
+      "ghee",
+      "oil"
+     ]
+    },
+    {
+     "name": "onion",
+     "match": [
+      "onion"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "green chilli",
+     "match": [
+      "green chilli",
+      "green chili"
+     ]
+    },
+    {
+     "name": "carrot",
+     "match": [
+      "carrot"
+     ]
+    },
+    {
+     "name": "beans",
+     "match": [
+      "beans"
+     ]
+    },
+    {
+     "name": "green peas",
+     "match": [
+      "peas"
+     ]
+    },
+    {
+     "name": "mint",
+     "match": [
+      "mint",
+      "pudina"
+     ]
+    },
+    {
+     "name": "bay leaves",
+     "match": [
+      "bay leaf",
+      "bay leaves",
+      "tej patta"
+     ]
+    },
+    {
+     "name": "cumin or shahi jeera",
+     "match": [
+      "cumin",
+      "jeera"
+     ]
+    },
+    {
+     "name": "cardamom",
+     "match": [
+      "cardamom",
+      "elaichi"
+     ]
+    },
+    {
+     "name": "cloves",
+     "match": [
+      "clove"
+     ],
+     "exclude": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "cinnamon",
+     "match": [
+      "cinnamon"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "potato",
+    "fennel",
+    "star anise",
+    "mace",
+    "nutmeg",
+    "stone flower",
+    "coriander leaves",
+    "cashews",
+    "tomato",
+    "capsicum",
+    "black pepper",
+    "cauliflower",
+    "lemon"
+   ]
+  },
+  {
+   "id": "X6",
+   "split": "test",
+   "dish": "sambar",
+   "servings": 8,
+   "diet": "jain",
+   "sources": [
+    "https://hebbarskitchen.com/hotel-sambar-recipe-sambar-dal-recipe/",
+    "https://www.indianhealthyrecipes.com/idli-sambar-recipe-tiffin-sambar/"
+   ],
+   "note": "Jain: no onion, shallots or carrot; tomato is allowed under this project's Jain rule.",
+   "essential": [
+    {
+     "name": "toor dal",
+     "match": [
+      "toor",
+      "arhar",
+      "tuvar"
+     ],
+     "amount": {
+      "g": [
+       150,
+       275
+      ]
+     }
+    },
+    {
+     "name": "tamarind",
+     "match": [
+      "tamarind"
+     ]
+    },
+    {
+     "name": "sambar powder or its spices",
+     "match": [
+      "sambar powder",
+      "sambar masala",
+      "coriander seeds"
+     ]
+    },
+    {
+     "name": "turmeric",
+     "match": [
+      "turmeric"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "beans",
+     "match": [
+      "beans"
+     ]
+    },
+    {
+     "name": "curry leaves",
+     "match": [
+      "curry leaves",
+      "curry leaf"
+     ]
+    },
+    {
+     "name": "mustard seeds",
+     "match": [
+      "mustard"
+     ]
+    },
+    {
+     "name": "dried red chillies",
+     "match": [
+      "dried red chilli",
+      "dry red chilli",
+      "whole red chilli",
+      "dried red chili",
+      "dry red chili",
+      "dried kashmiri",
+      "byadgi chilli",
+      "red chilli whole",
+      "dried chilli"
+     ],
+     "exclude": [
+      "powder",
+      "flakes",
+      "sauce"
+     ]
+    },
+    {
+     "name": "fenugreek seeds",
+     "match": [
+      "methi seed",
+      "fenugreek seed",
+      "methi dana"
+     ]
+    },
+    {
+     "name": "coriander leaves",
+     "match": [
+      "coriander",
+      "cilantro",
+      "dhaniya leaves"
+     ],
+     "exclude": [
+      "powder",
+      "seed"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "hing",
+    "drumstick",
+    "pumpkin",
+    "bottle gourd",
+    "lauki",
+    "brinjal",
+    "ladies finger",
+    "okra",
+    "capsicum",
+    "jaggery",
+    "coconut",
+    "cumin",
+    "chana dal",
+    "urad dal",
+    "black pepper",
+    "green chilli",
+    "chilli powder",
+    "ghee"
+   ]
+  },
+  {
+   "id": "X7",
+   "split": "test",
+   "dish": "chicken curry",
+   "servings": 6,
+   "diet": null,
+   "sources": [
+    "https://www.indianhealthyrecipes.com/chicken-curry/",
+    "https://www.ruchiskitchen.com/dhaba-style-chicken-curry/",
+    "https://www.archanaskitchen.com/recipe/easy-creamy-chicken-curry-recipe"
+   ],
+   "essential": [
+    {
+     "name": "chicken",
+     "match": [
+      "chicken"
+     ],
+     "amount": {
+      "g": [
+       560,
+       1250
+      ]
+     }
+    },
+    {
+     "name": "onion",
+     "match": [
+      "onion"
+     ]
+    },
+    {
+     "name": "tomato",
+     "match": [
+      "tomato"
+     ]
+    },
+    {
+     "name": "ginger",
+     "match": [
+      "ginger"
+     ]
+    },
+    {
+     "name": "garlic",
+     "match": [
+      "garlic"
+     ]
+    },
+    {
+     "name": "curd",
+     "match": [
+      "curd",
+      "yogurt",
+      "dahi"
+     ]
+    },
+    {
+     "name": "garam masala",
+     "match": [
+      "garam masala"
+     ]
+    },
+    {
+     "name": "coriander powder",
+     "match": [
+      "coriander powder"
+     ]
+    },
+    {
+     "name": "red chilli powder",
+     "match": [
+      "chilli powder",
+      "chili powder"
+     ]
+    },
+    {
+     "name": "bay leaves",
+     "match": [
+      "bay leaf",
+      "bay leaves",
+      "tej patta"
+     ]
+    },
+    {
+     "name": "cinnamon",
+     "match": [
+      "cinnamon"
+     ]
+    },
+    {
+     "name": "cardamom",
+     "match": [
+      "cardamom",
+      "elaichi"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "salt",
+     "match": [
+      "salt"
+     ]
+    }
+   ],
+   "optional": [
+    "green chilli",
+    "turmeric",
+    "cloves",
+    "cream",
+    "kasuri methi",
+    "coriander leaves",
+    "mint",
+    "cumin",
+    "lemon",
+    "black pepper",
+    "coconut milk",
+    "cashews",
+    "curry leaves"
+   ]
+  },
+  {
+   "id": "X8",
+   "split": "test",
+   "dish": "pineapple cake",
+   "servings": 15,
+   "diet": "eggless",
+   "sources": [
+    "https://hebbarskitchen.com/pineapple-upside-down-cake-recipe/",
+    "https://bakewithshivesh.com/eggless-pineapple-cake/",
+    "https://bakewithshivesh.com/eggless-pineapple-upside-down-cake/"
+   ],
+   "note": "servings 15 -> a 1.5 kg cake. Amounts scaled from the sources' approximate cake weights (about 0.9 to 1.1 kg).",
+   "essential": [
+    {
+     "name": "maida (all-purpose flour)",
+     "match": [
+      "maida",
+      "all-purpose flour",
+      "all purpose flour",
+      "plain flour",
+      "refined flour"
+     ],
+     "amount": {
+      "g": [
+       190,
+       600
+      ]
+     }
+    },
+    {
+     "name": "sugar",
+     "match": [
+      "sugar"
+     ],
+     "amount": {
+      "g": [
+       235,
+       470
+      ]
+     }
+    },
+    {
+     "name": "pineapple",
+     "match": [
+      "pineapple"
+     ]
+    },
+    {
+     "name": "oil",
+     "match": [
+      "oil"
+     ]
+    },
+    {
+     "name": "milk",
+     "match": [
+      "milk"
+     ]
+    },
+    {
+     "name": "curd",
+     "match": [
+      "curd",
+      "yogurt",
+      "dahi"
+     ]
+    },
+    {
+     "name": "baking powder",
+     "match": [
+      "baking powder"
+     ]
+    },
+    {
+     "name": "baking soda",
+     "match": [
+      "baking soda",
+      "soda bicarbonate",
+      "cooking soda"
+     ]
+    },
+    {
+     "name": "vanilla or pineapple essence",
+     "match": [
+      "essence",
+      "extract",
+      "vanilla"
+     ]
+    }
+   ],
+   "optional": [
+    "butter",
+    "vinegar",
+    "lemon",
+    "cream",
+    "whipping cream",
+    "brown sugar",
+    "cherry",
+    "milk powder",
+    "salt",
+    "icing sugar",
+    "condensed milk"
+   ]
+  }
+ ]
+}

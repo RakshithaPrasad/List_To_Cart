@@ -8,9 +8,13 @@ fill(): reads the Instamart cart, keeps what is already there, sets the chosen i
 update_cart call. It never checks out or pays (swiggy_mcp refuses those tools).
 
 Swiggy data rules: Instamart data is used only for this order. Nothing from Instamart is written to disk; the demo
-log keeps only the shopper's choices (exact / other / skipped) by thaili item ID.
+log keeps only the shopper's choices (exact / other / skipped) by thaili item ID. Searches and the address list are
+remembered in memory for a few minutes (cached()) so reopening the sheet or rebuilding the same cart costs no new calls.
+
+Rate limit: Swiggy caps calls per user (numbers not published). A 429 is never retried; call() then refuses every
+call for a cool-off and the page says BUSY_MSG.
 """
-import re, threading, time
+import json, re, threading, time
 from concurrent.futures import ThreadPoolExecutor
 import match_recommend as mr
 import swiggy_mcp as sm
@@ -18,18 +22,34 @@ import swiggy_mcp as sm
 OWN_BRANDS = {"fresho", "bb royal", "bb popular", "bb home"}       # BigBasket's own brands: never on Instamart
 CART_URL = "https://www.swiggy.com/instamart/cart?l2c_fresh=1"   # extension/fresh.js clears the site's stale cart copy
 _sess, _lock = None, threading.Lock()
+BUSY_MSG = "Instamart is busy right now. Please try again in a few minutes."
+COOL_OFF_S = 180            # after a 429, no Swiggy calls at all for this long (or Swiggy's Retry-After, if it sends one)
+_busy_until = 0.0
+TTL_S = {"search_products": 600, "get_addresses": 1800}   # read-only replies kept in memory only (never on disk, never logged)
+_cache, _key_locks = {}, {}
+WORKERS = 3                 # searches side by side: a steady trickle, not a burst
+
+
+class Busy(RuntimeError):
+    """Swiggy's rate limit: shown to the shopper as BUSY_MSG."""
 
 
 def call(name, args):
-    """One tool call on a shared MCP session; a dropped session is reopened once."""
-    global _sess
+    """One tool call on a shared MCP session; a dropped session is reopened once.
+    A 429 is never retried: it starts a cool-off in which every call fails at once without touching Swiggy."""
+    global _sess, _busy_until
     for attempt in (0, 1):
-        with _lock:
-            if _sess is None:
-                _sess = sm.Session()
-            s = _sess
+        if time.time() < _busy_until:
+            raise Busy(BUSY_MSG)
         try:
+            with _lock:
+                if _sess is None:
+                    _sess = sm.Session()        # the handshake can be rate-limited too
+                s = _sess
             return s.call(name, args)
+        except sm.RateLimited as e:
+            _busy_until = time.time() + (e.retry_after or COOL_OFF_S)
+            raise Busy(BUSY_MSG)
         except RuntimeError as e:
             if attempt or "not signed in" in str(e) or "expired" in str(e):
                 raise
@@ -37,9 +57,28 @@ def call(name, args):
                 _sess = None
 
 
+def cached(name, args):
+    """call() for read-only tools, remembered in memory for TTL_S. The same search asked twice at once (two cart lines
+    leading to one query) waits for the first and shares its reply, so each query reaches Swiggy once."""
+    key = name + json.dumps(args, sort_keys=True)
+    with _lock:
+        key_lock = _key_locks.setdefault(key, threading.Lock())
+    with key_lock:
+        hit = _cache.get(key)
+        if hit and time.time() - hit[0] < TTL_S[name]:
+            return hit[1]
+        r = call(name, args)
+        with _lock:
+            _cache[key] = (time.time(), r)
+            while len(_cache) > 500:
+                _key_locks.pop(next(iter(_cache)), None)
+                _cache.pop(next(iter(_cache)))
+        return r
+
+
 def addresses():
     """Saved addresses as label + area only (no full address, no phone), default first."""
-    r = call("get_addresses", {})
+    r = cached("get_addresses", {})
     default = (r.get("resolution") or {}).get("defaultAddressId")
     out = []
     for a in r.get("addresses", []):
@@ -74,7 +113,7 @@ def match_one(item, count, address_id):
     ptype, brand = item["product_type"], item["brand"]
     base = ptype.split(" / ")[0]
     query = base if brand.lower() in OWN_BRANDS else f"{brand} {base}"
-    res = call("search_products", {"query": query, "addressId": address_id})
+    res = cached("search_products", {"query": query, "addressId": address_id})
     if not isinstance(res, dict):
         raise RuntimeError(f"search for {query!r} gave no products")
     want_each = mr.pack(item["pack_size"])
@@ -121,7 +160,7 @@ def match_line(line, address_id):
     """A list line thaili doesn't stock ("Not in this store"): search Instamart for the product as understood.
     Nothing is pre-selected; results whose name carries every searched word come first."""
     query = line["text"]
-    res = call("search_products", {"query": query, "addressId": address_id})
+    res = cached("search_products", {"query": query, "addressId": address_id})
     if not isinstance(res, dict):
         raise RuntimeError(f"search for {query!r} gave no products")
     seen, products = set(), []
@@ -164,7 +203,7 @@ def match(items, address_id, lines=()):
     by_id = {r["item_id"]: r for r in mr.CATALOG}
     items = [i for i in items if i["item_id"] in by_id]
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         f_items = [pool.submit(match_one, by_id[i["item_id"]], int(i["count"]), address_id) for i in items]
         f_lines = [pool.submit(match_line, l, address_id) for l in lines]
 
@@ -173,6 +212,8 @@ def match(items, address_id, lines=()):
             for f, key in zip(futs, keys):
                 try:
                     out.append(f.result())
+                except Busy:
+                    raise                   # rate-limited: the whole sheet says BUSY_MSG, not an error per line
                 except Exception as e:
                     out.append({**key, "error": str(e)[:200], "options": [], "selected": None})
             return out
