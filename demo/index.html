@@ -146,7 +146,11 @@ details.read ol { margin: 8px 0 0; padding-left: 22px; }
 .ln.check .why { background: var(--warn-soft); color: var(--warn); }
 .ln.na .why { background: var(--bad-soft); color: var(--bad); }
 .conf { font-size: 11.5px; color: var(--muted); margin-top: 5px; }
-.picks { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); gap: 8px; overflow-x: auto; padding: 8px 0 4px; }
+.pickwrap { display: flex; gap: 6px; align-items: stretch; min-width: 0; }
+.picks { flex: 1; min-width: 0; display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x proximity; padding: 10px 0 4px; }
+.picks > .pick, .picks > span { flex: 0 0 210px; scroll-snap-align: start; }
+.picks > .more-sep { flex: 0 0 auto; max-width: 92px; align-self: center; font-size: 11px; font-weight: 600; color: var(--muted); text-align: center; line-height: 1.3; padding: 0 2px; }
+.car { display: none; }
 .pick { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; text-align: left; display: flex; gap: 9px; align-items: flex-start; position: relative; }
 .pick:hover { border-color: #9cc6be; }
 .pick.on { border-color: var(--brand); background: var(--brand-soft); box-shadow: inset 0 0 0 1px var(--brand); }
@@ -202,7 +206,10 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 10px
   .sheet { border-radius: 18px; width: min(600px, 100%); max-height: calc(100vh - 40px); }
   .sheet.wide { width: min(1080px, 100%); }
   .ln { grid-template-columns: 230px 1fr; gap: 14px; }
-  .picks { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr) 70px; padding: 0; overflow: visible; }
+  .picks > .pick, .picks > span { flex-basis: calc((100% - 16px) / 3); }
+  .car { display: block; flex: none; width: 26px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--muted); font-size: 18px; }
+  .car:hover { border-color: #9cc6be; color: var(--ink); }
+  .skip { flex: 0 0 70px; }
   .cartbar { display: none; }
   .reopen, .toast { bottom: 24px; }
 }
@@ -337,7 +344,7 @@ const CAT_PHOTO = { "vegetables": "tomato", "green leafy vegetables": "coriander
 const MODES = { text: "Paste your list", image: "Photo of your list", audio: "Voice note", mic: "Say your list" };
 
 const S = { items: [], byId: {}, groups: [], households: [], photos: {}, hh: "H1", cart: {}, cat: "all", q: "", mode: "text",
-            upload: { image: null, audio: null, mic: null }, review: null, sel: [], cnt: [], debug: localStorage.getItem("ltc-debug") === "1" };
+            upload: { image: null, audio: null, mic: null }, review: null, shopped: [], sel: [], cnt: [], debug: localStorage.getItem("ltc-debug") === "1" };
 document.body.classList.toggle("debug", S.debug);
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -622,6 +629,7 @@ async function buildCart() {
     const out = await res.json();
     if (!res.ok) throw new Error(out.error || res.statusText);
     if (!out.lines.length) throw new Error("No grocery items found in that list.");
+    out.lines.forEach(l => { l.top = l.picks.length; l.picks = l.picks.concat(l.more || []); delete l.more; });   // cards after l.top = carousel extras
     S.review = { ...out, mode, typed: S.typed && mode === "text", added: null };
     S.sel = out.lines.map(l => l.status === "ready" && l.picks.length ? 0 : l.status === "not_available" ? -1 : null);
     S.cnt = out.lines.map((l, i) => S.sel[i] !== null && S.sel[i] >= 0 ? l.picks[S.sel[i]].count : 1);
@@ -660,32 +668,36 @@ function lineHtml(l, i) {
     (l.runner_up ? `<div style="margin-top:6px"><button class="link" data-search="${esc(l.runner_up)}">Or browse ${esc(l.runner_up)}</button></div>` : "");
   else if (l.note) left += `<div class="conf">${esc(l.note)}</div>`;
   if (!na) left += `<div class="conf dbg">match confidence ${Math.round(l.confidence * 100)}%</div>`;
+  const sep = j => j === l.top && j < l.picks.length && l.picks[j].group === l.match ? `<span class="more-sep">More options ›</span>` :
+    j >= l.top && l.picks[j].group !== l.match && (j === l.top || l.picks[j - 1].group === l.match) ? `<span class="more-sep">Did you mean ${esc(l.picks[j].group)}? ›</span>` : "";
   const picks = l.picks.map((p, j) => { const r = S.byId[p.item_id];
-    return `<button class="pick ${S.sel[i] === j ? "on" : ""}" data-line="${i}" data-pick="${j}">${j === 0 && !na ? `<span class="top">TOP PICK</span>` : ""}
+    return sep(j) + `<button class="pick ${S.sel[i] === j ? "on" : ""}" data-line="${i}" data-pick="${j}">${j === 0 && !na ? `<span class="top">TOP PICK</span>` : ""}
       ${photo(r, p.name)}
       <span><span class="b">${esc(p.brand)}</span><span class="t" style="display:block">${esc(p.name)}</span><span class="p" style="display:block">${p.count > 1 ? p.count + " × " : ""}${esc(p.pack_size)} · ${rupees(p.price_inr)}</span>
       <span class="rs dbg" style="display:block">${esc(p.reason)}</span>${custReason(p.reason) ? `<span class="rs cust" style="display:block">${esc(custReason(p.reason))}</span>` : ""}</span></button>`; }).join("");
-  const pad = "<span></span>".repeat(Math.max(0, 3 - l.picks.length));
+  const pad = "<span></span>".repeat(Math.max(0, 3 - l.picks.length)), car = l.picks.length > 3;
   const sp = picked(i) ? l.picks[S.sel[i]] : null;
   const qty = sp ? `<div class="qtyrow"><span class="lbl">Quantity</span>
       <span class="step"><button data-lqdec="${i}" aria-label="One less">−</button><span>${S.cnt[i]}</span><button data-lqinc="${i}" aria-label="One more">+</button></span>
       <span>× ${esc(sp.pack_size)} · <b>${rupees(unitPrice(sp) * S.cnt[i])}</b></span></div>` : "";
-  return `<div class="ln ${l.status === "check" ? "check" : na ? "na" : ""}"><div>${left}</div><div class="picks">${picks}${pad}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div>${qty}</div>`;
+  return `<div class="ln ${l.status === "check" ? "check" : na ? "na" : ""}"><div>${left}</div><div class="pickwrap">${car ? `<button class="car" data-car="-1" data-row="${i}" aria-label="Previous options">‹</button>` : ""}<div class="picks" data-row="${i}">${picks}${pad}</div>${car ? `<button class="car" data-car="1" data-row="${i}" aria-label="More options">›</button>` : ""}<button class="skip ${S.sel[i] === -1 ? "on" : ""}" data-line="${i}" data-pick="-1">Skip</button></div>${qty}</div>`;
 }
 
 function renderReview() {
   const R = S.review, L = R.lines, st = R.stats;
   const n = s => L.filter(l => l.status === s).length;
-  const groups = [["check", "Check these", "pick one for each, we weren't sure"], ["not_available", "Not in this store", "shown as you wrote them"], ["ready", "Ready", "top pick already selected, swap if you like"]];
+  const groups = [["check", "Check these", "pick one for each, we weren't sure"], ["ready", "Ready", "top pick already selected, swap if you like"], ["not_available", "Not in this store", "shown as you wrote them"]];
   const src = R.typed ? "typed list" : { text: "pasted list", image: "photo", audio: "voice note", mic: "voice" }[R.mode];
+  const scrolled = [...document.querySelectorAll("#reviewBody .picks")].map(e => [e.dataset.row, e.scrollLeft]);
   $("reviewBody").innerHTML = `<div class="dbg">${pipe("done", st)}</div>` +
-    `<div class="stats"><span class="chip"><b>${L.length}</b> items from your ${src}</span><span class="chip ok">${n("ready")} ready</span>
-      <span class="chip warn">${n("check")} to check</span><span class="chip bad">${n("not_available")} not in store</span>
+    `<div class="stats"><span class="chip"><b>${L.length}</b> items from your ${src}</span><span class="chip warn">${n("check")} to check</span>
+      <span class="chip ok">${n("ready")} ready</span><span class="chip bad">${n("not_available")} not in store</span>
       <span class="chip dbg"><b>${st.total_s} s</b></span>${st.cached ? `<span class="chip dbg" title="Gemini reply saved earlier for this debug list; no Gemini call">cached: ${esc(st.cached)}</span>` : ""}<span class="chip dbg" title="${st.tokens_in} tokens in, ${st.tokens_out} out (${esc(st.model)})">≈ ₹${st.cost_inr.toFixed(2)} AI cost</span>
       <span class="chip dbg">${st.tokens_in} in / ${st.tokens_out} out tokens</span><span class="chip dbg">call ${esc(R.call_id || "")}</span></div>
     <details class="read"><summary>What we ${R.mode === "image" ? "read" : R.mode === "text" ? "understood" : "heard"} (${R.transcript.length} items, in your words)</summary><ol>${R.transcript.map(t => `<li>${esc(t)}</li>`).join("")}</ol></details>` +
     groups.map(([s, title, sub]) => { const idx = L.map((l, i) => i).filter(i => L[i].status === s);
       return idx.length ? `<div class="rgroup"><h4>${title} <small>${idx.length} · ${sub}</small></h4>${idx.map(i => lineHtml(L[i], i)).join("")}</div>` : ""; }).join("");
+  scrolled.forEach(([row, x]) => { const e = document.querySelector(`#reviewBody .picks[data-row="${row}"]`); if (e) e.scrollLeft = x; });
   renderReviewFoot();
 }
 function renderReviewFoot() {
@@ -701,11 +713,13 @@ function addAll() {
   const R = S.review, L = R.lines, again = !!R.added; let n = 0;
   for (const [id, c] of Object.entries(R.added || {})) { S.cart[id] = (S.cart[id] || 0) - c; if (S.cart[id] <= 0) delete S.cart[id]; }   // undo this list's last add
   R.added = {};
+  if (!S.shopped.includes(R)) S.shopped.push(R);                   // "Shop on Instamart" sends every list added, not just this one
   L.forEach((l, i) => { if (picked(i)) { const id = l.picks[S.sel[i]].item_id; S.cart[id] = (S.cart[id] || 0) + S.cnt[i]; R.added[id] = (R.added[id] || 0) + S.cnt[i]; n++; } });
   fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ call_id: R.call_id, household: S.hh,
     choices: L.map((l, i) => ({ line: i, original: l.original, status: l.status, top_pick: l.picks[0] ? l.picks[0].item_id : null,
       chosen: picked(i) ? l.picks[S.sel[i]].item_id : null, chosen_rank: picked(i) ? S.sel[i] : null, count: picked(i) ? S.cnt[i] : 0,
-      suggested_count: picked(i) ? l.picks[S.sel[i]].count : null, skipped: S.sel[i] === -1, update: again })) }) }).catch(() => {});
+      suggested_count: picked(i) ? l.picks[S.sel[i]].count : null, skipped: S.sel[i] === -1, update: again,
+      chosen_from: !picked(i) ? null : S.sel[i] < (l.top ?? 3) ? "top3" : l.picks[S.sel[i]].group === l.match ? "more" : "second_guess" })) }) }).catch(() => {});
   closeReview(); renderMain(); renderCart(); toast(again ? "Cart updated from your list" : `${n} items added to your cart`); openCart(true);
 }
 /* ---------- "Shop on Instamart": open the real store with this list; our Chrome extension (extension/) shows the lines as a panel there ---------- */
@@ -726,15 +740,25 @@ function shopLines(R) {          // every line: the written word + its quantity,
   return [...R.lines].sort((a, b) => pos(a) - pos(b))
     .map(l => [writtenName(l), l.quantity == null ? "" : `${+l.quantity} ${l.unit || ""}`].join(" ").replace(/\s+/g, " ").trim());
 }
-function shopInstamart() {
-  const R = S.review, lines = shopLines(R);
-  const source = R.typed ? SRC_LABEL.text : SRC_LABEL[R.mode];
-  const pack = btoa(unescape(encodeURIComponent(JSON.stringify({ id: R.call_id, source, lines })))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+function shopInstamart() {          // the whole cart: every list added (in the order added), then items added by browsing
+  const lists = S.shopped.filter(r => r.added), lines = [], seen = new Set();
+  const put = t => { const k = t.toLowerCase(); if (t && !seen.has(k)) { seen.add(k); lines.push(t); } };
+  lists.forEach(r => shopLines(r).forEach(put));
+  let browsed = 0;
+  for (const [id, c] of Object.entries(S.cart)) {                  // cart count beyond what the lists added = added by browsing or search
+    const fromLists = lists.reduce((s, r) => s + (r.added[id] || 0), 0), it = S.byId[id];
+    if (c > fromLists && it) { put(`${it.product_type.split(" / ")[0]} ${it.pack_size}`); browsed++; }
+  }
+  if (!lines.length) return toast("Your cart is empty");
+  const srcs = [...new Set(lists.map(r => (r.typed ? SRC_LABEL.text : SRC_LABEL[r.mode]).replace(/^from /, "")))];
+  if (browsed) srcs.push("items you added");
+  const source = "from " + srcs.join(" + "), id = lists.map(r => r.call_id).join("+") || "cart";
+  const pack = btoa(unescape(encodeURIComponent(JSON.stringify({ id, source, lines })))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
   window.open(`https://www.swiggy.com/instamart/search?custom_back=true&query=${encodeURIComponent(lines[0])}#l2c=${pack}`, "instamart");
   fetch("/api/event", { method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ type: "shop_instamart", call_id: R.call_id, source, lines }) }).catch(() => {});
+    body: JSON.stringify({ type: "shop_instamart", call_id: id, source, lines }) }).catch(() => {});
 }
-const shopBtn = () => S.review && S.review.added ? `<button class="ghost-btn" id="shopIm" style="width:100%;margin-bottom:10px;border-color:var(--accent);color:var(--accent)">Shop on Instamart ›</button>` : "";
+const shopBtn = () => Object.keys(S.cart).length ? `<button class="ghost-btn" id="shopIm" style="width:100%;margin-bottom:10px;border-color:var(--accent);color:var(--accent)">Shop on Instamart ›</button>` : "";
 
 function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2600); }
 
@@ -749,7 +773,8 @@ document.addEventListener("click", e => {
   if (!e.target.closest("#menu, #plus")) toggleMenu(false);
   const b = e.target.closest("button"); if (!b) return;
   const d = b.dataset;
-  if (d.inc) setQty(d.inc, (S.cart[d.inc] || 0) + 1);
+  if (d.car) { const r = document.querySelector(`#reviewBody .picks[data-row="${d.row}"]`); if (r) r.scrollBy({ left: +d.car * r.clientWidth * 0.9, behavior: "smooth" }); }
+  else if (d.inc) setQty(d.inc, (S.cart[d.inc] || 0) + 1);
   else if (d.dec) setQty(d.dec, (S.cart[d.dec] || 0) - 1);
   else if (d.cat) { S.cat = d.cat; S.q = ""; $("q").value = ""; renderCats(); renderMain(); window.scrollTo({ top: 0 }); }
   else if (d.mode) chooseMode(d.mode);
@@ -771,7 +796,7 @@ document.addEventListener("click", e => {
   else if (b.id === "addAll") addAll();
   else if (b.id === "shopIm") shopInstamart();
   else if (b.id === "reopen") openReview();
-  else if (b.id === "clearCart") { S.cart = {}; if (S.review) S.review.added = null; renderMain(); renderCart(); toast("Cart cleared"); }
+  else if (b.id === "clearCart") { S.cart = {}; if (S.review) S.review.added = null; S.shopped.forEach(r => r.added = null); S.shopped = []; renderMain(); renderCart(); toast("Cart cleared"); }
   else if (b.id === "backList") { openCart(false); openReview(); }
   else if (b.id === "modeBtn") { S.debug = !S.debug; localStorage.setItem("ltc-debug", S.debug ? "1" : "0"); document.body.classList.toggle("debug", S.debug); }
   else if (b.id === "creditsBtn") showCredits();

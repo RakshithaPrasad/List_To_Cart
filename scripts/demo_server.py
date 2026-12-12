@@ -14,7 +14,7 @@ every later upload (no Gemini call, ₹0; Match + Recommend still run fresh). De
 Run:  /usr/bin/python3 -I scripts/demo_server.py        then open http://127.0.0.1:8765
       PORT=9000 /usr/bin/python3 -I scripts/demo_server.py   to use another port
 """
-import base64, csv, hashlib, datetime, json, os, sys, threading, time, urllib.error, urllib.request, uuid
+import base64, csv, hashlib, datetime, math, json, os, sys, threading, time, urllib.error, urllib.request, uuid
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -98,6 +98,35 @@ def cached_read(payload):
     return items, secs, usage, None                     # this call was real; the next one is cached
 
 
+def more_options(ptype, row, household, skip_ids):
+    """Carousel cards after the top 3 (demo only; top-3 hit rate is still scored on the 3 picks): every other in-stock
+    item of the type, packs that make the written quantity first, then past orders and usual brands, then cheapest per unit.
+    Mirrors count_and_fit in match_recommend.recommend without changing that file (the bake-off fingerprints it)."""
+    items = [r for r in mr.CATALOG if r["product_type"] == ptype]
+    past = {p["item_id"]: int(p["times_ordered"]) for p in mr.PAST if p["household_id"] == household}
+    past_brands = {r["brand"] for r in items if r["item_id"] in past}
+    want, qty, unit = mr.wanted(row.get("quantity"), row.get("unit")), row.get("quantity"), row.get("unit")
+    out = []
+    for r in items:
+        if r["in_stock"] != "yes" or r["item_id"] in skip_ids:
+            continue
+        size, base = mr.pack(r["pack_size"])
+        if want and base == "bunch" and want[1] == "g" and r.get("pack_weight_g"):
+            n, waste = max(1, round(want[0] / float(r["pack_weight_g"]))), 0
+        elif want and (want[1] == base or {want[1], base} == {"g", "ml"}):
+            n = max(1, math.ceil(want[0] / size - 1e-9))
+            waste = abs(n * size - want[0]) / want[0]
+        else:
+            n, waste = (int(qty) if qty and unit in ("pack", "box", None) else 1), None
+        why = (f"{n} x {mr.label(r)} = {qty:g} {unit}" if waste == 0 else
+               f"you ordered this before ({past[r['item_id']]}x)" if r["item_id"] in past else
+               f"your usual brand ({r['brand']})" if r["brand"] in past_brands else "")
+        key = (waste != 0, -past.get(r["item_id"], 0), r["brand"] not in past_brands, float(r["price_inr"]) / size)
+        out.append((key, {"item_id": r["item_id"], "name": r["name"], "brand": r["brand"], "pack_size": mr.label(r),
+                          "count": n, "price_inr": int(r["price_inr"]) * n, "reason": why, "group": ptype}))
+    return [c for _, c in sorted(out, key=lambda x: x[0])]
+
+
 def build_cart(payload):
     t0 = time.time()
     items, read_s, usage, cached_as = cached_read(payload)
@@ -105,6 +134,12 @@ def build_cart(payload):
               "unit": (it.get("unit") or "").lower() or None, "unsure": it.get("unsure"), "kind": it.get("kind")} for it in items]
     t1 = time.time()
     rows = mr.process(lines, household=payload.get("household", "H1"), meaning=True) if lines else []
+    for r in rows:                      # carousel: the rest of the type, then (Check these) the second guess's products
+        if r["status"] in ("check", "ready") and r.get("match"):
+            shown = {p["item_id"] for p in r["picks"]}
+            r["more"] = more_options(r["match"], r, payload.get("household", "H1"), shown)
+            if r["status"] == "check" and r.get("runner_up"):
+                r["more"] += more_options(r["runner_up"], r, payload.get("household", "H1"), shown)
     match_s = round(time.time() - t1, 1)
     tok_in = usage.get("promptTokenCount", 0)
     tok_out = usage.get("candidatesTokenCount", 0) + usage.get("thoughtsTokenCount", 0)
@@ -188,7 +223,8 @@ class Handler(BaseHTTPRequestHandler):
             log("calls", {"call_id": call_id, **meta(payload), "ok": True, "transcript": result["transcript"],
                           "lines": [{k: r.get(k) for k in ("original", "parsed", "match", "quantity", "unit", "status",
                                                            "confidence", "runner_up", "why", "note")} |
-                                    {"picks": [(p["item_id"], p["count"]) for p in r.get("picks", [])]} for r in result["lines"]],
+                                    {"picks": [(p["item_id"], p["count"]) for p in r.get("picks", [])],
+                                     "more": [(p["item_id"], p["count"]) for p in r.get("more", [])]} for r in result["lines"]],
                           "stats": result["stats"]})
             self._send(200, result)
         except Exception as e:
