@@ -212,6 +212,34 @@ LATE = [
     # whole jowar (user: "jola" on a list means the grain, not the flour; moved from vegetables to staples at the user's request)
     ("jowar", "staples", ["Organic Millet & Flours", "Cereals & Millets"], r"jowar|sorghum", r"flour|atta|daliya|flake|rava|\+|mix",
      ["1 kg"], 70, [], "jola, jolada kaalu, whole jowar, jowar grain, sorghum"),
+    # Phase 2 (Day 12, user's go): ingredients the dish recipes needed that the store didn't sell
+    ("maida", "staples", ["Sooji, Maida & Besan", "Organic Flours"], r"maida", r"\+|sooji|besan|rice",
+     ["1 kg"], 50, ["bb Royal"], "all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu"),
+    ("cocoa powder", "staples", ["Home Baking", "Baking, Cake Decorations", "Cooking Chocolate, Cocoa"], r"cocoa",
+     r"mix|cake|choco|butter|bar|keto|\+", ["100 g"], 1000, ["Weikfield"], "cocoa, unsweetened cocoa powder, baking cocoa"),
+    ("baking powder", "staples", ["Home Baking", "Baking, Cake Decorations"], r"baking powder", r"\+",
+     ["100 g"], 400, ["Weikfield"], "baking powder"),
+    ("baking soda", "staples", ["Home Baking", "Baking, Cake Decorations"], r"baking soda", r"\+|clean",
+     ["100 g"], 250, [], "cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda"),
+    ("vanilla essence", "staples", ["Home Baking", "Baking, Cake Decorations"], r"vanilla (essence|extract)|essence - vanilla", r"\+",
+     ["20 ml"], 2000, [], "vanilla extract, vanilla"),
+    ("kasuri methi", "masalas", ["Whole Spices", "Organic Masalas & Spices"], r"kasuri|kasoori", r"\+|powder",
+     ["25 g"], 1200, ["Mdh", "Everest"], "kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi"),
+    ("raw banana", "vegetables", ["Organic Vegetables", "Banana, Sapota & Papaya", "Exotic Vegetables", "Potato, Onion & Tomato"],
+     r"banana - raw", r"diced|slice|flour|chips", ["3 pc"], 12, [], "kacha kela, plantain, green banana, baale kai, vazhakkai, kele"),
+    ("dry red chillies", "masalas", ["Whole Spices", "Organic Masalas & Spices"], r"chill", r"\+|powder|pepper|bird|green|flake|pickle",
+     ["100 g"], 400, ["bb Royal"], "dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai"),
+    ("kabuli chana", "staples", ["Toor, Channa & Moong Dal", "Organic Dals & Pulses", "Cereals & Millets"],
+     r"kabuli|chickpea|chikpea", r"\+|masala|canned|Â", ["1 kg"], 160, ["Tata Sampann"],
+     "chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana"),
+    ("pav bhaji masala", "masalas", ["Blended Masalas"], r"pav ?bhaji", r"\+|combo|ready|kohinoor", ["100 g"], 600,
+     ["Everest", "MDH", "Mdh"], "pav bhaji masala"),
+    ("bisi bele bath powder", "masalas", ["Blended Masalas", "Powdered Spices", "Organic Masalas & Spices"], r"bisi ?bele|bisibele",
+     r"\+|ready|mix|millet", ["100 g"], 550, ["MTR"], "bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala"),
+    ("saffron", "masalas", ["Whole Spices", "Organic Masalas & Spices"], r"saffron", r"\+|premium|spanish", ["1 g"], 300000,
+     ["Everest", "bb Royal"], "kesar, zafran"),
+    ("coconut milk", "staples", ["Curry Paste, Coconut Milk"], r"coconut milk", r"\+|powder|combo", ["200 ml"], 450,
+     ["Dabur", "Kara"], "nariyal doodh, thengina haalu, coconut milk"),
 ]
 
 # Pack sizes each product is sold in (the first is the usual size). The dataset has no pack sizes, so these
@@ -287,6 +315,17 @@ for _types, _sizes in [
     ("biscuits", ["200 g", "75 g", "500 g"]),
     ("bath soap", ["1 pc", "4 pc"]),
     ("candles", ["6 pc", "12 pc"]),
+    ("maida", ["1 kg", "500 g", "2 kg"]),
+    ("kabuli chana", ["1 kg", "500 g", "2 kg"]),
+    ("cocoa powder|baking powder", ["100 g", "50 g", "200 g"]),
+    ("baking soda", ["100 g", "200 g", "500 g"]),
+    ("vanilla essence", ["20 ml", "50 ml"]),
+    ("kasuri methi", ["25 g", "50 g", "100 g"]),
+    ("dry red chillies", ["100 g", "50 g", "200 g"]),
+    ("pav bhaji masala|bisi bele bath powder", ["100 g", "50 g", "200 g"]),
+    ("saffron", ["1 g", "2 g"]),
+    ("coconut milk", ["200 ml", "400 ml", "1 l"]),
+    ("raw banana", ["3 pc", "6 pc"]),
 ]:
     for _t in _types.split("|"):
         SIZES[_t] = _sizes

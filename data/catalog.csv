@@ -1415,3 +1415,104 @@ P1413,chicken,"Chicken - Whole, Skinless",Fresho,1 kg,224,"eggs, meat & fish","k
 P1414,jowar,Organic Jowar/Sorghum Millet,bb Royal,1 kg,109,staples,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,1000
 P1415,jowar,Organic Jowar/Sorghum Millet,bb Royal,500 g,54,staples,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,500
 P1416,jowar,Organic Jowar/Sorghum Millet,bb Royal,2 kg,209,staples,"jola, jolada kaalu, whole jowar, jowar grain, sorghum",yes,bigbasket:10478,2000
+P1417,maida,Maida,bb Royal,1 kg,58,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:15205,1000
+P1418,maida,Maida,bb Royal,500 g,29,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:15205,500
+P1419,maida,Maida,bb Royal,2 kg,112,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:15205,2000
+P1420,maida,Maida,Super Saver,1 kg,46,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:5426,1000
+P1421,maida,Maida,Super Saver,500 g,23,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:5426,500
+P1422,maida,Maida,Super Saver,2 kg,88,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:5426,2000
+P1423,maida,Organic Maida,Organic Tattva,1 kg,74,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:11312,1000
+P1424,maida,Organic Maida,Organic Tattva,500 g,37,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:11312,500
+P1425,maida,Organic Maida,Organic Tattva,2 kg,142,staples,"all purpose flour, all-purpose flour, refined flour, plain flour, maida hittu",yes,bigbasket:11312,2000
+P1426,cocoa powder,Cocoa,Weikfield,100 g,88,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:1063,100
+P1427,cocoa powder,Cocoa,Weikfield,50 g,44,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:1063,50
+P1428,cocoa powder,Cocoa,Weikfield,200 g,176,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:1063,200
+P1429,cocoa powder,Cocoa Powder,Puramate,100 g,88,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:17498,100
+P1430,cocoa powder,Cocoa Powder,Puramate,50 g,44,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:17498,50
+P1431,cocoa powder,Cocoa Powder,Puramate,200 g,176,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:17498,200
+P1432,cocoa powder,Cocoa Powder,Hersheys,100 g,122,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:17340,100
+P1433,cocoa powder,Cocoa Powder,Hersheys,50 g,61,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:17340,50
+P1434,cocoa powder,Cocoa Powder,Hersheys,200 g,244,staples,"cocoa, unsweetened cocoa powder, baking cocoa",yes,bigbasket:17340,200
+P1435,baking powder,Baking Powder,Weikfield,100 g,47,staples,baking powder,yes,bigbasket:15688,100
+P1436,baking powder,Baking Powder,Weikfield,50 g,23,staples,baking powder,yes,bigbasket:15688,50
+P1437,baking powder,Baking Powder,Weikfield,200 g,94,staples,baking powder,yes,bigbasket:15688,200
+P1438,baking powder,Baking Powder - Double Acting,By Nature,100 g,43,staples,baking powder,yes,bigbasket:465,100
+P1439,baking powder,Baking Powder - Double Acting,By Nature,50 g,21,staples,baking powder,yes,bigbasket:465,50
+P1440,baking powder,Baking Powder - Double Acting,By Nature,200 g,86,staples,baking powder,yes,bigbasket:465,200
+P1441,baking powder,Baking Powder,Puramate,100 g,46,staples,baking powder,yes,bigbasket:12662,100
+P1442,baking powder,Baking Powder,Puramate,50 g,23,staples,baking powder,yes,bigbasket:12662,50
+P1443,baking powder,Baking Powder,Puramate,200 g,93,staples,baking powder,yes,bigbasket:12662,200
+P1444,baking soda,Baking Soda,HappyChef,100 g,24,staples,"cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda",yes,bigbasket:13948,100
+P1445,baking soda,Baking Soda,HappyChef,200 g,48,staples,"cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda",yes,bigbasket:13948,200
+P1446,baking soda,Baking Soda,HappyChef,500 g,121,staples,"cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda",yes,bigbasket:13948,500
+P1447,baking soda,Baking Soda,Purix,100 g,22,staples,"cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda",yes,bigbasket:21588,100
+P1448,baking soda,Baking Soda,Purix,200 g,43,staples,"cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda",yes,bigbasket:21588,200
+P1449,baking soda,Baking Soda,Purix,500 g,108,staples,"cooking soda, meetha soda, sodium bicarbonate, soda bicarbonate, khane ka soda",yes,bigbasket:21588,500
+P1450,vanilla essence,Flavouring Essence - Vanilla,Harveys,20 ml,49,staples,"vanilla extract, vanilla",yes,bigbasket:16362,20
+P1451,vanilla essence,Flavouring Essence - Vanilla,Harveys,50 ml,122,staples,"vanilla extract, vanilla",yes,bigbasket:16362,50
+P1452,vanilla essence,Vanilla Essence,HappyChef,20 ml,34,staples,"vanilla extract, vanilla",yes,bigbasket:12950,20
+P1453,vanilla essence,Vanilla Essence,HappyChef,50 ml,86,staples,"vanilla extract, vanilla",yes,bigbasket:12950,50
+P1454,kasuri methi,Kasuri Methi,Everest,25 g,33,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:16254,25
+P1455,kasuri methi,Kasuri Methi,Everest,50 g,65,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:16254,50
+P1456,kasuri methi,Kasuri Methi,Everest,100 g,131,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:16254,100
+P1457,kasuri methi,Peacock - Kasoori Methi,Mdh,25 g,30,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:10866,25
+P1458,kasuri methi,Peacock - Kasoori Methi,Mdh,50 g,59,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:10866,50
+P1459,kasuri methi,Peacock - Kasoori Methi,Mdh,100 g,119,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:10866,100
+P1460,kasuri methi,Kasuri Methi,Keya,25 g,28,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:20091,25
+P1461,kasuri methi,Kasuri Methi,Keya,50 g,56,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:20091,50
+P1462,kasuri methi,Kasuri Methi,Keya,100 g,112,masalas,"kasoori methi, dried fenugreek leaves, dried methi leaves, dry methi",yes,bigbasket:20091,100
+P1463,raw banana,Banana - Raw Green,Fresho,3 pc,43,vegetables,"kacha kela, plantain, green banana, baale kai, vazhakkai, kele",yes,bigbasket:17795,
+P1464,raw banana,Banana - Raw Green,Fresho,6 pc,86,vegetables,"kacha kela, plantain, green banana, baale kai, vazhakkai, kele",yes,bigbasket:17795,
+P1465,raw banana,"Banana - Raw, Organically Grown",Fresho,3 pc,57,vegetables,"kacha kela, plantain, green banana, baale kai, vazhakkai, kele",yes,bigbasket:11339,
+P1466,raw banana,"Banana - Raw, Organically Grown",Fresho,6 pc,115,vegetables,"kacha kela, plantain, green banana, baale kai, vazhakkai, kele",yes,bigbasket:11339,
+P1467,dry red chillies,Chilli - Kashmiri Stemless,bb Royal,100 g,39,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:26398,100
+P1468,dry red chillies,Chilli - Kashmiri Stemless,bb Royal,50 g,20,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:26398,50
+P1469,dry red chillies,Chilli - Kashmiri Stemless,bb Royal,200 g,78,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:26398,200
+P1470,dry red chillies,Organic - Chilli Whole,Phalada Pure & Sure,100 g,58,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:17727,100
+P1471,dry red chillies,Organic - Chilli Whole,Phalada Pure & Sure,50 g,29,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:17727,50
+P1472,dry red chillies,Organic - Chilli Whole,Phalada Pure & Sure,200 g,115,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:17727,200
+P1473,dry red chillies,"Red Chilli - Round, Pesticide Free",Safe Harvest,100 g,35,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:22304,100
+P1474,dry red chillies,"Red Chilli - Round, Pesticide Free",Safe Harvest,50 g,17,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:22304,50
+P1475,dry red chillies,"Red Chilli - Round, Pesticide Free",Safe Harvest,200 g,70,masalas,"dried red chillies, whole red chillies, dry red chilli, sukhi lal mirch, kashmiri chilli, guntur chilli, ona menasinakai",yes,bigbasket:22304,200
+P1476,kabuli chana,Kabuli Chana/Kabuli Kadale,Tata Sampann,1 kg,174,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:10837,1000
+P1477,kabuli chana,Kabuli Chana/Kabuli Kadale,Tata Sampann,500 g,87,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:10837,500
+P1478,kabuli chana,Kabuli Chana/Kabuli Kadale,Tata Sampann,2 kg,335,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:10837,2000
+P1479,kabuli chana,Organic Chikpea White/Kabuli Chana/Kabuli Kadale,Earthon,1 kg,213,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:22426,1000
+P1480,kabuli chana,Organic Chikpea White/Kabuli Chana/Kabuli Kadale,Earthon,500 g,106,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:22426,500
+P1481,kabuli chana,Organic Chikpea White/Kabuli Chana/Kabuli Kadale,Earthon,2 kg,409,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:22426,2000
+P1482,kabuli chana,Organic - Kabuli Channa/Kabuli Kadale,24 Mantra,1 kg,204,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:14065,1000
+P1483,kabuli chana,Organic - Kabuli Channa/Kabuli Kadale,24 Mantra,500 g,102,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:14065,500
+P1484,kabuli chana,Organic - Kabuli Channa/Kabuli Kadale,24 Mantra,2 kg,391,staples,"chickpeas, chick peas, white chana, safed chana, kabuli kadale, chole chana",yes,bigbasket:14065,2000
+P1485,pav bhaji masala,Pav Bhaji Masala,Everest,100 g,62,masalas,pav bhaji masala,yes,bigbasket:20533,100
+P1486,pav bhaji masala,Pav Bhaji Masala,Everest,50 g,31,masalas,pav bhaji masala,yes,bigbasket:20533,50
+P1487,pav bhaji masala,Pav Bhaji Masala,Everest,200 g,124,masalas,pav bhaji masala,yes,bigbasket:20533,200
+P1488,pav bhaji masala,Masala - Pav Bhaji,Mdh,100 g,57,masalas,pav bhaji masala,yes,bigbasket:10374,100
+P1489,pav bhaji masala,Masala - Pav Bhaji,Mdh,50 g,28,masalas,pav bhaji masala,yes,bigbasket:10374,50
+P1490,pav bhaji masala,Masala - Pav Bhaji,Mdh,200 g,114,masalas,pav bhaji masala,yes,bigbasket:10374,200
+P1491,pav bhaji masala,Pav Bhaji Masala,Orika,100 g,64,masalas,pav bhaji masala,no,bigbasket:15719,100
+P1492,pav bhaji masala,Pav Bhaji Masala,Orika,50 g,32,masalas,pav bhaji masala,no,bigbasket:15719,50
+P1493,pav bhaji masala,Pav Bhaji Masala,Orika,200 g,128,masalas,pav bhaji masala,no,bigbasket:15719,200
+P1494,bisi bele bath powder,Masala - Bisibelebath Powder,MTR,100 g,53,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:21017,100
+P1495,bisi bele bath powder,Masala - Bisibelebath Powder,MTR,50 g,27,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:21017,50
+P1496,bisi bele bath powder,Masala - Bisibelebath Powder,MTR,200 g,107,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:21017,200
+P1497,bisi bele bath powder,Organic - Bisi Bele Bhath Powder,Phalada Pure & Sure,100 g,85,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:10443,100
+P1498,bisi bele bath powder,Organic - Bisi Bele Bhath Powder,Phalada Pure & Sure,50 g,42,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:10443,50
+P1499,bisi bele bath powder,Organic - Bisi Bele Bhath Powder,Phalada Pure & Sure,200 g,169,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:10443,200
+P1500,bisi bele bath powder,Bisibelebath,Just A Minute,100 g,68,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:16335,100
+P1501,bisi bele bath powder,Bisibelebath,Just A Minute,50 g,34,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:16335,50
+P1502,bisi bele bath powder,Bisibelebath,Just A Minute,200 g,136,masalas,"bisibele bath powder, bisi bele bhath masala, bisibelebath masala, bisi bele bath masala",yes,bigbasket:16335,200
+P1503,saffron,Saffron,Everest,1 g,303,masalas,"kesar, zafran",yes,bigbasket:18691,1
+P1504,saffron,Saffron,Everest,2 g,606,masalas,"kesar, zafran",yes,bigbasket:18691,2
+P1505,saffron,Saffron/Kesar,bb Royal,1 g,300,masalas,"kesar, zafran",yes,bigbasket:10148,1
+P1506,saffron,Saffron/Kesar,bb Royal,2 g,600,masalas,"kesar, zafran",yes,bigbasket:10148,2
+P1507,saffron,Regular Quality Iranian Saffron,Salonik,1 g,303,masalas,"kesar, zafran",yes,bigbasket:16480,1
+P1508,saffron,Regular Quality Iranian Saffron,Salonik,2 g,606,masalas,"kesar, zafran",yes,bigbasket:16480,2
+P1509,coconut milk,Coconut Milk - Classic,Kara,200 ml,76,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:2524,200
+P1510,coconut milk,Coconut Milk - Classic,Kara,400 ml,153,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:2524,400
+P1511,coconut milk,Coconut Milk - Classic,Kara,1 l,382,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:2524,1000
+P1512,coconut milk,Hommade - Coconut Milk,Dabur,200 ml,106,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:7846,200
+P1513,coconut milk,Hommade - Coconut Milk,Dabur,400 ml,212,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:7846,400
+P1514,coconut milk,Hommade - Coconut Milk,Dabur,1 l,531,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:7846,1000
+P1515,coconut milk,Coconut Milk - Organic,Real Thai,200 ml,108,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:1805,200
+P1516,coconut milk,Coconut Milk - Organic,Real Thai,400 ml,217,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:1805,400
+P1517,coconut milk,Coconut Milk - Organic,Real Thai,1 l,542,staples,"nariyal doodh, thengina haalu, coconut milk",yes,bigbasket:1805,1000

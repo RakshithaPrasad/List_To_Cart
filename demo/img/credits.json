@@ -1173,5 +1173,68 @@
  "jowar": {
   "file": "img/own/jowar.png",
   "own": true
+ },
+ "maida": {
+  "file": "img/own/maida.png",
+  "own": true
+ },
+ "cocoa powder": {
+  "file": "img/own/cocoa-powder.png",
+  "own": true
+ },
+ "baking powder": {
+  "file": "img/own/baking-powder.png",
+  "own": true
+ },
+ "baking soda": {
+  "file": "img/own/baking-soda.png",
+  "own": true
+ },
+ "kabuli chana": {
+  "file": "img/own/kabuli-chana.png",
+  "own": true
+ },
+ "coconut milk": {
+  "file": "img/own/coconut-milk.png",
+  "own": true
+ },
+ "kasuri methi": {
+  "file": "img/own/kasuri-methi.png",
+  "own": true
+ },
+ "dry red chillies": {
+  "file": "img/own/dry-red-chillies.png",
+  "own": true
+ },
+ "pav bhaji masala": {
+  "file": "img/own/pav-bhaji-masala.png",
+  "own": true
+ },
+ "bisi bele bath powder": {
+  "file": "img/own/bisi-bele-bath-powder.png",
+  "own": true
+ },
+ "saffron": {
+  "file": "img/own/saffron.png",
+  "own": true
+ },
+ "raw banana": {
+  "file": "img/own/raw-banana.png",
+  "own": true
+ },
+ "vanilla essence": {
+  "file": "img/own/vanilla-essence-harveys-flavouring-essence-vanilla.png",
+  "own": true,
+  "pack": true
+ },
+ "vanilla essence|Harveys|Flavouring Essence - Vanilla": {
+  "file": "img/own/vanilla-essence-harveys-flavouring-essence-vanilla.png",
+  "own": true,
+  "pack": true
+ },
+ "vanilla essence|HappyChef|Vanilla Essence": {
+  "file": "img/own/vanilla-essence-happychef-vanilla-essence.png",
+  "own": true,
+  "pack": true
  }
 }

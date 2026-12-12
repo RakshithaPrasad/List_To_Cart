@@ -30,6 +30,11 @@ USD_PER_M_IN, USD_PER_M_OUT, INR_PER_USD = 1.50, 7.50, 88   # Gemini 4 Hydrogen 
 PEOPLE_PER_KG = 10        # cakes: about 1 kg feeds 8 to 10
 TYPES = sorted({r["product_type"] for r in mr.CATALOG})
 UNITS = {t: sorted({mr.pack(r["pack_size"])[1] for r in mr.CATALOG if r["product_type"] == t}) for t in TYPES}
+NAMES = {}                # every type name and also-called name -> type (for recipes saved before a type existed)
+for _r in mr.CATALOG:
+    for _n in [_r["product_type"]] + (_r.get("also_called") or "").split(","):
+        if _n.strip():
+            NAMES.setdefault(_n.strip().lower(), _r["product_type"])
 VERSION = "v3"            # in the cache key: bump when the prompt changes, so old replies aren't reused
 
 PROMPT = """You help an Indian grocery app turn a dish into a shopping list.
@@ -188,6 +193,17 @@ def round_up(need, unit, ptype):
     return best[1] if best else None
 
 
+def name_type(name):
+    """An ingredient a recipe left without a product type, named exactly like a catalog type or one of its
+    also-called names ("chickpeas", "all-purpose flour (maida)") -> that type. Exact names only, no lookalikes:
+    lets recipes cached before a type was added use it, with no new call."""
+    n = (name or "").lower().strip()
+    for c in [n, re.sub(r"\s*\(.*?\)", "", n).strip(), *re.findall(r"\((.*?)\)", n)]:
+        if c in NAMES:
+            return NAMES[c]
+    return None
+
+
 def expand(dish, servings, diet=None):
     """Dish -> ingredient lines for the servings, each rounded up to the store's packs."""
     r = get_recipe(dish, servings, diet)
@@ -200,8 +216,9 @@ def expand(dish, servings, diet=None):
     for ing in rec.get("ingredients", []):
         need = round(float(ing.get("amount") or 0) * factor, 1)
         unit = ing.get("unit")
-        buy = round_up(need, unit, ing["product_type"]) if ing.get("product_type") and need else None
-        lines.append({"name": ing.get("name"), "product_type": ing.get("product_type"), "need": need, "unit": unit,
+        ptype = ing.get("product_type") or name_type(ing.get("name"))
+        buy = round_up(need, unit, ptype) if ptype and need else None
+        lines.append({"name": ing.get("name"), "product_type": ptype, "need": need, "unit": unit,
                       "buy": buy, "pantry": bool(ing.get("pantry"))})
     return {**r, "servings": servings, "factor": round(factor, 2), "lines": lines}
 
