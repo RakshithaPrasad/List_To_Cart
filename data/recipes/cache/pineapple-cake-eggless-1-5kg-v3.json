@@ -1,0 +1,108 @@
+{
+ "dish": "Eggless Pineapple Cake",
+ "diet": "eggless",
+ "kg": 1.5,
+ "recipe": {
+  "dish": "Eggless Pineapple Cake",
+  "base_servings": 15,
+  "makes_kg": 1.5,
+  "ingredients": [
+   {
+    "name": "all-purpose flour",
+    "product_type": null,
+    "amount": 360,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sugar",
+    "product_type": "sugar",
+    "amount": 300,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "curd",
+    "product_type": "curd",
+    "amount": 300,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 180,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "milk",
+    "product_type": "milk",
+    "amount": 180,
+    "unit": "ml",
+    "pantry": false
+   },
+   {
+    "name": "baking powder",
+    "product_type": null,
+    "amount": 12,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "baking soda",
+    "product_type": null,
+    "amount": 6,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "vanilla essence",
+    "product_type": null,
+    "amount": 10,
+    "unit": "ml",
+    "pantry": false
+   },
+   {
+    "name": "pineapple",
+    "product_type": "pineapple",
+    "amount": 1,
+    "unit": "pc",
+    "pantry": false
+   },
+   {
+    "name": "cream",
+    "product_type": "cream",
+    "amount": 400,
+    "unit": "ml",
+    "pantry": false
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   }
+  ],
+  "steps": [
+   "Peel and chop the pineapple, then simmer half of it with 50 g sugar until soft to make a compote and syrup; reserve the rest for garnish.",
+   "Preheat the oven to 180°C and grease and line a 9-inch cake tin.",
+   "Whisk curd, 200 g sugar, sunflower oil, and vanilla essence until smooth.",
+   "Sift in all-purpose flour, baking powder, baking soda, and salt, then fold gently with milk to form a smooth batter.",
+   "Pour the batter into the tin and bake for 40 to 45 minutes until a toothpick comes out clean, then cool completely.",
+   "Whip the chilled cream with the remaining 50 g sugar until stiff peaks form.",
+   "Slice the cooled cake horizontally into two layers, brush with pineapple syrup, spread whipped cream and pineapple compote, and stack.",
+   "Frost the outside with the remaining whipped cream, garnish with fresh pineapple pieces, and chill before serving."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 6.4,
+   "cost_inr": 1.14,
+   "in": 1417,
+   "out": 1448
+  }
+ ]
+}

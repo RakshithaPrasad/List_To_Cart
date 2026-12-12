@@ -1,0 +1,163 @@
+{
+ "dish": "Paneer Butter Masala",
+ "diet": null,
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Paneer Butter Masala",
+  "base_servings": 4,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "paneer",
+    "product_type": "paneer",
+    "amount": 250,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomatoes",
+    "product_type": "tomato",
+    "amount": 400,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onions",
+    "product_type": "onion",
+    "amount": 150,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "butter",
+    "product_type": "butter",
+    "amount": 40,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 15,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "cashews",
+    "product_type": "cashews",
+    "amount": 25,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "fresh cream",
+    "product_type": "cream",
+    "amount": 60,
+    "unit": "ml",
+    "pantry": false
+   },
+   {
+    "name": "red chilli powder",
+    "product_type": "chilli powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "kasuri methi",
+    "product_type": null,
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "bay leaves",
+    "product_type": "bay leaves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cardamom",
+    "product_type": "cardamom",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "sugar",
+    "product_type": "sugar",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 8,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Heat oil and half the butter in a pan, then saute bay leaves, cardamom, onions, ginger, garlic, tomatoes, and cashews until soft.",
+   "Cool the mixture slightly and blend it into a smooth puree.",
+   "Melt the remaining butter in the same pan and add chilli powder, turmeric powder, and coriander powder.",
+   "Pour in the tomato-cashew puree and cook until the gravy thickens and butter separates.",
+   "Add salt, sugar, and a splash of water to adjust the consistency, then simmer for 5 minutes.",
+   "Stir in the paneer cubes, garam masala, and crushed kasuri methi, and cook for 2-3 minutes.",
+   "Turn off the heat, swirl in the fresh cream, and garnish with chopped coriander leaves before serving."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 6.1,
+   "cost_inr": 1.34,
+   "in": 1395,
+   "out": 1757
+  }
+ ]
+}

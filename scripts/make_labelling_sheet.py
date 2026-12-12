@@ -50,6 +50,8 @@ TEXT_NOTE = "This time the list is typed text pasted from a phone notes app, not
 
 
 def gemini_key():
+    if os.environ.get("GEMINI_API_KEY"):          # hosted (Render): set in the service's settings, never in git
+        return os.environ["GEMINI_API_KEY"].strip()
     for line in open(os.path.join(ROOT, ".env")):
         if line.startswith("GEMINI_API_KEY="):
             return line.split("=", 1)[1].strip()

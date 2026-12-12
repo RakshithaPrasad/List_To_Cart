@@ -1,0 +1,171 @@
+{
+ "dish": "Jain Dum Aloo",
+ "diet": "jain",
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Jain Dum Aloo",
+  "base_servings": 4,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "raw banana",
+    "product_type": null,
+    "amount": 5,
+    "unit": "pc",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 300,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "cashews",
+    "product_type": "cashews",
+    "amount": 30,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "curd",
+    "product_type": "curd",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 60,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "hing",
+    "product_type": "hing",
+    "amount": 1,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "bay leaves",
+    "product_type": "bay leaves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cinnamon",
+    "product_type": "cinnamon",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cardamom",
+    "product_type": "cardamom",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cloves",
+    "product_type": "cloves",
+    "amount": 1,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "chilli powder",
+    "product_type": "chilli powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 7,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "fennel seeds",
+    "product_type": "fennel seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "kasuri methi",
+    "product_type": null,
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 8,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Boil or steam the raw bananas until just tender, peel them, and cut into large chunks.",
+   "Shallow fry the banana chunks in oil until golden brown and set aside.",
+   "Blend tomatoes, cashews, and green chillies into a smooth paste.",
+   "Heat remaining oil in a pan and add cumin seeds, hing, bay leaves, cinnamon, cardamom, and cloves.",
+   "Add the tomato-cashew paste and cook until the oil separates from the sides.",
+   "Stir in turmeric powder, chilli powder, coriander powder, crushed fennel seeds, and salt.",
+   "Lower the heat, whisk the curd, and stir it into the pan continuously, then add a little water for gravy.",
+   "Add fried banana chunks, garam masala, and kasuri methi; simmer for 5 to 7 minutes and garnish with coriander leaves."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 10.9,
+   "cost_inr": 1.94,
+   "in": 1440,
+   "out": 2646
+  }
+ ]
+}

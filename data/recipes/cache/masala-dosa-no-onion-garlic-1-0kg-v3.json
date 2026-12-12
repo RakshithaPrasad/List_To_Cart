@@ -1,0 +1,150 @@
+{
+ "dish": "Masala Dosa",
+ "diet": "no_onion_garlic",
+ "kg": 1.0,
+ "recipe": {
+  "dish": "Masala Dosa",
+  "base_servings": 6,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "Sona masoori rice",
+    "product_type": "rice (sona masoori)",
+    "amount": 400,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Urad dal",
+    "product_type": "urad dal",
+    "amount": 110,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Poha",
+    "product_type": "poha",
+    "amount": 50,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Methi seeds",
+    "product_type": "methi seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "Potatoes",
+    "product_type": "potato",
+    "amount": 600,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Green chillies",
+    "product_type": "green chilli",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Ginger",
+    "product_type": "ginger",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Curry leaves",
+    "product_type": "curry leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "Coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "Mustard seeds",
+    "product_type": "mustard seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "Chana dal",
+    "product_type": "chana dal",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "Hing",
+    "product_type": "hing",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "Turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "Sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 60,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "Ghee",
+    "product_type": "ghee",
+    "amount": 40,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "Salt",
+    "product_type": "salt",
+    "amount": 15,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "Lemon",
+    "product_type": "lemon",
+    "amount": 30,
+    "unit": "g",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Soak rice, 100g urad dal, poha, and methi seeds for 4 to 6 hours, then grind into a smooth batter and ferment overnight.",
+   "Mix salt into the fermented batter and adjust consistency with water if needed.",
+   "Boil, peel, and coarsely mash the potatoes.",
+   "Heat oil in a pan, add mustard seeds, chana dal, and remaining 10g urad dal until golden.",
+   "Add hing, chopped green chillies, grated ginger, curry leaves, and turmeric powder, then sauté briefly.",
+   "Add mashed potatoes, salt, and a splash of water; mix well, simmer for 3 minutes, and finish with lemon juice and chopped coriander.",
+   "Spread a ladleful of batter onto a hot tawa in a thin circle, drizzle ghee around the edges, and cook until crisp.",
+   "Place a portion of potato masala in the center, fold the dosa, and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 7.1,
+   "cost_inr": 1.33,
+   "in": 1408,
+   "out": 1733
+  }
+ ]
+}

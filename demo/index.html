@@ -379,6 +379,19 @@ const CAT_ORDER = ["vegetables", "green leafy vegetables", "fruits", "dairy", "e
 const CAT_PHOTO = { "vegetables": "tomato", "green leafy vegetables": "coriander leaves", "fruits": "banana", "dairy": "milk", "eggs, meat & fish": "eggs",
   "staples": "wheat atta", "masalas": "turmeric powder", "dry fruits & seeds": "cashews", "snacks & drinks": "biscuits", "plant-based": "tofu",
   "personal care": "bath soap", "household": "dishwash liquid" };
+/* hosted demo: list building, servings and Instamart need an access code (asked once, kept in this browser) */
+const _fetch = window.fetch.bind(window);
+window.fetch = async (url, opt = {}) => {
+  if (!String(url).startsWith("/api/")) return _fetch(url, opt);
+  const go = () => _fetch(url, { ...opt, headers: { ...(opt.headers || {}), "X-Access-Code": localStorage.getItem("ltc-code") || "" } });
+  let res = await go();
+  if (res.status === 401) {
+    const c = prompt("This demo needs an access code. Please enter the code you were given:");
+    if (c && c.trim()) { localStorage.setItem("ltc-code", c.trim()); res = await go(); }
+    if (res.status === 401) localStorage.removeItem("ltc-code");     // wrong code: ask again next time
+  }
+  return res;
+};
 const MODES = { text: "Paste your list or a dish", image: "Photo of your list", audio: "Voice note", mic: "Say your list" };
 
 const S = { items: [], byId: {}, groups: [], households: [], photos: {}, hh: "H1", cart: {}, cat: "all", q: "", mode: "text",

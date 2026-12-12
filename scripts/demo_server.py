@@ -15,7 +15,7 @@ every later upload (no Gemini call, ₹0; Match + Recommend still run fresh). De
 Run:  /usr/bin/python3 -I scripts/demo_server.py        then open http://127.0.0.1:8765
       PORT=9000 /usr/bin/python3 -I scripts/demo_server.py   to use another port
 """
-import base64, csv, re, hashlib, datetime, math, json, os, sys, threading, time, urllib.error, urllib.request, uuid
+import base64, csv, re, hashlib, hmac, datetime, math, json, os, sys, threading, time, urllib.error, urllib.request, uuid
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,12 +31,41 @@ LOG_DIR = os.path.join(ROOT, "data", "demo_log")
 _log_lock = threading.Lock()
 
 
+HOSTED = bool(os.environ.get("RENDER"))      # Render sets RENDER=true; the Mac never does
+HOST = os.environ.get("HOST", "0.0.0.0" if HOSTED else "127.0.0.1")
+ACCESS_CODE = os.environ.get("ACCESS_CODE", "").strip()     # hosted: list building, rescale and Instamart need it
+DAILY_CAP_INR = float(os.environ.get("DAILY_CAP_INR") or 0)    # hosted: Gemini spend per day (IST); 0 = no cap
+CAP_MSG = "Today's demo limit is reached. Please try again tomorrow."
+_spend = {"day": None, "inr": 0.0}           # in memory: a restart starts the day's count again
+
+
 def log(name, rec):
-    """Append one JSON line to data/demo_log/<name>.jsonl."""
-    os.makedirs(LOG_DIR, exist_ok=True)
+    """Append one JSON line to data/demo_log/<name>.jsonl; hosted, print it to the host's log viewer instead
+    (Render's disk is wiped on every restart). Same fields either way; never the photo or audio."""
     rec = {"time": datetime.datetime.now().isoformat(timespec="seconds"), **rec}
+    line = json.dumps(rec, ensure_ascii=False)
+    if HOSTED:
+        print(f"LOG {name} {line}", flush=True)
+        return
+    os.makedirs(LOG_DIR, exist_ok=True)
     with _log_lock, open(os.path.join(LOG_DIR, name + ".jsonl"), "a", encoding="utf-8") as f:
-        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        f.write(line + "\n")
+
+
+def _today():
+    return (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date().isoformat()
+
+
+def over_cap():
+    if _spend["day"] != _today():
+        _spend.update(day=_today(), inr=0.0)
+    return DAILY_CAP_INR > 0 and _spend["inr"] >= DAILY_CAP_INR
+
+
+def spent(inr):
+    over_cap()
+    with _log_lock:
+        _spend["inr"] += inr or 0
 PORT = int(os.environ.get("PORT", 8765))
 USD_PER_M_IN, USD_PER_M_OUT, INR_PER_USD = 1.50, 7.50, 88     # Gemini 4 Hydrogen list price; thinking billed as output
 
@@ -339,7 +368,19 @@ def catalog_payload():
     return {"items": mr.CATALOG, "households": list(households.values())}
 
 
+GATED = ("/api/list", "/api/rebuild", "/api/feedback", "/api/event", "/api/im/")   # need the access code when one is set
+
+
 class Handler(BaseHTTPRequestHandler):
+    def _locked(self, path):
+        """True (and a 401 sent) when an access code is set and this call needs it but lacks it."""
+        if not ACCESS_CODE or not path.startswith(GATED):
+            return False
+        if hmac.compare_digest(self.headers.get("X-Access-Code", "").strip(), ACCESS_CODE):
+            return False
+        self._send(401, {"error": "This demo needs an access code.", "need_code": True})
+        return True
+
     def _send(self, code, body, ctype="application/json"):
         data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode()
         self.send_response(code)
@@ -350,6 +391,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path = self.path.split("?")[0]
+        if self._locked(path):
+            return
         if path == "/api/catalog":
             return self._send(200, catalog_payload())
         if path == "/api/im/addresses":         # Swiggy Instamart (MCP): saved addresses as label + area
@@ -370,6 +413,10 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, open(full, "rb").read(), ctype)
 
     def do_POST(self):
+        if self._locked(self.path):
+            return
+        if self.path in ("/api/list", "/api/rebuild") and over_cap():
+            return self._send(429, {"error": CAP_MSG, "cap": True})
         if self.path == "/api/im/clear":         # the extension's Clear cart button on Instamart (after a confirm)
             try:
                 res = im.clear()
@@ -409,7 +456,9 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == "/api/rebuild":         # dish servings stepper (Phase 2)
             try:
                 body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
-                return self._send(200, rebuild(body))
+                out = rebuild(body)
+                spent(out["stats"].get("cost_inr"))
+                return self._send(200, out)
             except KeyError as e:
                 return self._send(410, {"error": str(e.args[0]) if e.args else "expired"})
             except Exception as e:
@@ -442,6 +491,7 @@ class Handler(BaseHTTPRequestHandler):
                 base64.b64decode(payload.get("data") or "", validate=True)
             result = build_cart(payload, call_id)
             result["call_id"] = call_id
+            spent(result["stats"].get("cost_inr"))
             print(f"  {payload['kind']:5} {len(result['lines']):2} lines  {result['stats']['total_s']} s  ₹{result['stats']['cost_inr']}")
             log("calls", {"call_id": call_id, **meta(payload), "ok": True, "transcript": result["transcript"],
                           "lines": [{k: r.get(k) for k in ("original", "parsed", "match", "quantity", "unit", "status",
@@ -464,5 +514,6 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    print(f"List to Cart demo: http://127.0.0.1:{PORT}  ({len(mr.CATALOG)} catalog items)")
-    ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+    print(f"List to Cart demo: http://{HOST}:{PORT}  ({len(mr.CATALOG)} catalog items)"
+          + (f"  hosted: access code {'on' if ACCESS_CODE else 'OFF'}, daily cap ₹{DAILY_CAP_INR:g}" if HOSTED else ""), flush=True)
+    ThreadingHTTPServer((HOST, PORT), Handler).serve_forever()

@@ -1,0 +1,170 @@
+{
+ "dish": "Bisi Bele Bath",
+ "diet": null,
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Bisi Bele Bath",
+  "base_servings": 4,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "sona masoori rice",
+    "product_type": "rice (sona masoori)",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "toor dal",
+    "product_type": "toor dal",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tamarind",
+    "product_type": "tamarind",
+    "amount": 25,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "jaggery",
+    "product_type": "jaggery",
+    "amount": 15,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "carrot",
+    "product_type": "carrot",
+    "amount": 80,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "french beans",
+    "product_type": "beans",
+    "amount": 60,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green peas",
+    "product_type": "green peas",
+    "amount": 50,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "potato",
+    "product_type": "potato",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 80,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 80,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "bisi bele bath powder",
+    "product_type": null,
+    "amount": 30,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 15,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "ghee",
+    "product_type": "ghee",
+    "amount": 45,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "mustard seeds",
+    "product_type": "mustard seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "hing",
+    "product_type": "hing",
+    "amount": 1,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "curry leaves",
+    "product_type": "curry leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "cashews",
+    "product_type": "cashews",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "dry red chillies",
+    "product_type": null,
+    "amount": 2,
+    "unit": "pc",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Soak tamarind in warm water for 15 minutes and extract the pulp.",
+   "Wash rice and toor dal, then pressure cook together with turmeric powder and plenty of water until soft and mushy.",
+   "Chop all vegetables into bite-sized pieces and boil them until tender.",
+   "Add the tamarind pulp, jaggery, salt, and bisi bele bath powder to the cooked vegetables and simmer for 5 minutes.",
+   "Mix the mashed rice and dal into the vegetable mixture, adjusting consistency with hot water, and simmer on low heat for 10 minutes.",
+   "Heat ghee in a small pan, add mustard seeds, dry red chillies, cashews, hing, and curry leaves until the cashews turn golden.",
+   "Pour the tempering over the bisi bele bath, garnish with chopped coriander leaves, and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 8.7,
+   "cost_inr": 1.8,
+   "in": 1396,
+   "out": 2453
+  }
+ ]
+}

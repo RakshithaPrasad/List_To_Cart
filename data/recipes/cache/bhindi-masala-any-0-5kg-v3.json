@@ -1,0 +1,136 @@
+{
+ "dish": "Bhindi Masala",
+ "diet": null,
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Bhindi Masala",
+  "base_servings": 4,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "ladies finger",
+    "product_type": "ladies finger",
+    "amount": 500,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 150,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "chilli powder",
+    "product_type": "chilli powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 8,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "amchur powder",
+    "product_type": "amchur powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 6,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Wash, pat dry completely, and chop the ladies finger into 1-inch pieces.",
+   "Heat half the oil in a pan and saute the ladies finger on medium heat until tender and no longer slimy, then set aside.",
+   "In the same pan, heat the remaining oil and add cumin seeds until they splutter.",
+   "Add finely chopped onions and saute until golden brown, then add minced ginger, garlic, and green chillies.",
+   "Stir in chopped tomatoes and cook until soft and oil begins to separate.",
+   "Add turmeric powder, chilli powder, coriander powder, and salt, and cook for 2 minutes.",
+   "Add the sauteed ladies finger, garam masala, and amchur powder, tossing gently to coat well.",
+   "Cook covered on low heat for 3-4 minutes, garnish with chopped coriander leaves, and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 5.7,
+   "cost_inr": 1.13,
+   "in": 1395,
+   "out": 1436
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "dish": "Dal Tadka",
+ "diet": "vegan",
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Dal Tadka",
+  "base_servings": 3,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "toor dal",
+    "product_type": "toor dal",
+    "amount": 150,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 120,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "mustard seeds",
+    "product_type": "mustard seeds",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "hing",
+    "product_type": "hing",
+    "amount": 1,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "chilli powder",
+    "product_type": "chilli powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 8,
+    "unit": "g",
+    "pantry": true
+   }
+  ],
+  "steps": [
+   "Rinse toor dal thoroughly and pressure cook with turmeric powder, a pinch of salt, and water until soft and mushy.",
+   "Heat half the oil in a pan, add finely chopped onions, ginger, and half the garlic, and sauté until golden.",
+   "Add chopped tomatoes, green chillies, and remaining salt; cook until tomatoes are soft and oil separates.",
+   "Pour in the cooked dal, mash lightly, add garam masala, and simmer for 5 minutes, adjusting consistency with water.",
+   "For the tadka, heat the remaining oil in a small pan and add mustard seeds, cumin seeds, and hing.",
+   "Once they splutter, add the remaining sliced garlic and chilli powder, then immediately pour over the simmering dal.",
+   "Garnish with chopped coriander leaves and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 6.1,
+   "cost_inr": 1.26,
+   "in": 1438,
+   "out": 1627
+  }
+ ]
+}

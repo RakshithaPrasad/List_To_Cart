@@ -1,0 +1,22 @@
+# Render Blueprint for the thaili demo store (scripts/demo_server.py; standard library only, nothing to install).
+# Secrets are never in this file: Render asks for GEMINI_API_KEY and ACCESS_CODE when the service is created.
+# The Swiggy sign-in (data/swiggy/client.json, token.json) is uploaded by hand as two Secret Files.
+services:
+  - type: web
+    name: thaili
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: echo "standard library only, nothing to install"
+    startCommand: python -I scripts/demo_server.py
+    healthCheckPath: /
+    autoDeploy: false
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ACCESS_CODE
+        sync: false
+      - key: DAILY_CAP_INR
+        value: "50"

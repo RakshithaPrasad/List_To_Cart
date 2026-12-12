@@ -1,0 +1,121 @@
+{
+ "dish": "Dal Khichdi",
+ "diet": "jain",
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Dal Khichdi",
+  "base_servings": 4,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "basmati rice",
+    "product_type": "basmati rice",
+    "amount": 150,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "yellow moong dal",
+    "product_type": "moong dal",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ghee",
+    "product_type": "ghee",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "mustard seeds",
+    "product_type": "mustard seeds",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "hing (asafoetida)",
+    "product_type": "hing",
+    "amount": 1,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "curry leaves",
+    "product_type": "curry leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green peas",
+    "product_type": "green peas",
+    "amount": 50,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Wash the basmati rice and moong dal together and soak them in water for 20 minutes, then drain.",
+   "Heat ghee in a pressure cooker and add cumin seeds, mustard seeds, and hing.",
+   "Add slit green chillies and curry leaves, and saute for a few seconds.",
+   "Add chopped tomatoes and green peas, and cook until the tomatoes soften.",
+   "Stir in turmeric powder, salt, and the drained rice and dal.",
+   "Add about 750 ml of water, mix well, and pressure cook for 3 to 4 whistles until soft and mushy.",
+   "Let the pressure release naturally, mash lightly if desired, and garnish with chopped coriander leaves before serving."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 7.0,
+   "cost_inr": 1.28,
+   "in": 1442,
+   "out": 1645
+  }
+ ]
+}

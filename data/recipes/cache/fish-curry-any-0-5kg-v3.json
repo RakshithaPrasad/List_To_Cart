@@ -1,0 +1,136 @@
+{
+ "dish": "Fish Curry",
+ "diet": null,
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Fish Curry",
+  "base_servings": 4,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "rohu fish",
+    "product_type": "rohu",
+    "amount": 500,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tamarind",
+    "product_type": "tamarind",
+    "amount": 15,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "curry leaves",
+    "product_type": "curry leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "mustard seeds",
+    "product_type": "mustard seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "chilli powder",
+    "product_type": "chilli powder",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 45,
+    "unit": "ml",
+    "pantry": true
+   }
+  ],
+  "steps": [
+   "Marinate the cleaned fish pieces with half the turmeric powder and a pinch of salt for 15 minutes.",
+   "Soak the tamarind in warm water for 10 minutes, then squeeze and strain to extract the pulp.",
+   "Grind ginger, garlic, and green chillies into a smooth paste.",
+   "Heat oil in a pan, add mustard seeds and curry leaves, and let them splutter.",
+   "Add finely chopped onions and sauté until golden brown, then stir in the ginger-garlic paste.",
+   "Add chopped tomatoes, turmeric, chilli powder, coriander powder, and salt; cook until oil separates.",
+   "Pour in the tamarind extract and enough water for the gravy, then bring to a boil.",
+   "Gently slide in the fish pieces, simmer covered for 8-10 minutes until cooked, and garnish with coriander leaves."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 6.8,
+   "cost_inr": 1.29,
+   "in": 1394,
+   "out": 1669
+  }
+ ]
+}

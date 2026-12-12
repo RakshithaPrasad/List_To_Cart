@@ -1,0 +1,157 @@
+{
+ "dish": "Jain Sambar",
+ "diet": "jain",
+ "kg": 1.0,
+ "recipe": {
+  "dish": "Jain Sambar",
+  "base_servings": 8,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "toor dal",
+    "product_type": "toor dal",
+    "amount": 300,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tamarind",
+    "product_type": "tamarind",
+    "amount": 40,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 250,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "bottle gourd (lauki)",
+    "product_type": "lauki",
+    "amount": 1,
+    "unit": "pc",
+    "pantry": false
+   },
+   {
+    "name": "brinjal",
+    "product_type": "brinjal",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ladies finger",
+    "product_type": "ladies finger",
+    "amount": 150,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sambar powder",
+    "product_type": "sambar powder",
+    "amount": 40,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "red chilli powder",
+    "product_type": "chilli powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "jaggery",
+    "product_type": "jaggery",
+    "amount": 20,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 20,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "mustard seeds",
+    "product_type": "mustard seeds",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "fenugreek seeds",
+    "product_type": "methi seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "asafoetida (hing)",
+    "product_type": "hing",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "curry leaves",
+    "product_type": "curry leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Wash and pressure cook toor dal with turmeric powder and water until soft, then mash it smoothly.",
+   "Soak tamarind in warm water for 15 minutes and extract the pulp.",
+   "Chop lauki, brinjal, ladies finger, and tomatoes into medium-sized pieces.",
+   "Boil the chopped vegetables with salt and tamarind pulp until tender.",
+   "Add the mashed dal, sambar powder, red chilli powder, and jaggery, then simmer for 10 minutes.",
+   "Heat oil in a small pan and add mustard seeds, cumin seeds, fenugreek seeds, hing, and curry leaves.",
+   "Pour the tempering over the simmering sambar and mix well.",
+   "Garnish with fresh chopped coriander leaves and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 6.7,
+   "cost_inr": 1.44,
+   "in": 1440,
+   "out": 1893
+  }
+ ]
+}

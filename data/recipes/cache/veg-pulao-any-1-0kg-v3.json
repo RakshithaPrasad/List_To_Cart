@@ -1,0 +1,185 @@
+{
+ "dish": "Vegetable Pulao",
+ "diet": null,
+ "kg": 1.0,
+ "recipe": {
+  "dish": "Vegetable Pulao",
+  "base_servings": 10,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "basmati rice",
+    "product_type": "basmati rice",
+    "amount": 1000,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ghee",
+    "product_type": "ghee",
+    "amount": 60,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 300,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "carrot",
+    "product_type": "carrot",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "french beans",
+    "product_type": "beans",
+    "amount": 150,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green peas",
+    "product_type": "green peas",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "potato",
+    "product_type": "potato",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "cauliflower",
+    "product_type": "cauliflower",
+    "amount": 1,
+    "unit": "pc",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "bay leaves",
+    "product_type": "bay leaves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cinnamon",
+    "product_type": "cinnamon",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cloves",
+    "product_type": "cloves",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cardamom",
+    "product_type": "cardamom",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 25,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "mint leaves",
+    "product_type": "mint",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "cashews",
+    "product_type": "cashews",
+    "amount": 30,
+    "unit": "g",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Wash and soak basmati rice for 20 minutes, then drain.",
+   "Heat ghee and oil in a large pot, fry cashews until golden, and set aside.",
+   "Add bay leaves, cinnamon, cloves, cardamom, and cumin seeds to the pot and sauté until fragrant.",
+   "Add sliced onions, green chillies, and crushed ginger-garlic; sauté until onions turn golden brown.",
+   "Add chopped carrots, beans, potatoes, cauliflower florets, and green peas; cook for 3-4 minutes.",
+   "Stir in garam masala, salt, chopped mint, and coriander leaves.",
+   "Add the drained rice and 1.75 litres of water; bring to a boil.",
+   "Cover, reduce heat to low, and simmer for 12-15 minutes until rice is cooked; garnish with fried cashews."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 9.3,
+   "cost_inr": 1.87,
+   "in": 1396,
+   "out": 2557
+  }
+ ]
+}

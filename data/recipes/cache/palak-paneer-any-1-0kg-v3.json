@@ -1,0 +1,136 @@
+{
+ "dish": "Palak Paneer",
+ "diet": null,
+ "kg": 1.0,
+ "recipe": {
+  "dish": "Palak Paneer",
+  "base_servings": 6,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "spinach",
+    "product_type": "spinach",
+    "amount": 2,
+    "unit": "bunch",
+    "pantry": false
+   },
+   {
+    "name": "paneer",
+    "product_type": "paneer",
+    "amount": 400,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 200,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "chilli powder",
+    "product_type": "chilli powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cream",
+    "product_type": "cream",
+    "amount": 50,
+    "unit": "ml",
+    "pantry": false
+   },
+   {
+    "name": "ghee",
+    "product_type": "ghee",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   }
+  ],
+  "steps": [
+   "Wash spinach leaves, blanch in boiling water for 2 minutes, then transfer to cold water.",
+   "Blend the blanched spinach with green chillies into a smooth puree.",
+   "Heat ghee in a pan and add cumin seeds until they splutter.",
+   "Add finely chopped onions, ginger, and garlic, and sauté until golden brown.",
+   "Add chopped tomatoes, turmeric, coriander powder, chilli powder, and salt, cooking until soft.",
+   "Pour in the spinach puree and simmer for 5 minutes.",
+   "Add paneer cubes and garam masala, then cook gently for 3 to 4 minutes.",
+   "Stir in cream, turn off the heat, and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 7.2,
+   "cost_inr": 1.43,
+   "in": 1395,
+   "out": 1894
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "dish": "Rajma Chawal",
+ "diet": "no_onion_garlic",
+ "kg": 1.0,
+ "recipe": {
+  "dish": "Rajma Chawal",
+  "base_servings": 6,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "kidney beans (rajma)",
+    "product_type": "rajma",
+    "amount": 300,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "basmati rice",
+    "product_type": "basmati rice",
+    "amount": 450,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomatoes",
+    "product_type": "tomato",
+    "amount": 400,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chillies",
+    "product_type": "green chilli",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ghee",
+    "product_type": "ghee",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "asafoetida (hing)",
+    "product_type": "hing",
+    "amount": 1,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "bay leaves",
+    "product_type": "bay leaves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "red chilli powder",
+    "product_type": "chilli powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 8,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 12,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "fresh coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Soak rajma overnight, then pressure cook with salt until soft.",
+   "Wash and soak basmati rice for 20 minutes, then cook until fluffy.",
+   "Blend tomatoes, ginger, and green chillies into a smooth puree.",
+   "Heat ghee in a pan and temper cumin seeds, bay leaves, and hing.",
+   "Add the tomato puree and cook until oil separates from the masala.",
+   "Stir in turmeric, red chilli powder, coriander powder, and garam masala.",
+   "Add cooked rajma with its cooking liquid, simmer for 15 minutes, and mash a few beans to thicken.",
+   "Garnish with chopped coriander leaves and serve hot with steamed basmati rice."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 5.9,
+   "cost_inr": 1.26,
+   "in": 1410,
+   "out": 1629
+  }
+ ]
+}

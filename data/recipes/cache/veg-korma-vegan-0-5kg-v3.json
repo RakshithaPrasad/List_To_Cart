@@ -1,0 +1,192 @@
+{
+ "dish": "Veg Korma",
+ "diet": "vegan",
+ "kg": 0.5,
+ "recipe": {
+  "dish": "Veg Korma",
+  "base_servings": 2,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "potato",
+    "product_type": "potato",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "carrot",
+    "product_type": "carrot",
+    "amount": 80,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "french beans",
+    "product_type": "beans",
+    "amount": 60,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green peas",
+    "product_type": "green peas",
+    "amount": 50,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 80,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 10,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 5,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "cashews",
+    "product_type": "cashews",
+    "amount": 25,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "coconut milk",
+    "product_type": null,
+    "amount": 150,
+    "unit": "ml",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 30,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "bay leaves",
+    "product_type": "bay leaves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cinnamon",
+    "product_type": "cinnamon",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cloves",
+    "product_type": "cloves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cardamom",
+    "product_type": "cardamom",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "fennel seeds",
+    "product_type": "fennel seeds",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "chilli powder",
+    "product_type": "chilli powder",
+    "amount": 4,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 6,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Soak cashews in warm water for 15 minutes, then blend into a smooth paste with a little water.",
+   "Chop potato, carrot, and french beans into bite-sized pieces and boil or steam them with green peas until tender.",
+   "Heat oil in a pan and add bay leaves, cinnamon, cloves, cardamom, and fennel seeds until fragrant.",
+   "Add finely chopped onions and green chilli, and saute until the onions turn golden brown.",
+   "Add crushed ginger and garlic, saute for a minute, then add chopped tomatoes and cook until soft.",
+   "Stir in turmeric powder, chilli powder, coriander powder, and salt, cooking until oil separates.",
+   "Add the cooked vegetables, cashew paste, and coconut milk, then simmer gently for 5 minutes.",
+   "Sprinkle garam masala and chopped coriander leaves, mix well, and serve hot."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 8.6,
+   "cost_inr": 1.63,
+   "in": 1438,
+   "out": 2180
+  }
+ ]
+}

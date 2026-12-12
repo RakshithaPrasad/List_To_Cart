@@ -16,6 +16,13 @@ import base64, hashlib, http.server, json, os, re, secrets, sys, threading, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "data", "swiggy")
 CLIENT_FILE, TOKEN_FILE = os.path.join(DIR, "client.json"), os.path.join(DIR, "token.json")
+SECRETS = os.environ.get("SWIGGY_SECRETS", "/etc/secrets")      # Render's secret files (read-only); unused on the Mac
+for _name, _dst in (("client.json", CLIENT_FILE), ("token.json", TOKEN_FILE)):
+    if os.path.isfile(os.path.join(SECRETS, _name)) and not os.path.exists(_dst):
+        os.makedirs(DIR, exist_ok=True)
+        with open(os.path.join(SECRETS, _name)) as _s, open(_dst, "w") as _d:
+            _d.write(_s.read())
+        os.chmod(_dst, 0o600)
 AUTH = "https://mcp.swiggy.com/auth"
 RESOURCE = "https://mcp.swiggy.com"
 SERVER = "https://mcp.swiggy.com/im"

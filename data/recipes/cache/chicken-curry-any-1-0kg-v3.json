@@ -1,0 +1,164 @@
+{
+ "dish": "Chicken Curry",
+ "diet": null,
+ "kg": 1.0,
+ "recipe": {
+  "dish": "Chicken Curry",
+  "base_servings": 6,
+  "makes_kg": null,
+  "ingredients": [
+   {
+    "name": "chicken",
+    "product_type": "chicken",
+    "amount": 1000,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "onion",
+    "product_type": "onion",
+    "amount": 300,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "tomato",
+    "product_type": "tomato",
+    "amount": 250,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "ginger",
+    "product_type": "ginger",
+    "amount": 20,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "garlic",
+    "product_type": "garlic",
+    "amount": 25,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "green chilli",
+    "product_type": "green chilli",
+    "amount": 15,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "curd",
+    "product_type": "curd",
+    "amount": 100,
+    "unit": "g",
+    "pantry": false
+   },
+   {
+    "name": "sunflower oil",
+    "product_type": "sunflower oil",
+    "amount": 45,
+    "unit": "ml",
+    "pantry": true
+   },
+   {
+    "name": "bay leaves",
+    "product_type": "bay leaves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cinnamon",
+    "product_type": "cinnamon",
+    "amount": 3,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cloves",
+    "product_type": "cloves",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cardamom",
+    "product_type": "cardamom",
+    "amount": 2,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "cumin seeds",
+    "product_type": "cumin seeds",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "turmeric powder",
+    "product_type": "turmeric powder",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "red chilli powder",
+    "product_type": "chilli powder",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander powder",
+    "product_type": "coriander powder",
+    "amount": 10,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "garam masala",
+    "product_type": "garam masala",
+    "amount": 5,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "salt",
+    "product_type": "salt",
+    "amount": 12,
+    "unit": "g",
+    "pantry": true
+   },
+   {
+    "name": "coriander leaves",
+    "product_type": "coriander leaves",
+    "amount": 1,
+    "unit": "bunch",
+    "pantry": false
+   }
+  ],
+  "steps": [
+   "Grind ginger, garlic, and green chillies into a smooth paste.",
+   "Heat oil in a heavy pan and temper bay leaves, cinnamon, cloves, cardamom, and cumin seeds.",
+   "Add finely chopped onions and saute until golden brown.",
+   "Stir in the ginger-garlic-chilli paste and cook for 2 minutes until raw smell disappears.",
+   "Add chopped tomatoes, turmeric, chilli powder, coriander powder, and salt; cook until oil separates.",
+   "Add chicken pieces and whisked curd, then sear on medium-high heat for 5 minutes.",
+   "Pour in enough hot water to cover, cover the pan, and simmer for 20 to 25 minutes until chicken is tender.",
+   "Sprinkle garam masala and chopped coriander leaves before serving."
+  ]
+ },
+ "diet_problems": [],
+ "calls": [
+  {
+   "seconds": 6.5,
+   "cost_inr": 1.36,
+   "in": 1394,
+   "out": 1785
+  }
+ ]
+}

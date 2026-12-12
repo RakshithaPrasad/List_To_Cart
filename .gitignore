@@ -34,4 +34,5 @@ data/lists/*/debug/cache/
 
 # Swiggy MCP sign-in (client id and token)
 data/swiggy/
-data/recipes/cache/
+data/recipes/cache/*
+!data/recipes/cache/*-v3.json
